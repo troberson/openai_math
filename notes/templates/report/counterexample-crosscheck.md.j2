@@ -238,6 +238,75 @@ Verdict: the final clause is the shadow form — no linear image of a positive-s
 equals the cone — so the entry states claim 1. Claim 2's stronger form (not spectrahedral) is not
 what the statement says; the statement's cone is a specific 23-dimensional, degree-20 example.
 
+### 109 — Integer multiplication below $n\log n$
+
+Claim 1 (`overview.tex:{{ p['cc_ov_109'] }}`) — *"Multiplies two $n$-bit integers exactly at every input length in deterministic worst-case time $O(n(\log n)^{1-\kappa})$, with $\kappa=2^{-182}$, on one fixed finite-alphabet Turing machine with finitely many one-dimensional tapes."*
+
+Claim 2 (`overview.tex:{{ p['cc_ov_109'] }}`) — Schönhage–Strassen: *"$n\log n$ optimality conjecture in the ordinary multitape bit model."*
+
+`NearSquareRootMultiplication` — `lean/docs/109.md:20` (the earlier fixed-tape bound) and `lean/docs/109.md:21` (the uniform bound)
+
+`MultitapeWeakETH` — `lean/docs/109.md:22` (the Weak-ETH lower bound) and `lean/docs/109.md:23` (the optimal exponent)
+
+`lean/formalization.yaml:{{ p['cc_yaml_MultitapeWeakETH'] }}`
+```yaml
+    - comparator_config: ComparatorChallenges/MultitapeWeakETH.json
+      declaration: OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH
+      file: OAI/Computability/MultitapeWeakETH/NearRoot.lean
+```
+
+`lean/OAI/Computability/MultitapeWeakETH/NearRoot.lean:11`
+```lean
+theorem optimal_exponent_of_weakETH (weak : WeakETH) :
+IsGLB {r | Achievable r} (1 / 2 : ℝ) :=
+```
+
+`lean/formalization.yaml:{{ p['cc_yaml_NearSquareRootMultiplication'] }}`
+```yaml
+    - comparator_config: ComparatorChallenges/NearSquareRootMultiplication.json
+      declaration: OAI.Computability.NearSquareRoot.uniformIntegerMultiplication
+      file: OAI/Computability/NearSquareRoot/Main.lean
+```
+
+`lean/OAI/Computability/NearSquareRoot/Main.lean:44`
+```lean
+theorem uniformIntegerMultiplication : UniformWorstCaseSpec :=
+```
+
+`lean/OAI/Computability/NearSquareRoot/UniformWorstCase.lean:56`
+```lean
+def UniformWorstCaseSpec : Prop :=
+  ∃ (A Q I : Type) (_ : Finite A) (_ : Finite Q) (_ : Finite I)
+    (bit : Bool → A) (sep blank : A) (inp out : I) (start : Q)
+    (m : TM.Rule A Q I) (W : ℕ → ℕ) (S : ℕ),
+    Function.Injective bit ∧ (∀ b, bit b ≠ sep ∧ bit b ≠ blank) ∧ sep ≠ blank ∧
+    (∃ δ : ℕ → ℝ, Tendsto δ atTop (𝓝 0) ∧
+      ∀ᶠ n in atTop, (W n : ℝ) ≤ n*(1+Real.log n)^((1 : ℝ) / (2 : ℕ) + δ n)) ∧
+    (∀ n : ℕ, 0 < n → IsGreatest
+      (haltingTimes m (initialConfig start inp bit sep blank) n) (W n)) ∧
+    ∀ n : ℕ, 0 < n → ∀ x y : List Bool, x.length = n → y.length = n →
+      let init := initialConfig start inp bit sep blank x y
+      ∃ (t : ℕ) (finish : TM.Config A Q I) (z : List Bool),
+        Trace (TM.advance m) init t finish ∧ TM.advance m finish = none ∧
+        TM.whole blank (z.map bit) (finish.tape out) ∧ z.length = 2*n ∧
+        bitValue z = bitValue x*bitValue y ∧ VisitsAtMost m init t (S*n)
+```
+
+Verdict: both configs carry an entry and neither is a gap, but neither entry states the claim the
+shape tag fired on. The carrier's clock bound is `n*(1+Real.log n)^((1 : ℝ) / (2 : ℕ) + δ n)` with
+`δ → 0`, a faster algorithm than claim 1's `1 - κ` — the two bounds differing by a factor
+`(log n)^(1/2 - κ)` — and `optimal_exponent_of_weakETH` makes `1/2` the infimum of achievable
+exponents under Weak ETH, which the entry never asserts. Claim 1's own bound is stated by
+`IntegerMultiplication.Goal` at `lean/ComparatorChallenges/NearSquareRootMultiplication.lean:129`,
+the declaration the scope note's first link names and `main_results` does not. The scope note also
+covers a second paper, *The logarithmic exponent of integer multiplication on tapes*, that the
+overview entry does not list, and both formalized results are that paper's: the carrier's own
+docstring at `lean/OAI/Computability/NearSquareRoot/UniformWorstCase.lean:54` calls
+`uniformIntegerMultiplication` the manuscript form of `thm:uniform-main`, which that paper's
+intro labels as the `1/2+o(1)` bound, and `thm:lower` is the Weak-ETH bound the second entry
+closes into an infimum. The family's one listed manuscript is therefore not the one being
+formalized.
+
 ### 118 — Unbounded bin-packing gaps and the modified integer round-up conjecture
 
 Claim 1 (`overview.tex:{{ p['cc_ov_118'] }}`) — *"Disproves the modified integer round-up conjecture of Scheithauer and Terno: the integral
@@ -268,6 +337,72 @@ Verdict: the first conjunct is claim 1 verbatim in content — for every additiv
 instance whose integral optimum exceeds its configuration-LP value by more than `c`. The entry also
 carries two complexity clauses (NP-hardness of the gap, and an equivalence with P = NP) that the
 counterexample sentence does not name.
+
+### 380 — Strongly polynomial-time linear programming
+
+Claim 1 (`overview.tex:{{ p['cc_ov_380'] }}`) — *"A deterministic algorithm solves linear programs with arbitrary real coefficients in a number of steps polynomial in the numbers of variables and constraints, answering Smale's ninth problem."*
+
+Claim 2 (`overview.tex:{{ p['cc_ov_380'] }}`) — *"Bounded simple rational polytopes can have graph diameter superpolynomial in their facet count, refuting the polynomial Hirsch conjecture."*
+
+Claim 3 (`overview.tex:{{ p['cc_ov_380'] }}`) — *"For any prescribed subpolynomial bound on face dimension, the examples can be chosen so that even moves across such faces require superpolynomially many steps."*
+
+`LinearProgramming` — `lean/docs/380.md:26` (instruction count and bit length), `lean/docs/380.md:27` (feasibility) and `lean/docs/380.md:28` (optimization)
+
+`Hirsch` — `lean/docs/380.md:29` (the negation), `lean/docs/380.md:30`, `lean/docs/380.md:31` (the diameter bounds), `lean/docs/380.md:32`, `lean/docs/380.md:33` and `lean/docs/380.md:34` (the prescribed-gap, low-dimensional-face and excess forms)
+
+`lean/formalization.yaml:{{ p['cc_yaml_Hirsch'] }}`
+```yaml
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.theorem_1_2
+      file: OAI/Geometry/Hirsch/Main.lean
+```
+
+`lean/OAI/Geometry/Hirsch/Main.lean:111`
+```lean
+theorem theorem_1_2 :
+∀ a b : ℝ, 0 < a → 0 < b → ∃ c delta : ℝ, 0 < c ∧ 0 < delta ∧
+∃ threshold : ℕ, ∀ d excess : ℕ, threshold ≤ min d excess →
+∃ poly : Polytope, Simple poly.body ∧ (graph poly.body 1).Connected ∧
+poly.dimension = d ∧ poly.facetCount = d + excess ∧
+∃ first last : poly.V,
+c * excess * min ((excess : ℝ) ^ a) ((d : ℝ) ^ b) ≤
+poly.dist ⌊((min d excess : ℕ) : ℝ) ^ delta⌋₊ first last := excess_of_cap capped
+```
+
+`lean/formalization.yaml:{{ p['cc_yaml_LinearProgramming'] }}`
+```yaml
+    - comparator_config: ComparatorChallenges/LinearProgramming.json
+      declaration: OAI.Optimization.LinearProgramming.strongly_polynomial_optimization
+      file: OAI/Optimization/LinearProgramming/Optimization.lean
+```
+
+`lean/OAI/Optimization/LinearProgramming/Optimization.lean:13`
+```lean
+theorem strongly_polynomial_optimization : StronglyPolynomialOptimization :=
+  PrimalDual.stronglyPolynomialOptimization_of_feasibility strongly_polynomial_feasibility
+```
+
+`lean/OAI/Optimization/LinearProgramming/Specification.lean:65`
+```lean
+def StronglyPolynomialOptimization : Prop :=
+  ∃ (p : Program) (c e bC bE : Nat), ∀ (m d : Nat), 0 < m → 0 < d →
+    ∀ (A : Matrix (Fin m) (Fin d) ℚ) (b : Fin m → ℚ) (obj : Fin d → ℚ),
+    let input := lpInput A b ++ List.ofFn obj
+    ∃ (k : Nat) (t : Fin (k + 1) → State ℚ),
+      Trace p (start [m, d] input) k t ∧ k ≤ polyBound c e (m + d) ∧
+      (∀ i, scalarBound (polyBound bC bE (totalBits input)) (t i)) ∧
+      OptimizationOutput A b obj (t (Fin.last k))
+```
+
+Verdict: both configs carry an entry and neither is a gap, but the two entries are claims 1 and 3 —
+not the claim that fired the shape tag. `strongly_polynomial_optimization` is the carrier the scope
+note's first three links describe and its file calls corollary 1.2 of the algorithm paper, so it
+answers claim 1. `theorem_1_2` is the prescribed-dimension-and-facet-excess form, claim 3: for all
+`a, b > 0` there are `c, δ > 0` and a threshold past which every `d, excess` has a simple rational
+`d`-polytope with `d + excess` facets and two vertices at distance `c * excess * min(excess^a, d^b)`,
+even when a step may cross faces of dimension up to `⌊min(d, excess)^δ⌋`. Claim 2 — the refutation of
+the polynomial Hirsch conjecture — is `not_polynomialHirsch` at `lean/OAI/Geometry/Hirsch/Main.lean:106`,
+derived there from `main`, and `main_results` names neither.
 
 ### 155 — A counterexample to periodic tiling in dimension three
 
