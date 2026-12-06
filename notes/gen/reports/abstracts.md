@@ -72,8 +72,8 @@ strings — character-level similarity, not meaning.
 | count | 583 / 97 / 32 / 20 / 4 | 231 / 90 / 32 / 19 / 4 |
 
 Four families have a best match at ≥0.90: **005** (0.972), **098** (0.901), **198** (0.989),
-**368** (0.929). Eighteen families have a best match below 0.05: 021, 027, 053, 081, 093, 124, 126,
-128, 174, 206, 214, 231, 234, 261, 264, 275, 361, 373. Label the unit when quoting the floor:
+**368** (0.929). **19** families have a best match
+below 0.05: 021, 027, 053, 081, 093, 124, 126, 128, 174, 206, 214, 231, 234, 261, 264, 275, 361, 373, 380. Label the unit when quoting the floor:
 counting per manuscript instead of per family, **158 of the 736** comparisons fall below 0.05,
 spread over **92** families. The manuscript-level minimum 0.006 is family 032's surviving
 `A-Conditional-Reduction-for-Algebraic-Kuga-Satake-…` manuscript.

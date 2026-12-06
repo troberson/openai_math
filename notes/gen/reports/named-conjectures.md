@@ -978,10 +978,10 @@ mismatch):
 - `pop_manuscripts` 49
 - `second_families` 86
 - `second_manuscripts` 113
-- `first_families` 42
-- `first_manuscripts` 125
-- `t0_families` 128
-- `t0_manuscripts` 238
+- `first_families` 41
+- `first_manuscripts` 124
+- `t0_families` 127
+- `t0_manuscripts` 237
 - `two_pap_families` 7
 - `verdict_match` 35
 - `verdict_merge` 8

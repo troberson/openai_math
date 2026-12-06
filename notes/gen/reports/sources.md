@@ -6,10 +6,8 @@ trees as text: no `lake`, `lean`, `lake exe cache get`, or comparator run, no PD
 file opened. Run it twice and diff: the TSV is byte-identical and the report is identical. Every
 count below comes from that report, so quote a number with the rule that yields it.
 
-The row set is the manuscript list, not the directory list. `preprints/` holds **751** directories:
-the **721** the release lists, **27** superseded editions upstream keeps beside their replacements,
-and **3** withdrawal notices. A superseded directory is not a manuscript row, so the table's counts
-describe the listed corpus only.
+The row set is the manuscript list, not the directory list. `preprints/` holds **767** directories: the **736** the release lists, **28** superseded editions upstream keeps beside their replacements, and **3** withdrawal notices. A superseded
+directory is not a manuscript row, so the table's counts describe the listed corpus only.
 
 ## The columns
 
@@ -101,10 +99,7 @@ occurrence — 21,775 both ways.
 
 The epic quotes **21,688** for "theorem/lemma/proposition/corollary/claim/conjecture environments".
 That is the six-name list, and it reproduces exactly, corpus-wide and restricted to declared names.
-The 87 gap is names the declared rule counts that the six omit: `assumption` 22, `foundation` 13,
-`auxproposition` 8, `hypothesis` 8, `auxlemma` 7, `standinginput` 5, `externalinput` 4,
-`maintheorem` 4, `companionresults` 3, `unnumberedproposition` 3, `maincorollary` 2, `principle` 2,
-`verification` 2, `question` 1, `thm` 1. The TSV column carries the declared-rule figure.
+The 87 gap is names the declared rule counts that the six omit: `assumption` 22, `foundation` 13, `auxproposition` 8, `hypothesis` 8, `auxlemma` 7, `standinginput` 5, `externalinput` 4, `maintheorem` 4, `companionresults` 3, `unnumberedproposition` 3, `cuttheorem` 2, `maincorollary` 2, `principle` 2, `verification` 2, `question` 1, `thm` 1. The TSV column carries the declared-rule figure.
 
 ## Reconciliation, all zero
 

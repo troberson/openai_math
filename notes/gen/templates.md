@@ -5,7 +5,7 @@ template text plus the writer's registry). Lines and bytes are of the template f
 is a `{{ ` occurrence counted over the whole file. No `lake`, `lean`, `lake exe cache get`, or
 comparator run.
 
-**Headline, with the rule that yields it:** report tree: **22** templates, **9,648** lines, **621,447** bytes, **2,241** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,857** lines, **636,443** bytes, **2,344** slots.
+**Headline, with the rule that yields it:** report tree: **22** templates, **9,643** lines, **620,974** bytes, **2,245** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,852** lines, **635,970** bytes, **2,348** slots.
 
 ## The report tree
 
@@ -17,7 +17,7 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | Template | Lines | Bytes | Slots | Page | Checker | Needles |
 |---|---|---|---|---|---|---|
 | `README.md.j2` | 793 | 78,135 | 79 | `notes/gen/README.md` | `verify_script_ownership.py` | NOT DERIVED |
-| `abstracts.md.j2` | 406 | 32,671 | 47 | `notes/gen/reports/abstracts.md` | `verify_abstracts.py` | 45 |
+| `abstracts.md.j2` | 406 | 32,627 | 49 | `notes/gen/reports/abstracts.md` | `verify_abstracts.py` | 45 |
 | `counterexample-crosscheck.md.j2` | 1,226 | 55,307 | 166 | `notes/gen/reports/counterexample-crosscheck.md` | `verify_counterexample_crosscheck.py` | 20 |
 | `dependency-drift.md.j2` | 242 | 11,771 | 137 | `notes/gen/reports/dependency-drift.md` | `verify_dependency_drift.py` | NOT DERIVED |
 | `findings.md.j2` | 272 | 21,542 | 92 | `notes/gen/reports/findings.md` | `verify_findings.py` | NOT DERIVED |
@@ -32,13 +32,13 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `proof-density.md.j2` | 122 | 8,681 | 66 | `notes/gen/reports/proof-density.md` | `measure_proof_density.py` | NOT DERIVED |
 | `scope-exclusions.md.j2` | 337 | 28,916 | 19 | `notes/gen/reports/scope-exclusions.md` | `verify_scope_exclusions.py` | NOT DERIVED |
 | `scripts-README.md.j2` | 741 | 67,369 | 73 | `notes/gen/scripts-README.md` | `verify_script_ownership.py` | NOT DERIVED |
-| `sources.md.j2` | 156 | 9,424 | 29 | `notes/gen/reports/sources.md` | `verify_sources.py` | 31 |
+| `sources.md.j2` | 151 | 8,995 | 31 | `notes/gen/reports/sources.md` | `verify_sources.py` | 31 |
 | `subfinding-pairs.md.j2` | 1,641 | 63,380 | 591 | `notes/gen/reports/subfinding-pairs.md` | `verify_subfinding_pairs.py` | NOT DERIVED |
 | `t0-chains.md.j2` | 571 | 34,287 | 61 | `notes/gen/reports/t0-chains.md` | `verify_t0_chains.py` | 12 |
 | `templates.md.j2` | 108 | 4,908 | 48 | `notes/gen/templates.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `topics.md.j2` | 335 | 23,088 | 117 | `notes/gen/reports/topics.md` | `measure_topics.py` | NOT DERIVED |
 | `verification-dirs.md.j2` | 409 | 38,470 | 48 | `notes/gen/reports/verification-dirs.md` | `verify_verification_dirs.py` | 16 |
-| **report tree** | **22** | **9,648** | **621,447** | **2,241** | | |
+| **report tree** | **22** | **9,643** | **620,974** | **2,245** | | |
 
 ## The index tree
 
@@ -67,7 +67,7 @@ exactly 1 slot to every report template; the header comment is **11** lines and 
 have none.
 
 The builder's report line prints a *label* count, which is a different measure from the `{{ `
-occurrences in the file it wrote: **43** writer labels against **47** slots in `abstracts.md.j2`,
+occurrences in the file it wrote: **45** writer labels against **49** slots in `abstracts.md.j2`,
 the 1-slot difference being the header. Quote a slot count with the rule that yields it.
 
 ## What the builder can prove, and what it cannot

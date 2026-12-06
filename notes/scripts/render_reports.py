@@ -297,6 +297,10 @@ def phrases(m: dict[str, Any]) -> dict[str, str]:
         "six-name count": f"quotes **{f(m['six'])}**",
         "env gap": f"The {m['decl'] - m['six']} gap is names",
         "env gap breakdown": f"{gap}. The TSV column carries the declared-rule figure.",
+        "disk census":
+            f"`preprints/` holds **{m['dirs']}** directories: the **{m['listed']}** the release "
+            f"lists, **{m['superseded']}** superseded editions upstream keeps beside their "
+            f"replacements, and **{m['notices']}** withdrawal notices",
         "report reconciliation":
             f"rows written **{m['rows']}**, listed manuscript dirs **{m['listed']}**, preprint "
             f"dirs on disk **{m['dirs']}**",
@@ -360,6 +364,10 @@ def abstracts_phrases(m: dict[str, Any]) -> dict[str, str]:
         "near-identical families a": ", ".join(
             f"**{x}** ({m['fam_best'][x]['ratio']:.3f})" for x in hi[:3]) + ",",
         "near-identical families b": f"**{hi[3]}** ({m['fam_best'][hi[3]]['ratio']:.3f}).",
+        # The family list is a measured set, not a transcription: the corpus grew past the
+        # eighteenth family below the floor and the page carried the old list as a literal.
+        "low best-match count": f"**{len(m['fam_lo'])}**",
+        "low best-match families": f"below 0.05: {', '.join(m['fam_lo'])}.",
         "manuscript-level floor": f"**{len(low)} of the {n}** comparisons fall below 0.05,",
         "manuscript-level floor families": f"spread over **{len({x['fam'] for x in low})}** families.",
         "manuscript tag token": f"man{n}",
