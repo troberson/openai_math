@@ -91,8 +91,8 @@ list and the ledger's `paps_form` sum.
 itself; the proved version, where it exists, lives under `lean/OAI/`.
 
 **What the release says about its own formalization is a source-level statement.**
-`lean/formalization.yaml` [S4:988] carries `scope: "Partial progress."`, [S4:1825] carries
-`- method: agent`, and [S4:1828] carries `status: unchecked`. Zero `sorry` under `lean/OAI/` is not a
+`lean/formalization.yaml` [S4:1077] carries `scope: "Partial progress."`, [S4:1986] carries
+`- method: agent`, and [S4:1989] carries `status: unchecked`. Zero `sorry` under `lean/OAI/` is not a
 comparator pass and does not mean the library elaborates.
 
 **Verification bundles are arithmetic, not proofs.** "A verification bundle is a
@@ -110,8 +110,8 @@ and all 9 of those are T2 [S16]. Meanwhile the object-level T0 counterexample ch
 families over **34** manuscripts, and all 21 have no scope note, no challenge, no `main_results` entry
 and no trace [S11:551-556].
 
-**Scope notes bound the claims in prose, and rarely in vocabulary.** "123 of 249 sections state at
-least one exclusion, carrying 145 exclusion statements; 122 state none" [S5:28-29]. A phrase
+**Scope notes bound the claims in prose, and rarely in vocabulary.** "126 of 249 sections state at
+least one exclusion, carrying 154 exclusion statements; 123 state none" [S5:29-30]. A phrase
 search finds far less than reading does: the 5-phrase narrow list hits **5** of 249 and the 24-phrase
 broad list hits **45** [S17]. A clause saying an assumption is *not imposed* widens the formalized
 claim rather than bounding it, so the exclusion count is a reading result, not a keyword result.
@@ -139,7 +139,7 @@ carry an inline `thebibliography` and no `.bib` file [S22].
 
 **Intra-release citation edges exist and carry no direction.** **393** release-labelled bibliography
 entries resolve to **429** manuscript→manuscript edges over **160** of 376 families, **122** crossing
-a family boundary [S13]. "The 122 cross-family citation edges are **not** typed" [S13:198] — the
+a family boundary [S13]. "The 122 cross-family citation edges are **not** typed" [S13:197] — the
 release records no builds-on / contrasts-with / refutes relation, so an edge is a citation choice.
 
 **Names split into subjects and citations, and only subjects get a page.** **5,842** measured keys
@@ -213,7 +213,7 @@ not survive a re-run.
 | S2 | [`notes/scripts/build_catalog.py`](../../scripts/build_catalog.py) | 185 | The generator whose report is the test for every ledger count |
 | S3 | [`overview.tex`](../../../overview.tex) | 867 | The release's own 372 `\resultentry` entries and abstracts |
 | S4 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | Tiers, `main_results`, automation and review statements |
-| S5 | [`notes/gen/reports/scope-exclusions.md`](scope-exclusions.md) | 320 | The 242 scope notes read for exclusions |
+| S5 | [`notes/gen/reports/scope-exclusions.md`](scope-exclusions.md) | 325 | The 242 scope notes read for exclusions |
 | S6 | [`notes/gen/reports/resolution-tag.md`](resolution-tag.md) | 262 | The `resolves_named` rule and the 94-flag reading pass |
 | S7 | [`notes/gen/reports/counterexample-tag.md`](counterexample-tag.md) | 203 | The `counterex_broad` phrase rule and the 30 flag-only readings |
 | S8 | [`notes/gen/reports/conditional.md`](conditional.md) | 261 | The conditional-tag reading pass and the comparator-`sorry` reading |

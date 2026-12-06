@@ -141,9 +141,23 @@ def s13_figures():
         bib["count"],
         re.search(r"(\d+) resolved edges", bib["detail"]).group(1),
         re.search(r"(\d+) cross-family", bib["detail"]).group(1),
+        re.search(r"over (\d+) of", bib["detail"]).group(1),
         s2c["count"],
         re.search(r"(\d+) distinct configs", s2c["detail"]).group(1),
     ]
+
+
+@cache
+def s16_figures():
+    """The counterexample-crosscheck figures the findings page quotes in bold: the population size,
+    the families with at least one `main_results` entry, and the families with none. Measured from
+    the crosscheck verifier's own population rather than carried — a carried figure goes stale the
+    day a family changes tier or gains an entry, which is what moved 109 into the population and
+    left '**28**' and '**19**' naming no family at all.
+    """
+    from verify_counterexample_crosscheck import population
+    v = population()
+    return [f"**{len(v['pop'])}**", f"**{v['with_entry']}**", f"**{v['no_entry']}**"]
 
 
 @cache
@@ -159,13 +173,21 @@ def s26_figures():
 
 @cache
 def s28_figures():
-    """The dependency-drift patch-density figure the findings page quotes from the drift record,
-    measured from formalization-deps.tsv and the Lean tree. The checker does not carry it.
+    """The dependency-drift patch figures the findings page quotes from the drift record: the patch
+    line total, the `diff --git` hunk count, and the density. Measured from formalization-deps.tsv,
+    the patch files it names, and the Lean tree. The checker does not carry them: a carried figure
+    goes stale the day a patch is added, which is what moved the total off '160,187' and the hunks
+    off '734'.
     """
     rows = read_rows(ROOT / "notes/gen/tables/formalization-deps.tsv")
     total = sum(int(r["patch_lines"]) for r in rows if r["patch_lines"])
+    hunks = sum(
+        sum(1 for ln in (ROOT / "lean/patches" / r["patch_file"])
+            .read_text(encoding="utf-8", errors="replace").splitlines()
+            if ln.startswith("diff --git "))
+        for r in rows if r["patch_file"] != "none")
     src_files = len(list((ROOT / "lean/OAI").rglob("*.lean")))
-    return [f"{total / src_files:.1f}"]
+    return [f"{total:,}", f"{hunks:,}", f"{total / src_files:.1f}"]
 
 
 @cache
@@ -258,11 +280,11 @@ RECORD = {
             "134 manuscripts", "93 families, 121 manuscripts", "21 families",
             "34 manuscripts", "the whole body of evidence"],
     "S12": s12_figures(),
-    "S13": ["156", "417", "500", "14", "not** typed", *s13_figures()],
+    "S13": ["417", "500", "14", "not** typed", *s13_figures()],
     "S14": [*s14_figures(),
             "finite-arithmetic certificate", "counts 4 `INPUTS.md`",
             "counts 2 `verification/COVERAGE.md`"],
-    "S16": ["**28**", "**19**", "**9**"],
+    "S16": s16_figures(),
     "S18": [*s18_figures()],
     "S20": ["1,609", "271", "101", *s20_figures()],
     "S21": [*s21_figures()],
@@ -271,7 +293,7 @@ RECORD = {
     "S25": s25_figures(),
     "S26": ["719", "21,288", "21,203", "717", "5", *s26_figures()],
     "S27": ["1,033", "66,109"],
-    "S28": ["160,187", "734", "v4.34.1", *s28_figures()],
+    "S28": ["v4.34.1", *s28_figures()],
     "S29": [*s29_figures()],
     "S31": ["139", "60", "64", "11", "42", "84", "13", "145",
             "the assistant's training-data prior, not a literature survey"],
