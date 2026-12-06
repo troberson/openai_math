@@ -410,27 +410,27 @@ NUMWORDS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}
 # render instead of reflowing the page.
 NR_SPLIT = {
     "tex files (intro)": "re-derives every count from the ledger and the",
-    "overview families": "**373** families in",
-    "per-line warning": "rule: **1,616** is the per-line scan, **1,626** is the",
-    "target counts": "Over **1,616** titled headline statements, **18** titles name a conjecture, "
+    "overview families": "**376** families in",
+    "per-line warning": "rule: **1,705** is the per-line scan, **1,715** is the",
+    "target counts": "Over **1,705** titled headline statements, **18** titles name a conjecture, "
                      "question, or problem, in",
     "target split": "One of the 18 (275) sits in a family the column reads 0; the",
-    "subject vocabulary": "one of the 550",
+    "subject vocabulary": "one of the 558",
     "subject-not-rn list": "002 009 010 014 015 023 036 069 099 114 115 116 125 140 211 212 216 "
                            "218 222 223 224 227 231 232 238",
-    "no-headline claim": "**76 of the 248 flagged families ship no titled",
+    "no-headline claim": "**76 of the 249 flagged families ship no titled",
     "rn-not-abstract list": "020 027 085 094 124 126 129 134 144 155 158 160 187 191 277 280 299",
-    "layer 2 union": "it would read 248 + 48",
+    "layer 2 union": "it would read 249 + 50",
     "layer 3 core": "**6** families are `rn = 1` and name no target anywhere in their manuscript "
                     "prose under **both** rules:",
     "additions not dir-named": "**9** of the",
     "abstract layer reach": "The manuscript-abstract",
     "direction B split": "the 8 split **3 corroborated / 5 resting on the overview paraphrase",
-    "load-bearing negative": "Over 1,616 titled",
+    "load-bearing negative": "Over 1,705 titled",
     "overlap": "**10 real misses** (Direction A) and **15 title-scope additions**, overlapping in "
                "022 039 044 151 209",
-    "corpus sorry facts": "zero of the 162,417 files under `lean/OAI/**/*.lean` contain `sorry` "
-                          "while the 418",
+    "corpus sorry facts": "zero of the 191,168 files under `lean/OAI/**/*.lean` contain `sorry` "
+                          "while the 426",
 }
 
 
