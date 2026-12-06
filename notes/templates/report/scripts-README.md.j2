@@ -728,7 +728,7 @@ tracked files under `notes/` before the bead that produced them closes.
 - **A needle can match nothing and the run stays green.** `verify_upstream_history.py`'s `SLUG`
   pattern required a trailing `/` inside the backticks **and** a 3-letter month, while the corpus
   writes full month names only (`September` 576, `October` 172 over the **749** `preprints/` dirs), so
-  it matched **0** tokens on the three pages it checks — `notes/development/upstream_history/2026-10-07_{{ p['named_before'] }}14888.md`
+  it matched **0** tokens on the three pages it checks — `notes/development/upstream_history/2026-10-07_3014888.md`
   carries **14** backticked manuscript-slug tokens of that shape, written without the slash. The run
   exited 0 because nothing was asserted, and a slug renamed to one the release does not name was not
   caught. `math-lon.2.5` ported the file and left the pattern as it is, because its acceptance is
