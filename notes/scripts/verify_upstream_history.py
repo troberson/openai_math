@@ -13,21 +13,24 @@ What each check measures, and the rule behind it:
                (a block with no preceding anchor is skipped — the fd4aeeb page has no anchors)
   slugs        every backticked date-suffixed token exists as a preprints/ directory
   links        every markdown link resolves, quotations excluded (a quote may contain one)
-  needles      per-anchor content checks: the seven noncomputable lines, the stale yaml id,
-               the overview pdfsubject line, family 032's resultentry line
-  counts       every count phrase on the page is re-derived from git + disk, not from the page
-  tables       the fixes table and the config table are checked row by row against disk
 
-The self-tests live in `notes/scripts/tests/test_upstream_history.py`: thirteen injected faults, one
+Everything above is structural. **No pass re-derives a page's counts, tables or needles**, and
+that is a decision, not an omission: `measure()`'s post side tracks HEAD, so re-deriving the Oct 7
+page's phrases would compare a record of the PR #1 release against the current corpus. Measured
+2026-12-05 by wiring the three historical passes back into `main()`: **30** false problems, every
+one a phrase the page correctly does not carry ("The manuscript count moves **722 → 736**" against
+a page that records 722 → 719). The pages are historical records; the counts on them are true of
+the release they name and false of the tree they sit in.
+
+The self-tests live in `notes/scripts/tests/test_upstream_history.py`: six injected faults, one
 per form the page uses, run through pytest. `main()` reads no argv, so `--mutant` is inert, and the
 tests inject page text in memory, so nothing here writes a page. The checker measures; the test file
 injects.
 
 What stays in this file, deliberately: the git reads (`git show <rev>:notes/tables/catalog.tsv`,
 `:lean/formalization.yaml`, `:overview.tex`, `ls-tree`) — this checker is the only one that
-measures a **revision**, and the package reads disk; the page grammar (ANCHOR, QUOTE, LINK,
-SLUG), which is this page's own contract, not a corpus-wide one; and the needle list, whose
-content is the page's specific claims.
+measures a **revision**, and the package reads disk; and the page grammar (ANCHOR, QUOTE, LINK,
+SLUG), which is this page's own contract, not a corpus-wide one.
 """
 
 import re
@@ -61,7 +64,6 @@ PAGES = [
     "notes/development/upstream_history/2026-11-24_3344da5.md",
     "notes/development/upstream_history/2026-12-04_231fff3.md",
 ]
-PAGE_301 = "notes/development/upstream_history/2026-10-07_3014888.md"
 BASE = "adc7f1241"  # merge-base: the release as we mirrored it
 UP = "301488868"  # the upstream commit the 3014888 page discusses
 PRE = "9b68bc538"  # our last pre-merge commit: the "Before" column of the ledger table
@@ -355,165 +357,6 @@ def check_page(name, text, _p, problems):
         if not (PREPRINTS / m.group(1)).is_dir():
             problems.append(f"{name}: slug {m.group(1)!r} is not a preprints/ directory")
     return anchors
-
-
-# ---------------------------------------------------------------- needles
-
-def check_needles(_p, problems):
-    def line(rel, n):
-        return read_text(ROOT / rel).split("\n")[n - 1]
-
-    for ln, decl in [(184, "representationEquivalence"), (208, "finiteRepresentationEquivalence")]:
-        l = line("lean/OAI/CategoryTheory/Thomason/Representation.lean", ln)
-        if "noncomputable def" not in l or decl not in l:
-            problems.append(f"needle: Representation.lean:{ln} is not the expected noncomputable def ({l!r})")
-    for ln, decl in [(142, "loopMap"), (150, "groupMap"), (154, "componentsMap"),
-                     (287, "loopHomeomorphEquiv"), (462, "componentsFunctor")]:
-        l = line("lean/OAI/CategoryTheory/Thomason/Simplicial/LoopDimensionShift.lean", ln)
-        if "noncomputable def" not in l or decl not in l:
-            problems.append(f"needle: LoopDimensionShift.lean:{ln} is not the expected noncomputable def ({l!r})")
-    l = line("lean/formalization.yaml", 689)
-    if "Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf" not in l:
-        problems.append(f"needle: formalization.yaml:689 does not name the September-23 edition ({l!r})")
-    l = line("overview.tex", 12)
-    if "pdfsubject={373 result families in 721 manuscripts}" not in l:
-        problems.append(f"needle: overview.tex:12 is not the pdfsubject line ({l!r})")
-    l = line("overview.tex", 142)
-    if not l.startswith("\\resultentry{032}"):
-        problems.append(f"needle: overview.tex:142 is not family 032's resultentry ({l[:40]!r})")
-    for fam, ln in [("157", 10), ("157", 11), ("157", 12), ("075", 9), ("103", 9), ("137", 9),
-                    ("049", 10), ("130", 12), ("237", 23), ("301", 9), ("027", 9), ("066", 9),
-                    ("195", 9), ("195", 11)]:
-        if not line(f"lean/docs/{fam}.md", ln).strip():
-            problems.append(f"needle: lean/docs/{fam}.md:{ln} is an empty line")
-
-
-# ---------------------------------------------------------------- counts
-
-def check_counts(name, text, p, problems):
-    if name != PAGE_301:
-        return
-    flat = ws(text)
-    nrep, ncite = len(p["repairs"]), sum(p["citation_only"].values())
-
-    def want(phrase):
-        if phrase not in flat:
-            problems.append(f"count: phrase absent from page: {phrase!r}")
-
-    t0, t2 = p["tier"][0], p["tier"][1]
-    gain = sorted(f for f, (a, b) in p["form_moves"].items() if b > a)
-    lose = sorted(f for f, (a, b) in p["form_moves"].items() if b < a)
-    t0m = sorted(f for f, (a, b) in p["tier_moves"].items() if a == "T0")
-    t2m = sorted(f for f, (a, b) in p["tier_moves"].items() if a == "T2")
-    cite = ", ".join(f"**{f}** ({n})" for f, n in sorted(p["citation_only"].items()))
-    for phrase in [
-        f"**{p['added']} files added, {p['deleted']} deleted, {p['modified']} modified**",
-        (f"repaired {nrep} manuscripts, re-issued {ncite} more for citations alone, and added "
-        f"{len(p['new_configs'])} formalizations"),
-        (f"The manuscript count moves **{p['sum_paps'][0]} → {p['sum_paps'][1]}** and the family count "
-        f"holds at **{p['ledger_rows'][1]}**"),
-        f"reads {p['listed_form']} formalized manuscripts of the {p['listed']} listed",
-        f"Fixes: {nrep} manuscripts, {nrep - 1} of them proof repairs",
-        f"so **{nrep - 1}** of the {nrep} carry mathematical repair",
-        f"Citation-only re-issues: {ncite} manuscripts",
-        cite,
-        f"Additional formalizations: {len(p['new_configs'])} configs, {p['new_entries']} declarations",
-        (f"grows from {p['entries'][0]} `main_results` entries over {p['configs'][0]} configs to "
-        f"**{p['entries'][1]} entries over {p['configs'][1]} configs**"),
-        f"grows **{p['challenges'][0]} → {p['challenges'][1]}** configs",
-        f"the only such change, {p['companion_pre']} families carry it then **{p['companion_post']}**",
-        f"**{len(p['resultentry_changed'])}** `\\resultentry` lines are rewritten",
-        f"**{len(p['path_only'])}** of them change manuscript paths only",
-        f"only **{p['text_changed'][0]}** changes text",
-        f"`lean/OAI.lean` gains {p['oai_imports']} imports",
-        f"go {p['oai_files'][0]:,} → {p['oai_files'][1]:,}",
-        f"its abstract shrinks **{p['fam032']['abs_pre']} → {p['fam032']['abs_post']}** characters",
-        f"manuscript links go **{p['fam032']['links_pre']} → {p['fam032']['links_post']}**",
-        f"Its manuscript count drops **{p['fam032']['links_pre']} → {p['fam032']['links_post']}**",
-        f"now holds **{p['dirs']}** directories",
-        f"**{p['listed']}** listed in",
-        f"**{p['superseded']}** superseded editions",
-        f"**{len(p['notices'])}** withdrawal notices",
-        f"{p['pdfs']} PDFs sit under",
-        f"| Families | {p['ledger_rows'][0]} | {p['ledger_rows'][1]} |",
-        f"| Manuscripts | {p['sum_paps'][0]} | {p['sum_paps'][1]} |",
-        f"| Formalized manuscripts (`sources:` ids) | {p['sources'][0]} | {p['sources'][1]} |",
-        f"| Families with a formalized manuscript | {p['fam_form'][0]} | {p['fam_form'][1]} |",
-        f"| Scope notes | {p['scope_notes'][0]} | {p['scope_notes'][1]} |",
-        f"| Comparator challenges | {p['challenges'][0]} | {p['challenges'][1]} |",
-        (f"| `main_results` entries / configs | {p['entries'][0]} / {p['configs'][0]} | "
-        f"{p['entries'][1]} / {p['configs'][1]} |"),
-        (f"| T3 / T2 / T1 / T0 | {t0['T3']} / {t0['T2']} / {t0['T1']} / {t0['T0']} | "
-        f"{t2['T3']} / {t2['T2']} / {t2['T1']} / {t2['T0']} |"),
-        f"**T0 → T3** for {' '.join(t0m)}, **T2 → T3** for {' '.join(t2m)}",
-        f"{' '.join(lose)}** loses its formalization flag",
-        (f"Verification bundles ({p['sum_verification'][1]}), `INPUTS.md` ({p['sum_inputs'][1]}), "
-        f"`COVERAGE.md` ({p['sum_covmd'][1]}), reasoning traces ({p['sum_trace'][1]})"),
-        f"formalization is **{p['listed_form']}**, not {p['sources'][1]}",
-        f"One of the {p['sources'][1]} `sources:` ids",
-        f"All {p['sources'][1]} ids resolve",
-    ]:
-        want(phrase)
-    if len(gain) != len(p["new_configs"]):
-        problems.append(f"count: {len(gain)} families gain a formalization, {len(p['new_configs'])} new configs")
-    gain_cfg = sorted({p["config_fam"][c] for c in p["new_configs"]})
-    if gain != gain_cfg:
-        problems.append(f"count: families gaining a formalization {gain} != families of the new configs {gain_cfg}")
-    if list(p["paps_moves"]) != ["032"]:
-        problems.append(f"count: manuscript-count changes are {p['paps_moves']}, not 032 alone")
-    if sorted(p["top_level"]) != ["CONTENTS.md", "README.md", "history.md", "overview.pdf", "overview.tex"]:
-        problems.append(f"count: top-level files touched are {p['top_level']}")
-    if p["versioned"] != nrep + ncite:
-        problems.append(f"count: {p['versioned']} version notes != {nrep} repairs + {ncite} citation-only")
-    if p["dirs"] != p["listed"] + p["superseded"] + len(p["notices"]):
-        problems.append(f"count: {p['dirs']} dirs != {p['listed']} listed + {p['superseded']} superseded + "
-                        f"{len(p['notices'])} notices")
-    if p["noncomputable"][0] != 7 or len(p["noncomputable"][1]) != 2:
-        problems.append(f"count: {p['noncomputable'][0]} noncomputable additions over "
-                        f"{len(p['noncomputable'][1])} modified files, not 7 over 2")
-
-
-def check_tables(name, text, p, problems):
-    if name != PAGE_301:
-        return
-    lines = text.split("\n")
-    rows = [l for l in lines if re.match(r"^\| \d{3} \| `[^`]+-2026` \| \*\"", l)]
-    if len(rows) != len(p["repairs"]):
-        problems.append(f"table: {len(rows)} fixes rows, {len(p['repairs'])} repair directories on disk")
-    for l in rows:
-        cells = [c.strip() for c in l.strip().strip("|").split("|")]
-        fam, slug = cells[0], cells[1].strip("`")
-        if not (PREPRINTS / slug).is_dir():
-            problems.append(f"table: {slug!r} is not a preprints/ directory")
-        if p["owner"].get(slug) != fam:
-            problems.append(f"table: {slug} is listed under {p['owner'].get(slug)}, row says {fam}")
-        m = re.search(r"`([^`]+/README\.md:\d+)`", cells[2])
-        if not m:
-            problems.append(f"table: row {fam} {slug} carries no full anchor")
-            continue
-        rel, ln = m.group(1).rsplit(":", 1)
-        if rel != f"preprints/{slug}/README.md":
-            problems.append(f"table: row {fam} anchor path {rel} != its own directory")
-            continue
-        note = read_text(ROOT / rel).split("\n")[int(ln) - 1]
-        qm = re.search(r'\*"([^"]*?)"\*', cells[2])
-        if qm is None:
-            problems.append(f'table: row {fam} quotation cell carries no *"…"* span')
-            continue
-        quote = ws(qm.group(1))
-        if quote not in ws(note):
-            problems.append(f"table: row {fam} quotation is not on {rel}:{ln}")
-    cfg_rows = [l for l in lines if re.match(r"^\| \d{3} \| `[A-Za-z0-9]+` \| \d+ \|", l)]
-    cfgs = [l.strip().strip("|").split("|")[1].strip().strip("`") for l in cfg_rows]
-    if sorted(cfgs) != p["new_configs"]:
-        problems.append(f"table: configs in the table {sorted(cfgs)} != the {len(p['new_configs'])} new configs")
-    for l in cfg_rows:
-        cells = [c.strip() for c in l.strip().strip("|").split("|")]
-        fam, cfg, n = cells[0], cells[1].strip("`"), int(cells[2])
-        if p["config_fam"].get(cfg) != fam:
-            problems.append(f"table: {cfg} is linked by scope note {p['config_fam'].get(cfg)}, row says {fam}")
-        if p["main_post"][cfg] != n:
-            problems.append(f"table: {cfg} has {p['main_post'][cfg]} main_results entries, row says {n}")
 
 
 def main():
