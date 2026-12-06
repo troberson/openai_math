@@ -108,7 +108,10 @@ def parse_contents() -> dict[str, list[str]]:
     text = read_text(CONTENTS_MD)
     fam = None
     paps: dict[str, list[str]] = defaultdict(list)
-    header = re.compile(r"^\*\*(\d{3})\.\s", re.MULTILINE)
+    # A family header may carry a preceding `<a name="family-NNN"></a>` anchor on the same
+    # line; the release added those to the families introduced from 379 onward, and a
+    # line-start-only rule silently attributes their manuscripts to the previous family.
+    header = re.compile(r"^(?:<a\b[^>]*>\s*</a>)?\*\*(\d{3})\.\s", re.MULTILINE)
     link = re.compile(r"\]\((" + PAP + r")\)")
     events = [(m.start(), "fam", m.group(1)) for m in header.finditer(text)]
     events += [(m.start(), "pap", m.group(1)) for m in link.finditer(text)]
