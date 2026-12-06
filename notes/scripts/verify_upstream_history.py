@@ -56,6 +56,10 @@ PAGES = [
     "notes/development/upstream_history/2026-10-07_3014888.md",
     "notes/development/upstream_history/2026-10-12_1581d4c.md",
     "notes/development/upstream_history/2026-10-26_7ef5c0c.md",
+    "notes/development/upstream_history/2026-10-29_204e5f8.md",
+    "notes/development/upstream_history/2026-11-23_f570285.md",
+    "notes/development/upstream_history/2026-11-24_3344da5.md",
+    "notes/development/upstream_history/2026-12-04_231fff3.md",
 ]
 PAGE_301 = "notes/development/upstream_history/2026-10-07_3014888.md"
 BASE = "adc7f1241"  # merge-base: the release as we mirrored it
