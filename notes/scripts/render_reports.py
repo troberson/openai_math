@@ -3149,7 +3149,7 @@ def findings_population() -> dict[str, Any]:
                       if int(r["mainres"]) > 0 and int(r["paps_form"]) == 0})
     from pathlib import Path
     yaml_extra_name = " ".join(
-        Path(p).parent.name for p in yaml_paths if p.split("/")[1] not in listed)
+        Path(p).parent.name for p in sorted(yaml_paths) if p.split("/")[1] not in listed)
 
     # Comparator sorry scan.
     comp_files = sorted(COMPARATOR_DIR.glob("*.lean"))

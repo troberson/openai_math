@@ -22,18 +22,17 @@ artefact for at all.
 
 ### The shape tags are multi-label, so a tag is a floor
 
-Over the 372 overview abstracts: **uniform 163 · resolution 143 · bound 143 · counterexample 45 · partial 43 · classification 35 · density 20 · conditional 5 · undecidability 4**. **66 families
-match ≥3 shapes and 57 match none**, so the tags are not a census of result types and no family is
-classified by its first keyword hit.
+Over the 372 overview abstracts: **uniform 163 · resolution 143 · bound 143 · counterexample 45 · partial 43 · classification 35 · density 20 · conditional 5 · undecidability 4**. **67 families match ≥3 shapes and 57 match none**, so the tags are
+not a census of result types and no family is classified by its first keyword hit.
 
 ### Two columns sit outside the taxonomy on purpose
 
 `resolves_named` flags **249** families (T3 104 · T2 61 · T1 1 · T0 83): the title or abstract names a
-conjecture, question, or problem and uses a resolution verb. `counterex_broad` flags **74** (T3 35 ·
-T2 18 · T1 0 · T0 21) over **120** manuscripts, by phrase rather than stem. Against the `resolution`
+conjecture, question, or problem and uses a resolution verb. `counterex_broad` flags **75** (T3 37 ·
+T2 18 · T1 0 · T0 20) over **122** manuscripts, by phrase rather than stem. Against the `resolution`
 tag the union is **254**, the intersection **138**, the tag-only set **5** (`003 010 082 103 261`), and the column-only set **111**. Against the `counterexample` tag the tag-only set is **0** and the
 flag-only set is **30**. Neither rule is a shape entry: widening `resolution` from 144 to 248 and
-`counterexample` from 44 to 74 moves families out of the bound, classification, density,
+`counterexample` from 45 to 75 moves families out of the bound, classification, density,
 undecidability and resolution buckets that `notes/scripts/triage_t0.py` assigns by first match, which
 is a taxonomy change disguised as a tag tweak [S6][S7].
 
@@ -48,7 +47,7 @@ of the assumption is the theorem.
 144; the candidate rule (target noun and resolve verb over the abstract) yields 233, and every one of
 the 94 abstract-only flags was read [S6]. Nothing was dropped; 3 need qualifiers.
 
-**Counterexample: 74 flagged, 44 tagged, 30 flag-only, all 30 genuine.** The phrase rule excludes
+**Counterexample: 75 flagged, 45 tagged, 30 flag-only, all 30 genuine.** The phrase rule excludes
 348 ("answers … nonnegatively"), 339 ("strictly negative sectional curvature") and 355 ("at every
 negative time"), and catches 004 — a negative resolution of Hilbert's tenth over `Q` with no
 counterexample object exhibited [S7].
@@ -82,7 +81,7 @@ population, carrying **54** manuscripts, and "no coverage signal" holds for **26
 
 Coverage is four layers, not one percentage: **185** of 736 manuscripts formalized, **249** scope notes, **430** comparator challenges, **225** `main_results` entries over **199** unique configs reaching **142** families [S2]. The `main_results` set and the formalized set no longer agree at
 family level: **141** families have a formalized manuscript and **142** have a `main_results` entry; the difference is **2** family (`109 342`) [S13]. The cause is a manuscript the release lists twice
-under one title: the yaml `sources:` list carries **187** paths, **2** of them not listed by any family (`VP-and-VNP-are-different-November-23-2026 Taming-implies-compatibility-on-four-manifolds-September-23-2026`) [S2], while family 342's
+under one title: the yaml `sources:` list carries **187** paths, **2** of them not listed by any family (`Taming-implies-compatibility-on-four-manifolds-September-23-2026 VP-and-VNP-are-different-November-23-2026`) [S2], while family 342's
 own href is the October-6-2026 directory — its config has a declaration entry, its listed
 manuscript has no `sources:` record. That one path is the whole 173-vs-172 gap between the yaml
 list and the ledger's `paps_form` sum.
@@ -105,8 +104,8 @@ README naming the command and its success criteria; **19** ship [S14].
 **373** of 376 families have a summary page, covering **721** manuscripts [S2].
 
 **The counterexample families are the best-evidenced and the thinnest-evidenced at once.** The
-reading population is the counterexample tag intersected with tier ≠ T0: **28** families (19 T3,
-9 T2). All 28 have a scope note; **19** have at least one `main_results` entry and **9** have none,
+reading population is the counterexample tag intersected with tier ≠ T0: **30** families (21 T3,
+9 T2). All 30 have a scope note; **21** have at least one `main_results` entry and **9** have none,
 and all 9 of those are T2 [S16]. Meanwhile the object-level T0 counterexample check covers **21**
 families over **34** manuscripts, and all 21 have no scope note, no challenge, no `main_results` entry
 and no trace [S11:551-556].
@@ -168,9 +167,9 @@ declared rule and **21,203** by the six-name list, the 85 gap being `assumption`
 
 ## The dependency record
 
-The formalization is pinned, patched, and toolchain-normalised: **30** declared library pins, **23**
-patches over **160,187** lines carrying **734** `diff --git` hunks, **22** of the 23 patches rewriting
-`lean-toolchain`, and **8** distinct source toolchains all normalised to `v4.34.1` [S28]. The patch
+The formalization is pinned, patched, and toolchain-normalised: **35** declared library pins, **27** patches over **161,077** lines carrying **759**
+`diff --git` hunks, **22** of the 27 patches rewriting `lean-toolchain`, and **8** distinct source
+toolchains all normalised to `v4.34.1` [S28]. The patch
 volume is **1.3** lines per source file [S28]. Import counts over `lean/OAI/**/*.lean` are OAI
 **436,856** and Mathlib **74,603** [S29]; the same rule over `lean/**/*.lean` (191,856 files) yields
 278,523 / 56,944, the additions being `lean/OAI.lean`'s module imports and the 416 challenge stubs,
@@ -190,7 +189,7 @@ been run, so the tiers are a prior-based ranking, not a finding about the releas
 ## The recurring measurement lesson
 
 Six counts in this repo's own beads were quoted before anyone wrote down the rule that yields them,
-and each one is now reproducible or recorded as not reproducible: the counterexample figures **74 /
+and each one is now reproducible or recorded as not reproducible: the counterexample figures **75 /
 30**, which no stem variant of the quoted vocabulary reproduces and which the written phrase rule does
 [S7]; the sub-finding population **51**, which does not reproduce — the recorded rule yields **171
 families over 531 manuscripts**, and nine of the ten named densest families sit outside the probe's own
@@ -200,7 +199,7 @@ each other) does not follow from it [S13]; the preprint root counts **717 / 5**,
 rule answers as **715 / 4** over the 719 dirs the release lists today — the substring rule over the same
 719 reads **714 / 5**, and the rules differ in exactly one directory that ships a documentation macro
 mentioning the command [S26]; the counterexample reading set, which is **21** families and not the
-**16** the tag implies [S11]; and the comparator-table figure **465**, which is scope-note link
+**15** the tag implies [S11]; and the comparator-table figure **465**, which is scope-note link
 *occurrences* and not configs — the 10-gap against **430** is one config linked twice inside each of
 7 scope notes, so a per-family `set()` over that table reports 416 rows and calls the result a row
 count [S13]. Quote a count with the rule that yields it, and a count with no rule is a count that will
@@ -222,10 +221,10 @@ not survive a re-run.
 | S10 | [`notes/scripts/compare_abstracts.py`](../../scripts/compare_abstracts.py) | 462 | The generator of that comparison |
 | S11 | [`notes/gen/reports/t0-triage.md`](t0-triage.md) | 897 | The 130-family T0 reading pass: buckets, counts, unread remainder |
 | S12 | [`notes/gen/reports/t0-chains.md`](t0-chains.md) | 544 | The 27 two-manuscript T0 families and their coverage signal |
-| S13 | [`notes/gen/reports/links.md`](links.md) | 217 | The typed-edge inventory: scope-note links, citation edges |
+| S13 | [`notes/gen/reports/links.md`](links.md) | 216 | The typed-edge inventory: scope-note links, citation edges |
 | S14 | [`notes/gen/reports/verification-dirs.md`](verification-dirs.md) | 401 | The 30 verification bundles and what each ships |
 | S15 | [`README.md`](../../README.md) | 53 | The release's own trace attributions |
-| S16 | [`notes/gen/reports/counterexample-crosscheck.md`](counterexample-crosscheck.md) | 1062 | The counterexample families' evidence cross-check |
+| S16 | [`notes/gen/reports/counterexample-crosscheck.md`](counterexample-crosscheck.md) | 1199 | The counterexample families' evidence cross-check |
 | S17 | [`notes/scripts/extract_scope_notes.py`](../../scripts/extract_scope_notes.py) | 107 | The phrase-list floors behind the 5 and 44 counts |
 | S18 | [`notes/gen/reports/proof-density.md`](proof-density.md) | 115 | The proof-density test, its bar, and its nulls |
 | S19 | [`notes/scripts/measure_proof_density.py`](../../scripts/measure_proof_density.py) | 340 | The AUC and p re-derivation for every density figure |

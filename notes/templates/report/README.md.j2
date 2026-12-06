@@ -234,31 +234,31 @@ exception being `HarmonicGrowth.lean` — while **zero** of the 122,458 files un
 reading it and concluding "the hypothesis is in the formalized statement" is reading the stub.
 
 Tags omit as well as mislabel. Measured 2026-10-06 while reading the T0 abstracts, and written down as
-a rule on 2026-10-07: **74 of 372** families use counterexample language in title or abstract and only
-**44** carry the `counterexample` tag; all 30 untagged flags are genuine counterexamples in kind.
+a rule on 2026-10-07: **75 of 372** families use counterexample language in title or abstract and only
+**45** carry the `counterexample` tag; all 30 untagged flags are genuine counterexamples in kind.
 Treat every shape count in the table as a floor, not a census. The rule, the 30-family reading, and
 the three false positives it excludes (348, 339, 355) are in **`notes/gen/reports/counterexample-tag.md`** — the
 2026-10-06 counts were a reading result whose regex was never recorded, and no variant of the
 vocabulary quoted in this file reproduces them.
 
-**`counterex_broad` is a column, not a shape.** The phrase rule flags 74 families from title +
-abstract, so it is carried in its own column and the `counterexample` shape stays at 44. Widening the
-shape instead would move 30 families (6 of them in T0) between the first-match buckets in
+**`counterex_broad` is a column, not a shape.** The phrase rule flags 75 families from title +
+abstract, so it is carried in its own column and the `counterexample` shape stays at 45. Widening the
+shape instead would move 30 families (5 of them in T0) between the first-match buckets in
 `triage_t0.py`; measured, **0 of the 30 flag-only families sit in bucket C**, so first match hides
 every one of them. Unlike `resolves_named`, this column is a **strict superset** of its tag (tag-only
-0), so 44 and 74 are directly comparable floors. Method, the per-family verdicts, and the decision are
+0), so 45 and 75 are directly comparable floors. Method, the per-family verdicts, and the decision are
 in **`notes/gen/reports/counterexample-tag.md`**.
 
 **The counterexample families outside T0 are cross-checked claim by claim.** Population rule:
 `counterexample` in `shapes` **and** `tier != T0` — {{ p['cc_pop'] }}. {{ p['cc_decl a'] }}
-{{ p['cc_decl b'] }} **11** are written against a
-carrier `def … : Prop :=` and all 11 carriers resolve through the declaration file's import closure.
+{{ p['cc_decl b'] }} **13** are written against a
+carrier `def … : Prop :=` and all 13 carriers resolve through the declaration file's import closure.
 {{ p['cc_t2'] }}, which is the tier's structural absence rather than a per-family
 finding. {{ p['cc_gaps a'] }}
 {{ p['cc_gaps b'] }}. Pairing a claim with a declaration is a reading step, not
-a join — see the traps below. Verdicts for all 28, each resting on a verbatim carrier or statement
+a join — see the traps below. Verdicts for all 30, each resting on a verbatim carrier or statement
 quote at its `file:line`, are in **`notes/gen/reports/counterexample-crosscheck.md`**, which also records the bead
-prose's "21 T0 counterexample-shaped families" beside the shape rule's **16** without resolving the
+prose's "21 T0 counterexample-shaped families" beside the shape rule's **15** without resolving the
 gap between them.
 
 **The release records 2 cross-family links, not a graph.** The ledger's `companions` column parses
@@ -668,11 +668,12 @@ the community will scrutinize.
 {% raw %}  the vocabulary the prose quoted reproduces them (unbounded `negativ` → 90; `\bnegativ` → 75;
 {% endraw %}
   abstract-only phrase rule → 72). A count is only a measurement once the rule that yields it is in
-  code. Fixed 2026-10-07 by writing `COUNTEREX_PHRASE` in the generator, which reproduces 74 / 30
+  code. Fixed 2026-10-07 by writing `COUNTEREX_PHRASE` in the generator, which reproduces 75 / 30
   and excludes the three named false positives. See `notes/gen/reports/counterexample-tag.md`.
 - **"Has a formalized main result" is not "has a formalized counterpart for the refutation".** The
-  population outside T0 is **28** families — **19** at T3 and **9** at T2 — all 28 carry `main_results`
-  declarations and all 28 resolve, yet in family 172 the entries state a positive classification
+  population outside T0 is **30** families — **21** at T3 and **9** at T2 — only the 21 T3 families carry
+  `main_results` declarations, the 9 T2 families carrying none, yet even among those 21, in family 172 the
+  entries state a positive classification
   (`Ramsey a ↔ FieldCriterion a`) and a 12-point
   spherical witness while the config carrying the disproven transitive-Ramsey claim has no entry;
   family 197's formalized group carries a prime-order torsion hypothesis that the blurb's "torsion-free"
@@ -774,7 +775,7 @@ the community will scrutinize.
   "≥2 manuscripts and multi-claim language"; all four of its phrase counts reproduce (25 / 35 / 5 / 1,
   the second needing the stem `independ`) and the intersection over the 167 multi-manuscript families
   is **40**, not 51. Nine of the ten densest families it names are outside its own probe set. Same
-  shape as the counterexample 74 / 30 gap in `notes/gen/reports/counterexample-tag.md`: quote the rule with the
+  shape as the counterexample 75 / 30 gap in `notes/gen/reports/counterexample-tag.md`: quote the rule with the
   number.
 - **`independ` is not a multi-claim marker.** 13 of the 40 probe-hit families hit on a technical use —
   "independent traces", "independence number", "independent set", "independent entries", "independent
