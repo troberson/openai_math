@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Cross-check the counterexample-shaped families outside T0 against main_results; report-only.
 
-Population rule: `counterexample` in the ledger's `shapes` column AND tier != T0 — 28 families,
-19 at T3 and 9 at T2. The T0 counterexample-shaped families are read in notes/gen/reports/t0-triage.md, so
+Population rule: `counterexample` in the ledger's `shapes` column AND tier != T0 — 30 families,
+21 at T3 and 9 at T2. The T0 counterexample-shaped families are read in notes/gen/reports/t0-triage.md, so
 this report covers the rest. For each family it prints the abstract sentence that carries the
 counterexample language, the comparator configs its scope note links, the main_results entry each
 config carries, and the Lean statement that entry's declaration opens with — every line numbered
@@ -73,7 +73,7 @@ def declaration_statement(decl, rel):
     Matched two ways. A file usually writes the declaration's last component
     (`theorem main_theorem :` for `OAI.Brennan.main_theorem`); ThorpRouting writes the qualified
     name itself, `theorem ThorpNine.main :` at OAI/Probability/ThorpRouting/Main.lean:13, which the
-    bare-tail rule reads as NOT FOUND. Measured over the 28-family counterexample population the
+    bare-tail rule reads as NOT FOUND. Measured over the 30-family counterexample population the
     qualified rule adds 0 rows, so the crosscheck page's counts are unchanged by it.
     """
     p = LEAN_ROOT / rel

@@ -4480,7 +4480,7 @@ def crosscheck_phrases(p: dict[str, Any]) -> dict[str, str]:
 CC_SPLIT: dict[str, list[str]] = {
     # label -> first-line prefix of each page newline inside its span; the tail is the remainder
     "cc_bead_21": ["The"],
-    "cc_stub_cov": ["which is why 28 entries"],
+    "cc_stub_cov": ["which is why 32 entries"],
     "cc_t2gap": ["**12**"],
 }
 

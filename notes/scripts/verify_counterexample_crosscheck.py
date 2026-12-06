@@ -4,7 +4,7 @@
 Report-only; writes nothing; runs nothing. Lean files are read as text — lake, lean, and comparator
 are never invoked here, so no verdict in the page can mean "a proof was checked".
 
-1. Population. The 28-family population, its tier split, its ledger sums, the main_results entry and
+1. Population. The 30-family population, its tier split, its ledger sums, the main_results entry and
    config counts, the per-family linked-config / entry / gap counts, the carrier-typed count, and the
    stub and sorry counts are all recomputed from notes/gen/tables/catalog.tsv, overview.tex,
    lean/formalization.yaml, lean/docs/, and lean/ComparatorChallenges/. Every count phrase the page
@@ -15,13 +15,13 @@ are never invoked here, so no verdict in the page can mean "a proof was checked"
    indentation in a quoted Lean or yaml line is markup, not part of the quotation.
 4. Quotations. Each *"..."* quote is pinned to the anchor in its own line and must occur verbatim at
    that line — so a claim sentence moved to another family's resultentry line is caught.
-5. Tables. The 28-row summary table must have one row per population family, in population order,
+5. Tables. The 30-row summary table must have one row per population family, in population order,
    with tier, configs, entries, and gaps equal to the recomputation. The 12-row gap table must list
    exactly the T3 configs with no entry, each anchored at a scope-note line that names it. The
    9-row T2 table must list exactly the T2 population with its no-entry configs.
-6. Entries. For each of the 28 entries the page must cite its yaml block at the
+6. Entries. For each of the 32 entries the page must cite its yaml block at the
    `- comparator_config:` line, its statement anchor at the line where the declaration opens, and —
-   for the 11 carrier-typed statements — the carrier's definition anchor. Each cited line is checked
+   for the 13 carrier-typed statements — the carrier's definition anchor. Each cited line is checked
    against the file.
 7. Per-family blocks. Each T3 block must name exactly its own family's linked configs and state the
    right number of no-entry configs.

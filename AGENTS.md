@@ -17,7 +17,7 @@ lives in this file and nowhere else.
 - `notes/` is the reading ledger: the 9 TSVs under `notes/gen/tables/` — `catalog.tsv` (372 rows,
   22 columns) is the ledger — `README.md`,
   `t0-triage.md`, `conditional.md`, `resolution-tag.md`, `counterexample-tag.md`, `proof-density.md`,
-  `counterexample-crosscheck.md` (the 28 counterexample-shaped families outside T0, each claim paired
+  `counterexample-crosscheck.md` (the 30 counterexample-shaped families outside T0, each claim paired
   with the `main_results` declaration that corresponds to it),
   `t0-chains.md` (the 2 cross-family edges the release records, the literature chain behind 311, and
   the 27 two-manuscript second-pass families with their intra-family citation layer),
@@ -230,33 +230,35 @@ lives in this file and nowhere else.
   `OAI.CHObstruction.main` is a yaml fact and does not occur verbatim in the Lean source.
 - Cross-check a claim shape against the formalization with
   `python3 notes/scripts/extract_counterexample_crosscheck.py` — report-only, 0.25 s. Its population
-  rule is `counterexample` in the ledger `shapes` column **AND** `tier != T0`: **28** families,
-  **19 at T3 and 9 at T2**. The shape fires on **44** families corpus-wide, **16** of them at T0 —
+  rule is `counterexample` in the ledger `shapes` column **AND** `tier != T0`: **30** families,
+  **21 at T3 and 9 at T2**. The shape fires on **45** families corpus-wide, **15** of them at T0 —
   the bead prose's "21 T0 counterexample-shaped families" is a reading-pass count, not this rule's,
-  and both numbers are recorded in the page. `counterex_broad` is a **'0'/'1' ledger column** (74 ones:
-  21 T0, 35 T3, 18 T2); a truthiness test over `csv.DictReader` rows counts all 372, so compare with
+  and both numbers are recorded in the page. `counterex_broad` is a **'0'/'1' ledger column** (75 ones:
+  20 T0, 37 T3, 18 T2); a truthiness test over `csv.DictReader` rows counts all 372, so compare with
   `== "1"`.
 - Pair a claim with a declaration through the **scope note**, never through the yaml:
   `formalization.yaml` carries no family key, so family→config comes only from the
-  `\.\./ComparatorChallenges/(X)\.lean` links inside `lean/docs/<NNN>.md`. Of the **52** configs the 28
-  scope notes link, **28** carry a `main_results` entry and **24** carry none — **12** of those gaps sit
+  `\.\./ComparatorChallenges/(X)\.lean` links inside `lean/docs/<NNN>.md`. Of the **56** configs the 30
+  scope notes link, **32** carry a `main_results` entry and **24** carry none — **12** of those gaps sit
   in **8** T3 families, **12** across the **9** T2 families. A T2 family with zero entries is a structural
   absence; a T3 family whose entry is a *positive* classification while the disproven conjecture's
   config has no entry (family 172) is a claim-level gap, and that distinction is the page's finding.
 - `theorem main : MainStatement :=` is opaque. The content lives in a `def <Carrier> : Prop :=` reached
   through the declaration file's **import closure** (BFS over `import OAI.*`), not through the directory
-  layout — **11** of the 28 declarations are carrier-typed, and a verdict that quotes only the `main`
+  layout — **13** of the 32 declarations are carrier-typed, and a verdict that quotes only the `main`
   line quotes nothing.
 - A declaration read must match the **qualified** name as well as the tail, and a carrier read must
   allow `noncomputable`: `lean/OAI/Probability/ThorpRouting/Main.lean:13` writes
   `theorem ThorpNine.main :` and `lean/OAI/Computability/MeanPayoff/Model.lean:113` writes
   `noncomputable def MainClaim : Prop := by`. A bare-tail rule reads 188 of the 189 declarations and a
   `private|protected`-only carrier rule misses 1 of the 61 carriers. Both rules were widened in
-  `extract_counterexample_crosscheck.py`; measured over the 28-family counterexample population,
+  `extract_counterexample_crosscheck.py`; measured over the 30-family counterexample population,
   neither widening adds a row, so `notes/gen/reports/counterexample-crosscheck.md`'s counts are unchanged by them.
-- `sorry` in a comparator stub has two rules: **55** over the 52 distinct config files behind the
-  population, **58** over scope-note link **occurrences** (the 3-gap is family 100's four links to
-  `CylinderCovering`). Quote the figure with the rule; the extractor prints the per-link number and the
+- `sorry` in a comparator stub has two rules: **68** over the 56 distinct config files behind the
+  population, **109** over scope-note link **occurrences**. The 41-gap is three families, not one:
+  **380** contributes 34 (its scope note links `Hirsch` six times and `LinearProgramming` three),
+  **109** contributes 4, and family 100's 3 — four links to `CylinderCovering` against one `sorry` —
+  is the smallest. Quote the figure with the rule; the extractor prints the per-link number and the
   checker counts distinct files.
 - A `preprints/<slug>/verification/` bundle is a finite-arithmetic **certificate**, not a proof, and the
   ledger's `verification` column is a count, not a pointer. Measure the entry point with
@@ -760,9 +762,9 @@ lives in this file and nowhere else.
   the **nearest preceding** anchor (so an anchor line goes *before* its block), and each `*"…"*`
   quotation is pinned to the anchor in its **own line** (so a claim quote's anchor sits at the start of
   the quote, not at its end). Verbatim means the bytes on the cited line — a de-LaTeXed `Gyárfás's`
-  fails against `overview.tex:405`, which ships `Gy\'arf\'as's`. It requires the 28-row summary table,
+  fails against `overview.tex:405`, which ships `Gy\'arf\'as's`. It requires the 30-row summary table,
   the 12-row T3 gap table, and the 9-row T2 table to equal the recomputation, and requires each of the
-  28 entries to cite its yaml block at the `- comparator_config:` line — the extractor's yaml anchor is
+  32 entries to cite its yaml block at the `- comparator_config:` line — the extractor's yaml anchor is
   the `file:` line, so a 3-line entry block starts at `file-line − 2` — its statement anchor at the line
   where the declaration opens, and the carrier's definition anchor. The checker takes no `--mutant`; the
   test file injects fourteen faults (a tier swapped, a config count moved, a statement anchor shifted, a
@@ -772,7 +774,7 @@ lives in this file and nowhere else.
   resolution counts as **derived floors** — each pass counted exactly the population its own rule reads
   off the page (every anchor shape, every line of every fenced block with a preceding anchor, every
   quotation with an anchor in its line), each required non-zero, so 0 problems means every anchor, block
-  line and quotation resolved — plus the 28-family population as a literal, which is the ledger rule the
+  line and quotation resolved — plus the 30-family population as a literal, which is the ledger rule the
   checker measures. `test_resolution_floors_fire_on_a_page_that_carries_nothing` strips every anchor
   shape and shows the anchor equality holds at 0 while the block and quotation counters fall below the
   populations the page still carries. Each needle is measured specific: it fires for its own fault and

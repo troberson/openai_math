@@ -104,8 +104,8 @@ python3 notes/scripts/verify_abstracts.py  # checks notes/gen/reports/abstracts.
 python3 notes/scripts/run_tests.py notes/scripts/tests/test_abstracts.py -q  # the extracted self-tests: 12 injected defects in page text, each asserted against the pass that owns it
 python3 notes/scripts/measure_proof_density.py  # tests proofs-per-family against tiers and claim shapes; report-only, writes nothing
 python3 notes/scripts/measure_proof_density.py --mutant  # self-test: 8 injected corruptions must all be caught, plus a 5-case check of the statistic itself
-python3 notes/scripts/extract_counterexample_crosscheck.py  # pairs the 28 counterexample families outside T0 with their main_results declarations and carriers; report-only
-python3 notes/scripts/verify_counterexample_crosscheck.py  # checks notes/gen/reports/counterexample-crosscheck.md: anchors, fenced blocks, quotations, three tables, all 19 counts; report-only, writes nothing
+python3 notes/scripts/extract_counterexample_crosscheck.py  # pairs the 30 counterexample families outside T0 with their main_results declarations and carriers; report-only
+python3 notes/scripts/verify_counterexample_crosscheck.py  # checks notes/gen/reports/counterexample-crosscheck.md: anchors, fenced blocks, quotations, three tables, all 20 counts; report-only, writes nothing
 python3 notes/scripts/run_tests.py notes/scripts/tests/test_counterexample_crosscheck.py -q  # the extracted self-tests: 14 injected faults (a tier swapped, a config count moved, a statement anchor shifted, a carrier body word, a claim quote word, a yaml anchor shifted, a gap row family, a sorry count, a deleted T2 row, a T2 config from another family, a carrier paraphrase, an absent anchor file, a quote moved to another family, a prose count only the render diff can see), each asserted against the pass that owns it
 python3 notes/scripts/measure_faithfulness.py  # the Lean faithfulness surface: 189 declarations, 61 carriers, the literal pairing, the a.e. surface; report-only, writes nothing
 python3 notes/scripts/verify_faithfulness.py  # checks notes/gen/reports/formalization-faithfulness.md: anchors, fenced blocks, quotations, the pairing and a.e. tables, all 13 counts, the render diff; report-only, writes nothing
@@ -682,12 +682,13 @@ the community will scrutinize.
 - **`counterex_broad` is a `'0'`/`'1'` column, so truthiness is a tier census.**
   `if r["counterex_broad"]:` is true for all 372 rows — `'0'` is a non-empty string — and reports 372
   families / 136 T3 / 106 T2 / 130 T0, which are the tier counts, not the flag counts. Compare with
-  `== "1"`: **74** families, **21 T0 / 35 T3 / 18 T2**. Caught in the crosscheck checker on the first
+  `== "1"`: **75** families, **20 T0 / 37 T3 / 18 T2**. Caught in the crosscheck checker on the first
   run.
-- **`sorry` has two counting rules over the same files.** Over the 52 comparator configs behind the
-  28-family population: **55** occurrences counting each distinct config file once, **58** counting
-  scope-note link occurrences — family 100 links `CylinderCovering` four times. A per-family `set()`
-  and a per-link scan disagree by 3 on correct data, so quote the number with the rule.
+- **`sorry` has two counting rules over the same files.** Over the 56 comparator configs behind the
+  30-family population: **68** occurrences counting each distinct config file once, **109** counting
+  scope-note link occurrences — family 380 links `Hirsch` six times and `LinearProgramming` three. A
+  per-family `set()` and a per-link scan disagree by 41 on correct data, so quote the number with the
+  rule.
 - **`Path` vs `str` in a membership test.** `verification`, `inputs`, and `covmd` read 0 for all 372
   rows: the reference sets held `Path` objects (`p.parent`) while the tested values were strings
 {% raw %}  (`Path(p).parts[-2]`), and `str in {Path(...)}` is false for every family. A column that is

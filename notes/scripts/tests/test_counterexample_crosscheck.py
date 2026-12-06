@@ -1,11 +1,11 @@
 """The self-tests for `notes/scripts/verify_counterexample_crosscheck.py`.
 
-The checker verifies `notes/gen/reports/counterexample-crosscheck.md` against the shipped files: the 28-family
+The checker verifies `notes/gen/reports/counterexample-crosscheck.md` against the shipped files: the 30-family
 population, its tier split, the ledger sums, the entry/config/gap counts, the carrier-typed count and
 the stub `sorry` totals are recomputed from the ledger, `overview.tex`, `lean/formalization.yaml`,
 `lean/docs/` and `lean/ComparatorChallenges/`; every anchor resolves; every fenced block matches its
 nearest preceding anchor at consecutive lines; every `*"…"*` quote is pinned to the anchor in its own
-line; the 28-row summary table, the 12-row T3 gap table and the 9-row T2 table are checked row by
+line; the 30-row summary table, the 12-row T3 gap table and the 9-row T2 table are checked row by
 row; each entry's yaml block, statement anchor and carrier anchor are checked against the file; each
 T3 block names exactly its own configs; and the page is compared with `render_reports.py`'s render of
 it. Lean is read as text — `lake`, `lean` and `comparator` are never invoked, so no verdict here can
@@ -43,7 +43,7 @@ The clean test asserts the passes are silent and pins the resolution counts as *
 pass counted exactly the population its own rule reads off the page — every anchor shape, every line of
 every fenced block with a preceding anchor, every quotation with an anchor in its line — and each
 population is required non-zero, so 0 problems means every anchor, block line and quotation resolved.
-The 28-family population stays literal: it is the ledger rule the checker measures, not a relation the
+The 30-family population stays literal: it is the ledger rule the checker measures, not a relation the
 page can express. `test_resolution_floors_fire_on_a_page_that_carries_nothing` strips every anchor shape
 and shows the anchor equality holds at 0 while the block and quotation counters fall below the
 populations the page still carries — the floor is what keeps each pass honest.
@@ -285,8 +285,8 @@ MUTANTS = [
      lambda c, mod, v: quote_needle(c, mod, "Claim 2 (`overview.tex:170`) — *\"It also disproves the Dolgachev"),
      lambda t, v: t.replace("disproving affine-space cancellation", "disproving affine-space duality", 1)),
     ("yaml anchor shifted",
-     lambda c, mod, v: block_needle(c, mod, "lean/formalization.yaml:1028"),
-     lambda t, v: t.replace("`lean/formalization.yaml:1027`", "`lean/formalization.yaml:1028`", 1)),
+     lambda c, mod, v: block_needle(c, mod, "lean/formalization.yaml:1217"),
+     lambda t, v: t.replace("`lean/formalization.yaml:1216`", "`lean/formalization.yaml:1217`", 1)),
     ("gap row family", gap_needle,
      lambda t, v: _gap_row_swap(t, v["t3_gaps"][0], v)),
     ("sorry count moved", "count mismatch (stub sorries)",
@@ -329,7 +329,7 @@ def test_clean_page(mod, text):
     exactly the population its own rule reads off the page — every anchor shape, every line of every
     fenced block with a preceding anchor, every quotation with an anchor in its line — and each
     population is required non-zero, so 0 problems means every anchor, block line and quotation
-    resolved. The 28-family population stays literal: it is the ledger rule the checker measures, not a
+    resolved. The 30-family population stays literal: it is the ledger rule the checker measures, not a
     relation the page can express."""
     problems, n_anchor, n_block, n_quote, n_sync, v = mod.check(text)
     assert not problems, problems[:3]
@@ -342,7 +342,7 @@ def test_clean_page(mod, text):
     assert n_quote == len(mod.QUOTE.findall(text)) > 0, \
         f"quotations {n_quote} against {len(mod.QUOTE.findall(text))} quotations the page carries"
     assert n_sync == 0, f"sync problems {n_sync}"
-    assert len(v["pop"]) == 28, f"population {len(v['pop'])}, not 28"
+    assert len(v["pop"]) == 30, f"population {len(v['pop'])}, not 30"
 
 
 @pytest.mark.parametrize("label,needle,mut", MUTANTS)
