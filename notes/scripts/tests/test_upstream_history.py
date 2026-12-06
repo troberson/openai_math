@@ -12,9 +12,12 @@ an anchor shifted, an anchor path that is not a file, a slug renamed, and a link
 not resolve.
 
 Every fault is built from a real phrase, a real anchor, and a real link in the page as
-committed, so a checker that only re-reads its own regexes cannot pass. Each test asserts the
-injected text differs from the page it started from. The clean test asserts the passes are
-silent on all pages as committed and the slug pass is not vacuous.
+committed, so a checker that only re-reads its own regexes cannot pass. The one exception is the
+shifted anchor, whose line number is derived from the page rather than pinned — `history.md`
+gains a dated section with every release, so a pinned number goes inert on the next merge. Each
+test asserts the injected text differs from the page it started from, which is what catches an
+inert mutant. The clean test asserts the passes are silent on all pages as committed and the
+slug pass is not vacuous.
 
 The checker reads no argv and the passes take page text, so nothing here writes a page: the
 checker writes nothing and the tests write nothing.
@@ -23,9 +26,26 @@ The checker measures; this file injects. Run:
   python3 notes/scripts/run_tests.py notes/scripts/tests/test_upstream_history.py -q
 """
 
+import re
+
 import pytest
 
 pytestmark = pytest.mark.mutant
+
+HISTORY_ANCHOR = re.compile(r"`history\.md:(\d+)`")
+
+
+def shift_history_anchor(t):
+    """Move the page's first digit-bearing `history.md` anchor to a line that carries no quote.
+
+    The anchor is derived from the page, not pinned. The release prepends a dated section to
+    `history.md` with every PR, so a pinned line number goes inert on the next merge: the
+    replacement finds nothing, the mutant stops testing the pass, and only the "mutation changed
+    nothing" guard says so. Line 1 is the file's H1, which no page quotes.
+    """
+    m = HISTORY_ANCHOR.search(t)
+    assert m is not None, "the page carries no history.md anchor to shift"
+    return HISTORY_ANCHOR.sub("`history.md:1`", t, count=1)
 
 # Faults in the pages' own text, each keyed to the problem string the pass that owns it prints.
 MUTANTS = [
@@ -42,7 +62,7 @@ MUTANTS = [
     ("anchor shifted",
      "notes/development/upstream_history/2026-10-07_3014888.md",
      "not verbatim in its anchored lines",
-     lambda t: t.replace("`history.md:56`", "`history.md:20`")),
+     shift_history_anchor),
     ("anchor path that is not a file",
      "notes/development/upstream_history/2026-10-07_3014888.md",
      "is not a file",
