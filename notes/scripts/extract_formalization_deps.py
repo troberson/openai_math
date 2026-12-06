@@ -199,11 +199,14 @@ def main():
             problems.append(f"yaml: duplicate normalized url key {key}")
         yaml_by_norm_url[key] = r
 
-    # Every lakefile label must reach its yaml entry through the normalized URL.
-    for r in lake:
-        key = url_key(r["url"])
-        if key not in yaml_by_norm_url:
-            problems.append(f"lakefile {r['label']}: no yaml entry for {r['url']}")
+    # A lakefile require with no yaml entry is the mirror of the yaml-only case below, and is
+    # equally not a contradiction: `related_formalizations` is a curated list of what the release
+    # builds on, and nothing in the release promises it covers every require. The Nov 24 release
+    # required HexBareiss and patched it (lean/patches/HexBareiss-lean4341.patch) without listing
+    # it. Its row records yaml_relationship "none" and the report names the library, so a genuine
+    # normalized-URL mismatch still shows up — as a named row, not as a refusal to write. Every
+    # other join below stays a problem.
+    lakefile_only = [r["label"] for r in lake if url_key(r["url"]) not in yaml_by_norm_url]
     # A yaml entry with no lakefile require is a yaml-only related formalization, not a
     # contradiction: the release may reference work it does not build against. It gets a
     # lakefile_declared "n" row, so the TSV measures the full reference set. The Oct 26
@@ -314,6 +317,7 @@ def main():
     print(f"pinned commit lengths: {sorted(commits)}")
     print(f"declared in both layers: {sum(1 for r in rows if r['lakefile_declared'] == 'y' and r['yaml_relationship'] != 'none')}")
     print(f"declared in lakefile only: {sum(1 for r in rows if r['lakefile_declared'] == 'y' and r['yaml_relationship'] == 'none')}")
+    print(f"lakefile requires with no yaml entry: {len(lakefile_only)}  {lakefile_only}")
     print(f"undeclared rows: {[r['library'] for r in rows if r['lakefile_declared'] == 'n']}")
     print(f"external import roots: {len(external)}  external import statements: {sum(external.values())}")
     print(f"OAI import statements: {imports['OAI']}  Mathlib: {imports['Mathlib']}  'all'-prefixed: {imports['all']}")
