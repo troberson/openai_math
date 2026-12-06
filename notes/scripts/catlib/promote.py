@@ -2316,6 +2316,36 @@ def test_row_key(test_path: str, checker: str, args: tuple[str, ...] = ()) -> st
     return digest_key(test_src + "\n" + checker_src + "\n" + conftest_src, l1_texts, args)
 
 
+# The args every gate test row runs with. `row_key` carries them into the key, so the gate's row
+# records land under a key this constant determines — which is why `prune_stale` has to enumerate
+# the same keys rather than guess them.
+TEST_ROW_ARGS = ("-q",)
+
+
+def test_row_keys() -> list[str]:
+    """The cache keys of every gate test row: one per `test_*.py` whose checker is in `CHECKER_L1`.
+
+    A test row is a producer class the registry does not name. `row_key` keys it on the test file,
+    the checker's source, `conftest.py` and the checker's L1, so its record lands under a key that
+    no writer (`ARTIFACTS`) and no checker (`CHECKER_L1`) produces — and `prune_stale`, which
+    removes every key directory outside the live set, took one mid-write and crashed the gate with
+    a FileNotFoundError out of `write_atomic`'s cleanup, masking the prune that caused it.
+
+    Measured 2026-12-06: 17 of the gate's 85 rows keyed outside the live set, and all 17 were test
+    rows. The enumeration reads the test files off disk rather than `gate.ROWS`, because
+    `gate.py` imports this module and the reverse import would close a cycle.
+    """
+    out = []
+    for tp in sorted((SCRIPTS / "tests").glob("test_*.py")):
+        # The checker name keeps its `.py`: `CHECKER_L1` is keyed by filename, and `row_key` derives
+        # the same name from the spec's path component, `.py` and all. Stripping the suffix here
+        # enumerated nothing and the enumeration looked like it worked.
+        checker = "verify_" + tp.name[len("test_"):]
+        if checker in CHECKER_L1:
+            out.append(test_row_key(f"notes/scripts/tests/{tp.name}", checker, TEST_ROW_ARGS))
+    return out
+
+
 def row_key(spec: str) -> tuple[str, list[str]] | None:
     """The keyable gate row's (cache_key, surface), or None for a non-keyable row.
 
@@ -2376,10 +2406,13 @@ def prune_stale() -> int:
         with contextlib.suppress(Exception):
             current.add(key_for(w, ARGS.get(w, ())))
     # The gate lands each keyable checker's record under its own key (math-eij.4), and the gate is
-    # the producer: a writer row that prunes must not rmtree a key the gate owns.
+    # the producer: a writer row that prunes must not rmtree a key the gate owns. The test rows are
+    # the same class and were missing — see `test_row_keys`.
     for c in sorted(CHECKER_L1):
         with contextlib.suppress(Exception):
             current.add(checker_key(c))
+    for k in test_row_keys():
+        current.add(k)
     removed = 0
     for d in sorted(RECORDS_ROOT.iterdir()):
         if d.is_dir() and d.name not in current:

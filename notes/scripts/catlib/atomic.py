@@ -20,6 +20,7 @@ internal check has passed. Killing a writer mid-run leaves the tracked tree unto
 
 from __future__ import annotations
 
+import contextlib
 import os
 import shutil
 import tempfile
@@ -65,7 +66,12 @@ def write_atomic(path: Path, text: str) -> None:
             os.fsync(fh.fileno())
         os.replace(tmpname, path)
     except BaseException:
-        os.unlink(tmpname)
+        # A temp that is already gone is the state this handler wants. The unlink raising here
+        # replaced the real exception with a chained FileNotFoundError and named nothing useful —
+        # which is how a concurrent `prune_stale` removing the key directory read as a mystery
+        # crash in the atomic writer. The original still propagates.
+        with contextlib.suppress(FileNotFoundError):
+            os.unlink(tmpname)
         raise
 
 
