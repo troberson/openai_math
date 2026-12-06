@@ -384,6 +384,37 @@ table, checker 0 problems); a tier band 83/124 over a T0 of 137 → **78/118** i
 7,729 files / 128 MB → **8,007 / 129 MB**. Two titles fixed. The three reading bands (73/146, 37/119, 8/46)
 reproduced exactly from a fresh `parse_overview()`, so they were verified, not changed.
 
+## 6d. An external file growing at the top shifts every anchor into it, and the shift is not uniform
+
+Worked 2026-12-05 on three upstream merges: `history.md` gains a dated section at the **top** with
+every release, so every `history.md:NN` anchor in `notes/development/upstream_history/` moves. The
+obvious move — apply one offset — is wrong, and measuring the offsets is what showed why.
+
+The Oct 7 page's anchors were written against the 50-line `history.md` at PR #3. PR #4 grew it to 56
+and moved the quoted sentences; **the page was not updated then**, so three of its anchors were
+already 6 lines off before today's merges added another 44. Re-resolved against HEAD the offsets read
+**+44 for four anchors and +50 for three** — not one shift but two, because the page carried a
+pre-existing defect that an offset model would have silently propagated.
+
+So **locate each anchor by the text its quote sits on, never by an offset**: `grep -n` the quoted
+phrase in the external file at HEAD and read the line number off that. An offset reproduces the old
+error and adds the new one.
+
+Two consequences to check in the same pass:
+
+- **An anchor may point at a section heading, not at the sentence.** `history.md:49` was
+  `## October 29, 2026`; the quoted sentence was at `:53`. A quotation is checked against its own
+  anchor's lines, never the union of the paragraph's, so a heading anchor cannot carry the sentence —
+  and that one had survived only because the page was absent from the checker's `PAGES` list.
+- **Some anchors cannot be re-pointed at HEAD at all.** The page's `lean/docs/130.md:12` row quoted a
+  sentence the Nov 24 release rewrote away, so it is pinned to a revision instead:
+  `git show f23a1b007:lean/docs/130.md`, line 12. A revision pin is the honest form when the quoted
+  text no longer exists in the tree.
+
+Check the checker's own `PAGES` list in the same pass. A page that is not listed is a page with no
+gate, which is how a heading anchor went unreported — and `PAGES` had named **4** pages in a
+directory carrying **8**.
+
 ## 7. Report
 
 Quote each figure with the rule that yields it and the fresh report line it came from (2026-10-11:

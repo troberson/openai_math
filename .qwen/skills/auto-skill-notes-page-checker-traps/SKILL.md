@@ -44,6 +44,16 @@ checker defect, not a page defect.
   bytes equal the bytes on the tracked path, so one run proves the artifact.
 - Fast extractors the page quotes are re-run as **subprocesses with `cwd=notes/scripts`** so sibling
   imports resolve (0.02–1 s each). Extractors that take 40–52 s are never imported into a checker.
+- **A documented pass is not a running pass. Count the call sites.** `verify_upstream_history.py`
+  documented eight checks and ran five: `check_needles`, `check_counts` and `check_tables` were
+  defined, described in the module docstring, described in `AGENTS.md`, and never called from
+  `main()`. The gate ran it and got green — and the green meant less than the documentation claimed.
+  Diff the `def` list against the call sites before trusting a checker's pass list. Then, before
+  deleting a dead pass, **wire it up and measure**: these three could not be revived, because
+  `measure()`'s post side tracks HEAD while the page records a past release, so wiring them read
+  **30** false problems (every one a phrase the page correctly does not carry). A pass that cannot
+  be wired is a pass that should not exist — delete it and record *why* in the docstring, so the
+  next reader does not re-add it.
 
 ## 1. Mutant design: the pass that never fires
 
@@ -62,6 +72,15 @@ Three separate failures, all found in one session:
    ```
 
    After **any** page rewrite, re-audit every mutant's target against the live page.
+
+   Re-auditing is not enough when an **external actor** moves the target. A mutant pinned to
+   `` t.replace("`history.md:56`", "`history.md:20`") `` went inert on the next upstream merge,
+   because the release prepends a dated section to `history.md` and nobody edits the page — the
+   `assert mutated != page` guard then failed the run until someone read it. **Derive a target whose
+   value drifts:** regex the page's first `` `history.md:(\d+)` `` anchor and substitute a line that
+   cannot carry the quote (the file's H1). A pinned target records today's page; a derived one keeps
+   testing the pass tomorrow. The guard is what catches the inert mutant, derivation is what stops
+   it recurring — you need both.
 2. **Match the expected message, not "any problem".** `hit = [p for p in got if expect in p]` is right;
    `if got` is not. A mutant that corrupts a quotation can be caught by an unrelated guard (the
    anchored-quotation count guard fired instead of the verbatim check) and the pass it was meant to
