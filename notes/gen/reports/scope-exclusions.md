@@ -10,7 +10,8 @@ formalization excludes is what the release asserts, not what a build has confirm
 
 All 249 scope notes on disk were read in full, section by section — the 235 of the original pass,
 the 7 that the 2026-10-07 upstream merge added (027, 066, 075, 103, 137, 195, 301), read
-2026-10-08, and the 3 that the 2026-10-26 upstream merge added (032, 079, 378), read 2026-11-01.
+2026-10-08, the 3 that the 2026-10-26 upstream merge added (032, 079, 378), read 2026-11-01, and
+the 4 that the 2026-11-23 to 2026-12-04 upstream merges added (109, 379, 380, 381), read 2026-12-06.
 Each note has exactly two `## `
 sections — `## Scope` and `## Comparator links` — so the section boundaries are unambiguous, and every
 citation below points inside the `## Scope` section. An entry records:
@@ -25,8 +26,8 @@ comparison hypothesis is imposed” — widen the formalized claim instead of bo
 entries. A family whose section states no exclusion gets an explicit **None stated.** row; that is a
 finding about the notes, not a claim that the formalization covers the whole paper.
 
-123 of 245 sections state at least one exclusion, carrying 145 exclusion
-statements; 122 state none.
+126 of 249 sections state at least one exclusion, carrying 154 exclusion
+statements; 123 state none.
 
 ## Measurements
 
@@ -52,7 +53,7 @@ with per-phrase hits 0 / 3 / 0 / 1 / 1. The broad list adds `not included`, `not
 `not in scope`, `out of scope`, `does not cover`, `not covered`; it hits 45 of 249.
 
 So 5 is a floor under a narrow rule, not a census. A keyword filter finds 5 sections; the reading pass
-finds exclusions in 123 of the 249. The gap is the reason this page is a reading record and not a tag.
+finds exclusions in 126 of the 249. The gap is the reason this page is a reading record and not a tag.
 
 ## Entries
 
@@ -115,8 +116,9 @@ One row per family. A quotation is verbatim from the cited line, markup aside.
 | 104 | **None stated.** |
 | 105 | **None stated.** |
 | 106 | **None stated.** |
-| 107 | “The result concerns arithmetic complexity, rather than bit complexity or practical crossover sizes.” `lean/docs/107.md:12` |
+| 107 | “The model counts additions, subtractions, and multiplications in division-free programs and requires formal polynomial identities even over finite fields.” `lean/docs/107.md:12` |
 | 108 | “The paper's algebraic-branching-program consequences are outside these statements.” `lean/docs/108.md:11` |
+| 109 | “The theorem leaves attainment at $r=1/2$ open.” `lean/docs/109.md:12` |
 | 110 | “The additive movement constant is not claimed to be polynomially bounded.” `lean/docs/110.md:16` |
 | 111 | **None stated.** |
 | 112 | “The result does not assert a fixed exponent $n^{1/2+\varepsilon}$ or a lower bound for unrestricted depth.” `lean/docs/112.md:9` |
@@ -135,7 +137,7 @@ One row per family. A quotation is verbatim from the cited line, markup aside.
 | 127 | “This establishes the stated asymptotic bound, rather than the separate conjecture identifying exact extremizers.” `lean/docs/127.md:9` |
 | 128 | **None stated.** |
 | 129 | “The separate results about one-way liveness and the Sakoda–Sipser problem are outside this scope.” `lean/docs/129.md:12` |
-| 130 | “The result is subsequential, with no all-length, bounded-coefficient, conditioning, or bit-complexity claim.” `lean/docs/130.md:10` |
+| 130 | “The field must contain a primitive root of unity of order equal to the group exponent, and $n$ must be invertible.” `lean/docs/130.md:11` |
 | 131 | “The paper's exactly uniform sampling algorithm is outside these selected chain estimates.” `lean/docs/131.md:11` |
 | 132 | **None stated.** |
 | 133 | “The paper's conditional running-time exclusions are outside these selected construction statements.” `lean/docs/133.md:14` |
@@ -305,6 +307,9 @@ One row per family. A quotation is verbatim from the cited line, markup aside.
 | 374 | **None stated.** |
 | 376 | “This selected statement covers the sheet programs. The paper's fixed-particle halting detector and its reciprocal maps on solid boxes are outside its scope.” `lean/docs/376.md:14` |
 | 378 | “For $m$ clauses, the October 25 manuscript gives the sharper time bound $(n+m)^{O_k(1)}2^{O_k(n\log\log n/\sqrt{\log n})}$. When $m\le Dn$ for fixed $D>0$, this improves to $(n+m)^{O_{k,D}(1)}2^{O_{k,D}(n/\sqrt{\log n})}$.” `lean/docs/378.md:11` |
+| 379 | “The paper's extension to infinite-dimensional real Hilbert spaces remains unformalized.” `lean/docs/379.md:17` · “The paper's explicit $n^{\Omega((\log n)^{1/12})}$ lower bound for the $n\times n$ grid remains unformalized.” `lean/docs/379.md:29` · “The paper's stronger $\exp(c(\log N)^2/(\log\log N)^2)$ lower bound for circuits approximating only the degree-$N$ coefficients of these polynomials remains unformalized.” `lean/docs/379.md:37` · “The paper's $\Omega(Jn\sqrt{\log n})$ lower bound for $J\ge1$ independent products remains unformalized, even for a single product.” `lean/docs/379.md:47` · “The paper's corresponding upper and conditional lower bounds for exact integer division and integer square root remain unformalized.” `lean/docs/379.md:57` · “For sets of size at most $k$, the paper's threshold $B_r^k$ with $\log B_r=O((\log r)^4(\log\log(2r))^{5/2})$ remains unformalized.” `lean/docs/379.md:75` |
+| 380 | **None stated.** |
+| 381 | “The formalized proof differs from the arguments in the accompanying papers.” `lean/docs/381.md:14` · “It rules out a diffeomorphism to the standard sphere directly, without computing the Yamabe invariant.” `lean/docs/381.md:16` |
 
 ## Not checked
 
