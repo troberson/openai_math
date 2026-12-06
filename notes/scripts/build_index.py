@@ -286,8 +286,12 @@ def name_page(r, fams, page_of, dir2fam, dir2pdf, cfg2fams):
         ms.setdefault(d, set()).add("prose")
     ms_rows = [(d, dir2fam.get(d, ""), " + ".join(sorted(ms[d])), dir2pdf.get(d, ""))
                for d in sorted(ms)]
+    # cfg2fams values are sets, so an unsorted join makes the page's bytes depend on hash-seed
+    # order: fourier.md's family column rendered "130 · 379" in one run and "379 · 130" in the
+    # next with no content change. sorted() is what ms_rows two lines above already does.
     decl_rows = [(stem, d, fp,
-                  " · ".join(f"[{x}](../{page_of[x]})" for x in cfg2fams.get(stem, ())) or "—")
+                  " · ".join(f"[{x}](../{page_of[x]})"
+                             for x in sorted(cfg2fams.get(stem, ()))) or "—")
                  for stem, d, fp in r["decl"]]
     return ENV.get_template("name.md.j2").render(
         r=r, fams=fams, page_of=page_of, NAME_SOURCES=NAME_SOURCES, counts=counts,
