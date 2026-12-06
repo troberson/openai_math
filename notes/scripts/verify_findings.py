@@ -41,6 +41,7 @@ import extract_citations as ec
 import extract_formalization_deps as efd
 import extract_verification_dirs as evd
 import measure_proof_density as mpd
+import check_index_links as CL
 import compare_abstracts as ca
 import extract_named_results as enr
 import extract_t0_chains as t0c
@@ -267,6 +268,22 @@ def s21_figures():
     return [f"{p['pairs5_cross']} of {p['pairs5_total']}", f"{p['pairs10_cross']} of {p['pairs10_total']}", str(p["no_bib"])]
 
 
+@cache
+def s27_figures():
+    """The index-link scan the findings page quotes from the link-check record, re-measured here.
+
+    The checker does not carry them: a carried figure goes stale the day the index tree grows, which
+    is exactly what happened when the merge took the tree from 1,033 pages to 1,044 and the links
+    from 66,109 to 68,671 while this entry still named the old pair.
+
+    The page count is a tree walk rather than the scan's distinct-page set, because four rendered
+    pages carry no link at all — the two figures are different measurements and must stay separate.
+    """
+    links = CL.check_index()
+    pages = len(list((ROOT / "notes" / "gen" / "index").rglob("*.md")))
+    return [f"{pages:,}", f"{len(links):,}"]
+
+
 # Counts the page takes from a record rather than re-measuring. Each must appear in that record.
 RECORD = {
     "S5": [*s5_figures()],
@@ -292,7 +309,7 @@ RECORD = {
     "S24": ["92", "978"],
     "S25": s25_figures(),
     "S26": ["719", "21,288", "21,203", "717", "5", *s26_figures()],
-    "S27": ["1,033", "66,109"],
+    "S27": [*s27_figures()],
     "S28": ["v4.34.1", *s28_figures()],
     "S29": [*s29_figures()],
     "S31": ["139", "60", "64", "11", "42", "84", "13", "145",

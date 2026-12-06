@@ -1360,6 +1360,12 @@ def index_links_full(p: dict[str, Any]) -> dict[str, str]:
     out["hl_links"] = f"{f(nlinks)} markdown links extracted"
     out["hl_broken"] = f"→ **{nbroken} broken**"
     out["hl_dirfile"] = f"{f(s['dir_links'])} resolve to a directory and {f(s['file_links'])} to a"
+    # The scan baseline the test-file section quotes. A slot because all five figures moved with the
+    # tree and the sentence describes the current scan, not a past run: the literal read 1,033 pages
+    # and 66,109 links against a measured 1,044 and 68,671, and no count pass read it.
+    out["scan_baseline"] = (f"{f(npages)} pages, {f(nlinks)} links, **{nbroken} broken**, "
+                            f"{f(s['dir_links'])} resolving to a directory and "
+                            f"{f(s['file_links'])} to a file")
     out["hl_canon"] = (f"{canon['manuscript-pdf']} manuscript PDFs, {canon['latex-build-tree']} "
                        f"`build/` trees, {canon['manuscript-readme']} `README.md` stubs, "
                        f"{canon['scope-note']} scope notes, {canon['config-json']} comparator "

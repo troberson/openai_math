@@ -236,7 +236,7 @@ not survive a re-run.
 | S24 | [`notes/gen/reports/topics.md`](topics.md) | 327 | The curated topic vocabulary and its per-layer counts |
 | S25 | [`notes/gen/reports/subfinding-pairs.md`](subfinding-pairs.md) | 1626 | The abstract-clause to display-title pairing, 167 families |
 | S26 | [`notes/gen/reports/sources.md`](sources.md) | 144 | The per-manuscript LaTeX surface: roots, main files, environments |
-| S27 | [`notes/development/index-links.md`](../../development/index-links.md) | 235 | The rendered index link check |
+| S27 | [`notes/development/index-links.md`](../../development/index-links.md) | 234 | The rendered index link check |
 | S28 | [`notes/gen/reports/dependency-drift.md`](dependency-drift.md) | 231 | Pinned commits, patches, toolchain normalisation |
 | S29 | [`notes/gen/reports/formalization-deps.md`](formalization-deps.md) | 181 | The upstream library graph and import counts |
 | S30 | [`notes/data/conjecture-standing.tsv`](../../data/conjecture-standing.tsv) | 139 | The 139-row prior as data |
