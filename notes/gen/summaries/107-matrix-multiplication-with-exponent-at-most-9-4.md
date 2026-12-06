@@ -41,14 +41,14 @@ beat 3 [S3:51–53]. The family's headline: the exponent over ℂ is at most
 $`O_\varepsilon(n^{9/4+\varepsilon})`$ arithmetic operations [S3:45–49].
 
 Two derived exponents ride along. The **dual exponent** α is the supremum of
-rectangular aspect ratios attainable with exponent 2 [S11:10]; the manuscript
+rectangular aspect ratios attainable with exponent 2 [S11:12]; the manuscript
 proves α>0.465 [S5:73–77]. The **rectangular exponent** ω(1, k, 1) prices
 multiplying an $`n\times n^k`$ matrix by an $`n^k\times n`$ matrix: the
 manuscript gives ω(1, 0.709, 1)<2.092 [S5:73–77].
 
 The count is **arithmetic** — additions, subtractions, and multiplications in
 finite division-free programs, with arbitrary positive exponent slack
-[S11:10] — not bit complexity. The third manuscript is honest about the scope:
+[S11:12] — not bit complexity. The third manuscript is honest about the scope:
 "the theorem concerns asymptotic arithmetic cost; the counting arguments and
 parameter choices do not give bit-complexity or practical crossover
 estimates" [S7:65–69].
@@ -125,7 +125,7 @@ formalizes the four named bounds (see the comparison below).
   beyond ℂ to characteristic-zero fields and all but finitely many positive
   characteristics [S5:80–85].
 - **The dual exponent.** α > 0.465 as a supremum of aspect ratios with
-  exponent 2 [S11:10].
+  exponent 2 [S11:12].
 - **Shipped certificates.** The two verification bundles check the numerical
   constants byte-for-byte (see coverage) [S17:23] [S18:21].
 
@@ -148,47 +148,50 @@ manuscripts in the form the release distributes.
 ## Comparison with the formalized statement
 
 The release formalises this family at tier T3 with one scope note [S11], two
-comparator stubs [S12:118–120] [S13], and four `main_results` entries over two
-configs [S16:1389–1402]. The first scope paragraph: "the formalized results
-bound the complex matrix-multiplication exponent by $`\omega(\mathbb C)\le9/4`$,
-the dual exponent by $`\alpha>0.465`$, and the rectangular exponent at aspect
-ratio $`0.709`$ by $`\omega(\mathbb C;1,0.709,1)<2.092`$" [S11:10], and "the
-square bound implies the paper's weaker $`2.258`$ headline bound" [S11:10]. The
-second paragraph: "the formalized result gives the unconditional bound
-$`\omega(F)<2.371054886006746`$ for every field $`F`$, including finite fields
-and fields of positive characteristic" [S11:12], and "no numerical
-inequalities remain as hypotheses" [S11:12].
+comparator stubs [S12:107–108] [S13], and four `main_results` entries over two
+configs [S16:1568–1582]. The scope note states exact values over every field
+rather than bounds over ℂ: "Over every field $`F`$, the square matrix
+multiplication exponent is $`\omega(F;1,1,1)=9/4`$" [S11:12], and "The dual
+exponent, the supremum of $`t\in[0,1]`$ with $`\omega(F;1,1,t)=2`$, is
+$`\alpha(F)=1/2`$" [S11:12]. The counting model: "The model counts additions,
+subtractions, and multiplications in division-free programs and requires
+formal polynomial identities even over finite fields" [S11:12].
 
-The `main_results` entries [S16:1389–1402] name:
-`OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant`
-in `AllFieldsBound.lean`, and `OAI.MatrixMultiplication.{complex_omega_le_nine_quarters,
-complex_alpha_gt_93_div_200, complex_rectangular_omega_lt_523_div_250}` in
-`Main.lean`. In the source all four are stated and closed: "```lean
-theorem complex_omega_le_nine_quarters : Arithmetic.omega ℂ ≤ (9 : ℝ) / 4 := AuxiliarySeparation.omega_le_nine_quarters
-```
-[S14:14–16]"
-, "```lean
-theorem complex_alpha_gt_93_div_200 : (93 : ℝ) / 200 < Arithmetic.complexAlpha := DualExponentBound.alpha_gt
-```
-[S14:19–21]" , "```lean
-theorem complex_rectangular_omega_lt_523_div_250 : Arithmetic.rectangularOmega ℂ ((709 : ℝ) / 1000) < (523 : ℝ) / 250 := CW75ReorderedRectangular.rectangularOmega_lt_target
-```
-[S14:25–27]" , and "```lean
+The four `main_results` entries [S16:1568–1582] name three declarations over
+`MatrixExponent.json` — `OAI.LinearAlgebra.SpectralBooks.square_exponent`,
+`.dual_exponent` and `.rectangular_exponent` — and one over `MatrixFields.json`,
+`OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant`.
+The first three are proved in `ExactExponent.lean` [S20] and the fourth in
+`AllFieldsBound.lean`: "```lean
 theorem omega_lt_source_constant (F : Type u) [Field F] : Arithmetic.omega F < (2371054886006746 : ℝ) / 10 ^ 15 ∧ (2371054886006746 : ℝ) / 10 ^ 15 < (2371056 : ℝ) / 10 ^ 6 := by
 ```
-[S15:17–19]"
-[S15:17–19] — each an `Arithmetic.omega` / `Arithmetic.complexAlpha` /
-`Arithmetic.rectangularOmega` inequality proved by named lemmas
-(`AuxiliarySeparation`, `DualExponentBound`, `CW75ReorderedRectangular`,
-`AllFieldOrderedLimits` plus the stage lemmas [S15:20–25]). `grep` finds
-**zero** `sorry` in both formalized files.
+[S15:17–19]" , discharged through
+`AllFieldOrderedLimits` and the stage lemmas [S15:20–25].
 
-The two comparator stubs carry the same targets: "```lean
-theorem complex_omega_le_nine_quarters : Arithmetic.omega ℂ ≤ (9 : ℝ) / 4 := by sorry
+`Main.lean` carries three further proved complex bounds that no `main_results`
+entry names: "```lean
+theorem complex_omega_le_nine_quarters : Arithmetic.omega ℂ ≤ (9 : ℝ) / 4 := AuxiliarySeparation.omega_le_nine_quarters
 ```
-[S12:118–120]" (the
-stub's `complex_omega_le_nine_quarters` ends in `sorry`), its two siblings at
-[S12:122–128], and `omega_lt_source_constant` with `sorry` at [S13:109–112].
+[S14:14–16]" , "```lean
+theorem complex_alpha_gt_93_div_200 : (93 : ℝ) / 200 < Arithmetic.complexAlpha := DualExponentBound.alpha_gt
+```
+[S14:19–21]" and
+"```lean
+theorem complex_rectangular_omega_lt_523_div_250 : Arithmetic.rectangularOmega ℂ ((709 : ℝ) / 1000) < (523 : ℝ) / 250 := CW75ReorderedRectangular.rectangularOmega_lt_target
+```
+[S14:25–27]" , each an `Arithmetic.omega` / `Arithmetic.complexAlpha` /
+`Arithmetic.rectangularOmega` inequality discharged by one named lemma
+(`AuxiliarySeparation`, `DualExponentBound`, `CW75ReorderedRectangular`).
+`grep` finds **zero** `sorry` in `ExactExponent.lean`, `AllFieldsBound.lean`
+and `Main.lean`.
+
+Both comparator stubs end in `sorry`. The exact-exponent stub:
+"```lean
+theorem square_exponent (F : Type*) [Field F] : formalOmega F 1 1 1 = (9 : ℝ) / 4 := by sorry
+```
+[S12:107–108]" , with `dual_exponent` at [S12:118–119] and
+`rectangular_exponent` at [S12:123–132]; and `omega_lt_source_constant` with
+`sorry` at [S13:109–112].
 A comparator stub is a target the release set itself; the proved versions are
 the ones the `main_results` entries name. The reading is of source text only
 — no `lake` or `lean` run elaborates the proofs, so the claim here is that
@@ -245,15 +248,16 @@ the ledger verb rule has nothing to fire on.
 | S8 | [`preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf`](../../../preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf) | 10350 | manuscript 1 as shipped |
 | S9 | [`preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026.pdf`](../../../preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026.pdf) | 16344 | manuscript 2 as shipped |
 | S10 | [`preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026.pdf`](../../../preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026.pdf) | 16361 | manuscript 3 as shipped |
-| S11 | [`lean/docs/107.md`](../../../lean/docs/107.md) | 26 | scope note — the two Scope paragraphs at [S11:10] and [S11:12] |
-| S12 | [`lean/ComparatorChallenges/MatrixMultiplication.lean`](../../../lean/ComparatorChallenges/MatrixMultiplication.lean) | — | the comparator stub — the three target theorems at [S12:118–128] |
+| S11 | [`lean/docs/107.md`](../../../lean/docs/107.md) | 26 | scope note — the Scope paragraph at [S11:12] and the weights lead-in at [S11:14] |
+| S12 | [`lean/ComparatorChallenges/MatrixExponent.lean`](../../../lean/ComparatorChallenges/MatrixExponent.lean) | 136 | the comparator stub — the three exact-exponent theorems at [S12:106–108], [S12:118–119], [S12:123–132] |
 | S13 | [`lean/ComparatorChallenges/MatrixFields.lean`](../../../lean/ComparatorChallenges/MatrixFields.lean) | 116 | the comparator stub — `omega_lt_source_constant` at [S13:109–112] |
 | S14 | [`lean/OAI/LinearAlgebra/MatrixMultiplication/Main.lean`](../../../lean/OAI/LinearAlgebra/MatrixMultiplication/Main.lean) | 31 | the formalized file — the three proved theorems at [S14:14–16], [S14:19–21], [S14:25–27] |
 | S15 | [`lean/OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean`](../../../lean/OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean) | 34 | the formalized file — `omega_lt_source_constant` proved at [S15:17–25] |
-| S16 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the four `main_results` entries over two configs, at [S16:1389–1402] |
+| S16 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the four `main_results` entries over two configs, at [S16:1568–1582] |
 | S17 | [`preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/verification/README.md`](../../../preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/verification/README.md) | 23 | the verification bundle — the inventory-check run command at [S17:17–23] |
 | S18 | [`preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/README.md`](../../../preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/README.md) | 29 | the manuscript README — its `## Verification` run command at [S18:19–25] |
 | S19 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=107`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S20 | [`lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean`](../../../lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean) | 65 | the proved exact-exponent theorems — `square_exponent` at [S20:11], `dual_exponent` at [S20:15], `rectangular_exponent` at [S20:50] |
 
 ## Bibliography
 
