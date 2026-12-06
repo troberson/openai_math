@@ -347,7 +347,7 @@ server loaded; a floor from one measurement, not a benchmark.
 extracted its self-tests put `run()` under `functools.cache` (`:134`) — every script in `REPORTS` is
 report-only, so a second call in the same process cannot see a different stdout — and that is why the
 `run_tests.py` row measures **15.6 s** where the `--mutant` row took **34.7 s** before that row was
-replaced: the 8 `check()` calls the row makes (the clean page, each of the six faults, and the padded-table test's two) pay the
+replaced: the 9 `check()` calls the row makes (the clean page, each of the six faults, and the padded-table test's two) pay the
 five subprocesses once.
 `verify_faithfulness.py` is the same case with a corpus walk instead of subprocesses: `population()`
 is under `functools.cache` (`:187`) — the checker writes nothing and the tests mutate page text in

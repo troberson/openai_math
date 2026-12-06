@@ -70,13 +70,14 @@ for the 283 and the manuscript for the 153.
 
 {{ p['t0_mss'] }}, and for all of them "the abstract in `overview.tex` is
 the whole body of evidence the release ships for them" [S11:559-560] — no scope note, no comparator
-challenge, no `main_results` entry, no reasoning trace. First-match buckets over those 130 families
-and 244 manuscripts, first match winning so the buckets are a triage ordering and not a taxonomy:
-counterexample **16/29**, resolution **46/85**, bound **27/54**, classification **8/20**, uniform
-**12/17**, density/partial/undecidability **2/5**, no shape tag at all **19/34** [S11]. `resolves_named`
-{{ p['t0_named'] }} and {{ p['t0_cx'] }}. The resolution bucket is the largest
-claim-to-evidence gap in the ledger: 46 families claiming named-target resolutions with no Lean
-artefact behind them.
+challenge, no `main_results` entry, no reasoning trace. First-match buckets over {{ p['t0_pop'] }},
+first match winning so the buckets are a triage ordering and not a taxonomy:
+counterexample **{{ p['t0_bk_C'] }}**, resolution **{{ p['t0_bk_R'] }}**, bound **{{ p['t0_bk_B'] }}**,
+classification **{{ p['t0_bk_K'] }}**, uniform **{{ p['t0_bk_U'] }}**,
+density/partial/undecidability **{{ p['t0_bk_O'] }}**, no shape tag at all **{{ p['t0_bk_N'] }}** [S11].
+`resolves_named` {{ p['t0_named'] }} and {{ p['t0_cx'] }}. The resolution bucket is the largest
+claim-to-evidence gap in the ledger: {{ p['t0_bkf_R'] }} families claiming named-target resolutions
+with no Lean artefact behind them.
 Absence of formalization is not a weakness signal — {{ p['unform'] }} [S11].
 Within T0, **35** families ship exactly two manuscripts; **27** of them are the second-pass reading
 population, carrying **54** manuscripts, and {{ p['tc_coverage'] }} [S12].

@@ -3144,6 +3144,13 @@ def findings_population() -> dict[str, Any]:
     t0_named = sum(1 for r in t0_rows if r["resolves_named"] == "1")
     t0_cx = sum(1 for r in t0_rows if r["counterex_broad"] == "1")
     t0_two = sum(1 for r in t0_rows if int(r["paps"]) == 2)
+    # The T0 first-match buckets, through the package's own rule. `triage_t0.py` reads the same two
+    # names, so the page's bucket figures cannot drift from that report's — which is what they did
+    # while the page carried them as literals, reading 130/244 and 16/29 against a measured 127/237
+    # and 15/28 while the slot two lines above them already rendered 127.
+    t0_bk = {code: (sum(1 for r in t0_rows if ledger.bucket_of(r["shapes"]) == code),
+                    sum(int(r["paps"]) for r in t0_rows if ledger.bucket_of(r["shapes"]) == code))
+             for code, _tag in ledger.T0_BUCKETS}
     unform = mss - form
     fam_diff = sorted({r["fam"] for r in rows
                       if int(r["mainres"]) > 0 and int(r["paps_form"]) == 0})
@@ -3295,7 +3302,7 @@ def findings_population() -> dict[str, Any]:
         "yaml_n": yaml_n, "yaml_extra": yaml_extra,
         "fam_diff": fam_diff, "yaml_extra_name": yaml_extra_name,
         "t0_n": t0_n, "t0_mss": t0_mss, "t0_named": t0_named,
-        "t0_cx": t0_cx, "t0_two": t0_two, "unform": unform,
+        "t0_cx": t0_cx, "t0_two": t0_two, "t0_bk": t0_bk, "unform": unform,
         "comp_files": len(comp_files), "sorry_total": sorry_total, "sorry_files": sorry_files,
         "vdirs": vdirs, "vfams": vfams, "vinputs": vinputs, "vcov": vcov,
         "terms": terms, "assign": assign, "nohit": nohit, "uncovered": uncovered,
@@ -3393,6 +3400,9 @@ def findings_phrases(p: dict[str, Any]) -> dict[str, str]:
         "t0_mss": f"The {p['t0_n']} T0 families carry **{p['t0_mss']}** manuscripts",
         "t0_named": f"flags **{p['t0_named']} of {p['t0_n']}**",
         "t0_cx": f"`counterex_broad` **{p['t0_cx']} of {p['t0_n']}**",
+        "t0_pop": f"those {p['t0_n']} families and {p['t0_mss']} manuscripts",
+        **{f"t0_bk_{code}": f"{n}/{paps}" for code, (n, paps) in p["t0_bk"].items()},
+        **{f"t0_bkf_{code}": str(n) for code, (n, _paps) in p["t0_bk"].items()},
         "unform": f"{p['unform']} of {p['mss']} manuscripts are unformalized",
         "t0_two": f"Within T0, **{p['t0_two']}** families ship exactly two manuscripts",
         "sorry": (f"The {p['comp_files']} `lean/ComparatorChallenges/*.lean` files carry "

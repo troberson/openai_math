@@ -66,13 +66,14 @@ for the 283 and the manuscript for the 153.
 
 The 127 T0 families carry **237** manuscripts, and for all of them "the abstract in `overview.tex` is
 the whole body of evidence the release ships for them" [S11:559-560] — no scope note, no comparator
-challenge, no `main_results` entry, no reasoning trace. First-match buckets over those 130 families
-and 244 manuscripts, first match winning so the buckets are a triage ordering and not a taxonomy:
-counterexample **16/29**, resolution **46/85**, bound **27/54**, classification **8/20**, uniform
-**12/17**, density/partial/undecidability **2/5**, no shape tag at all **19/34** [S11]. `resolves_named`
-flags **83 of 127** and `counterex_broad` **20 of 127**. The resolution bucket is the largest
-claim-to-evidence gap in the ledger: 46 families claiming named-target resolutions with no Lean
-artefact behind them.
+challenge, no `main_results` entry, no reasoning trace. First-match buckets over those 127 families and 237 manuscripts,
+first match winning so the buckets are a triage ordering and not a taxonomy:
+counterexample **15/28**, resolution **44/79**, bound **27/54**,
+classification **8/20**, uniform **12/17**,
+density/partial/undecidability **2/5**, no shape tag at all **19/34** [S11].
+`resolves_named` flags **83 of 127** and `counterex_broad` **20 of 127**. The resolution bucket is the largest
+claim-to-evidence gap in the ledger: 44 families claiming named-target resolutions
+with no Lean artefact behind them.
 Absence of formalization is not a weakness signal — 551 of 736 manuscripts are unformalized [S11].
 Within T0, **35** families ship exactly two manuscripts; **27** of them are the second-pass reading
 population, carrying **54** manuscripts, and "no coverage signal" holds for **26** of the 27 and 268 carries `verification = 2` [S12].
@@ -229,7 +230,7 @@ not survive a re-run.
 | S18 | [`notes/gen/reports/proof-density.md`](proof-density.md) | 115 | The proof-density test, its bar, and its nulls |
 | S19 | [`notes/scripts/measure_proof_density.py`](../../scripts/measure_proof_density.py) | 340 | The AUC and p re-derivation for every density figure |
 | S20 | [`notes/gen/reports/named-results.md`](named-results.md) | 348 | Headline environments read for named targets |
-| S21 | [`notes/gen/reports/citations.md`](citations.md) | 328 | Bibliographic overlap by discipline |
+| S21 | [`notes/gen/reports/citations.md`](citations.md) | 331 | Bibliographic overlap by discipline |
 | S22 | [`notes/scripts/extract_citations.py`](../../scripts/extract_citations.py) | 306 | The citation extractor and its coverage report |
 | S23 | [`notes/gen/reports/names.md`](names.md) | 269 | The six-layer name measurement and the subject/citation split |
 | S24 | [`notes/gen/reports/topics.md`](topics.md) | 327 | The curated topic vocabulary and its per-layer counts |
