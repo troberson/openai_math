@@ -3470,7 +3470,7 @@ notes/gen/summaries/323-relative-independence-of-the-separable-quotient-problem.
 notes/gen/summaries/323-relative-independence-of-the-separable-quotient-problem.md	323	2	block	overview.tex	0	0		
 notes/gen/summaries/323-relative-independence-of-the-separable-quotient-problem.md	323	3	inline	lean/docs/323.md	0	0		
 notes/gen/summaries/323-relative-independence-of-the-separable-quotient-problem.md	323	4	inline	notes/gen/tables/catalog.tsv	0	0		
-notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	1	block		0	0		
+notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	1	block	overview.tex	0	0		
 notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	2	inline	overview.tex	0	0		
 notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	3	inline	overview.tex	0	0		
 notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	4	inline	preprints/Lipschitz-Equivalent-Separable-Banach-Spaces-Need-Not-Be-Linearly-Isomorphic-September-24-2026/build/main.tex	0	0		
@@ -3508,7 +3508,7 @@ notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	
 notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	36	inline	preprints/Bi-Lipschitz-Absorption-of-c0-Without-a-Linear-Copy-of-c0-September-26-2026/build/sections/01-introduction.tex	0	0		
 notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	37	inline	lean/docs/324.md	0	0		
 notes/gen/summaries/324-lipschitz-equivalence-without-linear-isomorphism.md	324	38	inline	lean/docs/324.md	0	0		
-notes/gen/summaries/325-complete-crouzeix-conjecture.md	325	1	block		0	0		
+notes/gen/summaries/325-complete-crouzeix-conjecture.md	325	1	block	overview.tex	0	0		
 notes/gen/summaries/325-complete-crouzeix-conjecture.md	325	2	inline	overview.tex	0	0		
 notes/gen/summaries/325-complete-crouzeix-conjecture.md	325	3	inline	overview.tex	0	0		
 notes/gen/summaries/325-complete-crouzeix-conjecture.md	325	4	inline	preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/README.md	1	1	A direct proof	complete Crouzeix inequality
@@ -3553,8 +3553,8 @@ notes/gen/summaries/330-a-negative-answer-to-kaltons-lipschitz-free-approximatio
 notes/gen/summaries/330-a-negative-answer-to-kaltons-lipschitz-free-approximation-question.md	330	2	block	preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/main.tex	8	8	We construct a	space whose real
 notes/gen/summaries/330-a-negative-answer-to-kaltons-lipschitz-free-approximation-question.md	330	3	inline	lean/docs/330.md	0	0		
 notes/gen/summaries/330-a-negative-answer-to-kaltons-lipschitz-free-approximation-question.md	330	4	inline	notes/gen/tables/catalog.tsv	0	0		
-notes/gen/summaries/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md	331	1	block		0	0		
-notes/gen/summaries/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md	331	2	block		0	0		
+notes/gen/summaries/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md	331	1	block	overview.tex	0	0		
+notes/gen/summaries/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md	331	2	block	overview.tex	0	0		
 notes/gen/summaries/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md	331	3	inline	preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/build/sections/introduction.tex	0	0		
 notes/gen/summaries/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md	331	4	inline	lean/docs/331.md	0	0		
 notes/gen/summaries/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md	331	5	inline	lean/docs/331.md	0	0		
@@ -3579,7 +3579,7 @@ notes/gen/summaries/332-metric-markov-cotype-two-for-1.md	332	16	inline	preprint
 notes/gen/summaries/332-metric-markov-cotype-two-for-1.md	332	17	inline	preprints/Metric-Markov-Cotype-Two-of-l1-October-5-2026/build/main.tex	0	0		
 notes/gen/summaries/332-metric-markov-cotype-two-for-1.md	332	18	inline	README.md	0	0		
 notes/gen/summaries/333-smooth-isometric-immersions-of-surfaces-into-r-4.md	333	1	block	CONTENTS.md	0	0		
-notes/gen/summaries/333-smooth-isometric-immersions-of-surfaces-into-r-4.md	333	2	block	overview.tex	0	0		
+notes/gen/summaries/333-smooth-isometric-immersions-of-surfaces-into-r-4.md	333	2	block	overview.tex	772	772	Every closed smooth	isometric immersion into
 notes/gen/summaries/333-smooth-isometric-immersions-of-surfaces-into-r-4.md	333	3	inline	lean/docs/333.md	0	0		
 notes/gen/summaries/333-smooth-isometric-immersions-of-surfaces-into-r-4.md	333	4	inline	notes/gen/tables/catalog.tsv	0	0		
 notes/gen/summaries/334-a-smooth-surface-metric-with-no-local-immersion-in-r-3.md	334	1	block	CONTENTS.md	0	0		

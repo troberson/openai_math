@@ -368,7 +368,7 @@ states in its own consequences section — Milne's two theorems, as corrected by
 | S16 | [`preprints/A-Conditional-Reduction-for-Algebraic-Kuga-Satake-Correspondences-September-10-2026/build/sections/introduction.tex`](../../../preprints/A-Conditional-Reduction-for-Algebraic-Kuga-Satake-Correspondences-September-10-2026/build/sections/introduction.tex) | 75 | MS5 — `main:generic` [S16:36]; `main:specialization` [S16:57]; the equivalence [S16:63]; the external existence problem [S16:71] |
 | S17 | [`preprints/A-Conditional-Reduction-for-Algebraic-Kuga-Satake-Correspondences-September-10-2026/build/references/dependency-table.tex`](../../../preprints/A-Conditional-Reduction-for-Algebraic-Kuga-Satake-Correspondences-September-10-2026/build/references/dependency-table.tex) | 163 | MS5 dependency contract [S17:4–5] |
 | S18 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the reading ledger — family 032 at [S18:33] (tier, manuscript count, coverage columns) |
-| S19 | [`notes/gen/reports/sources.md`](../../../notes/gen/reports/sources.md) | 144 | the source-surface note — the supersession measurement [S19] |
+| S19 | [`notes/gen/reports/sources.md`](../../../notes/gen/reports/sources.md) | 139 | the source-surface note — the supersession measurement [S19] |
 
 ## Bibliography
 
