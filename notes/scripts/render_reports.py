@@ -1691,8 +1691,7 @@ def links_full(p: dict[str, Any]) -> dict[str, str]:
     out["mm_outside"] = f"**{stale_listed}** of the {bibres} resolved"
     out["mm_tree"] = (f"resolves **{tree_hrefs}** hrefs, of which **{tree_stale}** point at "
                       f"**{tree_staledirs}** superseded editions")
-    for fam, cnt in top:
-        out[f"top_{fam}"] = f"**{fam}** ({cnt})"
+    out["top_targets"] = ", ".join(f"**{fam}** ({cnt})" for fam, cnt in top)
     out["mm_edges"] = (f"carries {bibres} resolved manuscript→manuscript citation edges "
                        f"reaching {bibfams} families")
 
