@@ -4289,6 +4289,7 @@ CC_VERDICTS = {
     "072": "entry states it; two companion entries",
     "095": "entry states the counterexample",
     "100": "structural absence",
+    "109": "entries state a faster bound than the entry claims",
     "118": "entry states the counterexample",
     "151": "structural absence",
     "155": "entry states the counterexample",
@@ -4313,6 +4314,7 @@ CC_VERDICTS = {
     "347": "entry states a degenerate instance",
     "350": "entries state two forms; one gap",
     "361": "entry states the counterexample",
+    "380": "entries state claims 1 and 3; refutation unnamed",
 }
 
 CC_NEEDS = {
