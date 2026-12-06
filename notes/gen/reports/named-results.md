@@ -227,9 +227,8 @@ layer alone (50 families) would cover them and reach 299 and that layer is unadj
 remain unflagged**; 275 remains the false positive.
 
 Seven are named in the **overview title** while the overview abstract carries only a prove-verb, so the
-abstract-only rule could not see them: 022 (`overview.tex:120`), 039 (`:156`), 044 (`:166`), 151
-(`:383`), 209 (`:501`), 297 (`:688`), 263 (`:617`). Three are named by **manuscript name plus
-manuscript abstract only**: 354 (`overview.tex:808`), 365 (`:832`), 372 (`:848`).
+abstract-only rule could not see them: 022 (`overview.tex:120`), 039 (`:156`), 044 (`:166`), 151 (`:387`), 209 (`:505`), 297 (`:692`), 263 (`:621`). Three are named by **manuscript name plus
+manuscript abstract only**: 354 (`overview.tex:814`), 365 (`:838`), 372 (`:854`).
 
 - 022 — *"We prove the weak inhomogeneous Duffin--Schaeffer conjecture."*
   (`preprints/The-weak-inhomogeneous-Duffin-Schaeffer-conjecture-September-25-2026/build/main.tex:37`)
@@ -264,18 +263,17 @@ reads **10 real misses and 1 false positive**.
 ## Direction B — the column reads 1, the manuscript naming is thin
 
 **8** families, all `rn = 1`, that name no target in manuscript prose under either prose rule: 085
-(`overview.tex:244`), 094 (`:264`), 126 (`:329`), 144 (`:369`), 187 (`:455`), 299 (`:692`), 323
-(`:744`), 333 (`:766`). In every one of the 8 the naming is supplied by the release's overview
+(`overview.tex:244`), 094 (`:264`), 126 (`:329`), 144 (`:373`), 187 (`:459`), 299 (`:696`), 323 (`:750`), 333 (`:772`). In every one of the 8 the naming is supplied by the release's overview
 abstract:
 
 - 085 (`overview.tex:244`) — *"Resolves the planar centered-disk case of the Haj{\l}asz--Onninen maximal-function regularity problem."*
 - 094 (`overview.tex:264`) — *"answering Naor's sublinear-dimension question for $p\ne2$"*
 - 126 (`overview.tex:329`) — *"answering Rothvoss's polynomial-size lift question negatively"*
-- 144 (`overview.tex:369`) — *"Resolves the probability-preserving form of Banach's simple Lebesgue-spectrum problem"*
-- 187 (`overview.tex:455`) — *"Settles the Snaky achievement problem"*
-- 299 (`overview.tex:692`) — *"This answers the Kirchberg--R\o rdam character question."*
-- 323 (`overview.tex:744`) — *"the separable quotient problem is independent of ZFC"*
-- 333 (`overview.tex:766`) — *"resolving the closed-surface form of the four-dimensional isometric-immersion problem"*
+- 144 (`overview.tex:373`) — *"Resolves the probability-preserving form of Banach's simple Lebesgue-spectrum problem"*
+- 187 (`overview.tex:459`) — *"Settles the Snaky achievement problem"*
+- 299 (`overview.tex:696`) — *"This answers the Kirchberg--R\o rdam character question."*
+- 323 (`overview.tex:750`) — *"the separable quotient problem is independent of ZFC"*
+- 333 (`overview.tex:772`) — *"resolving the closed-surface form of the four-dimensional isometric-immersion problem"*
 
 Read against the manuscripts, the 8 split **3 corroborated / 5 resting on the overview paraphrase
 alone**:

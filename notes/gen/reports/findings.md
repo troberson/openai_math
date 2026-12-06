@@ -229,13 +229,13 @@ not survive a re-run.
 | S17 | [`notes/scripts/extract_scope_notes.py`](../../scripts/extract_scope_notes.py) | 107 | The phrase-list floors behind the 5 and 44 counts |
 | S18 | [`notes/gen/reports/proof-density.md`](proof-density.md) | 115 | The proof-density test, its bar, and its nulls |
 | S19 | [`notes/scripts/measure_proof_density.py`](../../scripts/measure_proof_density.py) | 340 | The AUC and p re-derivation for every density figure |
-| S20 | [`notes/gen/reports/named-results.md`](named-results.md) | 348 | Headline environments read for named targets |
+| S20 | [`notes/gen/reports/named-results.md`](named-results.md) | 346 | Headline environments read for named targets |
 | S21 | [`notes/gen/reports/citations.md`](citations.md) | 331 | Bibliographic overlap by discipline |
 | S22 | [`notes/scripts/extract_citations.py`](../../scripts/extract_citations.py) | 306 | The citation extractor and its coverage report |
 | S23 | [`notes/gen/reports/names.md`](names.md) | 269 | The six-layer name measurement and the subject/citation split |
 | S24 | [`notes/gen/reports/topics.md`](topics.md) | 327 | The curated topic vocabulary and its per-layer counts |
 | S25 | [`notes/gen/reports/subfinding-pairs.md`](subfinding-pairs.md) | 1626 | The abstract-clause to display-title pairing, 167 families |
-| S26 | [`notes/gen/reports/sources.md`](sources.md) | 144 | The per-manuscript LaTeX surface: roots, main files, environments |
+| S26 | [`notes/gen/reports/sources.md`](sources.md) | 139 | The per-manuscript LaTeX surface: roots, main files, environments |
 | S27 | [`notes/development/index-links.md`](../../development/index-links.md) | 234 | The rendered index link check |
 | S28 | [`notes/gen/reports/dependency-drift.md`](dependency-drift.md) | 231 | Pinned commits, patches, toolchain normalisation |
 | S29 | [`notes/gen/reports/formalization-deps.md`](formalization-deps.md) | 181 | The upstream library graph and import counts |
