@@ -2092,8 +2092,8 @@ DRIFT_SPLIT = {
     "p7_zeropatched": ["**14 of those 19 ship a patch**; the 5 that do not"],
     "p7_allpre": ["All 11 pre-resolution",
                   "libraries are in the zero-import set, and 3 of the 12 `post_update` libraries are"],
-    "p7_violist": ["strongpnt 12 above AINTLIB 0; TauCeti 5 above fixed-point-theorems 4;",
-                   "gromov 2 above heights 0; schoenflies-lean 2 above iut 0; AbsorptionCutoff 1 above"],
+    "p7_violist": ["TauCeti 5 above complexitylib 0;",
+                   "ClassFieldTheory 4 above hex-lll-theory 0;"],
     "p7_zero19": ["The 19 zero-import libraries sit beside that claim: an ordering-by-import",
                   ("comment over a list in which 19 of 30 entries import nothing directly is a claim "
                   "about a list that is")],
@@ -2313,13 +2313,18 @@ DEPS_SPLIT: dict[str, list[str]] = {
                   "gap between the two scopes is those two trees plus `lean/OAI.lean` and `lean/lakefile.lean`, the"],
     "scope_ext": ["There are **12 external import roots** carrying **68,875**"],
     "vi_5": ["Measured against the import counts, **5 entries are out of order** — each has a measured count"],
-    "zlist": ["`AINTLIB`, `LeanArchitect`, `PrimeCert`, `Zeta3Irrational`, `belyi`, `carleson`, `checkdecls`,",
-              "`doc-gen4`, `elliptic-curves`, `formal-schemes`, `genl`, `heights`, `iut`, `leancert`, `oka`,",
-              "`orbicurve-cores`, `pi1`, `tate-curves-theta`, `tempered-fundamental-groups` — recorded with"],
-    "imp_rows": ["Only **12 of 32** rows have any direct import: mathlib 68,589, then PrimeNumberTheoremAnd 244,",
-                 "StrongPNT 12, rellich-kondrachov 9, TauCeti 5, ClassFieldTheory 4, fixed-point-theorems 4,",
-                 "SphereEversion 2, gromov 2, schoenflies-lean 2, AbsorptionCutoff 1, BernoulliRegular 1. Mathlib is",
-                 "68,589 of the 68,875 external statements — **99.6%** — so the OAI tree is a Mathlib project with a"],
+    "zlist": ["`AINTLIB`, `HexBareiss`, `HexLLLMathlib`, `LeanArchitect`, `PrimeCert`, `Zeta3Irrational`,",
+              "`belyi`, `carleson`, `checkdecls`, `complexitylib`, `cslib`, `doc-gen4`, `elliptic-curves`,",
+              ("`formal-schemes`, `genl`, `heights`, `iut`, `leancert`, `lemmata`, `oka`, `orbicurve-cores`, "
+               "`pi1`, `tate-curves-theta`, `tempered-fundamental-groups` — recorded with")],
+    "imp_rows": [("Only **21 of 53** rows have any direct import: mathlib 74,603, then "
+                  "PrimeNumberTheoremAnd 244, Batteries 21, StrongPNT 12,"),
+                 ("rellich-kondrachov 9, Lemmata 7, Complexity 6, TauCeti 5, ClassFieldTheory 4, "
+                  "fixed-point-theorems 4, HexGramSchmidtMathlib 3, HexLLL 3,"),
+                 ("HexLLLMathlib 2, HexMatrixMathlib 2, SphereEversion 2, gromov 2, schoenflies-lean 2, "
+                  "AbsorptionCutoff 1, BernoulliRegular 1, Cslib 1, HexMatrix 1. Mathlib is"),
+                 ("74,603 of the 74,935 external statements — **99.6%** — so the OAI tree is a Mathlib "
+                  "project with a")],
     "n_7": ["**7 declared libraries ship no patch**: mathlib, TauCeti, LeanArchitect, PrimeCert, checkdecls,",
             "doc-gen4, leancert. The last four are tooling, not mathematics. Patch size tracks how much upstream",
             "surgery was needed, not how much a library is used: PrimeNumberTheoremAnd 39,904 lines,",
