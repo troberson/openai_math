@@ -886,21 +886,28 @@ lives in this file and nowhere else.
   extracted self-tests with
   `python3 notes/scripts/run_tests.py notes/scripts/tests/test_dependency_drift.py -q`
   before quoting any dependency figure — it resolves all 52 `path:line` anchors (bare `:NNN` anchors
-  against the nearest explicit file), matches all 7 blockquotes and every checked code span verbatim
+  against the nearest explicit file), matches all 10 blockquotes and every checked code span verbatim
   against `lean/lakefile.lean`, `lean/formalization.yaml`, the deps TSV, and the patch files, requires
-  the 23-row patch table to equal the TSV row by row in descending order, requires each named library
-  list to equal the measured set, and re-measures every count phrase. The ten injected mutants live in
-  the test file (a blockquote paraphrase, an anchor out of range, a table row count, a name dropped
-  from the zero-import list, a patch-line total, a phase count, an ordering-violation count, a code
-  span paraphrase, a table row dropped, and a prose row count outside the phrase list), each asserted
-  against the pass that owns it; the last is keyed to the page line the render diff names. `main()`
-  reads no argv, so `--mutant` is inert in the checker. `measure()` is under `functools.cache`
-  (`:185`), so the row pays the TSV, lakefile, yaml and patch-file walk once. Its report reconciles the
-  three surfaces independently: TSV patch lines == on-disk line sum == 160,187; the 11-library
-  pre-resolution array == the 11 `lana-agents` URLs, disjoint from the 12-library `post_update` array,
-  union == the 23 patched libraries; 19 zero-import with 14 patched and 5 not; medians 2,575 (any
-  import) vs 408 (none). Run it twice and diff — the report must be identical. It writes nothing and
-  never scans `lean/OAI/**/*.lean`; import counts come from the TSV.
+  the 27-row patch table to equal the TSV row by row in descending order, requires each named library
+  list to equal the measured set, and re-measures every count phrase. It also reads the drift table
+  back: each check row's second column is a lakefile line range and its third column is verbatim source
+  text, so the checker re-reads the cited range and requires the text to be in it. That pass is the one
+  the anchor pass cannot substitute for — an anchor proves the cited line *exists*, and all six check
+  rows read green across two upstream revisions while citing lines that carried no error text at all:
+  four landed on `lean_lib` / `globs` / `roots` declarations and two on the pre-resolution patch-name
+  array. The eleven injected
+  mutants live in the test file (a blockquote paraphrase, an anchor out of range, a drift-table anchor
+  shifted to a neighbouring line, a table row count, a name dropped from the zero-import list, a
+  patch-line total, a phase count, an ordering-violation count, a code span paraphrase, a table row
+  dropped, and a prose row count outside the phrase list), each asserted against the pass that owns it;
+  the last is keyed to the page line the render diff names. `main()` reads no argv, so `--mutant` is
+  inert in the checker. `measure()` is under `functools.cache` (`:211`), so the row pays the TSV,
+  lakefile, yaml and patch-file walk once. Its report reconciles the three surfaces independently: TSV
+  patch lines == on-disk line sum == 161,077; the 11-library pre-resolution array == the 11
+  `lana-agents` URLs, disjoint from the 16-library `post_update` array, union == the 27 patched
+  libraries; 24 zero-import with 18 patched and 6 not; medians 2,575 (any import) vs 232 (none). Run it
+  twice and diff — the report must be identical. It writes nothing and never scans `lean/OAI/**/*.lean`;
+  import counts come from the TSV.
 - Check `notes/gen/reports/citations.md` with `python3 notes/scripts/verify_citations.py` and its extracted
   self-tests with `python3 notes/scripts/run_tests.py notes/scripts/tests/test_citations.py -q`
   before quoting any of its counts — the checker re-derives the shared-bibliography population from
