@@ -101,8 +101,8 @@ python3 notes/scripts/verify_abstracts.py  # checks notes/gen/reports/abstracts.
 python3 notes/scripts/run_tests.py notes/scripts/tests/test_abstracts.py -q  # the extracted self-tests: 12 injected defects in page text, each asserted against the pass that owns it
 python3 notes/scripts/measure_proof_density.py  # tests proofs-per-family against tiers and claim shapes; report-only, writes nothing
 python3 notes/scripts/measure_proof_density.py --mutant  # self-test: 8 injected corruptions must all be caught, plus a 5-case check of the statistic itself
-python3 notes/scripts/extract_counterexample_crosscheck.py  # pairs the 28 counterexample families outside T0 with their main_results declarations and carriers; report-only
-python3 notes/scripts/verify_counterexample_crosscheck.py  # checks notes/gen/reports/counterexample-crosscheck.md: anchors, fenced blocks, quotations, three tables, all 19 counts; report-only, writes nothing
+python3 notes/scripts/extract_counterexample_crosscheck.py  # pairs the 30 counterexample families outside T0 with their main_results declarations and carriers; report-only
+python3 notes/scripts/verify_counterexample_crosscheck.py  # checks notes/gen/reports/counterexample-crosscheck.md: anchors, fenced blocks, quotations, three tables, all 20 counts; report-only, writes nothing
 python3 notes/scripts/run_tests.py notes/scripts/tests/test_counterexample_crosscheck.py -q  # the extracted self-tests: 14 injected faults (a tier swapped, a config count moved, a statement anchor shifted, a carrier body word, a claim quote word, a yaml anchor shifted, a gap row family, a sorry count, a deleted T2 row, a T2 config from another family, a carrier paraphrase, an absent anchor file, a quote moved to another family, a prose count only the render diff can see), each asserted against the pass that owns it
 python3 notes/scripts/measure_faithfulness.py  # the Lean faithfulness surface: 189 declarations, 61 carriers, the literal pairing, the a.e. surface; report-only, writes nothing
 python3 notes/scripts/verify_faithfulness.py  # checks notes/gen/reports/formalization-faithfulness.md: anchors, fenced blocks, quotations, the pairing and a.e. tables, all 13 counts, the render diff; report-only, writes nothing
@@ -154,15 +154,15 @@ the batch-boundary gates, stop and escalate rules, and the append-only decision-
 
 | Layer | Source | Count |
 |---|---|---|
-| Manuscripts with a formalized main result | `formalization.yaml` → `sources:` | 175 / 721 |
-| Families with a scope note | `lean/docs/<NNN>.md` | 245 / 373 |
-| Statement/solution pairs | `lean/ComparatorChallenges/*.json` | 418 |
-| Catalogued main results | `formalization.yaml` → `status.main_results` | 207 entries / 191 unique configs |
+| Manuscripts with a formalized main result | `formalization.yaml` → `sources:` | 185 / 736 |
+| Families with a scope note | `lean/docs/<NNN>.md` | 249 / 376 |
+| Statement/solution pairs | `lean/ComparatorChallenges/*.json` | 430 |
+| Catalogued main results | `formalization.yaml` → `status.main_results` | 225 entries / 199 unique configs |
 
 Measured agreement worth knowing: **the manuscript layer and the main-results layer nearly agree at
-family level, and the gap is one family.** 138 families have ≥1 formalized manuscript and 138 have
-≥1 config listed in `main_results`; the difference is family **342**, which has a `main_results`
-entry and no manuscript the overview lists. The yaml's own `sources:` list carries 176 paths, one of
+family level, and the gap is one family.** 141 families have ≥1 formalized manuscript and 142 have
+≥1 config listed in `main_results`; the difference is family **109**, which has a `main_results`
+entry and no manuscript the overview lists. The yaml's own `sources:` list carries 187 paths, one of
 them (`Taming-implies-compatibility-on-four-manifolds-September-23-2026`) named by no family. The
 106 families at T2 have a scope note and comparator links, and zero formalized manuscripts.
 
@@ -173,24 +173,24 @@ Assigned from the scope note's comparator links (`../ComparatorChallenges/X.lean
 
 | Tier | Meaning | Families |
 |---|---|---|
-| T3 | ≥1 linked config listed in `main_results` | 138 |
+| T3 | ≥1 linked config listed in `main_results` | 142 |
 | T2 | linked configs exist, none listed in `main_results` (companion/secondary statements) | 106 |
 | T1 | scope note with no comparator link | 1 |
-| T0 | no scope note, no challenge, no main result | 128 |
+| T0 | no scope note, no challenge, no main result | 127 |
 
-T1 is empty in this catalog: every one of the 245 scope notes links at least one challenge file.
+T1 is empty in this catalog: every one of the 249 scope notes links at least one challenge file.
 T2 is not a failure — those challenges are companion statements, still linked from a family note.
-**All 128 T0 families have zero formalized manuscripts**, so T0 is triaged by claim shape: see
+**All 127 T0 families have zero formalized manuscripts**, so T0 is triaged by claim shape: see
 `notes/gen/reports/t0-triage.md`, where two reading passes cover all 130 families at abstract level
 (44 families / 134 manuscripts in the first pass, then 93 families / 121 manuscripts in the second —
 the read-set counts of the 2026-10-06 run, recorded there and not re-derived). `resolves_named` is a
-second discriminator there — 84 of the 128 are flagged, including 11 of the 19 families with no shape
+second discriminator there — 83 of the 127 are flagged, including 11 of the 19 families with no shape
 tag at all.
 
 ## Claim shapes (`shapes` column)
 
 Multi-label tags matched against the family abstract in `overview.tex`. **Not a partition** —
-66 families match ≥3 shapes and 57 match none, so `shapes` is a pipe-joined list, not a class.
+67 families match ≥3 shapes and 57 match none, so `shapes` is a pipe-joined list, not a class.
 
 **The tagged text is the overview abstract, which is a paraphrase of the manuscripts, not their
 text.** Over all 719 manuscript comparisons: 0 identical, 0 abridged, 719 divergent; over the 372
@@ -203,12 +203,12 @@ record is `notes/gen/tables/abstracts.tsv`.
 
 | Shape | Pattern gist | Families |
 |---|---|---|
-| uniform | "uniformly", "for every", "arbitrary" | 162 |
+| uniform | "uniformly", "for every", "arbitrary" | 163 |
 | resolution | resolves / proves the conjecture / answers the question / settles | 143 |
-| bound | bound, sharp, power-saving, improvement, inequality | 141 |
-| counterexample | counterexample, disprove, refute, fails, violation | 44 |
-| partial | at most, restricted, in coranks, for fixed, unramified part | 42 |
-| classification | if and only if, classified, characterization | 34 |
+| bound | bound, sharp, power-saving, improvement, inequality | 143 |
+| counterexample | counterexample, disprove, refute, fails, violation | 45 |
+| partial | at most, restricted, in coranks, for fixed, unramified part | 43 |
+| classification | if and only if, classified, characterization | 35 |
 | density | density | 20 |
 | conditional | assuming, we assume, under the … hypothesis, provided that | 5 |
 | undecidability | no algorithm, undecidable, unsolvable, negative answer | 4 |
@@ -247,11 +247,11 @@ every one of them. Unlike `resolves_named`, this column is a **strict superset**
 in **`notes/gen/reports/counterexample-tag.md`**.
 
 **The counterexample families outside T0 are cross-checked claim by claim.** Population rule:
-`counterexample` in `shapes` **and** `tier != T0` — **28** families, **19 at T3 and 9 at T2**. The 28
-families carry **28** `main_results` declarations; all 28 resolve, **11** are written against a
+`counterexample` in `shapes` **and** `tier != T0` — **30** families, **21 at T3 and 9 at T2**. The 30
+families carry **32** `main_results` declarations; all 32 resolve, **11** are written against a
 carrier `def … : Prop :=` and all 11 carriers resolve through the declaration file's import closure.
 The 9 T2 families carry **none**, which is the tier's structural absence rather than a per-family
-finding. Of the **52** configs their scope notes link, **24** have no entry: **12** in **8** T3
+finding. Of the **56** configs their scope notes link, **24** have no entry: **12** in **8** T3
 families, **12** across all **9** T2 families. Pairing a claim with a declaration is a reading step, not
 a join — see the traps below. Verdicts for all 28, each resting on a verbatim carrier or statement
 quote at its `file:line`, are in **`notes/gen/reports/counterexample-crosscheck.md`**, which also records the bead
@@ -499,10 +499,10 @@ and `main_results:` (config/declaration/file triples) as two flat lists with not
 the family→Lean reach the index shows is *derived* — family → config (the scope note's comparator
 links) → declaration → file — 200 declarations over 189 configs reaching **136 of 372** families, and
 formalization stays a per-manuscript flag. The 106 T2 families, whose scope notes link configs that no
-`main_results` entry names, render as *absent*, never as unformalized. Fresh report: **48643** relative
+`main_results` entry names, render as *absent*, never as unformalized. Fresh report: **49967** relative
 links with **0** broken — that is the render-time registry, and `notes/scripts/check_index_links.py`
-re-derives the check from disk over every rendered page: **66,840** links, **0** broken, **17,795** of
-them resolving to a directory and **49,045** to a file, the 18,197-link difference being registry
+re-derives the check from disk over every rendered page: **68,671** links, **0** broken, **18,300** of
+them resolving to a directory and **50,371** to a file, the 18,704-link difference being registry
 under-coverage rather than a disagreement about existence (`notes/development/index-links.md`); canonical ==
 rendered on **six of the seven** coverage counts (372 / 719 / 242 / 416 / 10 / 30) and **not** on
 `formalized`, where canonical reads **173** and the rendered pages **172** — the one-path difference is
@@ -549,12 +549,12 @@ no name-to-name edge is built.
 | `fam` | `overview.tex` `\resultentry{NNN}` | 3-digit family id |
 | `discipline` | `\cataloguesection{…}{n}` order | 17 sections; a family belongs to the section above it |
 | `title` | `\resultentry` arg 2 | |
-| `paps` | `CONTENTS.md` links ∪ `overview.tex` `\href` links | The two mappings agree exactly: 721 links, 0 one-sided |
-| `paps_form` | `formalization.yaml` `sources:` ids | Sums to 175 |
+| `paps` | `CONTENTS.md` links ∪ `overview.tex` `\href` links | The two mappings agree exactly: 736 links, 0 one-sided |
+| `paps_form` | `formalization.yaml` `sources:` ids | Sums to 185 |
 | `tier` | scope-note links × `main_results` | See tiers |
 | `chal` | comparator links in `lean/docs/<NNN>.md` | |
 | `mainres` | of those, count listed in `main_results` | |
-| `scope_note` | file exists | 245 total |
+| `scope_note` | file exists | 249 total |
 | `scope_chars` | length of the `## Scope` section | Rough weight of the exclusions text |
 | `verification` | manuscript dirs with a `verification/` subdir | 31 dirs over 22 families; family 348's 2 are one bundle shipped twice. A **count, not a pointer** — see the entry-point record in `notes/gen/reports/verification-dirs.md` |
 | `inputs` | manuscript dirs with `INPUTS.md` | 4 dirs over 4 families (057, 157, 251, 259) |
@@ -562,12 +562,12 @@ no name-to-name edge is built.
 | `trace` | `README.md` reasoning-trace table | 10 families; read from the release table, not guessed from filenames |
 | `shapes` | abstract keyword match | Multi-label |
 | `conditional` | 1 if `conditional` ∈ `shapes` | |
-| `resolves_named` | title **or** abstract (lowered together) names a conjecture/question/problem **and** uses a resolution verb | 248 families, the abstract-only scope having read 233; separate from the `resolution` shape (143) so the T0 buckets stay put |
-| `counterex_broad` | title **or** abstract matches the counterexample phrase rule | 74 families; a strict superset of the `counterexample` shape (44), kept out of `shapes` so the T0 buckets stay put |
+| `resolves_named` | title **or** abstract (lowered together) names a conjecture/question/problem **and** uses a resolution verb | 249 families, the abstract-only scope having read 233; separate from the `resolution` shape (143) so the T0 buckets stay put |
+| `counterex_broad` | title **or** abstract matches the counterexample phrase rule | 75 families; a strict superset of the `counterexample` shape (45), kept out of `shapes` so the T0 buckets stay put |
 | `companions` | `result NNN` cross-refs in the abstract | |
 | `companion_word` | abstract says "companion" | 9 families |
 | `versions` | manuscripts sharing a date-stripped dir slug | 2 families, 4 dated re-issues (003, 056) |
-| `summary` | a page exists at `notes/gen/summaries/<NNN>-*.md` | Filesystem fact, not a derived claim; 0 of 373 families, 0 manuscripts behind them |
+| `summary` | a page exists at `notes/gen/summaries/<NNN>-*.md` | Filesystem fact, not a derived claim; 0 of 376 families, 0 manuscripts behind them |
 
 ## Coverage tracks exposure, not importance
 
@@ -575,7 +575,7 @@ Per discipline (fams / scope notes / manuscripts / formalized manuscripts):
 
 | Discipline | fams | notes | paps | form |
 |---|---|---|---|---|
-| Theoretical computer science | 41 | 35 | 74 | 33 |
+| Theoretical computer science | 43 | 38 | 83 | 42 |
 | Combinatorics | 37 | 33 | 50 | 20 |
 | Algebraic and complex geometry | 36 | 9 | 86 | 10 |
 | Number theory | 31 | 17 | 58 | 8 |
@@ -583,8 +583,8 @@ Per discipline (fams / scope notes / manuscripts / formalized manuscripts):
 | Differential geometry | 29 | 15 | 49 | 10 |
 | Mathematical physics | 25 | 17 | 59 | 7 |
 | Operator algebras | 19 | 15 | 31 | 7 |
+| Topology | 19 | 4 | 32 | 2 |
 | Algebra | 18 | 10 | 29 | 11 |
-| Topology | 18 | 3 | 26 | 1 |
 | Real and complex analysis | 16 | 11 | 27 | 9 |
 | Partial differential equations | 16 | 11 | 29 | 3 |
 | Convex and metric geometry | 15 | 13 | 30 | 13 |
@@ -593,7 +593,7 @@ Per discipline (fams / scope notes / manuscripts / formalized manuscripts):
 | Functional analysis | 11 | 10 | 19 | 16 |
 | Mathematical logic | 6 | 6 | 8 | 5 |
 
-The columns sum to 373 / 245 / 721 / 175. Functional analysis (16/19 manuscripts) and mathematical
+The columns sum to 376 / 249 / 736 / 185. Functional analysis (16/19 manuscripts) and mathematical
 logic (5/8) are nearly covered; topology (1/26) and algebraic geometry (9/86) are nearly not.
 
 The headline families show the same skew: **001, 002, 004, 006, 010, 011, 014, 016, 018, 019 have
@@ -663,12 +663,13 @@ the community will scrutinize.
 - **`counterex_broad` is a `'0'`/`'1'` column, so truthiness is a tier census.**
   `if r["counterex_broad"]:` is true for all 372 rows — `'0'` is a non-empty string — and reports 372
   families / 136 T3 / 106 T2 / 130 T0, which are the tier counts, not the flag counts. Compare with
-  `== "1"`: **74** families, **21 T0 / 35 T3 / 18 T2**. Caught in the crosscheck checker on the first
+  `== "1"`: **75** families, **20 T0 / 37 T3 / 18 T2**. Caught in the crosscheck checker on the first
   run.
-- **`sorry` has two counting rules over the same files.** Over the 52 comparator configs behind the
-  28-family population: **55** occurrences counting each distinct config file once, **58** counting
-  scope-note link occurrences — family 100 links `CylinderCovering` four times. A per-family `set()`
-  and a per-link scan disagree by 3 on correct data, so quote the number with the rule.
+- **`sorry` has two counting rules over the same files.** Over the 56 comparator configs behind the
+  30-family population: **68** occurrences counting each distinct config file once, **109** counting
+  scope-note link occurrences — family 380 links `Hirsch` six times and `LinearProgramming` three. A
+  per-family `set()` and a per-link scan disagree by 41 on correct data, so quote the number with the
+  rule.
 - **`Path` vs `str` in a membership test.** `verification`, `inputs`, and `covmd` read 0 for all 372
   rows: the reference sets held `Path` objects (`p.parent`) while the tested values were strings
   (`Path(p).parts[-2]`), and `str in {Path(...)}` is false for every family. A column that is

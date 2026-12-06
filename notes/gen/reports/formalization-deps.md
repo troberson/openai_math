@@ -1,7 +1,7 @@
 # The upstream library graph
 
 Measured 2026-10-07 by `python3 notes/scripts/extract_formalization_deps.py`, which writes
-`notes/gen/tables/formalization-deps.tsv` — **32 rows, 8 fields**. No `lake`, `lean`, `lake exe cache get`, or
+`notes/gen/tables/formalization-deps.tsv` — **53 rows, 8 fields**. No `lake`, `lean`, `lake exe cache get`, or
 comparator run, and **no build was attempted**, so every pin below is a declared pin, not a verified
 buildable pin. The generator report is the test; quote a number below with the rule that yields it.
 
@@ -9,25 +9,25 @@ buildable pin. The generator report is the test; quote a number below with the r
 
 | Layer | What it declares | Measured |
 |---|---|---|
-| `lean/lakefile.lean` | `require … from git "url" @ "commit"` | **30** declarations, every one pinned to a **40-char** commit |
-| `lean/formalization.yaml` | `related_formalizations:` → `id:` + `relationship:` | **31** entries, all `relationship: builds-on` |
-| `lean/OAI/**/*.lean` | `import` statements | **369,380** OAI-rooted, **68,589** Mathlib-rooted, **3** `all`-prefixed |
-| `lean/patches/` | `*-lean4341.patch` | **23** patches, **160,187** lines (plus `README.md`) |
+| `lean/lakefile.lean` | `require … from git "url" @ "commit"` | **35** declarations, every one pinned to a **40-char** commit |
+| `lean/formalization.yaml` | `related_formalizations:` → `id:` + `relationship:` | **42** entries, all `relationship: builds-on` |
+| `lean/OAI/**/*.lean` | `import` statements | **436,856** OAI-rooted, **74,603** Mathlib-rooted, **6** `all`-prefixed |
+| `lean/patches/` | `*-lean4341.patch` | **27** patches, **161,077** lines (plus `README.md`) |
 
-The 30 lakefile declarations and the 31 yaml entries cross-match: 30 declared in both
+The 35 lakefile declarations and the 42 yaml entries cross-match: 35 declared in both
 layers, 0 declared in the lakefile only, 1 declared in the yaml only (`formal-conjectures`). The row
 set is the union of the declared libraries, the yaml-only entry, and the import roots that are
-imported but undeclared, so **32 rows = 30 declared + 2 undeclared**.
+imported but undeclared, so **53 rows = 35 declared + 18 undeclared**.
 
 ## A fifth layer the spec does not name: `lean/lake-manifest.json`
 
 `lean/lake-manifest.json` is tracked (426 lines, `"version": "1.2.0"`, `"packagesDir":
-".lake/packages"`, `"fixedToolchain": true`) and lists **42 resolved git packages**, every `rev`
+".lake/packages"`, `"fixedToolchain": true`) and lists **59 resolved git packages**, every `rev`
 40 chars. It reconciles with the declared set with no residue:
 
-- **30 of 42** are the declared libraries, and **all 30 manifest revs equal the lakefile pins** — 0
+- **35 of 59** are the declared libraries, and **all 35 manifest revs equal the lakefile pins** — 0
   mismatches, and 0 declared libraries absent from the manifest.
-- **12 of 42** are transitive-only: `BibtexQuery`, `Cli`, `LeanSearchClient`, `MD4Lean`, `Qq`,
+- **24 of 59** are transitive-only: `BibtexQuery`, `Cli`, `HexArith`, `HexBareissMathlib`, `HexBasic`, `HexDeterminant`, `HexDeterminantMathlib`, `HexGramSchmidt`, `HexGramSchmidtMathlib`, `HexLLL`, `HexMatrix`, `HexMatrixMathlib`, `HexRowReduce`, `HexRowReduceMathlib`, `LeanSearchClient`, `MD4Lean`, `Qq`,
   `UnicodeBasic`, `aesop`, `batteries`, `importGraph`, `leansqlite`, `plausible`, `proofwidgets`.
   These are the Mathlib-ecosystem closure; none is declared in `lakefile.lean` and none is an import
   root in `lean/OAI/`.
@@ -53,19 +53,19 @@ Root = the first dotted token after `^\s*import\s+`. `import all Mathlib` is roo
 Mathlib, so it contributes 3 to `all` and 0 to Mathlib. Comments are not stripped; stripping `--` and
 `/- -/` changes no count, because no import statement is commented out.
 
-The counts above are over **`lean/OAI/**/*.lean` (162,417 files)**, which is what the acceptance line
-reproduces. Over the whole tree `lean/**/*.lean` (163,097 files) the same rule yields **OAI 370,312 /
-Mathlib 69,506** — the additions are `lean/OAI.lean`, the top-level module file whose 928
-`import OAI.…` statements sit outside the `OAI/` glob, and `lean/ComparatorChallenges/`, whose 678
-files import Mathlib **917** times and import OAI **4** times, those 4 statements sitting in 3 files
+The counts above are over **`lean/OAI/**/*.lean` (191,168 files)**, which is what the acceptance line
+reproduces. Over the whole tree `lean/**/*.lean` (191,856 files) the same rule yields **OAI 437,788 /
+Mathlib 75,532** — the additions are `lean/OAI.lean`, the top-level module file whose 928
+`import OAI.…` statements sit outside the `OAI/` glob, and `lean/ComparatorChallenges/`, whose 686
+files import Mathlib **929** times and import OAI **4** times, those 4 statements sitting in 3 files
 (`CartierChartCompactnessSupport.lean:1-2`, `CharacterVarietiesAllSeamsSupport.lean:1`,
-`HodgeConjectureCMAbelianVarieties/Solution.lean:1`). The 680-file
+`HodgeConjectureCMAbelianVarieties/Solution.lean:1`). The 688-file
 gap between the two scopes is those two trees plus `lean/OAI.lean` and `lean/lakefile.lean`, the
 latter importing `Lake` twice. Quote the scope with the number.
 
 Upstream sources are **not vendored** (there is no `lean/.lake`), so import roots are the only
-in-repo evidence that a library is used. There are **12 external import roots** carrying **68,875**
-import statements; 11 are aliased to a declared URL, 1 is not.
+in-repo evidence that a library is used. There are **21 external import roots** carrying **74,935**
+import statements; 20 are aliased to a declared URL, 1 is not.
 
 ## The join key is a trap
 
@@ -86,16 +86,16 @@ The comment above `related_formalizations:` reads, verbatim:
 
 > `  # Imported libraries, ordered by direct import count in project Lean sources.`
 
-Measured against the import counts, **5 entries are out of order** — each has a measured count
+Measured against the import counts, **6 entries are out of order** — each has a measured count
 *greater* than the entry directly above it:
 
 | Position | Entry | Imports | Above it | Imports |
 |---|---|---|---|---|
-| 6 | `strongpnt` | 12 | `formal-conjectures` | 0 |
-| 9 | `TauCeti` | 5 | `fixed-point-theorems-lean4` | 4 |
-| 12 | `gromov` | 2 | `heights` | 0 |
-| 14 | `schoenflies-lean` | 2 | `iut` | 0 |
-| 17 | `AbsorptionCutoff` | 1 | `zeta_3_irrational` | 0 |
+| 3 | `PrimeNumberTheoremAnd` | 244 | `lean4` | 0 |
+| 5 | `strongpnt` | 12 | `batteries` | 0 |
+| 10 | `TauCeti` | 5 | `hex-lll` | 0 |
+| 12 | `ClassFieldTheory` | 4 | `hex-lll-theory` | 0 |
+| 15 | `gromov` | 2 | `hex-gram-schmidt-mathlib` | 0 |
 
 The extractor prints these five lines in the report, so the count is reproducible.
 
@@ -106,20 +106,20 @@ them is one of the 19 zero-import declared libraries**. The 19 are declared by O
 zero counts are not a transitivity artifact at the direct-import level; they are simply libraries
 that OAI pins and never imports.
 
-## 19 declared libraries import nothing directly
+## 24 declared libraries import nothing directly
 
-`AINTLIB`, `LeanArchitect`, `PrimeCert`, `Zeta3Irrational`, `belyi`, `carleson`, `checkdecls`,
-`doc-gen4`, `elliptic-curves`, `formal-schemes`, `genl`, `heights`, `iut`, `leancert`, `oka`,
-`orbicurve-cores`, `pi1`, `tate-curves-theta`, `tempered-fundamental-groups` — recorded with
+`AINTLIB`, `HexBareiss`, `HexLLLMathlib`, `LeanArchitect`, `PrimeCert`, `Zeta3Irrational`,
+`belyi`, `carleson`, `checkdecls`, `complexitylib`, `cslib`, `doc-gen4`, `elliptic-curves`,
+`formal-schemes`, `genl`, `heights`, `iut`, `leancert`, `lemmata`, `oka`, `orbicurve-cores`, `pi1`, `tate-curves-theta`, `tempered-fundamental-groups` — recorded with
 `direct_imports=0`, not dropped.
 
-Only **12 of 32** rows have any direct import: mathlib 68,589, then PrimeNumberTheoremAnd 244,
-StrongPNT 12, rellich-kondrachov 9, TauCeti 5, ClassFieldTheory 4, fixed-point-theorems 4,
-SphereEversion 2, gromov 2, schoenflies-lean 2, AbsorptionCutoff 1, BernoulliRegular 1. Mathlib is
-68,589 of the 68,875 external statements — **99.6%** — so the OAI tree is a Mathlib project with a
+Only **21 of 53** rows have any direct import: mathlib 74,603, then PrimeNumberTheoremAnd 244, Batteries 21, StrongPNT 12,
+rellich-kondrachov 9, Lemmata 7, Complexity 6, TauCeti 5, ClassFieldTheory 4, fixed-point-theorems 4, HexGramSchmidtMathlib 3, HexLLL 3,
+HexLLLMathlib 2, HexMatrixMathlib 2, SphereEversion 2, gromov 2, schoenflies-lean 2, AbsorptionCutoff 1, BernoulliRegular 1, Cslib 1, HexMatrix 1. Mathlib is
+74,603 of the 74,935 external statements — **99.6%** — so the OAI tree is a Mathlib project with a
 thin layer of specialist libraries on top.
 
-**7 declared libraries ship no patch**: mathlib, TauCeti, LeanArchitect, PrimeCert, checkdecls,
+**8 declared libraries ship no patch**: mathlib, TauCeti, HexLLLMathlib, LeanArchitect, PrimeCert, checkdecls,
 doc-gen4, leancert. The last four are tooling, not mathematics. Patch size tracks how much upstream
 surgery was needed, not how much a library is used: PrimeNumberTheoremAnd 39,904 lines,
 ClassFieldTheory 31,757, StrongPNT 26,284, AINTLIB 23,288, gromov 18,638 — while TauCeti, with 5

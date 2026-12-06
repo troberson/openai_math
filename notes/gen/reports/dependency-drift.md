@@ -1,7 +1,7 @@
 # What the dependency record implies about automated formalization
 
-Measured 2026-10-07 from three sources only: `notes/gen/tables/formalization-deps.tsv` (32 rows, 8 fields),
-`lean/lakefile.lean` (362 lines), and `lean/patches/` (23 `*-lean4341.patch` files plus `README.md`).
+Measured 2026-10-07 from three sources only: `notes/gen/tables/formalization-deps.tsv` (53 rows, 8 fields),
+`lean/lakefile.lean` (380 lines), and `lean/patches/` (27 `*-lean4341.patch` files plus `README.md`).
 No `lake`, `lean`, `lake exe cache get`, or comparator run, and **no build was attempted** — every pin
 below is a declared pin, and every patch below is an asserted-applicable patch, not a verified one.
 Quote each number with the rule that yields it.
@@ -10,15 +10,15 @@ Quote each number with the rule that yields it.
 
 | Fact | Measured | Anchor |
 |---|---|---|
-| `require … from git "url" @ "commit"` declarations | **30**, every one pinned to a **40-char** commit | `lean/lakefile.lean:11`–`:87` |
-| Patch files | **23**, **160,187** lines, **734** `diff --git` file hunks | `lean/patches/` |
-| Declared libraries with **no** patch | **7** | `notes/gen/tables/formalization-deps.tsv` |
-| Patches that rewrite the dependency's `lean-toolchain` | **22 of 23** | `lean/patches/*.patch` |
+| `require … from git "url" @ "commit"` declarations | **35**, every one pinned to a **40-char** commit | `lean/lakefile.lean:11`–`:100` |
+| Patch files | **27**, **161,077** lines, **759** `diff --git` file hunks | `lean/patches/` |
+| Declared libraries with **no** patch | **8** | `notes/gen/tables/formalization-deps.tsv` |
+| Patches that rewrite the dependency's `lean-toolchain` | **22 of 27** | `lean/patches/*.patch` |
 | Distinct toolchain versions the patches migrate **from** | **8**, all migrating **to** `v4.34.1` | `lean/patches/*.patch` |
 | Release toolchain | `leanprover/lean4:v4.34.1` | `lean/lean-toolchain:1` |
 | Toolchain pinned by the package, not by the environment | `fixedToolchain := true` | `lean/lakefile.lean:7` |
 
-The 23 patch filenames all end `-lean4341.patch`, and the name is built by code, not chosen by hand:
+The 27 patch filenames all end `-lean4341.patch`, and the name is built by code, not chosen by hand:
 
 > `lean/lakefile.lean:220:  let patch := root / "patches" / s!"{label}-lean4341.patch"`
 
@@ -27,9 +27,9 @@ hunks move 8 distinct upstream versions onto the release's own: `v4.32.0` ×13, 
 each of `v4.18.0`, `v4.21.0`, `v4.29.0`, `v4.32.2`, `v4.33.0-rc2`, `v4.34.0-rc2`. The single patch
 with no toolchain hunk is `rellich-kondrachov-lean4341.patch`.
 
-**What that implies.** A 162,417-file agent-generated Lean tree does not sit on the published
-ecosystem. It sits on 30 pinned commits plus 160,187 lines of release-specific edits to 23 of them,
-22 of which have had their toolchain rewritten to match. The compatibility layer is 1.0 lines of patch
+**What that implies.** A 191,168-file agent-generated Lean tree does not sit on the published
+ecosystem. It sits on 35 pinned commits plus 161,077 lines of release-specific edits to 27 of them,
+22 of which have had their toolchain rewritten to match. The compatibility layer is 0.8 lines of patch
 per source file in the tree it supports. Upstream is consumed as a starting point, not as a dependency.
 
 ## Drift is a build error, not a silent event
@@ -87,10 +87,10 @@ in its own source.
 
 | Phase | Anchor | Libraries | Patch lines |
 |---|---|---|---|
-| Pre-resolution (`run_cmd`) | `lean/lakefile.lean:188`–`:191`, driven at `:271`–`:275` | **11** | **6,658** |
-| `post_update` preflight | `lean/lakefile.lean:322`–`:324` | **12** | **153,529** |
+| Pre-resolution (`run_cmd`) | `lean/lakefile.lean:205`–`:208`, driven at `:271`–`:275` | **11** | **6,658** |
+| `post_update` preflight | `lean/lakefile.lean:339`–`:342` | **16** | **154,419** |
 
-The two sets are **disjoint** and their union is **exactly** the 23 patched libraries — every patch
+The two sets are **disjoint** and their union is **exactly** the 27 patched libraries — every patch
 file on disk is named by one of the two arrays, and neither array names a library without a patch.
 
 The 11 pre-resolution libraries are **exactly** the 11 declared libraries whose URL is under
@@ -115,12 +115,12 @@ resolves. The removed line carries upstream's own provenance — a dated "steady
 > `lean/lakefile.lean:71:-- Declare shared dependencies last: Lake resolves later requirements first.`
 > `lean/lakefile.lean:72:-- These pins override the older versions in the upstream packages' manifests.`
 
-The block those comments introduce is **7** requires (`lean/lakefile.lean:74`–`:87`):
-PrimeNumberTheoremAnd, leancert, LeanArchitect, PrimeCert, `«doc-gen4»`, checkdecls, mathlib. **6 of
-those 7 ship no patch** — all except PrimeNumberTheoremAnd. The shared layer is pinned clean; the
+The block those comments introduce is **11** requires (`lean/lakefile.lean:74`–`:100`):
+cslib, lemmata, HexBareiss, HexLLLMathlib, PrimeNumberTheoremAnd, leancert, LeanArchitect, PrimeCert, `«doc-gen4»`, checkdecls, mathlib. **7 of
+those 11 ship no patch** — all except PrimeNumberTheoremAnd. The shared layer is pinned clean; the
 mathematics layer is pinned *and* patched.
 
-**What that implies.** One mathlib across 30 pinned third-party trees is not achieved by asking
+**What that implies.** One mathlib across 35 pinned third-party trees is not achieved by asking
 upstream to agree. It is achieved by last-wins ordering plus 22 patches that rewrite each
 dependency's own toolchain, plus patches that rewrite a dependency's own mathlib revision. The
 release's mathlib version is imposed on the ecosystem, 22 times.
@@ -128,7 +128,7 @@ release's mathlib version is imposed on the ecosystem, 22 times.
 ## Patch size tracks upstream surgery, not use
 
 Direct imports come from `notes/gen/tables/formalization-deps.tsv` (`direct_imports`, measured over
-`lean/OAI/**/*.lean`); patch lines are the file's line count. The table is all **23** declared
+`lean/OAI/**/*.lean`); patch lines are the file's line count. The table is all **27** declared
 libraries with a patch, ordered by patch lines.
 
 | Library | Direct imports | Patch lines |
@@ -146,6 +146,7 @@ libraries with a patch, ordered by patch lines.
 | iut | **0** | 1,164 |
 | orbicurve-cores | **0** | 695 |
 | elliptic-curves | **0** | 668 |
+| lemmata | **0** | 650 |
 | fixed-point-theorems | 4 | 640 |
 | heights | **0** | 494 |
 | pi1 | **0** | 418 |
@@ -153,13 +154,12 @@ libraries with a patch, ordered by patch lines.
 | tempered-fundamental-groups | **0** | 272 |
 | formal-schemes | **0** | 193 |
 | genl | **0** | 189 |
+| HexBareiss | **0** | 180 |
 | tate-curves-theta | **0** | 143 |
-| AbsorptionCutoff | 1 | 111 |
-| SphereEversion | 2 | 21 |
 
-Median patch lines: **2,575** for declared libraries with any direct import, **408** for declared
+Median patch lines: **2,575** for declared libraries with any direct import, **232** for declared
 libraries with none. The largest patch in the release, PrimeNumberTheoremAnd at 39,904 lines, sits
-beside the largest import count, mathlib at 68,589 — and mathlib itself ships **no** patch. The
+beside the largest import count, mathlib at 74,603 — and mathlib itself ships **no** patch. The
 largest patch on a library OAI never imports directly is AINTLIB at 23,288 lines.
 
 **What that implies.** Patch volume is a measure of how far a library has drifted from the release's
@@ -168,35 +168,35 @@ untouched (mathlib, TauCeti at 5 imports) or unused and heavily rewritten (AINTL
 
 ## The pin list is a resolution list, not a usage list
 
-**19 of the 30** declared libraries have `direct_imports = 0`: `AINTLIB`, `LeanArchitect`,
-`PrimeCert`, `Zeta3Irrational`, `belyi`, `carleson`, `checkdecls`, `doc-gen4`, `elliptic-curves`,
-`formal-schemes`, `genl`, `heights`, `iut`, `leancert`, `oka`, `orbicurve-cores`, `pi1`,
-`tate-curves-theta`, `tempered-fundamental-groups`. **14 of those 19 ship a patch**; the 5 that do not
-are `LeanArchitect`, `PrimeCert`, `checkdecls`, `doc-gen4`, `leancert`. All 11 pre-resolution
-libraries are in the zero-import set, and 3 of the 12 `post_update` libraries are
-(`AINTLIB`, `Zeta3Irrational`, `carleson`).
+**24 of the 35** declared libraries have `direct_imports = 0`: `AINTLIB`, `HexBareiss`, `HexLLLMathlib`, `LeanArchitect`,
+`PrimeCert`, `Zeta3Irrational`, `belyi`, `carleson`, `checkdecls`, `complexitylib`, `cslib`, `doc-gen4`, `elliptic-curves`,
+`formal-schemes`, `genl`, `heights`, `iut`, `leancert`, `lemmata`, `oka`, `orbicurve-cores`, `pi1`,
+`tate-curves-theta`, `tempered-fundamental-groups`. **18 of those 24 ship a patch**; the 6 that do not
+are `HexLLLMathlib`, `LeanArchitect`, `PrimeCert`, `checkdecls`, `doc-gen4`, `leancert`. All 11 pre-resolution
+libraries are in the zero-import set, and 7 of the 16 `post_update` libraries are
+(`AINTLIB`, `HexBareiss`, `Zeta3Irrational`, `carleson`, `complexitylib`, `cslib`, `lemmata`).
 
 `lean/formalization.yaml` claims the list is ordered by use — the comment above
 `related_formalizations:` reads, verbatim:
 
 > `lean/formalization.yaml:893:  # Imported libraries, ordered by direct import count in project Lean sources.`
 
-**That claim is recorded, not asserted true, and 5 entries violate it** (measured in
-`notes/gen/reports/formalization-deps.md`: strongpnt 12 above AINTLIB 0; TauCeti 5 above fixed-point-theorems 4;
-gromov 2 above heights 0; schoenflies-lean 2 above iut 0; AbsorptionCutoff 1 above
-zeta_3_irrational 0). The 19 zero-import libraries sit beside that claim: an ordering-by-import
-comment over a list in which 19 of 30 entries import nothing directly is a claim about a list that is
+**That claim is recorded, not asserted true, and 3 entries violate it** (measured in
+`notes/gen/reports/formalization-deps.md`: TauCeti 5 above complexitylib 0;
+ClassFieldTheory 4 above hex-lll-theory 0;
+AbsorptionCutoff 1 above AINTLIB 0). The 24 zero-import libraries sit beside that claim: an ordering-by-import
+comment over a list in which 24 of 35 entries import nothing directly is a claim about a list that is
 mostly not a usage list.
 
 **Transitive imports are not measured and are not guessed here.** Counting them needs `lake` — the
 resolved graph lives in the dependency graph Lake builds, and this repo ships `lean/lake-manifest.json`
-(42 resolved packages) without `.lake/packages`, so no upstream source is present to walk. The
-manifest's 12 transitive-only packages (`Qq`, `aesop`, `batteries`, …) are none of the 19 zero-import
+(59 resolved packages) without `.lake/packages`, so no upstream source is present to walk. The
+manifest's 24 transitive-only packages (`Qq`, `aesop`, `batteries`, …) are none of the 24 zero-import
 libraries, so the obvious rescue — "they import nothing directly because they arrive transitively" —
 is not supported by the manifest, and the direct-import counts are the floor they are: **no direct
 import**, not non-use.
 
-**What that implies.** 30 declarations, 11 with direct imports, 19 with none, 23 patched. The declared
+**What that implies.** 35 declarations, 11 with direct imports, 24 with none, 27 patched. The declared
 set is what the build must *resolve*, which is a larger set than what the proofs *use*. For an
 agent-generated formalization, declaring a dependency is cheap and pinning it is cheap; the cost lands
 in the compatibility layer, and it lands on libraries the proofs never import.
@@ -205,17 +205,17 @@ in the compatibility layer, and it lands on libraries the proofs never import.
 
 - **No build was run.** No pin is verified as buildable; no patch is verified as applicable. Patch
   applicability is asserted by the release's own checks (`lean/lakefile.lean:206`–`:213`), not by this record.
-- Patch hunks were counted, not classified. The 734 `diff --git` hunks are counted by filename
+- Patch hunks were counted, not classified. The 759 `diff --git` hunks are counted by filename
   suffix for `lean-toolchain` and `lakefile.*` only; the remaining hunks were not read, so nothing
-  here says how much of the 160,187 lines is toolchain-compat renaming and how much is mathematics.
+  here says how much of the 161,077 lines is toolchain-compat renaming and how much is mathematics.
 - Upstream repos were not fetched: no pinned commit was checked to exist, no URL was checked to resolve.
 - Import counts are **direct statements only** over `lean/OAI/**/*.lean`. Transitive use is
   unmeasurable without `lake` and is not estimated here.
-- The 11/12 phase split is read from two hard-coded arrays (`lean/lakefile.lean:161`–`:164`,
+- The 11/16 phase split is read from two hard-coded arrays (`lean/lakefile.lean:161`–`:164`,
   `:295`–`:297`). Why a given library sits in one array and not the other is inferred from the
   `:262` comment and the AINTLIB `lakefile.toml` hunk; the release states no per-library reason.
 - `lean/lake-manifest.json` was read for package/rev reconciliation only (in
   `notes/gen/reports/formalization-deps.md`); it carries no dependency edges, so which declared library pulls in
   each transitive-only package is not recorded.
 - Whether each declared library is *needed* is not measured, and whether each patch is *needed* is
-  not measured — 30 declarations, 23 patches, no build to say which are load-bearing.
+  not measured — 35 declarations, 27 patches, no build to say which are load-bearing.

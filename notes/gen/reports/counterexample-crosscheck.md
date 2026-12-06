@@ -3,26 +3,26 @@
 ## Population
 
 Rule: the ledger's `shapes` column contains `counterexample` **and** the tier is not `T0`. That is
-**28** families — **19** at T3 and **9** at T2. The shape rule fires on **44** families overall, so
-**16** carry the tag at T0; those are read in `notes/gen/reports/t0-triage.md`, which is why the bead's population
+**30** families — **21** at T3 and **9** at T2. The shape rule fires on **45** families overall, so
+**15** carry the tag at T0; those are read in `notes/gen/reports/t0-triage.md`, which is why the bead's population
 excludes them. Regenerate with `python3 notes/scripts/extract_counterexample_crosscheck.py` —
 report-only, it writes nothing and runs nothing, and running it twice and diffing must give an
 identical report.
 
-Ledger sums over the 28: **28** `main_results` declarations, **52** comparator configs, **24**
-formalized manuscripts out of **50**. Every one of the 28 has a scope note.
+Ledger sums over the 30: **32** `main_results` declarations, **56** comparator configs, **26**
+formalized manuscripts out of **53**. Every one of the 30 has a scope note.
 
-`lean/formalization.yaml` carries **207** `main_results` entries over **191** unique configs (one
-block, `lean/formalization.yaml:990`). Of the 28 families, **19** have at least one entry and **9**
+`lean/formalization.yaml` carries **225** `main_results` entries over **199** unique configs (one
+block, `lean/formalization.yaml:1079`). Of the 30 families, **21** have at least one entry and **9**
 have none, and the no-entry tier counter reads `{'T2': 9}`: the absence is structural, not a reading
 gap — T2 is the tier the release assigns to a family whose scope note links configs that no
 `main_results` entry names.
 
-All **28** declarations resolve to a statement line in the file the entry names. **11** of the 28 are
+All **32** declarations resolve to a statement line in the file the entry names. **13** of the 32 are
 written `theorem main : <Carrier> :=`, so their content is opaque until the carrier is opened; all
-**11** carriers resolve, through the declaration file's import closure rather than its directory tree.
+**13** carriers resolve, through the declaration file's import closure rather than its directory tree.
 
-Config accounting: the 28 scope notes link **52** distinct configs, **28** of them carry an entry and
+Config accounting: the 30 scope notes link **56** distinct configs, **32** of them carry an entry and
 **24** carry none. Inside T3 the gap is **12** configs in **8** families; inside T2 it is **12**
 configs in all **9** families.
 
@@ -42,7 +42,9 @@ of them. Gaps = configs with no entry.
 | 072 | T3 | 3 | 3 | 0 | entry states it; two companion entries |
 | 095 | T3 | 1 | 1 | 0 | entry states the counterexample |
 | 100 | T2 | 3 | 0 | 3 | structural absence |
+| 109 | T3 | 2 | 2 | 0 | entries state a faster bound than the entry claims |
 | 118 | T3 | 1 | 1 | 0 | entry states the counterexample |
+| 380 | T3 | 2 | 2 | 0 | entries state claims 1 and 3; refutation unnamed |
 | 151 | T2 | 1 | 0 | 1 | structural absence |
 | 155 | T3 | 1 | 1 | 0 | entry states the counterexample |
 | 157 | T3 | 2 | 1 | 1 | entry states the Hadwiger claim; one gap |
@@ -67,7 +69,7 @@ of them. Gaps = configs with no entry.
 | 350 | T3 | 3 | 2 | 1 | entries state two forms; one gap |
 | 361 | T3 | 1 | 1 | 0 | entry states the counterexample |
 
-## The 19 T3 families
+## The 21 T3 families
 
 Each block quotes the abstract sentence that carries the counterexample language, the scope-note link
 that names the config, the `main_results` entry, the Lean statement the entry's declaration opens
@@ -86,7 +88,7 @@ three-space but are not Zariski-locally trivial."*
 
 `ComplexCancellation` — `lean/docs/047.md:17`
 
-`lean/formalization.yaml:1123`
+`lean/formalization.yaml:1216`
 ```yaml
     - comparator_config: ComparatorChallenges/ComplexCancellation.json
       declaration: OAI.ComplexCancellation.main
@@ -117,7 +119,7 @@ prediction at that parameter."*
 
 `Brennan` — `lean/docs/072.md:22`
 
-`lean/formalization.yaml:1059`
+`lean/formalization.yaml:1152`
 ```yaml
     - comparator_config: ComparatorChallenges/Brennan.json
       declaration: OAI.Brennan.main_theorem
@@ -148,7 +150,7 @@ def MainStatement : Prop :=
 
 `BrennanSharp` — `lean/docs/072.md:23`
 
-`lean/formalization.yaml:1063`
+`lean/formalization.yaml:1156`
 ```yaml
     - comparator_config: ComparatorChallenges/BrennanSharp.json
       declaration: OAI.Brennan.Sharp.sharp_endpoints
@@ -172,7 +174,7 @@ def SharpEndpointStatement : Prop :=
 
 `StrictMeans` — `lean/docs/072.md:24`
 
-`lean/formalization.yaml:1671`
+`lean/formalization.yaml:1824`
 ```yaml
     - comparator_config: ComparatorChallenges/StrictMeans.json
       declaration: OAI.StrictInverseFirstPower.main
@@ -206,7 +208,7 @@ spectrahedral."*
 
 `HyperbolicCones` — `lean/docs/095.md:15`
 
-`lean/formalization.yaml:1323`
+`lean/formalization.yaml:1448`
 ```yaml
     - comparator_config: ComparatorChallenges/HyperbolicCones.json
       declaration: OAI.Paper256.main_result
@@ -229,6 +231,75 @@ Verdict: the final clause is the shadow form — no linear image of a positive-s
 equals the cone — so the entry states claim 1. Claim 2's stronger form (not spectrahedral) is not
 what the statement says; the statement's cone is a specific 23-dimensional, degree-20 example.
 
+### 109 — Integer multiplication below $n\log n$
+
+Claim 1 (`overview.tex:296`) — *"Multiplies two $n$-bit integers exactly at every input length in deterministic worst-case time $O(n(\log n)^{1-\kappa})$, with $\kappa=2^{-182}$, on one fixed finite-alphabet Turing machine with finitely many one-dimensional tapes."*
+
+Claim 2 (`overview.tex:296`) — Schönhage–Strassen: *"$n\log n$ optimality conjecture in the ordinary multitape bit model."*
+
+`NearSquareRootMultiplication` — `lean/docs/109.md:20` (the earlier fixed-tape bound) and `lean/docs/109.md:21` (the uniform bound)
+
+`MultitapeWeakETH` — `lean/docs/109.md:22` (the Weak-ETH lower bound) and `lean/docs/109.md:23` (the optimal exponent)
+
+`lean/formalization.yaml:1608`
+```yaml
+    - comparator_config: ComparatorChallenges/MultitapeWeakETH.json
+      declaration: OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH
+      file: OAI/Computability/MultitapeWeakETH/NearRoot.lean
+```
+
+`lean/OAI/Computability/MultitapeWeakETH/NearRoot.lean:11`
+```lean
+theorem optimal_exponent_of_weakETH (weak : WeakETH) :
+IsGLB {r | Achievable r} (1 / 2 : ℝ) :=
+```
+
+`lean/formalization.yaml:1620`
+```yaml
+    - comparator_config: ComparatorChallenges/NearSquareRootMultiplication.json
+      declaration: OAI.Computability.NearSquareRoot.uniformIntegerMultiplication
+      file: OAI/Computability/NearSquareRoot/Main.lean
+```
+
+`lean/OAI/Computability/NearSquareRoot/Main.lean:44`
+```lean
+theorem uniformIntegerMultiplication : UniformWorstCaseSpec :=
+```
+
+`lean/OAI/Computability/NearSquareRoot/UniformWorstCase.lean:56`
+```lean
+def UniformWorstCaseSpec : Prop :=
+  ∃ (A Q I : Type) (_ : Finite A) (_ : Finite Q) (_ : Finite I)
+    (bit : Bool → A) (sep blank : A) (inp out : I) (start : Q)
+    (m : TM.Rule A Q I) (W : ℕ → ℕ) (S : ℕ),
+    Function.Injective bit ∧ (∀ b, bit b ≠ sep ∧ bit b ≠ blank) ∧ sep ≠ blank ∧
+    (∃ δ : ℕ → ℝ, Tendsto δ atTop (𝓝 0) ∧
+      ∀ᶠ n in atTop, (W n : ℝ) ≤ n*(1+Real.log n)^((1 : ℝ) / (2 : ℕ) + δ n)) ∧
+    (∀ n : ℕ, 0 < n → IsGreatest
+      (haltingTimes m (initialConfig start inp bit sep blank) n) (W n)) ∧
+    ∀ n : ℕ, 0 < n → ∀ x y : List Bool, x.length = n → y.length = n →
+      let init := initialConfig start inp bit sep blank x y
+      ∃ (t : ℕ) (finish : TM.Config A Q I) (z : List Bool),
+        Trace (TM.advance m) init t finish ∧ TM.advance m finish = none ∧
+        TM.whole blank (z.map bit) (finish.tape out) ∧ z.length = 2*n ∧
+        bitValue z = bitValue x*bitValue y ∧ VisitsAtMost m init t (S*n)
+```
+
+Verdict: both configs carry an entry and neither is a gap, but neither entry states the claim the
+shape tag fired on. The carrier's clock bound is `n*(1+Real.log n)^((1 : ℝ) / (2 : ℕ) + δ n)` with
+`δ → 0`, a faster algorithm than claim 1's `1 - κ` — the two bounds differing by a factor
+`(log n)^(1/2 - κ)` — and `optimal_exponent_of_weakETH` makes `1/2` the infimum of achievable
+exponents under Weak ETH, which the entry never asserts. Claim 1's own bound is stated by
+`IntegerMultiplication.Goal` at `lean/ComparatorChallenges/NearSquareRootMultiplication.lean:129`,
+the declaration the scope note's first link names and `main_results` does not. The scope note also
+covers a second paper, *The logarithmic exponent of integer multiplication on tapes*, that the
+overview entry does not list, and both formalized results are that paper's: the carrier's own
+docstring at `lean/OAI/Computability/NearSquareRoot/UniformWorstCase.lean:54` calls
+`uniformIntegerMultiplication` the manuscript form of `thm:uniform-main`, which that paper's
+intro labels as the `1/2+o(1)` bound, and `thm:lower` is the Weak-ETH bound the second entry
+closes into an infimum. The family's one listed manuscript is therefore not the one being
+formalized.
+
 ### 118 — Unbounded bin-packing gaps and the modified integer round-up conjecture
 
 Claim 1 (`overview.tex:314`) — *"Disproves the modified integer round-up conjecture of Scheithauer and Terno: the integral
@@ -237,7 +308,7 @@ additive constant."*
 
 `BinPackingGap` — `lean/docs/118.md:15`
 
-`lean/formalization.yaml:1027`
+`lean/formalization.yaml:1120`
 ```yaml
     - comparator_config: ComparatorChallenges/BinPackingGap.json
       declaration: OAI.BinPackingGap.main_results
@@ -260,18 +331,84 @@ instance whose integral optimum exceeds its configuration-LP value by more than 
 carries two complexity clauses (NP-hardness of the gap, and an equivalence with P = NP) that the
 counterexample sentence does not name.
 
+### 380 — Strongly polynomial-time linear programming
+
+Claim 1 (`overview.tex:367`) — *"A deterministic algorithm solves linear programs with arbitrary real coefficients in a number of steps polynomial in the numbers of variables and constraints, answering Smale's ninth problem."*
+
+Claim 2 (`overview.tex:367`) — *"Bounded simple rational polytopes can have graph diameter superpolynomial in their facet count, refuting the polynomial Hirsch conjecture."*
+
+Claim 3 (`overview.tex:367`) — *"For any prescribed subpolynomial bound on face dimension, the examples can be chosen so that even moves across such faces require superpolynomially many steps."*
+
+`LinearProgramming` — `lean/docs/380.md:26` (instruction count and bit length), `lean/docs/380.md:27` (feasibility) and `lean/docs/380.md:28` (optimization)
+
+`Hirsch` — `lean/docs/380.md:29` (the negation), `lean/docs/380.md:30`, `lean/docs/380.md:31` (the diameter bounds), `lean/docs/380.md:32`, `lean/docs/380.md:33` and `lean/docs/380.md:34` (the prescribed-gap, low-dimensional-face and excess forms)
+
+`lean/formalization.yaml:1436`
+```yaml
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.theorem_1_2
+      file: OAI/Geometry/Hirsch/Main.lean
+```
+
+`lean/OAI/Geometry/Hirsch/Main.lean:111`
+```lean
+theorem theorem_1_2 :
+∀ a b : ℝ, 0 < a → 0 < b → ∃ c delta : ℝ, 0 < c ∧ 0 < delta ∧
+∃ threshold : ℕ, ∀ d excess : ℕ, threshold ≤ min d excess →
+∃ poly : Polytope, Simple poly.body ∧ (graph poly.body 1).Connected ∧
+poly.dimension = d ∧ poly.facetCount = d + excess ∧
+∃ first last : poly.V,
+c * excess * min ((excess : ℝ) ^ a) ((d : ℝ) ^ b) ≤
+poly.dist ⌊((min d excess : ℕ) : ℝ) ^ delta⌋₊ first last := excess_of_cap capped
+```
+
+`lean/formalization.yaml:1500`
+```yaml
+    - comparator_config: ComparatorChallenges/LinearProgramming.json
+      declaration: OAI.Optimization.LinearProgramming.strongly_polynomial_optimization
+      file: OAI/Optimization/LinearProgramming/Optimization.lean
+```
+
+`lean/OAI/Optimization/LinearProgramming/Optimization.lean:13`
+```lean
+theorem strongly_polynomial_optimization : StronglyPolynomialOptimization :=
+  PrimalDual.stronglyPolynomialOptimization_of_feasibility strongly_polynomial_feasibility
+```
+
+`lean/OAI/Optimization/LinearProgramming/Specification.lean:65`
+```lean
+def StronglyPolynomialOptimization : Prop :=
+  ∃ (p : Program) (c e bC bE : Nat), ∀ (m d : Nat), 0 < m → 0 < d →
+    ∀ (A : Matrix (Fin m) (Fin d) ℚ) (b : Fin m → ℚ) (obj : Fin d → ℚ),
+    let input := lpInput A b ++ List.ofFn obj
+    ∃ (k : Nat) (t : Fin (k + 1) → State ℚ),
+      Trace p (start [m, d] input) k t ∧ k ≤ polyBound c e (m + d) ∧
+      (∀ i, scalarBound (polyBound bC bE (totalBits input)) (t i)) ∧
+      OptimizationOutput A b obj (t (Fin.last k))
+```
+
+Verdict: both configs carry an entry and neither is a gap, but the two entries are claims 1 and 3 —
+not the claim that fired the shape tag. `strongly_polynomial_optimization` is the carrier the scope
+note's first three links describe and its file calls corollary 1.2 of the algorithm paper, so it
+answers claim 1. `theorem_1_2` is the prescribed-dimension-and-facet-excess form, claim 3: for all
+`a, b > 0` there are `c, δ > 0` and a threshold past which every `d, excess` has a simple rational
+`d`-polytope with `d + excess` facets and two vertices at distance `c * excess * min(excess^a, d^b)`,
+even when a step may cross faces of dimension up to `⌊min(d, excess)^δ⌋`. Claim 2 — the refutation of
+the polynomial Hirsch conjecture — is `not_polynomialHirsch` at `lean/OAI/Geometry/Hirsch/Main.lean:106`,
+derived there from `main`, and `main_results` names neither.
+
 ### 155 — A counterexample to periodic tiling in dimension three
 
-Claim 1 (`overview.tex:393`) — *"Constructs a finite translational tile in $\mathbb Z^3$ that tiles space but admits no
+Claim 1 (`overview.tex:397`) — *"Constructs a finite translational tile in $\mathbb Z^3$ that tiles space but admits no
 fully periodic tiling, disproving the periodic tiling conjecture in the smallest possible lattice
 dimension."*
 
-Claim 2 (`overview.tex:393`) — *"Its unit-cube thickening gives the same counterexample in $\mathbb R^3$, even with
+Claim 2 (`overview.tex:397`) — *"Its unit-cube thickening gives the same counterexample in $\mathbb R^3$, even with
 arbitrary real translation vectors."*
 
 `PeriodicTilingThree` — `lean/docs/155.md:15`
 
-`lean/formalization.yaml:1503`
+`lean/formalization.yaml:1652`
 ```yaml
     - comparator_config: ComparatorChallenges/PeriodicTilingThree.json
       declaration: OAI.PeriodicTilingThree.periodic_tiling_counterexample_and_minimality
@@ -296,15 +433,15 @@ lattice dimension".
 
 ### 157 — Counterexamples to the Hadwiger and Colin de Verdi\`ere conjectures
 
-Claim 1 (`overview.tex:397`) — *"Disproves Hadwiger's conjecture even for fractional coloring: arbitrarily large finite simple graphs with independence number at most two satisfy $\chi_f(G)>h(G)$, where $h(G)$ is the largest clique-minor order."*
+Claim 1 (`overview.tex:401`) — *"Disproves Hadwiger's conjecture even for fractional coloring: arbitrarily large finite simple graphs with independence number at most two satisfy $\chi_f(G)>h(G)$, where $h(G)$ is the largest clique-minor order."*
 
-Claim 2 (`overview.tex:397`) — *"Also disproves the fractional Colin de Verdi\`ere chromatic bound $\chi_f(G)\le\mu(G)+1$."*
+Claim 2 (`overview.tex:401`) — *"Also disproves the fractional Colin de Verdi\`ere chromatic bound $\chi_f(G)\le\mu(G)+1$."*
 
 `ListHadwiger` — `lean/docs/157.md:20` — no `main_results` entry.
 
 `HadwigerCounterexample` — `lean/docs/157.md:21`
 
-`lean/formalization.yaml:1295`
+`lean/formalization.yaml:1396`
 ```yaml
     - comparator_config: ComparatorChallenges/HadwigerCounterexample.json
       declaration: OAI.HadwigerCounterexample.not_hadwiger_conjecture
@@ -327,18 +464,18 @@ which is the weaker statement the integer negation implies. The list-coloring co
 
 ### 162 — Counterexamples to Ryser's covering and Gyárfás's tree-cover conjectures
 
-Claim 1 (`overview.tex:407`) — *"Disproves Ryser's covering conjecture by constructing intersecting $(q+1)$-partite,
+Claim 1 (`overview.tex:411`) — *"Disproves Ryser's covering conjecture by constructing intersecting $(q+1)$-partite,
 $(q+1)$-uniform hypergraphs with covering number $q+1$, rather than the predicted bound $q$, for
 every sufficiently large prime $q$."*
 
-Claim 2 (`overview.tex:407`) — *"A separate construction over extension fields also disproves Gy\'arf\'as's monochromatic
+Claim 2 (`overview.tex:411`) — *"A separate construction over extension fields also disproves Gy\'arf\'as's monochromatic
 tree-cover conjecture."*
 
 `BalancedRyser` — `lean/docs/162.md:18` — no `main_results` entry.
 
 `RyserCovering` — `lean/docs/162.md:19`
 
-`lean/formalization.yaml:1603`
+`lean/formalization.yaml:1752`
 ```yaml
     - comparator_config: ComparatorChallenges/RyserCovering.json
       declaration: OAI.RyserCoveringCounterexample.exists_prime_eventually_counterexampleRank
@@ -355,7 +492,7 @@ theorem exists_prime_eventually_counterexampleRank :
 
 `RyserOddExtensions` — `lean/docs/162.md:20`
 
-`lean/formalization.yaml:1607`
+`lean/formalization.yaml:1756`
 ```yaml
     - comparator_config: ComparatorChallenges/RyserOddExtensions.json
       declaration: OAI.RyserOdd.eventualOddFailures_and_infinite
@@ -380,12 +517,12 @@ carries no entry.
 
 ### 172 — Classification of finite Euclidean Ramsey configurations
 
-Claim 1 (`overview.tex:425`) — *"It also disproves the Leader--Russell--Walters conjecture that every such configuration is
+Claim 1 (`overview.tex:429`) — *"It also disproves the Leader--Russell--Walters conjecture that every such configuration is
 a subset of a finite transitive set."*
 
 `EuclideanRamsey` — `lean/docs/172.md:17`
 
-`lean/formalization.yaml:1231`
+`lean/formalization.yaml:1324`
 ```yaml
     - comparator_config: ComparatorChallenges/EuclideanRamsey.json
       declaration: OAI.EuclideanRamsey.classification
@@ -402,7 +539,7 @@ Ramsey a ↔ FieldCriterion a :=
 
 `GrahamSpherical` — `lean/docs/172.md:18`
 
-`lean/formalization.yaml:1283`
+`lean/formalization.yaml:1384`
 ```yaml
     - comparator_config: ComparatorChallenges/GrahamSpherical.json
       declaration: OAI.GrahamSpherical.full_main
@@ -437,14 +574,14 @@ points on the unit circle. Five of the family's seven linked configs are unforma
 
 ### 185 — Counterexamples to infinite matroid intersection and packing/covering
 
-Claim 1 (`overview.tex:451`) — *"Disproves the unrestricted infinite matroid intersection and packing/covering conjectures
+Claim 1 (`overview.tex:455`) — *"Disproves the unrestricted infinite matroid intersection and packing/covering conjectures
 in ZFC, using two self-dual partitional matroids on a countably infinite ground set."*
 
-Claim 2 (`overview.tex:451`) — *"The same examples answer Jo\'o’s partitional-matroid question negatively."*
+Claim 2 (`overview.tex:455`) — *"The same examples answer Jo\'o’s partitional-matroid question negatively."*
 
 `InfiniteMatroid` — `lean/docs/185.md:17`
 
-`lean/formalization.yaml:1343`
+`lean/formalization.yaml:1468`
 ```yaml
     - comparator_config: ComparatorChallenges/InfiniteMatroid.json
       declaration: OAI.InfiniteMatroidCounterexample.main
@@ -470,12 +607,12 @@ under `InfiniteMatroidCorollaries`, which has no entry.
 
 ### 190 — Polynomial removal fails for ordered binary matrices
 
-Claim 1 (`overview.tex:461`) — *"Disproves polynomial ordered binary matrix removal with one fixed $66\times66$ zero--one
+Claim 1 (`overview.tex:465`) — *"Disproves polynomial ordered binary matrix removal with one fixed $66\times66$ zero--one
 pattern."*
 
 `MatrixRemoval` — `lean/docs/190.md:15`
 
-`lean/formalization.yaml:1451`
+`lean/formalization.yaml:1584`
 ```yaml
     - comparator_config: ComparatorChallenges/MatrixRemoval.json
       declaration: OAI.Problem348.no_polynomial_removal_bound
@@ -499,19 +636,19 @@ is below `c · ε^C · n^132`, so no polynomial removal bound holds for the fixe
 
 ### 197 — Nonsofic groups and group-ring counterexamples
 
-Claim 1 (`overview.tex:477`) — *"Constructs a finitely presented torsion-free nonsofic group whose group algebra over
+Claim 1 (`overview.tex:481`) — *"Constructs a finitely presented torsion-free nonsofic group whose group algebra over
 $\mathbb F_2$ is not directly finite, disproving Kaplansky's conjecture even without torsion."*
 
-Claim 2 (`overview.tex:477`) — *"Companion examples give injective nonsurjective cellular automata on all configurations,
+Claim 2 (`overview.tex:481`) — *"Companion examples give injective nonsurjective cellular automata on all configurations,
 refuting Gottschalk's surjunctivity conjecture."*
 
-Claim 3 (`overview.tex:477`) — *"Another counterexample is an integral group-ring matrix, invertible over the rational group
+Claim 3 (`overview.tex:481`) — *"Another counterexample is an integral group-ring matrix, invertible over the rational group
 ring, with Fuglede--Kadison determinant strictly between zero and one, disproving the unrestricted
 Determinant Conjecture."*
 
 `GroupRingDeterminant` — `lean/docs/197.md:35`
 
-`lean/formalization.yaml:1291`
+`lean/formalization.yaml:1392`
 ```yaml
     - comparator_config: ComparatorChallenges/GroupRingDeterminant.json
       declaration: OAI.GroupRingDeterminant.main
@@ -537,7 +674,7 @@ def MainStatement : Prop :=
 
 `KaplanskyFinitelyPresented` — `lean/docs/197.md:33`
 
-`lean/formalization.yaml:1363`
+`lean/formalization.yaml:1488`
 ```yaml
     - comparator_config: ComparatorChallenges/KaplanskyFinitelyPresented.json
       declaration: OAI.KaplanskyCounterexample.finitelyPresented_counterexample
@@ -555,7 +692,7 @@ theorem finitelyPresented_counterexample :
 
 `OddKaplansky` — `lean/docs/197.md:36`
 
-`lean/formalization.yaml:1475`
+`lean/formalization.yaml:1624`
 ```yaml
     - comparator_config: ComparatorChallenges/OddKaplansky.json
       declaration: OAI.OddKaplansky.main_theorem
@@ -590,11 +727,11 @@ field for a finitely presented group — and its group carries an element of odd
 
 ### 198 — A counterexample to the little finitistic-dimension conjecture
 
-Claim 1 (`overview.tex:479`) — *"This disproves the little finitistic-dimension conjecture."*
+Claim 1 (`overview.tex:483`) — *"This disproves the little finitistic-dimension conjecture."*
 
 `LittleFinitistic` — `lean/docs/198.md:17`
 
-`lean/formalization.yaml:1407`
+`lean/formalization.yaml:1540`
 ```yaml
     - comparator_config: ComparatorChallenges/LittleFinitistic.json
       declaration: OAI.LittleFinitistic.Main.exists_counterexample
@@ -613,7 +750,7 @@ theorem exists_counterexample :
 
 `FinitisticAsymmetry` — `lean/docs/198.md:18`
 
-`lean/formalization.yaml:1243`
+`lean/formalization.yaml:1344`
 ```yaml
     - comparator_config: ComparatorChallenges/FinitisticAsymmetry.json
       declaration: OAI.LittleFinitistic.extreme_left_right_asymmetry
@@ -636,18 +773,18 @@ left/right asymmetry — and the family's single counterexample sentence does no
 
 ### 199 — Counterexamples to conjectures of Auslander--Reiten, Tachikawa, and Nakayama
 
-Claim 1 (`overview.tex:481`) — *"Constructs finite-dimensional algebras over a characteristic-two rational-function field
+Claim 1 (`overview.tex:485`) — *"Constructs finite-dimensional algebras over a characteristic-two rational-function field
 that disprove the Auslander--Reiten and Gorenstein-projective conjectures, and Tachikawa's second
 conjecture."*
 
-Claim 2 (`overview.tex:481`) — *"An associated endomorphism algebra also disproves the classical, generalized and strong
+Claim 2 (`overview.tex:485`) — *"An associated endomorphism algebra also disproves the classical, generalized and strong
 Nakayama conjectures, the Auslander--Gorenstein conjecture, and the Wakamatsu tilting conjecture."*
 
-Claim 3 (`overview.tex:481`) — *"The counterexamples persist under every extension of the base field."*
+Claim 3 (`overview.tex:485`) — *"The counterexamples persist under every extension of the base field."*
 
 `AuslanderReiten` — `lean/docs/199.md:22`
 
-`lean/formalization.yaml:1011`
+`lean/formalization.yaml:1104`
 ```yaml
     - comparator_config: ComparatorChallenges/AuslanderReiten.json
       declaration: OAI.ArExplicit.Statement.main
@@ -677,7 +814,7 @@ def FullStatement : Prop :=
 
 `Tachikawa` — `lean/docs/199.md:23`
 
-`lean/formalization.yaml:1715`
+`lean/formalization.yaml:1872`
 ```yaml
     - comparator_config: ComparatorChallenges/Tachikawa.json
       declaration: OAI.Tachikawa.main_theorem
@@ -716,12 +853,12 @@ so it has no formalized counterpart.
 
 ### 244 — The partition principle does not imply choice
 
-Claim 1 (`overview.tex:575`) — *"Assuming ZF is consistent, constructs a model in which every surjective image of a set
+Claim 1 (`overview.tex:579`) — *"Assuming ZF is consistent, constructs a model in which every surjective image of a set
 injects into that set, yet the axiom of choice fails."*
 
 `PartitionPrinciple` — `lean/docs/244.md:17`
 
-`lean/formalization.yaml:1495`
+`lean/formalization.yaml:1644`
 ```yaml
     - comparator_config: ComparatorChallenges/PartitionPrinciple.json
       declaration: OAI.PartitionPilot.Forcing.TransitiveGround.exists_model_partitionPrinciple_without_choice
@@ -753,12 +890,12 @@ entry.
 
 ### 294 — A counterexample to Kaplansky's quasitrace conjecture
 
-Claim 1 (`overview.tex:682`) — *"Disproves Kaplansky's quasitrace conjecture by constructing a separable unital complex
+Claim 1 (`overview.tex:686`) — *"Disproves Kaplansky's quasitrace conjecture by constructing a separable unital complex
 $C^*$-algebra admitting normalized $2$-quasitraces, all of which are nonadditive."*
 
 `KaplanskyQuasitrace` — `lean/docs/294.md:17`
 
-`lean/formalization.yaml:1367`
+`lean/formalization.yaml:1492`
 ```yaml
     - comparator_config: ComparatorChallenges/KaplanskyQuasitrace.json
       declaration: OAI.Kaplansky.kaplansky_quasitrace_counterexample
@@ -792,15 +929,15 @@ contractions. The carrier is not in the declaration's own tree: `Main.lean` impo
 
 ### 329 — A counterexample to Pietsch's metric-entropy duality conjecture
 
-Claim 1 (`overview.tex:756`) — *"Disproves Pietsch's dimension-free duality conjecture for metric entropy."*
+Claim 1 (`overview.tex:762`) — *"Disproves Pietsch's dimension-free duality conjecture for metric entropy."*
 
-Claim 2 (`overview.tex:756`) — *"Origin-symmetric convex bodies violate every proposed choice of universal constants in the
+Claim 2 (`overview.tex:762`) — *"Origin-symmetric convex bodies violate every proposed choice of universal constants in the
 conjectured comparison between covering numbers and those of the polar bodies, even when the covering
 body is a cube."*
 
 `MetricEntropyDuality` — `lean/docs/329.md:15`
 
-`lean/formalization.yaml:1463`
+`lean/formalization.yaml:1596`
 ```yaml
     - comparator_config: ComparatorChallenges/MetricEntropyDuality.json
       declaration: OAI.MetricEntropyDuality.exists_entropy_duality_counterexample_with_covers
@@ -827,11 +964,11 @@ the polar-side covering number beats the original by any prescribed factor `b`, 
 
 Claim 1 — *"Disproves stable-Morse lower bounds for nondegenerate Hamiltonian fixed points: on simply
 connected closed K\"ahler manifolds of real dimension $22$, the deficit below the stable Morse number
-is unbounded."* (`overview.tex:794`)
+is unbounded."* (`overview.tex:800`)
 
 `ArnoldCounterexample` — `lean/docs/347.md:15`
 
-`lean/formalization.yaml:999`
+`lean/formalization.yaml:1092`
 ```yaml
     - comparator_config: ComparatorChallenges/ArnoldCounterexample.json
       declaration: OAI.ArnoldCounterexample.main
@@ -853,14 +990,14 @@ manifold, one fixed-point count, and a degenerate fixed point.
 
 ### 350 — Yau's nodal conjecture: surfaces and counterexamples
 
-Claim 1 (`overview.tex:800`) — *"The upper bound fails for fixed smooth metrics in dimensions three and four, including
+Claim 1 (`overview.tex:806`) — *"The upper bound fails for fixed smooth metrics in dimensions three and four, including
 metrics on $S^3$ arbitrarily close to round."*
 
 `NodalLength` — `lean/docs/350.md:21` — no `main_results` entry.
 
 `SmoothYau` — `lean/docs/350.md:22`
 
-`lean/formalization.yaml:1659`
+`lean/formalization.yaml:1812`
 ```yaml
     - comparator_config: ComparatorChallenges/SmoothYau.json
       declaration: OAI.YauCounterexamples.sphere_two_torus_two
@@ -876,7 +1013,7 @@ theorem sphere_two_torus_two :
 
 `YauCounterexample` — `lean/docs/350.md:23`
 
-`lean/formalization.yaml:1819`
+`lean/formalization.yaml:1980`
 ```yaml
     - comparator_config: ComparatorChallenges/YauCounterexample.json
       declaration: OAI.Yau.Target.yau_nodal_set_upper_bound_counterexample
@@ -910,12 +1047,12 @@ model, not the 3- and 4-dimensional metrics claim 1 names. `NodalLength` has no 
 
 ### 361 — Counterexamples to Yau's harmonic dimension bound
 
-Claim 1 (`overview.tex:822`) — *"Disproves Yau's proposed Euclidean dimension bound for harmonic functions of integer
+Claim 1 (`overview.tex:828`) — *"Disproves Yau's proposed Euclidean dimension bound for harmonic functions of integer
 growth on manifolds with nonnegative Ricci curvature."*
 
 `HarmonicGrowth` — `lean/docs/361.md:15`
 
-`lean/formalization.yaml:1303`
+`lean/formalization.yaml:1404`
 ```yaml
     - comparator_config: ComparatorChallenges/HarmonicGrowth.json
       declaration: OAI.HarmonicCounterexample.main
@@ -991,29 +1128,29 @@ The counterexample sentence each family ships:
 Claim 100-1 (`overview.tex:276`) — *"This disproves Bang's half-area cylinder-covering bound and the stronger directionwise
 normalized conjecture in dimension three."*
 
-Claim 151-1 (`overview.tex:383`) — *"This disproves the homological entropy lower bound for general $C^1$ self-maps:
+Claim 151-1 (`overview.tex:387`) — *"This disproves the homological entropy lower bound for general $C^1$ self-maps:
 homological growth need not force positive orbit complexity."*
 
-Claim 161-1 (`overview.tex:405`) — *"Disproves Sidorenko's conjecture with a connected bipartite pattern on $35$ vertices
+Claim 161-1 (`overview.tex:409`) — *"Disproves Sidorenko's conjecture with a connected bipartite pattern on $35$ vertices
 and $66$ edges that occurs less frequently than in a random graph of the same edge density."*
 
-Claim 191-1 (`overview.tex:463`) — *"This disproves the conjectured almost-$n^{-2}$ upper bound in Heilbronn's triangle
+Claim 191-1 (`overview.tex:467`) — *"This disproves the conjectured almost-$n^{-2}$ upper bound in Heilbronn's triangle
 problem, which asks how large the smallest determined triangle can be."*
 
-Claim 192-1 (`overview.tex:465`) — *"Disproves the proposed square-root bound relating a Boolean function's linear Fourier
+Claim 192-1 (`overview.tex:469`) — *"Disproves the proposed square-root bound relating a Boolean function's linear Fourier
 coefficients to its polynomial degree."*
 
-Claim 272-1 (`overview.tex:635`) — *"A trace-preserving PPT channel on $M_{21}(\mathbb C)$ whose square is not entanglement
+Claim 272-1 (`overview.tex:639`) — *"A trace-preserving PPT channel on $M_{21}(\mathbb C)$ whose square is not entanglement
 breaking disproves Christandl\textquotesingle s PPT-square conjecture."*
 
-Claim 289-1 (`overview.tex:672`) — *"Counterexamples show that near-identity conjugacy fails for one-sided near inclusions,
+Claim 289-1 (`overview.tex:676`) — *"Counterexamples show that near-identity conjugacy fails for one-sided near inclusions,
 and that arbitrarily close norm-separable $C^*$-algebras need not be ambiently unitarily
 conjugate."*
 
-Claim 297-1 (`overview.tex:688`) — *"Thus the unrestricted compact-operator characterization fails without additional
+Claim 297-1 (`overview.tex:692`) — *"Thus the unrestricted compact-operator characterization fails without additional
 set-theoretic assumptions; the counterexample is nonseparable."*
 
-Claim 323-1 (`overview.tex:744`) — *"The assertion that every infinite-dimensional Banach space has a separable
+Claim 323-1 (`overview.tex:750`) — *"The assertion that every infinite-dimensional Banach space has a separable
 infinite-dimensional quotient can hold for all real and complex Banach spaces, whereas the continuum
 hypothesis yields counterexamples over both fields."*
 
@@ -1023,29 +1160,29 @@ Family 100 is the only one whose scope note repeats a config: 6 link occurrences
 
 ## Challenge stubs behind the population
 
-The 28 scope notes link **52** distinct configs, and each has a stub file under
-`lean/ComparatorChallenges/` carrying **56** `sorry` occurrences. Counted per scope-note link
-occurrence instead of per distinct config the same files carry 59, the 3-gap being family 100's four
+The 30 scope notes link **56** distinct configs, and each has a stub file under
+`lean/ComparatorChallenges/` carrying **68** `sorry` occurrences. Counted per scope-note link
+occurrence instead of per distinct config the same files carry 109, the 41-gap being family 100's four
 links to `CylinderCovering`. A stub is the target the release
 set itself, not a proof: it states the claim the release asked a comparator to close. The proved
-version, where one exists, is the `main_results` declaration read above — which is why 28 entries
-over 52 configs is the coverage answer, and the `sorry` count is not a failure of the manuscripts.
+version, where one exists, is the `main_results` declaration read above — which is why 32 entries
+over 56 configs is the coverage answer, and the `sorry` count is not a failure of the manuscripts.
 
 ## The bead's "21" and the shape rule's "16"
 
 The bead says "The 21 T0 counterexample-shaped families are already recorded in
-`notes/gen/reports/t0-triage.md`". The ledger's `counterexample` shape tag fires on **16** T0 families. The
-**21** is the count of counterexample families in the t0-triage reading record, which uses the broader
-phrase rule (the same rule behind the ledger's `counterex_broad` column, 74 families corpus-wide: 21
-T0, 35 T3, 18 T2). Both numbers are recorded here with the rule behind each; they are not resolved
+`notes/gen/reports/t0-triage.md`". The ledger's `counterexample` shape tag fires on **15** T0 families. The
+**20** is the count of counterexample families in the t0-triage reading record, which uses the broader
+phrase rule (the same rule behind the ledger's `counterex_broad` column, 75 families corpus-wide: 20
+T0, 37 T3, 18 T2). Both numbers are recorded here with the rule behind each; they are not resolved
 against each other, because they count different things — a keyword tag versus a read verdict.
 
 ## What has not been checked
 
 - No Lean was elaborated, no comparator was run, and no proof was checked. Every verdict is a reading
   of a statement line against an abstract sentence.
-- The 28 declarations were resolved to the statement line the entry's `file:` names. Where a
-  declaration is proved from lemmas (11 of them are), the proof body was not followed, so this record
+- The 30 declarations were resolved to the statement line the entry's `file:` names. Where a
+  declaration is proved from lemmas (13 of them are), the proof body was not followed, so this record
   says what the formalized statement *says*, not that it proves the manuscript's theorem.
 - Carrier resolution is bounded: the import walk is capped at 400 files and takes the nearest
   definition whose last dotted component matches the carrier name. A carrier defined under a
@@ -1053,9 +1190,9 @@ against each other, because they count different things — a keyword tag versus
 - Claim-to-config pairings are readings of the abstract sentence against the config name and the
   statement text. The release records no claim-to-config relation, so a pairing is an inference, not
   a recorded edge.
-- The 16 T0 families with the shape tag were not cross-checked here; the T0 reading record is
+- The 15 T0 families with the shape tag were not cross-checked here; the T0 reading record is
   `notes/gen/reports/t0-triage.md`.
-- Configs linked by scope notes outside this population, and the 191 − 28 = 163 configs named by
+- Configs linked by scope notes outside this population, and the 199 − 32 = 167 configs named by
   `main_results` that no population scope note links, were not examined.
 - Whether a `main_results` declaration's statement is the manuscript's own theorem, a specialization,
   or a companion result is judged from the statement text only; the manuscripts' theorem environments

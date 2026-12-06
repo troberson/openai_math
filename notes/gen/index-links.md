@@ -1,4 +1,4 @@
-# Index link integrity — 66,840 links checked against the shipped files, 0 broken
+# Index link integrity — 68,671 links checked against the shipped files, 0 broken
 
 Built 2026-10-07 by `notes/scripts/check_index_links.py` (report-only: it writes nothing and
 exits non-zero if any link is broken). Every count below is from a fresh run of that script, of
@@ -6,14 +6,14 @@ exits non-zero if any link is broken). Every count below is from a fresh run of 
 (the render-time report); the rule that yields each count is stated beside it. No `lake`, `lean`,
 `lake exe cache get`, or comparator run.
 
-**Headline, with the rule that yields it:** all 1,033 rendered index pages read from disk →
-66,840 markdown links extracted with a paren-balanced target scanner, each resolved against its
-page's directory → **0 broken**. Of those links, **17,795 resolve to a directory and 49,045 to a
-file**. Every shipped-file category reconciles with a fresh `build_catalog.py` parse: 721
-manuscript PDFs, 721 `build/` trees, 721 `README.md` stubs, 245 scope notes, 418 comparator
-configs (JSON and Lean side by side), 194 Lean files named by `formalization.yaml` over 185
+**Headline, with the rule that yields it:** all 1,044 rendered index pages read from disk →
+68,671 markdown links extracted with a paren-balanced target scanner, each resolved against its
+page's directory → **0 broken**. Of those links, **18,300 resolve to a directory and 50,371 to a
+file**. Every shipped-file category reconciles with a fresh `build_catalog.py` parse: 736
+manuscript PDFs, 736 `build/` trees, 736 `README.md` stubs, 249 scope notes, 426 comparator
+configs (JSON and Lean side by side), 207 Lean files named by `formalization.yaml` over 195
 module dirs, 31 verification dirs, 10 reasoning-trace stems. `CONTENTS.md`, checked with the same
-scanner in the same pass: 967 links, 722 of them `.pdf`, **0 broken**.
+scanner in the same pass: 986 links, 737 of them `.pdf`, **0 broken**.
 
 ## The regex trap, and why the baseline is 0 broken links
 
@@ -36,69 +36,69 @@ the balanced scan resolves, so the trap stays demonstrated rather than recorded.
 
 ## A link to a directory is not a link to a file
 
-17,795 of the 66,840 links resolve to a directory. They are deliberate: the index links a
+18,300 of the 68,671 links resolve to a directory. They are deliberate: the index links a
 manuscript's LaTeX tree, a verification bundle, and a Lean module directory because those are
 trees, not documents, and the index's job is to get a reader to the tree. The report separates
 them per category and names them:
 
 | Category | Links | Distinct targets | What it points at |
 |---|---|---|---|
-| `manuscript-dir` | 16,804 | 748 | `preprints/<dir>/` — the manuscript directory |
-| `latex-build-tree` | 721 | 721 | `preprints/<dir>/build/` — the LaTeX source tree |
-| `lean-dir` | 207 | 185 | the Lean module dir named by a `main_results` file path |
+| `manuscript-dir` | 17,265 | 764 | `preprints/<dir>/` — the manuscript directory |
+| `latex-build-tree` | 736 | 736 | `preprints/<dir>/build/` — the LaTeX source tree |
+| `lean-dir` | 236 | 194 | the Lean module dir named by a `main_results` file path |
 | `verification-dir` | 62 | 31 | `preprints/<dir>/verification/` — certificate bundles |
 | `index-dir` | 1 | 1 | `notes/gen/index/names/`, linked from the entry point |
 
-The remaining 49,045 links resolve to files. `verification-dir` counts 62 links over 31 dirs
+The remaining 50,371 links resolve to files. `verification-dir` counts 62 links over 31 dirs
 because each bundle is linked twice on family pages — once in the Manuscripts table, once in the
-verification section — and the registry appends one of the two; `lean-dir` counts 207 links over
-185 dirs because 15 dirs host more than one `main_results` declaration (max 6), and 7 files host
-more than one (max 6), which is why 194 files sit in 185 dirs.
+verification section — and the registry appends one of the two; `lean-dir` counts 236 links over
+194 dirs because 19 dirs host more than one `main_results` declaration (max 6), and 8 files host
+more than one (max 6), which is why 207 files sit in 195 dirs.
 
-**`manuscript-dir` is the one category whose target count exceeds the canonical count: 748
-linked of 721 shipped.** The 27 extra targets are directories the upstream merge superseded —
-every one exists on disk, none is listed as a manuscript in `notes/gen/tables/subfindings.tsv`, and all 27
-are reached only from name pages, by 1,100 links. The name layer is keyed by on-disk directory
+**`manuscript-dir` is the one category whose target count exceeds the canonical count: 764
+linked of 736 shipped.** The 28 extra targets are directories the upstream merge superseded —
+every one exists on disk, none is listed as a manuscript in `notes/gen/tables/subfindings.tsv`, and all 28
+are reached only from name pages, by 1,124 links. The name layer is keyed by on-disk directory
 names, so it reaches manuscript directories the release's own manuscript list no longer names.
 The checker prints the count with its rule:
 
 ```
-manuscript dirs linked outside the release set  27  on disk 27  links 1100
+manuscript dirs linked outside the release set  28  on disk 28  links 1124
 ```
 
 ## Category table, reconciled with a fresh parse
 
-From `python3 notes/scripts/check_index_links.py` (1,033 pages, 66,840 links, 0 broken):
+From `python3 notes/scripts/check_index_links.py` (1,044 pages, 68,671 links, 0 broken):
 
 | Category | Links | Targets | file | dir | canonical |
 |---|---|---|---|---|---|
-| `index-page` | 28,724 | 522 | 28,724 | 0 | — |
-| `manuscript-dir` | 16,804 | 748 | 0 | 16,804 | 721 linked 748 of 721 |
-| `manuscript-pdf` | 15,704 | 721 | 15,704 | 0 | 721 = canonical |
-| `latex-build-tree` | 721 | 721 | 0 | 721 | 721 = canonical |
-| `latex-source` | 721 | 721 | 721 | 0 | — |
-| `manuscript-readme` | 721 | 721 | 721 | 0 | 721 = canonical |
-| `config-json` | 720 | 418 | 720 | 0 | 418 = canonical |
-| `notes-doc` | 928 | 378 | 928 | 0 | — |
-| `tables-tsv` | 552 | 1 | 552 | 0 | — |
-| `config-lean` | 418 | 418 | 418 | 0 | 418 = canonical |
-| `lean-file` | 302 | 194 | 302 | 0 | 194 = canonical |
-| `scope-note` | 245 | 245 | 245 | 0 | 245 = canonical |
-| `lean-dir` | 207 | 185 | 0 | 207 | 185 = canonical |
+| `index-page` | 29,459 | 525 | 29,459 | 0 | — |
+| `manuscript-dir` | 17,265 | 764 | 0 | 17,265 | 736 linked 764 of 736 |
+| `manuscript-pdf` | 16,141 | 736 | 16,141 | 0 | 736 = canonical |
+| `latex-build-tree` | 736 | 736 | 0 | 736 | 736 = canonical |
+| `latex-source` | 736 | 736 | 736 | 0 | — |
+| `manuscript-readme` | 736 | 736 | 736 | 0 | 736 = canonical |
+| `config-json` | 772 | 425 | 772 | 0 | 426 linked 425 of 426 |
+| `notes-doc` | 936 | 378 | 936 | 0 | — |
+| `tables-tsv` | 560 | 1 | 560 | 0 | — |
+| `config-lean` | 430 | 425 | 430 | 0 | 426 linked 425 of 426 |
+| `lean-file` | 342 | 206 | 342 | 0 | 207 linked 206 of 207 |
+| `scope-note` | 249 | 249 | 249 | 0 | 249 = canonical |
+| `lean-dir` | 236 | 194 | 0 | 236 | 195 linked 194 of 195 |
 | `verification-dir` | 62 | 31 | 0 | 62 | 31 = canonical |
 | `trace` | 10 | 10 | 10 | 0 | 10 = canonical |
 | `index-dir` | 1 | 1 | 0 | 1 | — |
 
 `= canonical` means the number of distinct targets the index links equals the number the release
 ships, computed from a fresh parse — not from a previous run's output. Categories with no
-canonical column are index-internal. `index-page` 522 targets = 522 family pages + 0 topic
+canonical column are index-internal. `index-page` 525 targets = 525 family pages + 0 topic
 pages + 0 discipline pages + 0 name pages, and the 0 name pages are linked only from the entry
 point — family pages link no name page, the direction recorded in `notes/gen/reports/names.md`.
-`latex-source` 721 = the `main_tex` of each of the 721 manuscripts, all 721 present in
-`notes/gen/tables/sources.tsv`. `notes-doc` 378 targets = `notes/gen/reports/names.md` (551 links: one from each of the
-550 name pages and one from the entry point), the 373 `notes/gen/summaries/` pages family pages link,
+`latex-source` 736 = the `main_tex` of each of the 736 manuscripts, all 736 present in
+`notes/gen/tables/sources.tsv`. `notes-doc` 378 targets = `notes/gen/reports/names.md` (559 links: one from each of the
+558 name pages and one from the entry point), the 373 `notes/gen/summaries/` pages family pages link,
 and the 5 notes docs the entry point links (`index-design.md`, `names.md`, `topics.md`,
-`scripts/measure_names.py`). `tables-tsv` 1 targets = `notes/gen/tables/names.tsv` (551 links: one from each of the 550 name
+`scripts/measure_names.py`). `tables-tsv` 1 targets = `notes/gen/tables/names.tsv` (559 links: one from each of the 558 name
 pages and 1 from the entry point) and `notes/data/topics.tsv`
 (1 link, the entry point) — the 16 generated tables moved out of `notes/gen/index/` on `math-faz.6`,
 so the index tree carries no table and every table link leaves the tree.
@@ -106,12 +106,12 @@ so the index tree carries no table and every table link leaves the tree.
 Traces: 10 stems attributed, 10 on disk, 0 unattributed. `reasoning_traces/` ships **11 files
 over 10 stems** — the Mézard–Parisi trace ships as both `mezard-parisi-formula.pdf` and
 `.tex` — and the index links the 10 `.pdf` files, so the `.tex` companion is on disk and
-unlinked. `CONTENTS.md`'s 722 `.pdf` links are the 721 manuscript PDFs plus `overview.pdf`.
+unlinked. `CONTENTS.md`'s 737 `.pdf` links are the 736 manuscript PDFs plus `overview.pdf`.
 
 ## Coverage: the disk scan is a superset of the render-time check
 
-`build_index.py` checks its own links as it renders and reports **48,643 links checked, 0
-broken** (fresh run). The disk scan finds **66,840 links, 0 broken**. The 18,197-link difference
+`build_index.py` checks its own links as it renders and reports **49,967 links checked, 0
+broken** (fresh run). The disk scan finds **68,671 links, 0 broken**. The 18,704-link difference
 is not a discrepancy about existence — both report zero — it is the render-time registry
 under-covering the pages it writes. The registry appends one href per registered relationship
 (an edge, a canonical file); the rendered bodies emit the same target again in other tables, and
@@ -122,25 +122,25 @@ Attributed two ways, each summing to 18,094:
 
 | Page group | Pages | Scanned | Registered | Gap |
 |---|---|---|---|---|
-| name pages | 550 | 58,209 | 41,128 | 17,081 |
-| family pages | 373 | 7,114 | 6,155 | 959 |
-| topic pages | 92 | 987 | 987 | 0 |
-| discipline pages | 17 | 373 | 373 | 0 |
+| name pages | 558 | 59,804 | 42,260 | 17,544 |
+| family pages | 376 | 7,327 | 6,324 | 1,003 |
+| topic pages | 92 | 1,007 | 1,007 | 0 |
+| discipline pages | 17 | 376 | 376 | 0 |
 | entry point (`notes/gen/index/README.md`) | 1 | 157 | 0 | 157 |
 
 | Category | Scanned | Registered | Gap | Why |
 |---|---|---|---|---|
-| `index-page` | 28,724 | 12,594 | 16,130 | name pages link a family page in four tables (Families 9,819, the Manuscripts table's Family column 14,901, declaration and environment-title rows 986); the registry appends only the Families-table links, which are the 9,819 `family-name` edges. Family pages' 1,352 discipline/topic/companion links are all registered; the entry point's 149 are not registered at all. |
-| `manuscript-dir` | 16,804 | 16,083 | 721 | the Manuscripts table on each family page links the manuscript directory; the registry registers the PDF, `build/`, `README.md`, and `main_tex` for that manuscript, not the directory row. |
-| `notes-doc` | 928 | 373 | 555 | each of the 551 name pages links `notes/gen/reports/names.md`; the entry point links 4 notes docs. |
-| `tables-tsv` | 552 | 0 | 552 | each of the 551 name pages links `notes/gen/tables/names.tsv`; the entry point links 2 tables. |
-| `config-json` | 720 | 513 | 207 | family pages link a config in the Configs table (416) and again in the `main_results` table (200 declarations); the registry appends the 416. Name pages' 89 are registered. |
+| `index-page` | 29,459 | 12,882 | 16,577 | name pages link a family page in four tables (Families 9,819, the Manuscripts table's Family column 14,901, declaration and environment-title rows 986); the registry appends only the Families-table links, which are the 9,819 `family-name` edges. Family pages' 1,352 discipline/topic/companion links are all registered; the entry point's 149 are not registered at all. |
+| `manuscript-dir` | 17,265 | 16,529 | 736 | the Manuscripts table on each family page links the manuscript directory; the registry registers the PDF, `build/`, `README.md`, and `main_tex` for that manuscript, not the directory row. |
+| `notes-doc` | 936 | 373 | 563 | each of the 551 name pages links `notes/gen/reports/names.md`; the entry point links 4 notes docs. |
+| `tables-tsv` | 560 | 0 | 560 | each of the 551 name pages links `notes/gen/tables/names.tsv`; the entry point links 2 tables. |
+| `config-json` | 772 | 536 | 236 | family pages link a config in the Configs table (416) and again in the `main_results` table (200 declarations); the registry appends the 416. Name pages' 89 are registered. |
 | `verification-dir` | 62 | 31 | 31 | each bundle is linked twice in the bodies, registered once. |
 | `index-dir` | 1 | 0 | 1 | the entry point's link to `names/`. |
 
 Every other category has gap 0: scanned links equal registered links. So the render-time check is
-a subset that passes; the disk check is the full set and also passes. The 18,197 surplus links are
-all verified by the disk scan, and 17,081 of them (94%) sit on name pages, which is where the
+a subset that passes; the disk check is the full set and also passes. The 18,704 surplus links are
+all verified by the disk scan, and 17,544 of them (94%) sit on name pages, which is where the
 tables repeat targets.
 
 ## The basename invariant the table move made
@@ -152,10 +152,10 @@ both trees carry it, and a link that looks like it resolves can resolve into the
 checker prints the pass with its rule:
 
 ```
-basename collisions (notes/index vs notes/tables)  0  over 1027 index basenames and 24 table basenames
+basename collisions (notes/index vs notes/tables)  0  over 1038 index basenames and 24 table basenames
 ```
 
-The index tree carries 1,027 distinct file basenames over 1,033 pages and `notes/gen/tables/` carries
+The index tree carries 1,038 distinct file basenames over 1,044 pages and `notes/gen/tables/` carries
 24; the pass reports 0 shared, and 6 basenames are shared *inside* the index tree — 6 discipline
 names are also topic terms, so `disciplines/differential-geometry.md` and
 `topics/differential-geometry.md` share a basename. That is benign: links are relative, so there is
@@ -225,7 +225,7 @@ defects:
 - **`reasoning_traces/mezard-parisi-formula.tex` is unlinked** by the index (the `.pdf` twin is
   linked). The file's existence is confirmed; nothing checks that a trace's `.tex` companion
   should be linked.
-- **`overview.pdf` is inside the 722 `.pdf` links in `CONTENTS.md`** (721 manuscripts + 1). The
+- **`overview.pdf` is inside the 737 `.pdf` links in `CONTENTS.md`** (736 manuscripts + 1). The
   checker reports the total, not the split; the split is stated here from the same run.
 - **Only markdown link syntax is parsed.** A bare URL in angle brackets without `](`, an HTML
   `<a href>`, or a reference-style link `[text][ref]` would be invisible to the scanner; none are

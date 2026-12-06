@@ -7,10 +7,10 @@ verified pass, or a verified citation target beyond the file-existence checks st
 report the script prints is the test; every count below is reproducible by the command in its row,
 and quote a number with the rule that yields it.
 
-**Scope.** Every `preprints/` scan is restricted to the **721** manuscript directories the release
+**Scope.** Every `preprints/` scan is restricted to the **736** manuscript directories the release
 lists in `CONTENTS.md`, not to every directory under `preprints/`. Upstream keeps a superseded
 edition of a revised manuscript beside its replacement, and a withdrawn manuscript's directory beside
-its notice: **751** directories on disk = **721** listed + **27** superseded + **3** withdrawal
+its notice: **767** directories on disk = **736** listed + **28** superseded + **3** withdrawal
 notices. A directory walk would count a superseded edition's bibliography a second time. The
 whole-tree counts are printed in the report and are not written to the TSV.
 
@@ -18,21 +18,21 @@ whole-tree counts are printed in the report and are not written to the TSV.
 
 | Edge | Count | What the edge is not |
 |---|---|---|
-| family→manuscript | **721** | A published link, not a claim the manuscript is formalized, read, or correct |
-| manuscript→formalized | **175** of 719 | A source-level declaration under `review: status: unchecked` |
-| family→scope note | **245** of 372 | Release prose stating exclusions, not a certification |
-| scope note→comparator statement | **433** | A link to a statement file, not a comparator pass |
-| comparator config→statement+solution | **418** | A statement/solution pair on disk, not a run |
-| family→main_results declaration | **208** | The release's own list, not a verification |
-| formalization→declared library | **30** | A declared pin, not a buildable pin |
-| formalization→observed import root | **12** | Direct imports over `lean/OAI/`, not the transitive closure |
-| manuscript→bibliography entry | **12,957** | Shipped entries, not checked references |
-| manuscript→corpus manuscript (bib href) | **396** | What the release chose to cite, not importance |
-| manuscript→corpus manuscript (body href) | **212** | An in-text pointer, not a dependency |
+| family→manuscript | **736** | A published link, not a claim the manuscript is formalized, read, or correct |
+| manuscript→formalized | **185** of 719 | A source-level declaration under `review: status: unchecked` |
+| family→scope note | **249** of 372 | Release prose stating exclusions, not a certification |
+| scope note→comparator statement | **464** | A link to a statement file, not a comparator pass |
+| comparator config→statement+solution | **426** | A statement/solution pair on disk, not a run |
+| family→main_results declaration | **226** | The release's own list, not a verification |
+| formalization→declared library | **35** | A declared pin, not a buildable pin |
+| formalization→observed import root | **21** | Direct imports over `lean/OAI/`, not the transitive closure |
+| manuscript→bibliography entry | **13,295** | Shipped entries, not checked references |
+| manuscript→corpus manuscript (bib href) | **431** | What the release chose to cite, not importance |
+| manuscript→corpus manuscript (body href) | **239** | An in-text pointer, not a dependency |
 | abstract→companion family | **2** | An abstract naming a sibling, not a citation |
 | abstract→"companion" wording | **9** | A word, creating no edge |
 | family→reasoning trace | **10** | Release attribution, not evidence the trace is the proof |
-| named-in-title | **153** of 372 | A property of catalog prose, not of the literature |
+| named-in-title | **154** of 372 | A property of catalog prose, not of the literature |
 | cited-in-bib | **11** of 372 | A title-phrase proxy; a miss is not evidence of no impact |
 | mentioned-in-body | **10** of 372 | A shared phrase can be not-a-reference |
 | family→MSC code | **0** | Negative: no classification vocabulary exists to read |
@@ -41,32 +41,32 @@ whole-tree counts are printed in the report and are not written to the TSV.
 | manuscript→verification bundle | **31** | A certificate bundle, not a theorem check |
 | family→notes summary page | **0** | Our artifact, not part of the release |
 
-## 433 vs 418: link occurrences, not missing files
+## 464 vs 430: link occurrences, not missing files
 
-`lean/docs/*.md` (244 files) contain **433** occurrences of `](../ComparatorChallenges/<name>.lean)`
-and **418** distinct config names. The 15 extra occurrences are the same config linked twice
-**inside one doc** — 8 docs: `071, 079, 100, 115, 134, 274, 275, 293`. **0** configs are linked by more
-than one family's doc, so the 418 configs are partitioned by family, not shared.
+`lean/docs/*.md` (248 files) contain **464** occurrences of `](../ComparatorChallenges/<name>.lean)`
+and **430** distinct config names. The 34 extra occurrences are the same config linked twice
+**inside one doc** — 13 docs: `071, 079, 100, 107, 109, 115, 130, 134, 274, 275, 293, 379, 380`. **5** configs are linked by more
+than one family's doc, so the 430 configs are partitioned by family, not shared.
 
-The ledger's `chal` column is the per-doc **deduped** count, so it sums to **418** while this row
-counts **433**. Both are correct for their rule; the generator report line is `challenges 418`.
-Docs link `.lean` and never `.json`; **0** of the 418 `.json` files are unlinked and **0** linked
+The ledger's `chal` column is the per-doc **deduped** count, so it sums to **430** while this row
+counts **464**. Both are correct for their rule; the generator report line is `challenges 430`.
+Docs link `.lean` and never `.json`; **1** of the 426 `.json` files are unlinked and **1** linked
 targets are absent from disk.
 
-## 208 / 192 / 138: the main_results layer
+## 226 / 200 / 142: the main_results layer
 
-`lean/formalization.yaml` → `status.main_results` carries **208** `comparator_config:` entries over
-**192** unique configs — **16** repeated entries across **8** configs (`ComparatorChallenges/`
+`lean/formalization.yaml` → `status.main_results` carries **226** `comparator_config:` entries over
+**200** unique configs — **26** repeated entries across **8** configs (`ComparatorChallenges/`
 `EgyptianFractions` ×3, `MatrixMultiplication` ×3, `TraceIdealTransportSupport` ×3,
 `GaussianReplacement` ×2, `IndependentProducts` ×2, `SmoothYau` ×2, `OneTapeSpace` ×2,
-`UniformFourier` ×2). **138** families have ≥1 entry, and the ledger `mainres` column sums to 192 so
+`UniformFourier` ×2). **142** families have ≥1 entry, and the ledger `mainres` column sums to 200 so
 no config is shared between families.
 
-The bead spec's "168 families with `mainres>0`" is **not reproduced**; the measured figure is 138.
+The bead spec's "168 families with `mainres>0`" is **not reproduced**; the measured figure is 142.
 
 **The main_results set is one family away from the formalized set, and the gap is a release defect.**
-138 families have a `main_results` entry; **138** have a formalized manuscript (175 manuscripts).
-`mainres`−formalized = **1** family: **342** (Donaldson's tamed-to-compatible conjecture), and
+142 families have a `main_results` entry; **141** have a formalized manuscript (185 manuscripts).
+`mainres`−formalized = **2** family: **342** (Donaldson's tamed-to-compatible conjecture), and
 formalized−`mainres` = **1**. Family 342's `sources:` entry
 (`lean/formalization.yaml:684`) names
 `preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf`, which is the
@@ -78,31 +78,30 @@ that quotes both is quoting one signal plus one defect.
 
 ## The manuscript→manuscript layer is the href, not the title
 
-The release cites its own preprints by URL. In the 12,957 bibliography entries owned by listed
-manuscripts, **396** contain the literal string `OpenAI Math Release`; **394** resolve to a shipped
-PDF through `\href{…/preprints/<dir>/<file>.pdf}` (**0** unresolved). Those edges span **269** target
-directories over **156 of 373 families**, from **260** citing directories: **287** point at a
-manuscript of the same family, **107** cross a family boundary.
+The release cites its own preprints by URL. In the 13,295 bibliography entries owned by listed
+manuscripts, **431** contain the literal string `OpenAI Math Release`; **429** resolve to a shipped
+PDF through `\href{…/preprints/<dir>/<file>.pdf}` (**0** unresolved). Those edges span **281** target
+directories over **160 of 376 families**, from **267** citing directories: **307** point at a
+manuscript of the same family, **122** cross a family boundary.
 
-Body text adds a second, smaller layer: **212** `\href{…/preprints/…}` occurrences in `.tex`, over
-**147** target directories spanning **84** families, from **129** citing directories. All 147 body
+Body text adds a second, smaller layer: **239** `\href{…/preprints/…}` occurrences in `.tex`, over
+**159** target directories spanning **87** families, from **137** citing directories. All 159 body
 targets are listed manuscripts.
 
-**No listed manuscript cites a superseded edition.** Over the listed scope, **0** of the 394 resolved
+**No listed manuscript cites a superseded edition.** Over the listed scope, **0** of the 429 resolved
 bib hrefs point at a directory outside the 719. Over the whole tree (superseded editions' own
-bibliographies included) the same scan resolves **435** hrefs, of which **22** point at **16**
+bibliographies included) the same scan resolves **470** hrefs, of which **22** point at **16**
 superseded editions. The superseded-target citations live only inside superseded editions, which is
 why scoping the inventory to listed manuscripts loses nothing and removes a double count.
 
-Most-cited target families (bib href edges): **034** (19), **260** (18), **068** (14), **033** (12),
-**227** (11), **238** (10), **376** (9), **331** (7), **215** (6), **090** (6).
+Most-cited target families (bib href edges): **379** (20), **034** (19), **260** (18), **068** (14), **033** (12), **227** (11), **238** (10), **376** (9), **130** (7), **331** (7).
 
 This is the measurement that makes intra-release consequence measurable. `notes/gen/reports/conjecture-standing.md`,
 the `AGENTS.md` dev tip, and the `corpus-finding-surprise-ranking` skill all conclude from
 "only 14 of 372 family titles appear in the corpus's `.bib` files" that the manuscripts do not cite
 each other, so intra-corpus consequence is unmeasurable. The **count** reproduces (see the section
-below); the **conclusion** does not follow. The same corpus carries 394 resolved manuscript→manuscript
-citation edges reaching 156 families, because the release cites by URL and a title phrase is not how a
+below); the **conclusion** does not follow. The same corpus carries 429 resolved manuscript→manuscript
+citation edges reaching 160 families, because the release cites by URL and a title phrase is not how a
 citation is written. What is unmeasurable is the *type* of each edge, not its existence. All three
 documents are corrected in the same pass as this record.
 
@@ -114,9 +113,9 @@ All three normalize the family title the same way — lowercase alphanumerics, s
 
 | Relation | Text searched | Cross-family | Including own-family |
 |---|---|---|---|
-| named-in-title | `overview.tex` `\resultentry` arg 2 | **153** of 373 | — |
-| cited-in-bib | `preprints/**/*.bib` | **11** of 373 | 21 |
-| mentioned-in-body | `preprints/**/*.tex` | **10** of 373 | 108 |
+| named-in-title | `overview.tex` `\resultentry` arg 2 | **154** of 376 | — |
+| cited-in-bib | `preprints/**/*.bib` | **11** of 376 | 21 |
+| mentioned-in-body | `preprints/**/*.tex` | **10** of 376 | 108 |
 
 `cited-in-bib`: **001, 003, 006, 038, 066, 086, 109, 145, 202, 231, 312**. Each was read and
 validated as a genuine citation — the entry reads e.g. `{Milne's rationality conjecture for abelian
@@ -142,10 +141,10 @@ reproducible by the same command as every other number here.
 
 The count is a measurement of a rule, and the rule has two defects that the prose did not record:
 
-- **Scope.** The two globs reach **418 of the 501** listed-manuscript `.bib` files; the 83 at depth 4
+- **Scope.** The two globs reach **425 of the 508** listed-manuscript `.bib` files; the 83 at depth 4
   (`preprints/*/*/*/*.bib`) are outside it.
 - **No ownership test.** It counts a title appearing in *any* bibliography, including the owning
-  family's own. Under the same title rule over all 501 listed files: **16** families, **11**
+  family's own. Under the same title rule over all 508 listed files: **16** families, **11**
   cross-family.
 
 Measured 2026-10-08 over the listed scope, all three knobs at once (title rule × corpus text × file
@@ -153,14 +152,14 @@ scope):
 
 | Title rule | Corpus text | `.bib` scope | Any family | Cross-family |
 |---|---|---|---|---|
-| 6-token prefix | lowercased | 418 (depth ≤3) | **13** ← the recorded figure | 9 |
-| 6-token prefix | lowercased | 501 (all listed) | 16 | 11 |
+| 6-token prefix | lowercased | 425 (depth ≤3) | **13** ← the recorded figure | 9 |
+| 6-token prefix | lowercased | 508 (all listed) | 16 | 11 |
 | 6-token prefix | normalized | 417 | 2 | 1 |
 | 6-token prefix | normalized | 500 | 2 | 1 |
 | normalized full title | lowercased | 417 | 4 | 3 |
 | normalized full title | lowercased | 500 | 5 | 4 |
 | normalized full title | normalized | 417 | 20 | 10 |
-| normalized full title | normalized | 501 | **21** | **11** ← shipped `cited-in-bib` |
+| normalized full title | normalized | 508 | **21** | **11** ← shipped `cited-in-bib` |
 
 The last row is the rule shipped in `notes/gen/tables/links.tsv`; the first row is the recorded 14. Normalizing
 the corpus is the dominant knob — it is what turns punctuation-bearing titles into matchable phrases,
@@ -171,19 +170,19 @@ lowercased corpus 10 / 9; verbatim case-sensitive over the raw corpus 12 / 9; ve
 only (brace-balanced), verbatim ci 15 / 11; `title={}` field only, normalized 23 / 12.
 
 So the recorded figure is not a phantom, and the conclusion drawn from it is unchanged: the
-title-phrase layer reaches 11 cross-family families while the href layer reaches 107 so the proxy
+title-phrase layer reaches 11 cross-family families while the href layer reaches 122 so the proxy
 under-counts citations by an order of magnitude. What changes is the reason to give. Quote 13 with its
-rule and its 418-file scope, and quote 11 with the normalized rule and the 501-file scope.
+rule and its 425-file scope, and quote 11 with the normalized rule and the 508-file scope.
 
 ## Negatives, stated as measurements
 
 - **0** MSC codes anywhere. Rule: `MSC 20xx | \msc | mscclass | "Mathematics Subject Classification"
-  | Primary nnXxx` over 8,233 files (7,731 `.tex` + 501 `.bib` + `overview.tex`). A bare `\bMSC\b`
+  | Primary nnXxx` over 8,521 files (8,012 `.tex` + 508 `.bib` + `overview.tex`). A bare `\bMSC\b`
   scan is **not** this rule: case-sensitively it returns **0** hits, and case-insensitively **1** hit
   in **1** file — `type = {MSc thesis}` in
   `preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/build/references/references.bib`.
-- **0** `keywords =` fields in 12,957 bibliography entries.
-- `\keywords` in **12** of 721 manuscript directories (1.7%).
+- **0** `keywords =` fields in 13,295 bibliography entries.
+- `\keywords` in **12** of 736 manuscript directories (1.6%).
 - **2** companion edges: `001→032`, `002→006`. The pattern is
   `result (\d{3})` at **`notes/scripts/build_catalog.py:95`** — the bead spec cites line 267 and the
   pre-refactor file carried it at 308, both stale. **9** families use the word "companion" in an
@@ -192,26 +191,26 @@ rule and its 418-file scope, and quote 11 with the normalized rule and the 501-f
 
 ## Not checked
 
-- **No citation was read past its entry.** The 396 release-labelled entries were matched by string
+- **No citation was read past its entry.** The 431 release-labelled entries were matched by string
   and their hrefs resolved against disk; none was checked for a correct author, year, title, or venue,
   and the 11 validated `cited-in-bib` cases were read as entry text, not verified against the work.
-- The 107 cross-family citation edges are **not** typed. Why a manuscript cites another — builds-on,
+- The 122 cross-family citation edges are **not** typed. Why a manuscript cites another — builds-on,
   contrasts-with, refutes, acknowledges — is not recorded anywhere in the release, and this inventory
   does not infer it.
 - `mentioned-in-body` is a phrase match over normalized text with no boundary test for abbreviations
   or translations, so a hit can be a shared term. The 10 cross-family hits were not individually read;
   **032** is new to the list and unread.
-- The 212 body hrefs were counted as occurrences, not deduped to edges; a manuscript linking the same
+- The 239 body hrefs were counted as occurrences, not deduped to edges; a manuscript linking the same
   target twice counts twice here, unlike the bib layer.
-- Bibliography coverage is **495 of 721** manuscript directories. The 226 directories with no `.bib`
+- Bibliography coverage is **502 of 736** manuscript directories. The 234 directories with no `.bib`
   were not checked for a bibliography in another format.
-- The 12,957 entries are counted by `^@[A-Za-z]+`; entries in commented-out blocks are included, and
+- The 13,295 entries are counted by `^@[A-Za-z]+`; entries in commented-out blocks are included, and
   no check was made that each parses as a BibTeX entry.
 - Import roots are direct statements over `lean/OAI/` only. `lean/docs/` ships no `.lean`, and
   imports inside vendored upstream trees were not inspected — `.lake/packages` is absent.
 - Whether the 31 verification directories verify anything is not measured; family 318's
   `SUPPORT-COVERAGE.md` names artifacts that do not exist on disk.
-- The 27 superseded editions and 3 withdrawal notices are counted in the report census and excluded
+- The 28 superseded editions and 3 withdrawal notices are counted in the report census and excluded
   from every TSV row; their internal bibliographies were not read.
 - The `not_meaning` column is a reading of what the release asserts, not an audit of whether the
   assertion holds.

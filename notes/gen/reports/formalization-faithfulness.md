@@ -31,13 +31,13 @@ specific to one library.
 
 ## The measured surface
 
-Over the **207** `main_results` entries over **191** unique configs:
+Over the **225** `main_results` entries over **199** unique configs:
 
-- **191** of the 191 declarations resolve to a statement in the file the yaml names.
-- **61** of the 191 statements are opaque: the type is a name that must be opened, not a formula.
-  All **61** carriers resolve through the declaration file's import closure.
-- Carrier bodies: min **1** line, median **6**, max **17**, sum **417** lines.
-- **51** of the **61** carriers carry at least one integer literal; **126** distinct literals in total.
+- **199** of the 199 declarations resolve to a statement in the file the yaml names.
+- **63** of the 199 statements are opaque: the type is a name that must be opened, not a formula.
+  All **63** carriers resolve through the declaration file's import closure.
+- Carrier bodies: min **1** line, median **6**, max **17**, sum **448** lines.
+- **53** of the **63** carriers carry at least one integer literal; **133** distinct literals in total.
 
 So the content of a formalized claim is not readable from the `theorem main :` line. It sits in a `def`
 reached through imports, and the import closure is where the claim's hypotheses live. Two rules had to
@@ -61,7 +61,7 @@ noncomputable def MainClaim : Prop := by
 ```
 
 A carrier rule that allows `private` and `protected` but not `noncomputable` reads this as missing.
-Measured over the 28-family counterexample population, neither widening adds a row, so
+Measured over the 30-family counterexample population, neither widening adds a row, so
 `notes/gen/reports/counterexample-crosscheck.md`'s counts are unchanged by them.
 
 ## The numeric pairing
@@ -72,7 +72,7 @@ integer and fraction literals inside its `theorem`/`maintheorem`/`thm` environme
 `\frac{4}{3}` normalized to exact rationals; the Lean side is the same over the carrier body. Signs are
 dropped on both sides, so `m+4` and `m+5` compare as 4 and 5.
 
-Over the **61** carriers, all **61** have a scope-note family: **1** exact, **31** lean-subset,
+Over the **63** carriers, all **63** have a scope-note family: **1** exact, **33** lean-subset,
 **15** overlap, **2** disjoint, **10** carriers with no literal, **2** families with no headline
 literal.
 
@@ -156,7 +156,7 @@ statement sees two different inequalities, and both are correct.
 
 The paper's second signature is a quantifier-scope change: prose says "for a.e. `t`", Lean says for all
 `t`. This catalog has little of the prose side to change. Over the 719 listed manuscripts there are
-**2,298** theorem environments; **49** carry an `a.e.`-style phrase (`a.e.`, `almost every`,
+**2,399** theorem environments; **49** carry an `a.e.`-style phrase (`a.e.`, `almost every`,
 `almost all`, `a.s.`, `measure zero`, `null set`), over **32** families. **20** of those 32 families
 have a scope-note config; the 20 link **55** configs, of which **20** have a `main_results` entry and
 **35** have none.

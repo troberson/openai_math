@@ -10,8 +10,8 @@ drift. Pages are rendered by `python3 notes/scripts/build_index.py` into `notes/
 `lake`, `lean`, `lake exe cache get`, or comparator run.
 
 Headline, with the rule that yields it: **92 patterns matched case-insensitively against the title,
-abstract, scope-note text, and derived Lean file paths of the 373 catalogued families → 987
-family-topic assignments over 373 families, 0 families uncovered, 4 terms with no hit.**
+abstract, scope-note text, and derived Lean file paths of the 376 catalogued families → 1007
+family-topic assignments over 376 families, 0 families uncovered, 4 terms with no hit.**
 
 ## What a topic is, and what it is not
 
@@ -19,10 +19,10 @@ A family has four searchable texts, and a term hits a family when its pattern ma
 
 | Layer | Text | Families with the text |
 |---|---|---|
-| title | the 2nd argument of the family's `\resultentry` in `overview.tex` | 373 |
-| abstract | the 3rd argument of the same entry | 373 |
-| scope | the text of `lean/docs/<NNN>.md` | 245 |
-| path | Lean file paths reached from the family's comparator configs through `formalization.yaml` `main_results`, plus the Lean module dir names | 138 |
+| title | the 2nd argument of the family's `\resultentry` in `overview.tex` | 376 |
+| abstract | the 3rd argument of the same entry | 376 |
+| scope | the text of `lean/docs/<NNN>.md` | 249 |
+| path | Lean file paths reached from the family's comparator configs through `formalization.yaml` `main_results`, plus the Lean module dir names | 142 |
 
 - **A term's yield is the number of families with at least one hit**, counted once per family
   however many layers hit. Per-layer counts are reported separately because they are not the same
@@ -40,8 +40,8 @@ A family has four searchable texts, and a term hits a family when its pattern ma
 ## Why the vocabulary is curated, not derived
 
 The release ships no topic vocabulary to derive from and nothing to validate a derived term
-against: **0 MSC codes over 8,233 files, 0 `keywords` fields over 12,957 bibliography entries,
-`\keywords` defined in 12 of 721 manuscript directories** (all three measured by
+against: **0 MSC codes over 8,521 files, 0 `keywords` fields over 13,295 bibliography entries,
+`\keywords` defined in 12 of 736 manuscript directories** (all three measured by
 `python3 notes/scripts/extract_links.py`). Word-frequency probing is useless here for a second
 reason: the corpus names results by conjecture and by model, not by generic subject words. Its PDE
 families are "Boltzmann nonuniqueness", "the hot spots conjecture", "De Giorgi's conjecture in
@@ -59,27 +59,27 @@ the 372 families, as printed by `python3 notes/scripts/measure_topics.py`.
 
 | Term | fams | T | A | S | P |
 |---|---|---|---|---|---|
-| graph-theory | 43 | 14 | 37 | 34 | 3 |
-| algebraic-topology | 43 | 10 | 29 | 22 | 0 |
-| algebraic-geometry | 35 | 30 | 34 | 8 | 1 |
-| manifolds | 31 | 4 | 31 | 8 | 1 |
+| graph-theory | 45 | 14 | 39 | 36 | 3 |
+| algebraic-topology | 44 | 10 | 30 | 23 | 0 |
+| algebraic-geometry | 37 | 30 | 34 | 10 | 1 |
+| manifolds | 32 | 4 | 31 | 9 | 1 |
 | riemannian-geometry | 29 | 10 | 26 | 17 | 0 |
-| complexity-theory | 29 | 17 | 22 | 20 | 3 |
+| complexity-theory | 30 | 17 | 23 | 21 | 4 |
 | group-theory | 27 | 15 | 26 | 16 | 1 |
-| metric-geometry | 25 | 10 | 19 | 21 | 3 |
-| algorithms | 25 | 2 | 11 | 16 | 0 |
+| metric-geometry | 26 | 10 | 19 | 22 | 3 |
+| algorithms | 27 | 2 | 13 | 18 | 0 |
 | operator-algebras | 24 | 20 | 21 | 19 | 1 |
-| computability | 23 | 3 | 13 | 11 | 12 |
-| complex-geometry | 21 | 7 | 19 | 5 | 3 |
+| computability | 24 | 3 | 13 | 13 | 14 |
+| complex-geometry | 20 | 7 | 19 | 4 | 3 |
 | mathematical-physics | 21 | 16 | 19 | 8 | 2 |
 | statistical-mechanics | 21 | 15 | 19 | 9 | 2 |
-| convex-geometry | 20 | 12 | 12 | 16 | 3 |
+| convex-geometry | 21 | 12 | 13 | 17 | 3 |
 | curves | 17 | 2 | 17 | 3 | 1 |
-| harmonic-analysis | 17 | 13 | 13 | 12 | 1 |
+| harmonic-analysis | 18 | 13 | 14 | 13 | 1 |
 | measure-theory | 17 | 2 | 10 | 10 | 0 |
 | partial-differential-equations | 18 | 16 | 12 | 9 | 0 |
 | disordered-systems | 16 | 10 | 11 | 12 | 1 |
-| functional-analysis | 16 | 5 | 11 | 13 | 1 |
+| functional-analysis | 17 | 5 | 11 | 14 | 1 |
 | surfaces | 16 | 8 | 13 | 7 | 1 |
 | spectral-theory | 15 | 2 | 9 | 9 | 0 |
 | banach-spaces | 13 | 10 | 13 | 11 | 2 |
@@ -87,11 +87,11 @@ the 372 families, as printed by `python3 notes/scripts/measure_topics.py`.
 | logic | 13 | 7 | 13 | 10 | 2 |
 | planar-maps-and-lattice-models | 13 | 9 | 13 | 4 | 1 |
 | quantum-theory | 15 | 8 | 13 | 8 | 1 |
-| symplectic-geometry | 12 | 8 | 10 | 6 | 1 |
+| symplectic-geometry | 13 | 8 | 11 | 7 | 1 |
 | condensed-matter | 11 | 9 | 10 | 6 | 1 |
 | conformal-universality | 11 | 11 | 9 | 3 | 0 |
 | dynamical-systems | 11 | 8 | 6 | 7 | 0 |
-| primes | 11 | 6 | 10 | 6 | 1 |
+| primes | 13 | 6 | 10 | 8 | 1 |
 | probability | 11 | 6 | 8 | 7 | 1 |
 | quantum-information | 11 | 6 | 7 | 9 | 0 |
 | diophantine-equations | 10 | 5 | 10 | 6 | 0 |
@@ -117,7 +117,7 @@ the 372 families, as printed by `python3 notes/scripts/measure_topics.py`.
 | potential-theory | 7 | 2 | 4 | 6 | 0 |
 | probabilistic-combinatorics | 7 | 5 | 6 | 7 | 0 |
 | additive-combinatorics | 6 | 4 | 5 | 4 | 0 |
-| geometric-measure-theory | 6 | 2 | 5 | 3 | 0 |
+| geometric-measure-theory | 7 | 2 | 5 | 4 | 0 |
 | quantum-computing | 6 | 6 | 5 | 4 | 0 |
 | random-graphs | 6 | 2 | 3 | 3 | 0 |
 | sampling-and-counting | 6 | 4 | 3 | 6 | 0 |
@@ -126,7 +126,7 @@ the 372 families, as printed by `python3 notes/scripts/measure_topics.py`.
 | modularity | 5 | 5 | 5 | 0 | 0 |
 | spin-glasses | 5 | 5 | 4 | 3 | 0 |
 | calculus-of-variations | 5 | 2 | 3 | 4 | 0 |
-| convex-optimization | 4 | 3 | 4 | 3 | 0 |
+| convex-optimization | 5 | 4 | 4 | 4 | 0 |
 | elliptic-curves | 4 | 1 | 4 | 0 | 0 |
 | galois-theory | 4 | 1 | 3 | 2 | 0 |
 | kinetic-theory | 4 | 4 | 3 | 3 | 1 |
@@ -139,12 +139,12 @@ the 372 families, as printed by `python3 notes/scripts/measure_topics.py`.
 | game-theory | 3 | 2 | 2 | 2 | 0 |
 | matroids | 3 | 3 | 3 | 3 | 2 |
 | minimal-surfaces | 3 | 3 | 3 | 0 | 0 |
-| formal-languages | 2 | 1 | 2 | 1 | 0 |
+| formal-languages | 3 | 1 | 3 | 2 | 0 |
 | hilbert-problems | 2 | 2 | 2 | 1 | 0 |
 | hypergraphs | 2 | 1 | 2 | 2 | 0 |
 | combinatorial-games | 1 | 1 | 1 | 1 | 0 |
 | fluid-dynamics | 1 | 1 | 0 | 1 | 0 |
-| knot-theory | 1 | 1 | 1 | 0 | 0 |
+| knot-theory | 2 | 1 | 2 | 1 | 0 |
 | random-matrices | 1 | 1 | 0 | 0 | 0 |
 | ricci-flow | 1 | 0 | 1 | 0 | 0 |
 | automorphic-forms | 0 | 0 | 0 | 0 | 0 |
@@ -154,7 +154,7 @@ the 372 families, as printed by `python3 notes/scripts/measure_topics.py`.
 
 ## Coverage
 
-- **families covered 373 of 373, uncovered 0.** Coverage grew by adding pattern *alternatives* to
+- **families covered 376 of 376, uncovered 0.** Coverage grew by adding pattern *alternatives* to
   existing terms, never by adding terms. Three alternatives are load-bearing for coverage, measured
   by ablating each one from its pattern and re-measuring: `irrationalit` in `diophantine-equations`
   is the only reason **017** ("The irrationality exponent of $\pi$ is $2$") has a topic; `sensitivit`
@@ -169,15 +169,15 @@ the 372 families, as printed by `python3 notes/scripts/measure_topics.py`.
   covering 113 and 115; that is false. 113 ("Approximate counting and the perfect-matching entropy
   conjecture") carries 7 topics and 115 ("Sampling and counting contingency tables with arbitrary
   margins") carries 2, none of them `algebraic-geometry`.
-- **topics per family 1:92 2:101 3:89 4:53 5:21 6:13 7:2 8:1 9:1** — median **2**, mean 2.65, so a
+- **topics per family 1:92 2:101 3:89 4:55 5:20 6:14 7:2 8:1 9:1 11:1** — median **2**, mean 2.68, so a
   family typically sits on the boundary of two of these terms. 92 families carry exactly one topic.
   The 9-topic family is **211** ("Geometry, diffusion, and spectra of random planar maps":
   graph-theory, metric-geometry, statistical-mechanics, spectral-theory, surfaces,
   planar-maps-and-lattice-models, quantum-theory, probability, fractal-geometry) and the 8-topic
   family is **281** ("QAOA optimality for the SK model").
-- **yield histogram 0:4 1:5 2:3 3:5 4:8 5:5 6:5 7:8 8:6 9:4 10:4 11:6 12:1 13:4 15:2 16:3 17:3
-  18:1 20:1 21:3 23:1 24:1 25:2 27:1 29:2 31:1 35:1 43:2.** **17** terms have a yield of 3 or less
-  and 9 have a yield of 1 or less; those are thin topics, kept and labelled as thin, not merged
+- **yield histogram 0:4 1:4 2:3 3:6 4:7 5:6 6:4 7:9 8:6 9:4 10:4 11:5 13:6 15:2 16:2 17:3 18:2
+  20:1 21:3 24:2 26:1 27:2 29:1 30:1 32:1 37:1 44:1 45:1.** **17** terms have a yield of 3 or less
+  and 8 have a yield of 1 or less; those are thin topics, kept and labelled as thin, not merged
   away.
 
 ## Four measured negatives
@@ -313,7 +313,7 @@ python3 notes/scripts/build_index.py               # renders notes/gen/index/top
   reading pass read the *flagged families of the terms being narrowed*, not all 978 pairs, so a
   listing is a keyword floor.
 - **The path layer is derived.** It exists for 136 families, through scope-note config links into
-  `formalization.yaml` `main_results`. For the other 235 families the path layer is empty, so a
+  `formalization.yaml` `main_results`. For the other 234 families the path layer is empty, so a
   family can only be reached through prose.
 - **Topic coverage is not topic quality.** 372 of 372 families carry a topic because three pattern
   alternatives (`irrationalit`, `sensitivit`, `anticanonical`) each close coverage for exactly one
