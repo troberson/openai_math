@@ -52,7 +52,13 @@ SUFFIX = "-lean4341.patch"
 
 ANCHOR = re.compile(r"`([\w./+-]+):(\d+)`")
 BARE = re.compile(r"`:(\d+)`")
-BLOCKQUOTE = re.compile(r"^> `([\w./+-]+\.\w+):(\d+): (.*)`\s*$")
+# The fence is a run of one or two backticks and the space after the line number is optional. The
+# old pattern required a single backtick *and* a space, so it matched 7 of the page's 10
+# blockquotes: the three lakefile-comment citations start with `--` and carry no space, and the one
+# quoting `post_update` carries a backtick that forces a two-backtick fence. An unmatched
+# blockquote is an unchecked citation, which is the failure mode this pass exists to prevent.
+BLOCKQUOTE = re.compile(
+    r"^> (?P<fence>`{1,2})(?P<rel>[\w./+-]+\.\w+):(?P<at>\d+): ?(?P<q>.*)(?P=fence)\s*$")
 SPAN = re.compile(r"`([^`\n]+)`")
 REQUIRE = re.compile(
     r'^require\s+(?:«(?P<l1>[^»]+)»|(?P<l2>[A-Za-z0-9_.\-]+))\s+from\s+git\s*\n'
@@ -97,6 +103,22 @@ def requires():
             "line": line,
         })
     return out
+
+
+SHARED_LAST = "-- Declare shared dependencies last"
+
+
+def shared_last_line(text):
+    """The line of the lakefile comment that introduces the trailing require block.
+
+    The block's start is located by this comment, never by a line number: the page used to carry a
+    `>= 73` threshold, and the merge inserted five requires *above* the comment, so a fixed number
+    swept four libraries the comment does not introduce.
+    """
+    hits = [i for i, ln in enumerate(text.split("\n"), 1) if SHARED_LAST in ln]
+    if len(hits) != 1:
+        raise ValueError(f"shared-deps comment occurs on {len(hits)} lines, expected 1")
+    return hits[0]
 
 
 def array_after(marker, text):
@@ -233,7 +255,8 @@ def measure():
         "zero_nopatch": sorted(r["name"] for r in declared if r["imports"] == 0 and r["patch_file"] == "none"),
         "nopatch": sorted(r["name"] for r in declared if r["patch_file"] == "none"),
         "lana": sorted(r["name"] for r in declared if "lana-agents/" in r["repo_url"]),
-        "last_block": [r["label"] for r in lake if r["line"] >= 73],
+        "last_block": [r["label"] for r in lake if r["line"] > shared_last_line(lake_text)],
+        "last_block_line": shared_last_line(lake_text),
         "total_lines": sum(p["lines"] for p in patches.values()),
         "total_hunks": sum(p["hunks"] for p in patches.values()),
         "tc_patches": sum(1 for p in patches.values() if p["toolchain"]),
@@ -302,13 +325,18 @@ def check(text):
         if not 1 <= line <= total:
             problems.append(f"anchor {rel}:{line} out of range ({total} lines)")
 
-    # 2. blockquotes
+    # 2. blockquotes. Every `> ` line on the page is a citation, so a line that does not match the
+    # pattern is reported rather than skipped: the pre-widening pattern skipped three and nothing
+    # said so, which is how an unchecked citation stays unchecked.
     n_quote = 0
     for i, ln in enumerate(lines):
+        if not ln.startswith("> "):
+            continue
         q = BLOCKQUOTE.match(ln)
         if not q:
+            problems.append(f"page:{i + 1}: blockquote is not a `path:N: text` citation")
             continue
-        rel, at, want_q = q.group(1), int(q.group(2)), q.group(3)
+        rel, at, want_q = q.group("rel"), int(q.group("at")), q.group("q")
         f = ROOT / rel
         if not f.exists():
             problems.append(f"page:{i + 1}: blockquote file {rel} does not exist")
@@ -383,32 +411,62 @@ def check(text):
         want(f"from-version {ver}", f"`{ver}` ×{cnt}" if cnt > 1 else f"`{ver}`")
     if singletons:
         want("singleton from-versions", "and one each of")
-    for name, needle in [("largest patch", "PrimeNumberTheoremAnd at 39,904 lines"),
-                         ("mathlib imports", f"mathlib at {n(m['by_name']['mathlib']['imports'])}"),
-                         ("largest unused patch", "AINTLIB at 23,288 lines"),
-                         ("source files", "162,417-file"),
-                         ("patch lines per source file", "1.0 lines of patch")]:
-        want(name, needle)
-
-    # 4b. figures the page takes from the deps record, not from these files. The Mathlib import
-    # count is measured from the TSV; the OAI source-file count is the page's own defining value
-    # (read back at 4c for the ratio), so it stays a page-carried needle.
+    # 4b. The two figures the page takes from the deps record rather than from these files. The
+    # Mathlib import count is measured from the TSV; the OAI source-file count is read out of the
+    # deps record's own sentence, which is also the denominator of the ratio the page asserts. Both
+    # were carried literals here (`162,417-file` and `1.0 lines of patch`) and both went stale when
+    # the deps record's tree grew — a checker that carries the number it is supposed to re-derive
+    # reports the old figure as missing instead of measuring the new one.
     depsmd = norm(read(DEPSMD))
-    for needle in ["162,417", n(m["by_name"]["mathlib"]["imports"])]:
-        if needle not in depsmd:
-            problems.append(f"deps record does not record {needle}")
-
-    # 4c. arithmetic the page asserts — the denominator is read from the deps record,
-    # so a re-measured source-file count moves the bar instead of desyncing from it.
+    if n(m["by_name"]["mathlib"]["imports"]) not in depsmd:
+        problems.append("deps record does not record the Mathlib import count")
     m_src = re.search(r"OAI/\*\*/\*\.lean` \((\d[\d,]*) files\)", depsmd)
     if not m_src:
-        problems.append("PROBLEM deps record does not state its source-file count")
-        src_files = 0
+        problems.append("deps record does not state its source-file count")
+        src_files, ratio = 0, -1
     else:
         src_files = int(m_src.group(1).replace(",", ""))
-    ratio = round(m["total_lines"] / src_files, 1) if src_files else -1
-    if f"{ratio} lines of patch" not in flat:
-        problems.append(f"patch-per-source ratio is {ratio}, page says otherwise")
+        ratio = round(m["total_lines"] / src_files, 1)
+    top = max(m["patched"], key=lambda k: m["by_name"][k]["plines"])
+    top_zero = max(m["zero"], key=lambda k: m["by_name"][k]["plines"])
+    for name, needle in [
+            ("largest patch", f"{top} at {n(m['by_name'][top]['plines'])} lines"),
+            ("mathlib imports", f"mathlib at {n(m['by_name']['mathlib']['imports'])}"),
+            ("largest unused patch", f"{top_zero} at {n(m['by_name'][top_zero]['plines'])} lines"),
+            ("source files", f"{n(src_files)}-file"),
+            ("patch lines per source file", f"{ratio} lines of patch")]:
+        want(name, needle)
+
+    # 4c. The drift table's second column is the line range carrying its third column, which is
+    # verbatim source text. The checker reads that range out of the lakefile itself, so this pass is
+    # independent of the writer's own needle: a citation that moved to a neighbouring line fails here
+    # even though the anchor pass only proves the cited line exists. This is the pass the drifted
+    # anchors went unnoticed through — six rows cited `lean_lib` declarations and read as green.
+    drift_path, n_drift = None, 0
+    for i, ln in enumerate(lines):
+        for t in ANCHOR.finditer(ln):
+            drift_path = t.group(1)
+        if not ln.startswith("| The ") or ln.count("|") != 4:
+            continue
+        cells = [c.strip() for c in ln.strip("|").split("|")]
+        if len(cells) != 3:
+            continue
+        span = re.findall(r"`:(\d+)`", cells[1])
+        err = re.fullmatch(r"`([^`]+)`", cells[2])
+        if not span or err is None or drift_path is None:
+            problems.append(f"page:{i + 1}: drift-table row is not `| The … | :a–:b | `text` |`")
+            continue
+        n_drift += 1
+        f = ROOT / drift_path
+        src = read(f).split("\n") if f.exists() else []
+        a, b = int(span[0]), int(span[-1])
+        body = norm("\n".join(src[a - 1:b])) if 1 <= a <= b <= len(src) else ""
+        if norm(err.group(1)) not in body:
+            problems.append(
+                f"page:{i + 1}: drift-table error text is not in {drift_path}:{a}-{b}\n"
+                f"    want {err.group(1)!r}\n    got  {body[:120]!r}")
+    if n_drift == 0:
+        problems.append("no drift-table row was read, so the error-text pass proved nothing")
 
     # 5. patch-size table
     tbl = table_rows(text)

@@ -2,24 +2,32 @@
 
 The checker's passes are: the anchor pass (every `path:line` and `path:a-b` resolves, a bare `:N`
 against the nearest explicit path); the quotation pass (every blockquote and every checked code span
-verbatim against the source it cites); the table pass (the 23-row patch table equal to the TSV row by
-row in descending order); the name-list pass (each named library list equal to the measured set); the
-count pass (every count phrase re-measured from the TSV, `lean/lakefile.lean`, `lean/formalization.yaml`
-and the patch files); and the render diff against `render_reports.py`.
+verbatim against the source it cites); the drift-table pass (each check row's cited lakefile range
+actually carries its error text); the table pass (the patch-size table equal to the TSV row by row in
+descending order); the name-list pass (each named library list equal to the measured set); the count
+pass (every count phrase re-measured from the TSV, `lean/lakefile.lean`, `lean/formalization.yaml` and
+the patch files); and the render diff against `render_reports.py`. Counts are not named here: a
+docstring literal is the stale-figure shape this repo keeps sweeping, and the checker measures them.
 
 Each fault below mutates the page text in memory, so no page is written. `verify_dependency_drift.py`'s
-`measure()` is under `functools.cache` (`:185`): the checker writes nothing and the tests mutate page
-text, so a second call in the same process cannot see a different corpus, and the eleven `check()` calls
-this file makes pay the TSV, lakefile, yaml and patch-file walk once.
+`measure()` is under `functools.cache`: the checker writes nothing and the tests mutate page text, so a
+second call in the same process cannot see a different corpus, and the `check()` calls this file makes
+pay the TSV, lakefile, yaml and patch-file walk once.
 
 **The needles that name a measured figure are derived at run time, not recorded.** The count needles
 are rebuilt from the checker's own `measure()` dict, the table needle from the mutated page's row
 against the TSV value, the name-list needle from the checker's own `name_list()` read of the mutated
 page against the measured set, the omitted-row needle from the measured patched set minus the mutated
-page's table rows, the blockquote needle from the anchor the mutated blockquote line carries, the code-span
-needle from the page line the mutated span sits on, and the render needle from the mutated page's line
-number plus the clip the render diff prints. The needles that stay literal are the mutation's own
-inputs — the anchor line written out of range.
+page's table rows, the blockquote needle from the anchor the mutated blockquote line carries, the
+drift-table needle from the lakefile range the *mutated* page's own row cites, the code-span needle
+from the page line the mutated span sits on, and the render needle from the mutated page's line number
+plus the clip the render diff prints. The needles that stay literal are the mutation's own inputs — the
+anchor line written out of range.
+
+Two mutations carry an assert that the mutation is not inert: `shift_drift_row` requires the shifted
+range to stay inside the lakefile (so the anchor pass cannot be the pass that catches it) and to have
+lost the error text, and every mutant is checked by the caller's `cand != text` assertion. A lakefile
+reflow that made either false fails the test here rather than passing as detected.
 
 Run: `python3 notes/scripts/run_tests.py notes/scripts/tests/test_dependency_drift.py -q`
 """
@@ -133,6 +141,62 @@ def anchor_needle(_c, _v, _m, line):
     return f"anchor lean/lakefile.lean:{line} out of range ({total} lines)"
 
 
+def drift_lake():
+    return pathlib.Path("lean/lakefile.lean").read_text(encoding="utf-8",
+                                                       errors="replace").split("\n")
+
+
+def drift_needle(c, v, _m):
+    """The drift-table error-text problem for the row the mutation shifted: the lakefile range the
+    *mutated* page's own second column cites, read back at run time so a reflow moves the needle."""
+    lake = drift_lake()
+    for i, ln in enumerate(c.split("\n"), 1):
+        if not ln.startswith("| The ") or ln.count("|") != 4:
+            continue
+        cells = [x.strip() for x in ln.strip("|").split("|")]
+        span = re.findall(r"`:(\d+)`", cells[1])
+        err = re.fullmatch(r"`([^`]+)`", cells[2])
+        if not span or err is None:
+            continue
+        a, b = int(span[0]), int(span[-1])
+        body = v.norm("\n".join(lake[a - 1:b])) if 1 <= a <= b <= len(lake) else ""
+        if v.norm(err.group(1)) not in body:
+            return f"page:{i}: drift-table error text is not in lean/lakefile.lean:{a}-{b}"
+    raise AssertionError("no drift-table row failed, so the mutation proved nothing")
+
+
+def shift_drift_row(p):
+    """Shift the first drift-table row's cited range one line down, keeping both endpoints inside
+    the lakefile so the anchor pass stays green.
+
+    This is the fault the drift-table pass exists for, and the one the anchor pass cannot see: a
+    citation moved to a neighbouring line is still a citation to a line that exists. The second
+    assert is what keeps the mutant honest — if a lakefile reflow puts the error text back inside the
+    shifted range, the mutation is inert and the test fails here rather than passing as detected.
+    """
+    lake = drift_lake()
+    for i, ln in enumerate(p.split("\n")):
+        if not ln.startswith("| The ") or ln.count("|") != 4:
+            continue
+        cells = [x.strip() for x in ln.strip("|").split("|")]
+        span = re.findall(r"`:(\d+)`", cells[1])
+        err = re.fullmatch(r"`([^`]+)`", cells[2])
+        if len(span) != 2 or err is None:
+            continue
+        a, b = int(span[0]) - 1, int(span[1]) - 1
+        assert 1 <= a <= b <= len(lake), \
+            "the shifted range is out of range, so the anchor pass would catch it instead"
+        assert chk.norm(err.group(1)) not in chk.norm("\n".join(lake[a - 1:b])), \
+            "the shifted range still carries the error text, so the mutant is inert"
+        old = f"`:{span[0]}`–`:{span[1]}`"
+        new = f"`:{a}`–`:{b}`"
+        lines = p.split("\n")
+        lines[i] = ln.replace(old, new, 1)
+        assert lines[i] != ln, "the span replacement changed nothing"
+        return "\n".join(lines)
+    raise AssertionError("the page carries no drift-table row to shift")
+
+
 # (label, needle, mutation). A needle is a function of the mutated page, the loaded checker and the
 # measured dict; a mutation is a function of the page.
 MUTANTS = [
@@ -144,6 +208,10 @@ MUTANTS = [
      lambda c, v, m: anchor_needle(c, v, m, lakefile_lines() + 1),
      lambda p: p.replace(first_match(r"–`:\d+`", p),
                          f"–`:{lakefile_lines() + 1}`", 1)),
+    # The fault the anchor pass cannot see: a citation moved to a line that exists but no longer
+    # carries the text it cites. Six drift rows read as green across two upstream revisions this way.
+    ("drift-table anchor shifted to a neighbouring line",
+     drift_needle, shift_drift_row),
     ("table row count shifted",
      lambda c, v, m: table_needle(c, v, m, v.table_rows(c)[0][0]),
      lambda p: bump(p, r"(?m)^\|\s*\w+\s*\|\s*\d+\s*\|\s*([\d,]+)\s*\|", 1)),
@@ -164,11 +232,12 @@ MUTANTS = [
     ("table row dropped", omits_needle,
      lambda p: p.replace("| orbicurve-cores | **0** | 695 |\n", "", 1)),
     # Prose no count phrase reads: the deps-record row count in the opening sources sentence.
-    # Only the render diff can see it, so the needle is the page line the render diff names.
+    # Only the render diff can see it, so the needle is the page line the render diff names. The
+    # count is read off the page by `bump`, not recorded: the deps TSV grew from 32 to 53 rows and a
+    # literal here would silently stop mutating, which is what made this needle stale.
     ("prose row count outside the phrase list",
      lambda c, v, m: render_needle(c, "Measured 2026-10-07 from three sources only"),
-     lambda p: p.replace("`notes/gen/tables/formalization-deps.tsv` (32 rows, 8 fields)",
-                         "`notes/gen/tables/formalization-deps.tsv` (33 rows, 8 fields)", 1)),
+     lambda p: bump(p, r"formalization-deps\.tsv` \((\d+) rows, 8 fields\)", 1)),
 ]
 
 
@@ -229,12 +298,11 @@ def pad_cells(t):
 
 
 def test_padded_table_cells_are_dropped(load, text):
-    """The opposite direction from the padding-tolerant checkers: the check-table reader (`:259`)
-    matches rows with `startswith("| The ")`, so padding must drop every row, not be tolerated.
-    Measured: 6 check rows on the clean page, 0 on the padded page, and the pass reports the row count
-    against the prose figure. The patch-table reader (`:253`) splits and strips, so its 23 rows must
-    survive padding. The tree is not formatted, so a padded cell can only arrive by hand; the
-    test asserts the checker's byte-form contract."""
+    """The opposite direction from the padding-tolerant checkers: the drift-table reader matches rows
+    with `startswith("| The ")`, so padding must drop every row, not be tolerated, and the pass reports
+    the row count against the prose figure. The patch-size reader splits and strips, so its rows must
+    survive padding. The tree is not formatted, so a padded cell can only arrive by hand; the test
+    asserts the checker's byte-form contract rather than a row count, which the TSV moves."""
     v = load("verify_dependency_drift")
     cand = pad_cells(text)
     assert cand != text, "padding changed nothing"

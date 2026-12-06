@@ -1821,6 +1821,67 @@ def drift_array(text: str, marker: str) -> tuple[list[str], int, int]:
     return names, text[:i].count("\n") + 1, text[:j].count("\n") + 1
 
 
+def drift_line(text: str, needle: str) -> int:
+    """The 1-based lakefile line carrying `needle`, which must occur on exactly one line.
+
+    A miss raises rather than returning a guess. The page cites these lines as evidence for a claim
+    about the lakefile, so a reflow that moves or duplicates the construct has to break the render:
+    an anchor that silently points at a neighbouring line is worse than no anchor, and the checker's
+    anchor pass proves only that the line exists, so nothing downstream would notice.
+    """
+    hits = [i for i, ln in enumerate(text.split("\n"), 1) if needle in ln]
+    if len(hits) != 1:
+        raise ValueError(f"lakefile anchor {needle!r} occurs on {len(hits)} lines, expected 1")
+    return hits[0]
+
+
+def drift_line_from(text: str, needle: str, after: int) -> int:
+    """The first lakefile line at or after `after` carrying `needle`.
+
+    For a construct whose needle also occurs in the later `post_update` phase: the window is bounded
+    by a uniquely-located start, so the read is still exact even though the needle is not.
+    """
+    lines = text.split("\n")
+    for i in range(max(after, 1), len(lines) + 1):
+        if needle in lines[i - 1]:
+            return i
+    raise ValueError(f"lakefile anchor {needle!r} does not occur at or after line {after}")
+
+
+def drift_span(text: str, start: str, end: str) -> tuple[int, int]:
+    """The (first, last) lakefile line of a construct, both ends located by their own needle."""
+    a = drift_line(text, start)
+    return a, drift_line_from(text, end, a)
+
+
+def drift_anchor(lake: str, spec: tuple[str | None, str, str | None]) -> tuple[int, int | None]:
+    """The (first, last or None) line of one `DRIFT_ANCHORS` entry."""
+    window, start, end = spec
+    if window is None:
+        return (drift_line(lake, start), None) if end is None else drift_span(lake, start, end)
+    a = drift_line_from(lake, start, drift_line(lake, window))
+    return a, None if end is None else drift_line_from(lake, end, a)
+
+
+def drift_quote(text: str, needle: str, path: str) -> str:
+    """A blockquote citation: `` > `` followed by `` `path:N: <the source line verbatim>` ``.
+
+    The quoted text is the source line itself, so the checker's blockquote pass compares the page
+    against the file it cites rather than against a transcription of it.
+
+    The fence is measured, not chosen: one backtick longer than the longest run inside the quoted
+    line. The lakefile comment above the `run_cmd` quotes `` `post_update` `` and so carries a
+    backtick itself, which inline code cannot contain under a single-backtick fence — the page
+    carried that line unbalanced until now, and an unbalanced citation is one the checker's
+    blockquote pass cannot match either.
+    """
+    at = drift_line(text, needle)
+    line = text.split(chr(10))[at - 1]
+    inner = max((len(m.group(0)) for m in re.finditer(r"`+", line)), default=0)
+    f = "`" * (inner + 1)
+    return f"{f}{path}:{at}: {line}{f}"
+
+
 def drift_patches() -> dict[str, dict[str, Any]]:
     """Per patch file: lines, `diff --git` hunks, files touched, toolchain hunk, from/to versions."""
     out: dict[str, dict[str, Any]] = {}
@@ -1903,6 +1964,82 @@ def drift_violations(imports_by_key: dict[str, int]) -> list[tuple[int, str, int
     return out
 
 
+# Every line citation the page carries into `lean/lakefile.lean`, as
+# (window-bounding needle or None, start needle, end needle or None).
+#
+# These were template literals. They drifted twice without a single checker problem: the lakefile
+# grew by 14 lines in the require block and 44 in the patch machinery, and the page's anchor pass
+# proves only that a cited line exists, so `:186` citing a `lean_lib` declaration read as green.
+# Deriving each citation from the construct it names is what makes the page follow the file.
+#
+# A start needle must be unique in the file unless a bounding needle is given; an end needle is
+# searched from the start line, so a construct whose text also occurs in the later `post_update`
+# phase still resolves exactly. Where the needle is the page's own quoted error text, the citation
+# and the quote are one measurement: the line is found by the claim, not by a remembered offset.
+DRIFT_ANCHORS: dict[str, tuple[str | None, str, str | None]] = {
+    "fixed": (None, "fixedToolchain := true", None),
+    "patchname": (None, 'let patch := root / "patches"', None),
+    "plandep": (None, "private def planDependencyPatch", None),
+    "gitdep": (None, "let some (.git url (some revision) none) := dependency.src?",
+               "compatibility patches require a Git dependency pinned to a commit"),
+    "hexrev": (None, "unless revision.length == 40", "expected a full lowercase Git commit"),
+    "patchexists": ('let patch := root / "patches"', "unless ← patch.pathExists do",
+                    'throw <| IO.userError s!"Missing compatibility patch'),
+    "headrev": (None, 'let head ← patchGit directory #["rev-parse", "HEAD"]',
+                'throw <| IO.userError s!"{label}: expected commit {revision}'),
+    "originurl": (None, 'let origin ← patchGit directory #["remote", "get-url", "origin"]',
+                  'throw <| IO.userError s!"{label}: expected origin {url}'),
+    "fwdrev": (None, 'let reverse ← checkPatch directory patch #["--reverse"]',
+               "compatibility patch conflicts with local changes"),
+    "reverse": (None, 'let reverse ← checkPatch directory patch #["--reverse"]', None),
+    "forward": (None, "let forward ← checkPatch directory patch", None),
+    "checkpatch": (None, "private def checkPatch",
+                   'patchGit directory (#["apply", "--check"] ++ args ++ #[patch.toString])'),
+    "stderrboth": (None, "compatibility patch conflicts with local changes", "Forward check:"),
+    "applydep": (None, "private def applyDependencyPatch",
+                 'throw <| IO.userError s!"{plan.label}: patch verification failed'),
+    "prepare": (None, "private def preparePatchedDependencies", None),
+    "staging": (None, 'let staging := packages / s!"', None),
+    "clone": (None, "let cloned ← IO.Process.output {", 'clone", "--no-checkout"'),
+    "detach": (None, 'checkout", "--detach"', None),
+    "reverify": (None, 'let head ← patchGit staging #["rev-parse", "HEAD"]',
+                 "cloned checkout has the wrong commit"),
+    "applystaging": (None, "applyDependencyPatch plan staging", None),
+    "rename": (None, "IO.FS.rename staging", None),
+    "cleanup": (None, "finally", "IO.FS.removeDirAll staging"),
+    "checkouts": (None, "-- Check all existing checkouts", None),
+    "preflight": (None, "-- Preflight every dependency", None),
+    "lost": (None, "compatibility patch was lost during dependency resolution", None),
+    "confielpre": (None, "-- Configuration elaboration precedes", None),
+    "driven": ("run_cmd do", "for name in preResolutionPatchNames do",
+               "preparePatchedDependencies root dependencies"),
+    "mathlibpin": (None, "require mathlib from git", None),
+    "sharedlast": (None, "-- Declare shared dependencies last", None),
+    "pinsoverride": (None, "-- These pins override", None),
+}
+
+# The `related_formalizations:` ordering comment the page quotes verbatim. The upstream release
+# reworded it once (the merge replaced "Imported libraries, ordered by direct import count in
+# project Lean sources." with "Ordered by explicit imports in project Lean sources, excluding
+# vendored library sources."), so the quote is read from the file rather than carried.
+DRIFT_YAML_COMMENT = "related_formalizations:"
+
+
+def drift_yaml_comment() -> tuple[int, str]:
+    """The (1-based file line, stripped text) of the comment under `related_formalizations:`.
+
+    The line number is derived from the index of the key, not from a literal: the key sits at line
+    947, so a `start=2` enumerate reported the comment as `:2` — an anchor the checker's range pass
+    would accept, since line 2 exists.
+    """
+    lines = Y.yaml_lines(tolerant=True)
+    at = lines.index(DRIFT_YAML_COMMENT)
+    for j, ln in enumerate(lines[at + 1:], start=at + 2):
+        if ln.strip():
+            return j, ln.strip()
+    raise ValueError("lean/formalization.yaml states no comment under related_formalizations:")
+
+
 def drift_population() -> dict[str, Any]:
     rows = tsv.read_rows(DEPS_TSV)
     fields = len(DEPS_TSV.read_text(encoding="utf-8").splitlines()[0].split("\t"))
@@ -1933,9 +2070,16 @@ def drift_population() -> dict[str, Any]:
     manifest = json.loads(LAKE_MANIFEST.read_text(encoding="utf-8"))
     pkg_names = {drift_strip(q["name"]) for q in manifest["packages"]}
     src_files = len(list(OAI_DIR.glob("**/*.lean")))
+    # The "Declare shared dependencies last" block is the requires that follow the comment, located
+    # by the comment rather than by a line threshold. The threshold was `>= 73`, calibrated when
+    # PrimeNumberTheoremAnd sat at 73; the merge inserted five requires above the comment, so the
+    # threshold swept cslib, lemmata, HexBareiss and HexLLLMathlib into a block the comment does not
+    # introduce and the page read "11 requires" where the file declares 7 after it.
+    shared_c = drift_line(lake_text, "-- Declare shared dependencies last")
     return {
         "rows": rows, "fields": fields, "declared": declared, "reqs": reqs,
         "patches": patches, "by_name": by_name, "zero": zero, "patched": patched,
+        "lake": lake_text, "shared_comment": shared_c,
         "lake_lines": len(lake_text.splitlines()), "commit_len": min(len(r["commit"]) for r in reqs),
         "pre": pre, "pre_s": pre_s, "pre_e": pre_e, "post": post, "post_s": post_s, "post_e": post_e,
         "pre_lines": sum(by_name[x]["plines"] for x in pre),
@@ -1952,9 +2096,11 @@ def drift_population() -> dict[str, Any]:
                                if v["imports"] == 0 and v["patch_file"] != "none"),
         "post_zero": sorted(set(post) & set(zero)),
         "lana": sorted(n for n, v in by_name.items() if "lana-agents/" in v["repo_url"]),
-        "last_block": [r for r in reqs if r["line"] >= 73],
-        "last_block_nopatch": len([r for r in reqs if r["line"] >= 73
+        "last_block": [r for r in reqs if r["line"] > shared_c],
+        "last_block_nopatch": len([r for r in reqs if r["line"] > shared_c
                                    if by_name[r["label"]]["patch_file"] == "none"]),
+        "last_block_patched": [r["label"] for r in reqs if r["line"] > shared_c
+                               if by_name[r["label"]]["patch_file"] != "none"],
         "imports": imports_by_key,
         "violations": drift_violations(imports_by_key),
         "med_import": statistics.median([v["plines"] for v in by_name.values() if v["imports"] > 0]),
@@ -1969,6 +2115,7 @@ def drift_population() -> dict[str, Any]:
 def drift_full(p: dict[str, Any]) -> dict[str, str]:
     by_name: dict[str, dict[str, Any]] = p["by_name"]
     reqs: list[dict[str, Any]] = p["reqs"]
+    lake: str = p["lake"]
     n_decl = len(p["declared"])
     n_patch = len(p["patches"])
     n_zero = len(p["zero"])
@@ -1985,10 +2132,15 @@ def drift_full(p: dict[str, Any]) -> dict[str, str]:
                       "`notes/gen/tables/formalization-deps.tsv` |")
     out["t1_row4"] = (f"| Patches that rewrite the dependency's `lean-toolchain` | "
                       f"**{p['tc']} of {n_patch}** | `lean/patches/*.patch` |")
+    out["t1_row4b"] = (f"| Patches that rewrite the dependency's `lakefile.*` | "
+                       f"**{p['lakefile_patches']} of {n_patch}** | `lean/patches/*.patch` |")
     out["t1_row5"] = (f"| Distinct toolchain versions the patches migrate **from** | "
                       f"**{len(p['froms'])}**, all migrating **to** `{p['tos'][0]}` | "
                       "`lean/patches/*.patch` |")
     out["t1_row6"] = f"| Release toolchain | `{p['toolchain']}` | `lean/lean-toolchain:1` |"
+    out["t1_row7"] = ("| Toolchain pinned by the package, not by the environment | "
+                      "`fixedToolchain := true` | "
+                      f"`lean/lakefile.lean:{drift_anchor(lake, DRIFT_ANCHORS['fixed'])[0]}` |")
     out["p1_23names"] = f"The {n_patch} patch filenames all end"
     out["p1_impl"] = f"A {f(p['src_files'])}-file agent-generated Lean tree"
     ranked = sorted(p["froms"].items(), key=lambda kv: (-kv[1], kv[0]))
@@ -2002,8 +2154,9 @@ def drift_full(p: dict[str, Any]) -> dict[str, str]:
                       "their toolchain rewritten to match.")
     out["p1_ratio"] = (f"The compatibility layer is {round(p['total_lines'] / p['src_files'], 1)} "
                        "lines of patch per source file in the tree it supports.")
+    drv_a, drv_b = drift_anchor(lake, DRIFT_ANCHORS["driven"])
     out["t4_row1"] = (f"| Pre-resolution (`run_cmd`) | `lean/lakefile.lean:{p['pre_s']}`–`:{p['pre_e']}`, "
-                      f"driven at `:271`–`:275` | **{len(p['pre'])}** | **{f(p['pre_lines'])}** |")
+                      f"driven at `:{drv_a}`–`:{drv_b}` | **{len(p['pre'])}** | **{f(p['pre_lines'])}** |")
     out["t4_row2"] = (f"| `post_update` preflight | `lean/lakefile.lean:{p['post_s']}`–`:{p['post_e']}` | "
                       f"**{len(p['post'])}** | **{f(p['post_lines'])}** |")
     out["p4_union"] = f"their union is **exactly** the {n_patch} patched libraries"
@@ -2067,6 +2220,27 @@ def drift_full(p: dict[str, Any]) -> dict[str, str]:
                        "and how much is mathematics.")
     out["nc_split"] = f"The {len(p['pre'])}/{len(p['post'])} phase split is read from two hard-coded arrays"
     out["nc_last"] = f"{n_decl} declarations, {n_patch} patches, no build to say which are load-bearing."
+    out["nc_prearr"] = f"`lean/lakefile.lean:{p['pre_s']}`–`:{p['pre_e']}`"
+    out["nc_postarr"] = f"`:{p['post_s']}`–`:{p['post_e']}`"
+    lb_patched = p["last_block_patched"]
+    out["p5_except"] = ("— all except " + ", ".join(lb_patched) + "."
+                        if lb_patched else "— none of them ship a patch.")
+    # Every line citation the page carries into the lakefile, in both forms: `an_` writes the path
+    # and `bn_` stays bare for a paragraph that already carries it. Both come from the same read.
+    for label, spec in DRIFT_ANCHORS.items():
+        a, b = drift_anchor(lake, spec)
+        out[f"an_{label}"] = f"`lean/lakefile.lean:{a}`" if b is None else f"`lean/lakefile.lean:{a}`–`:{b}`"
+        out[f"bn_{label}"] = f"`:{a}`" if b is None else f"`:{a}`–`:{b}`"
+    for label in ("patchname", "lost", "checkouts", "preflight", "confielpre",
+                  "sharedlast", "pinsoverride"):
+        out[f"q_{label}"] = drift_quote(lake, DRIFT_ANCHORS[label][1], "lean/lakefile.lean")
+    for label, needle in [("aintlib_from", '-rev = "e4b72ca0d01c"'),
+                          ("aintlib_to", '+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"')]:
+        out[f"q_{label}"] = drift_quote(
+            (PATCHES_DIR / "AINTLIB-lean4341.patch").read_text(encoding="utf-8", errors="replace"),
+            needle, "lean/patches/AINTLIB-lean4341.patch")
+    y_at, y_text = drift_yaml_comment()
+    out["q_yaml"] = f"`lean/formalization.yaml:{y_at}: {y_text}`"
     return out
 
 

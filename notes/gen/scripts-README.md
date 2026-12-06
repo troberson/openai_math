@@ -389,7 +389,7 @@ the row measured **16.9 s** before the loader was memoized.
 walk once.
 `verify_dependency_drift.py` is the same case with the TSV, `lean/lakefile.lean`, `lean/formalization.yaml`
 and the 23 patch files: `measure()` is under `functools.cache` (`:185`), so its `run_tests.py` row
-measures **2.4 s** where the `--mutant` row took **2.0 s** — the 11 `check()` calls the row makes pay
+measures **2.4 s** where the `--mutant` row took **2.0 s** — the 13 `check()` calls the row makes pay
 the walk once.
 `verify_subfinding_pairs.py` is the same case with `overview.tex`, `notes/gen/tables/subfindings.tsv` and the
 ledger: `load_inputs()` is under `functools.cache` (`:54`), so its `run_tests.py` row measures **1.9 s**

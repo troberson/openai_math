@@ -55,7 +55,10 @@ BASELINE = {
     "verify_named_results": 15,
     "verify_citations": 12,
     "verify_t0_chains": 17,
-    "verify_dependency_drift": 12,
+    # 13, not the 2026-10-13 measurement of 12: math-68l added an eleventh mutant to
+    # test_dependency_drift.py (the drift-table anchor shifted to a neighbouring line), and the
+    # harness counts one check() call per test, so the row is 1 clean + 1 padded + 11 mutants.
+    "verify_dependency_drift": 13,
     "verify_subfinding_pairs": 11,
 }
 
