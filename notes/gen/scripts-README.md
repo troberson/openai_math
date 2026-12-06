@@ -41,7 +41,7 @@ finds **21** writers over **76** scripts.
 |---|---|---|---|
 | `build_catalog.py` | `notes/gen/tables/catalog.tsv` | single run; cached bytes == promoted bytes under the key | `notes/README.md`, `notes/gen/reports/findings.md` |
 | `build_sources.py` | `notes/gen/tables/sources.tsv` | single run; cached bytes == promoted bytes under the key | `notes/gen/reports/sources.md` |
-| `build_index.py` | `notes/gen/index` | single run; cached bytes == promoted bytes for all 1,049 files | `notes/development/index-links.md` |
+| `build_index.py` | `notes/gen/index` | single run; cached bytes == promoted bytes for all **1,060** files | `notes/development/index-links.md` |
 | `build_proofs.py` | `notes/gen/proofs` | a gate row; single run, cached bytes == promoted bytes for the 4 files it renders (3 proof pages + README) | none yet |
 | `build_summaries.py` | `notes/gen/summaries` | a gate row; single run, cached bytes == promoted bytes for the 61 pages it renders — before `seed_quotes.py` (which re-seeds the quote specs from the pages) so the render chain stays acyclic | `notes/gen/summaries/` — the per-family pages `verify_summaries.py` checks and `seed_quotes.py` re-seeds from |
 | `compare_abstracts.py` | `notes/gen/tables/abstracts.tsv` | `--tsv` only; single run; cached bytes == promoted bytes under the key | `notes/gen/reports/abstracts.md` |
@@ -61,8 +61,9 @@ finds **21** writers over **76** scripts.
 | `measure_gate_rows.py` | `notes/gen/tables/gate-rows.tsv` | not in `gate.py` — it reads the driver's report for the last completed run, which the driver truncates at run start, so a gate row would read the previous run's bytes; run explicitly after a gate pass | none yet — beads `math-rui.3` and `math-rui.4` give the writer a slot and the census checker a needle |
 | `measure_check_calls.py` | `.qwen/cache/records/<key>/check_calls.json` | a gate row; the record is the population the `check()` sentences in this page quote, and there are no tracked bytes for the promote assertion to compare | the eleven `check()` sentences in this page |
 
-Eight writers emit one TSV each. `build_index.py` is the one-to-many case: it renders **1,049** files —
-**1,033** `.md` pages and **0** `.tsv` tables in `notes/gen/index/`, plus the **16** `.tsv` tables it stages
+Eight writers emit one TSV each. `build_index.py` is the one-to-many case: it renders
+**1,060** files —
+**1,044** `.md` pages and **0** `.tsv` tables in `notes/gen/index/`, plus the **16** `.tsv` tables it stages
 into `notes/gen/tables/`. `render_reports.py` renders the nineteen report-fed pages
 from the templates `build_report_templates.py` builds from the committed page and the slot dict that
 writer supplies. `compare_abstracts.py` is the conditional case: its
@@ -96,7 +97,7 @@ crash-safety
 argument for it is the untracked-ness of the tree, not the temp-name move.
 A writer calls `promote()` only after its own reconciliation lines have printed, so killing a writer
 mid-run leaves the tracked tree exactly as it was — the proof is `build_index.py` killed mid-run in
-the 1,049-file case with `git status --porcelain` clean.
+the **1,060**-file case with `git status --porcelain` clean.
 
 Writers import each other, so a generated file's bytes are not a function of one script.
 `build_index.py` imports `build_catalog`, `measure_topics`, `measure_names`,
@@ -362,7 +363,7 @@ row makes pay the preprints/overview walk once.
 `verify_index_design.py` is the same case with the index tree: `population()` is under
 `functools.cache` (`:66`) and delegates to `measure_index_sizes.population()`, so its `run_tests.py`
 row measures **5.5 s** where the `--mutant` row took **20.3 s** before that row was replaced:
-the 14 `check()` calls the row makes pay the `notes/gen/index/` walk once.
+the 17 `check()` calls the row makes pay the `notes/gen/index/` walk once.
 `verify_fleet_design.py` is the same case with the `git`/`du`/script-tree walk: `population()` is under
 `functools.cache` (`:151`), so its `run_tests.py` row measures **0.7 s** where the `--mutant` row took
 **0.8 s** before that row was replaced: the 23 `check()` calls the row makes pay the five

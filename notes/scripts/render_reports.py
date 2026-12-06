@@ -734,6 +734,11 @@ def index_full(p: dict[str, Any]) -> dict[str, str]:
                                       f"**{p['index_tables']}** tables in total",
         "index tree bytes": f"the index tree carries **{p['index_bytes']}** B over the "
                             f"**{p['index_pages']:,}** pages",
+        # The opening sentence's shipped-state clause. A slot because the page count moved with the
+        # merge and no count phrase on this page reads it, so nothing would have caught the literal.
+        "shipped index tree": f"`notes/gen/index/` carries **{p['index_pages']:,}** pages and the "
+                              f"**{p['index_tables']}** generated tables live in "
+                              f"`notes/gen/tables/`",
         "names.tsv key count": f"has one row per folded name key (**{ir('names.tsv')}**)",
         "page count": f"Pages: `notes/gen/index/<discipline>/<NNN>-<name>.md`, **{fam}** of them",
         "raw-bib projection": f"**{be}** rows at the measured **150** B/row is **{rawkib}** KiB",
@@ -2948,6 +2953,11 @@ def ownership_population() -> dict[str, Any]:
         prev |= paths
     tsvs = [p.name for p in TABLES_DIR.glob("*.tsv")]
     index_tables = len([n for n in tsvs if n in M.INDEX_TABLES])
+    # The index tree's own two files classes, walked once. `math-faz.6` moved the generated tables
+    # out to notes/gen/tables/, so the tree carries 0 .tsv and the page's split sentence has to say
+    # so; a literal there went stale the moment the page count moved.
+    idx_md = len(list(INDEX_DIR.rglob("*.md")))
+    idx_tsv = len(list(INDEX_DIR.rglob("*.tsv")))
     reports_md = list(REPORTS_DIR.glob("*.md"))
     reports_gen = len([p for p in PAGE_RENDERERS if p.parent == REPORTS_DIR])
     # A registry entry names the script that checks a page, and for four reports pages that script is a
@@ -2956,8 +2966,12 @@ def ownership_population() -> dict[str, Any]:
     checked = len([p for p in ALL_PAGES if p.startswith("notes/gen/reports/")
                    and ALL_PAGES[p].startswith(("verify_", "check_"))])
     return {
-        "index_pages": len(list(INDEX_DIR.rglob("*.md"))),
+        "index_pages": idx_md,
         "index_tables": index_tables,
+        "index_tsv": idx_tsv,
+        # Every file `build_index.py` renders: the tree's own bytes plus the tables it stages into
+        # notes/gen/tables/. The page quotes the sum and its two halves, so all three are one walk.
+        "index_all": idx_md + idx_tsv + index_tables,
         "sum_pages": len(list(SUM_DIR.rglob("*.md"))),
         # The renderer's hand-maintained input tree, one data file per family page. Its own census
         # rule, distinct from notes/gen/summaries/ (the pages it renders) and notes/templates/.
@@ -3239,6 +3253,14 @@ def ownership_phrases(p: dict[str, Any]) -> dict[str, str]:
         "reorg_pages": f"over the {p['reorg_pages']} pages the reorg moved",
         "key_hex": f"truncated to {p['key_hex']} hex",
         "named_before": str(p["named_before"]),
+        # The index tree's census, in the three forms the page quotes it. `verify_script_ownership.py`
+        # compares the split sentence with its own walk as a raw substring, so the writer supplies the
+        # bytes rather than the template formatting a number: a literal there went stale the moment
+        # the page count moved with the merge, and no needle covered it.
+        "idx_all": f"{p['index_all']:,}",
+        "idx_md": f"{p['index_pages']:,}",
+        "idx_tsv": str(p["index_tsv"]),
+        "idx_tables": str(p["index_tables"]),
     }
     # The Cost table's 23 checker rows: the Cost cell is the gate's measured wall time for that row,
     # so the row line is a slot the writer supplies from the TSV.
@@ -3735,6 +3757,10 @@ def fleet_population() -> dict[str, Any]:
         "sync_other": sum(1 for s in sync if not s.startswith("verify_")),
         "digests": len(digests), "ignored": len(ignored),
         "tsv_bytes": sum(len(p.read_bytes()) for p in tsvs), "tsv_count": len(tsvs),
+        # The L2 layer's index tree, walked here so the page's file count moves with the tree. The
+        # audit-hook amplification rows below it are NOT this: those are measurements of a dated run
+        # and stay literal, which is why the page carries both a live count and a past one.
+        "index_files": len(list(INDEX_DIR.rglob("*.md"))) + len(list(INDEX_DIR.rglob("*.tsv"))),
         "probe_records": len(probe),
         "du": du,
         "gate_rows": len(re.findall(r'^\s*\(".*?",\s*\(', rows_block, re.MULTILINE)),
@@ -3775,6 +3801,9 @@ def fleet_phrases(v: dict[str, Any]) -> dict[str, str]:
         "digests": f"**{v['digests']}** digests",
         "ignored_line": f"returns **{v['ignored']} line{'s' if v['ignored'] != 1 else ''}**",
         "tsv_bytes": f"`cat notes/gen/tables/*.tsv | wc -c` = **{v['tsv_bytes']:,}** bytes",
+        # The L2 row's parenthetical, whole rather than a bare number: `1,044` alone is a needle that
+        # matches the amplification table's past-tense count on the same page.
+        "index_tree_files": f"({v['index_files']:,} files)",
         "tsv_count": f"**{v['tsv_count']}** `notes/gen/tables/*.tsv` present on disk",
         "probe_records": f"The tracked records are **{v['probe_records']}**:",
         "du_preprints": f"**{du['preprints']}M**",
@@ -4436,6 +4465,16 @@ def readme_full(p: dict[str, Any]) -> dict[str, str]:
     out["surplus phrase"] = f"the {f(len(scan['links']) - b['checked'])}-link difference being registry"
     out["registry_links"] = f"Fresh report: **{b['checked']}** relative"
     out["trace_fams"] = "(" + ", ".join(tr) + ")"
+    # The entry point's two index-tree figures. Walked here rather than carried: the page count moved
+    # with the merge and no checker needles either sentence, so both literals went stale silently.
+    idx_md = len(list(INDEX_DIR.rglob("*.md")))
+    idx_tsv = len(list(INDEX_DIR.rglob("*.tsv")))
+    idx_tables = len([n for n in TABLES_DIR.glob("*.tsv") if n.name in M.INDEX_TABLES])
+    out["index_census"] = (f"**{idx_md:,}** pages, "
+                           f"{'no tables' if idx_tsv == 0 else f'**{idx_tsv}** tables'}; the "
+                           f"**{idx_tables}** generated tables the index renders land in "
+                           f"`notes/gen/tables/`.")
+    out["index_cmd"] = f"{idx_md:,} pages + {idx_tables} tables"
     return out
 
 

@@ -16,8 +16,8 @@ the math lands there. `notes/gen/tables/` is the data: **26** TSVs, **24** gener
 gain anything from this file? `notes/gen/reports/formalization-deps.md` is about a toolchain and a math reader
 gains from it, so it is a report, not development.
 
-`notes/gen/index/` is the generated index — **1,033** pages, no tables; the **16** generated tables the index
-renders land in `notes/gen/tables/`. `notes/gen/summaries/` is **0** hand-written per-family pages.
+`notes/gen/index/` is the generated index — **1,044** pages, no tables; the **16** generated tables the index renders land in `notes/gen/tables/`.
+`notes/gen/summaries/` is **0** hand-written per-family pages.
 `notes/scripts/` is the **74**-script fleet, `notes/templates/` the **27** page skeletons the renderers
 read, and `notes/scripts/README.md` the ownership manifest that says whose bytes every file under `notes/`
 is. This file is the single entry point: no `README.md` sits inside `reports/` or `development/`.
@@ -91,7 +91,7 @@ python3 notes/scripts/measure_topics.py --check  # re-measures all 92 rows and e
 python3 notes/scripts/measure_names.py      # the six name layers behind notes/gen/reports/names.md; a writer — lands the population as the keyed record .qwen/cache/records/<key>/names.json
 python3 notes/scripts/measure_names.py --json  # dumps the 5,842 measured rows plus metadata as JSON
 python3 notes/scripts/measure_names.py --check-only  # the full measurement, printed, with no record write
-python3 notes/scripts/build_index.py        # writes notes/gen/index/ (1,033 pages + 16 tables) and prints the reconciliation
+python3 notes/scripts/build_index.py        # writes notes/gen/index/ (1,044 pages + 16 tables) and prints the reconciliation
 python3 notes/scripts/check_index_links.py  # checks every link in notes/gen/index/ and CONTENTS.md against the shipped files; report-only
 python3 notes/scripts/run_tests.py notes/scripts/tests/test_index_links.py -q  # the extracted self-tests: 21 injected broken hrefs over the 18 categories the checker classifies, 8 real hrefs that must resolve, the basename-collision pass against an injected collision in the entry point, the paren-balanced scanner against `[^)]*`, the directory set against disk, and the 0-broken scan baseline
 python3 notes/scripts/compare_abstracts.py  # compares each manuscript abstract with its family's overview abstract; report-only
