@@ -135,7 +135,11 @@ def count_phrases(v):
         (f"**{v['t2_gaps']}** configs in all **{v['t2']}** families", "T2 gaps"),
         (f"carrying **{v['sorries']}** `sorry` occurrences", "stub sorries"),
         (f"fires on **{v['t0']}** T0 families", "bead T0 shape"),
-        ("The **21** is the count", "bead prose 21"),
+        # Measured, not carried: the writer's `cc_bead_21` slot renders the T0 count of the ledger's
+        # `counterex_broad` column, which is `broad_t0` under the same rule. The literal 21 this
+        # phrase used to carry was the census's T0-broad count before the population moved, and a
+        # literal cannot follow a measurement.
+        (f"The **{v['broad_t0']}** is the count", "bead prose T0 broad"),
         (f"{v['broad']} families corpus-wide: {v['broad_t0']} T0, {v['broad_t3']} T3, {v['broad_t2']} T2",
          "broad rule"),
     ]

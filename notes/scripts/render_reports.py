@@ -4403,7 +4403,11 @@ def crosscheck_phrases(p: dict[str, Any]) -> dict[str, str]:
                     f"and **{len(p['without'])}**")
     out["cc_tierdict"] = f"`{dict(collections.Counter(rows[f]['tier'] for f in p['without']))}`"
     out["cc_decl_all"] = f"All **{p['mainres']}** declarations resolve"
-    out["cc_carrier"] = f"**{p['carriers']}** of the {len(pop)} are"
+    # The denominator is the declaration count, not the family count: the sentence's antecedent is
+    # "All <mainres> declarations resolve", and `carriers` counts declaration pairs. The two
+    # coincided while the population was 28 families over 28 declarations; at 30 over 32 the family
+    # count left "of the 30" with no antecedent.
+    out["cc_carrier"] = f"**{p['carriers']}** of the {p['mainres']} are"
     out["cc_carrier_res"] = f"**{p['carriers_ok']}** carriers resolve"
     out["cc_cfg_acct"] = f"Config accounting: the {len(pop)} scope notes link"
     out["cc_cfg"] = (f"**{len(p['all_cfg'])}** distinct configs, **{p['mainres']}** of them carry an "
