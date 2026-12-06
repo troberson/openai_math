@@ -10,7 +10,7 @@
 
 > **254. Classifying spaces and geometric obstructions for Artin groups.** The Salvetti complex of every finite-rank Artin group is aspherical, proving the Artin $`K(\pi,1)`$ conjecture. Arbitrary intersections of its parabolic subgroups are parabolic, proving the Parabolic Intersection Conjecture. An explicit Artin group admits no proper cocompact isometric action on any nonempty proper CAT$`(0)`$ space. ([Lean](../../../lean/docs/254.md))
 
-[S2:597] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:601] carries the `\resultentry`, so the release blurb and the overview agree.
 The three manuscripts:
 
 **Harmonic heights and the Artin $`K(\pi,1)`$ conjecture** [S3:41, S3:43]:
@@ -188,7 +188,7 @@ the Artin $`K(\pi,1)`$ conjecture with "proving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6267] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 254 at [S2:597] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 254 at [S2:601] |
 | S3 | [`preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/build/main.tex`](../../../preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/build/main.tex) | 67 | manuscript 1 of 3 (Artin K(pi,1)); title [S3:41], date [S3:43], abstract [S3:47–49] |
 | S4 | [`preprints/An-Artin-group-with-no-geometric-CAT-0-action-September-23-2026/build/main.tex`](../../../preprints/An-Artin-group-with-no-geometric-CAT-0-action-September-23-2026/build/main.tex) | 22 | manuscript 2 of 3 (no CAT(0) action); title [S4:3], date [S4:5], abstract [S4:9–11] |
 | S5 | [`preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/build/paper.tex`](../../../preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/build/paper.tex) | 72 | manuscript 3 of 3 (parabolic intersections); title [S5:45], date [S5:47], abstract [S5:52–54] |

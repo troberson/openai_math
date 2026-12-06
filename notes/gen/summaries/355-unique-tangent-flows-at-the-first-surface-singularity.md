@@ -10,7 +10,7 @@
 
 > **355. Unique tangent flows at the first surface singularity.** Proves the first-singular-time case of tangent-flow uniqueness for smooth compact connected embedded surfaces without boundary in $`\mathbb R^3`$. At every singular point, all fixed-center backward tangent flows agree as area measures at every negative time in the original ambient coordinates, without mean-convexity or a prescribed tangent model.
 
-[S2:810] carries the `\resultentry` with the single manuscript [S3:70–76].
+[S2:816] carries the `\resultentry` with the single manuscript [S3:70–76].
 The abstract states the result:
 
 **Uniqueness of tangent flows** [S3:71–77]: at each singular point of
@@ -145,6 +145,6 @@ as expected at tier T0.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8633] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 355 at [S2:810] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 355 at [S2:816] |
 | S3 | [`preprints/Tangent-flow-uniqueness-2026-09-24/build/paper.tex`](../../../preprints/Tangent-flow-uniqueness-2026-09-24/build/paper.tex) | 95 | the `\documentclass` root — title [S3:66], date [S3:68], abstract [S3:71–77] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=355`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

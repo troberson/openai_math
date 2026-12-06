@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3931] and the catalog abstract [S2:415] state
+The release's blurb [S1:3931] and the catalog abstract [S2:419] state
 the family's two-part claim. It **proves the weak pinned
 Erd\H{o}s distance conjecture**: for every fixed
 $`\varepsilon>0`$, all but $`o(n)`$ points of any $`n`$-point planar set
@@ -229,7 +229,7 @@ The preprint states 49 theorem environments while the tree carries only 41 (0.84
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 167 at [S1:3931] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{167} at [S2:415] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{167} at [S2:419] |
 | S3 | [`preprints/The-weak-pinned-planar-distance-theorem-September-23-2026/build/main.tex`](../../../preprints/The-weak-pinned-planar-distance-theorem-September-23-2026/build/main.tex) | 55 | manuscript 1 (weak pinned): title [S3:31], date [S3:33], abstract [S3:38–41] |
 | S4 | [`preprints/A-power-saving-for-planar-unit-distances-September-23-2026/build/main.tex`](../../../preprints/A-power-saving-for-planar-unit-distances-September-23-2026/build/main.tex) | 62 | manuscript 2 (unit-distance power saving): title [S4:42], date [S4:45], abstract [S4:50] |
 | S5 | [`lean/docs/167.md`](../../../lean/docs/167.md) | 19 | the formalization scope note: the pinned scope paragraph [S5:10], the unit-distance paragraph [S5:12], and the comparator table [S5:16–19] |

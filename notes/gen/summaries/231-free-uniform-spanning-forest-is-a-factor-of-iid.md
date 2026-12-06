@@ -10,7 +10,7 @@
 
 > **231. The free uniform spanning forest is a factor of IID.** On every infinite connected locally finite simple unweighted graph, the free uniform spanning forest is a factor of independent vertex labels, by one isomorphism-equivariant rule using no root. Translation-invariant strongly Rayleigh binary processes on every countable group, including invariant determinantal processes with Hermitian positive-contraction kernels, are also factors of IID. ([Lean](../../../lean/docs/231.md))
 
-[S2:547] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:551] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Free USF as a factor of IID** [S3:35, S3:37]:
 
@@ -141,7 +141,7 @@ bundle and no reasoning trace. The shape flags are
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5582] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 231 at [S2:547] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 231 at [S2:551] |
 | S3 | [`preprints/The-free-uniform-spanning-forest-is-a-factor-of-IID-September-25-2026/build/paper.tex`](../../../preprints/The-free-uniform-spanning-forest-is-a-factor-of-IID-September-25-2026/build/paper.tex) | 59 | manuscript 1 of 1; title [S3:35], date [S3:37], abstract [S3:42–49] |
 | S4 | [`lean/docs/231.md`](../../../lean/docs/231.md) | 18 | scope note — the formalization's Scope at [S4:9–11] and its two comparator links at [S4:17–18] |
 | S5 | [`lean/ComparatorChallenges/StronglyRayleighDPP.lean`](../../../lean/ComparatorChallenges/StronglyRayleighDPP.lean) | 185 | comparator stub — the strongly Rayleigh and determinantal-process IID factor targets with six `sorry` |

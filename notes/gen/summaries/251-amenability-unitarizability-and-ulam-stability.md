@@ -10,7 +10,7 @@
 
 > **251. Amenability, unitarizability, and strong Ulam stability.** Resolves Dixmier's problem for all discrete groups: amenability is equivalent to every uniformly bounded Hilbert-space representation being similar to a unitary representation. For countable discrete groups, amenability is also equivalent to strong Ulam stability: sufficiently accurate unitary approximate representations are uniformly close in operator norm to genuine representations on the same, possibly infinite-dimensional, Hilbert space. ([Lean](../../../lean/docs/251.md))
 
-[S2:591] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:595] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Unitarizability implies amenability** [S3:40, S3:42]:
@@ -183,7 +183,7 @@ trace. The shape flags are `resolution|bound|uniform`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6210] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 251 at [S2:591] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 251 at [S2:595] |
 | S3 | [`preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/main.tex`](../../../preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/main.tex) | 58 | manuscript 1 of 2 (unitarizability); title [S3:40], date [S3:42] |
 | S4 | [`preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/sections/introduction.tex`](../../../preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/sections/introduction.tex) | 209 | the M1 abstract, lines 1–6 |
 | S5 | [`preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/build/strong-ulam-stability.tex`](../../../preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/build/strong-ulam-stability.tex) | 1346 | manuscript 2 of 2 (strong Ulam stability); title [S5:37], date [S5:39], abstract [S5:42–49] |

@@ -10,7 +10,7 @@
 
 > **230. Exact Hausdorff gauges for SLE.** Resolves Schramm’s Hausdorff-measure question for chordal SLE\kappa, $`0\lt \kappa\lt 8`$. The explicit gauge $`r^d(\log\log(1/r))^{(2-d)/2}`$, $`d=1+\kappa/8`$, gives almost surely positive finite measure to every trace segment $`\gamma([s,t])`$ with $`0\lt s\lt t\lt \infty`$, and finite expected measure to the trace in every bounded disk. ([Lean](../../../lean/docs/230.md))
 
-[S2:545] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:549] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Moment-integral construction** [S3:23, S3:26]:
@@ -154,7 +154,7 @@ problem with "Resolves".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5557] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 230 at [S2:545] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 230 at [S2:549] |
 | S3 | [`preprints/An-exact-Hausdorff-gauge-for-SLE-September-25-2026/build/main.tex`](../../../preprints/An-exact-Hausdorff-gauge-for-SLE-September-25-2026/build/main.tex) | 47 | manuscript 1 of 2 (moment-integral construction); title [S3:23], date [S3:26], abstract [S3:30–35] |
 | S4 | [`preprints/An-explicit-exact-Hausdorff-gauge-for-SLE-September-26-2026/build/main.tex`](../../../preprints/An-explicit-exact-Hausdorff-gauge-for-SLE-September-26-2026/build/main.tex) | 43 | manuscript 2 of 2 (explicit gauge); title [S4:20], date [S4:23], abstract [S4:27] (via `sections/abstract.tex` [S5:1–8]) |
 | S5 | [`preprints/An-explicit-exact-Hausdorff-gauge-for-SLE-September-26-2026/build/sections/abstract.tex`](../../../preprints/An-explicit-exact-Hausdorff-gauge-for-SLE-September-26-2026/build/sections/abstract.tex) | 8 | the M2 abstract text, lines 1–8 |

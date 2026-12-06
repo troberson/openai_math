@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3906] and the catalog abstract [S2:411] state
+The release's blurb [S1:3906] and the catalog abstract [S2:417] state
 the family's claim: for every fixed $`d\ge3`$, any $`n\ge2`$ distinct
 points in $`\mathbb R^d`$ determine at least $`c_d n^{2/d}`$ distinct
 distances, with $`c_d>0`$ depending only on the dimension — the
@@ -133,7 +133,7 @@ evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 166 at line 3906. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 411. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 417. |
 | S3 | [`preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/build/paper.tex`](../../../preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/build/paper.tex) | 28 | Main file: title and abstract. |
 | S4 | [`preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/build/sections/introduction.tex`](../../../preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/build/sections/introduction.tex) | 298 | The main theorem, the optimality argument, the history, why the constant factor matters, and the four-step proof overview. |
 | S5 | [`preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/build/references.bib`](../../../preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/build/references.bib) | 326 | The manuscript's bibliography. |

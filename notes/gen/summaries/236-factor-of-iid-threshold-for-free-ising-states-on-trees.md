@@ -10,7 +10,7 @@
 
 > **236. The exact factor-of-IID threshold for free Ising spins on trees.** Determines when the free zero-field ferromagnetic Ising state on the infinite $`d`$-regular tree is a factor of independent vertex labels: exactly when $`	anheta\le(d-1)^{-1/2}`$, including equality, for $`d \ge 3`$ and $`eta \ge 0`$. The construction uses no root and is almost surely equivariant for each fixed tree automorphism, resolving the ferromagnetic case of Lyons's question. ([Lean](../../../lean/docs/236.md))
 
-[S2:557] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:561] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Factor-of-IID threshold** [S3:34, S3:36]:
 
@@ -231,7 +231,7 @@ with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5707] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 236 at [S2:557] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 236 at [S2:561] |
 | S3 | [`preprints/The-sharp-factor-of-IID-threshold-for-the-free-Ising-model-on-regular-trees-September-26-2026/build/main.tex`](../../../preprints/The-sharp-factor-of-IID-threshold-for-the-free-Ising-model-on-regular-trees-September-26-2026/build/main.tex) | 58 | manuscript 1 of 1; title [S3:34], date [S3:36], abstract [S3:39–46] |
 | S4 | [`lean/docs/236.md`](../../../lean/docs/236.md) | 15 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/FreeIsing.lean`](../../../lean/ComparatorChallenges/FreeIsing.lean) | 95 | comparator stub — the factor-of-IID threshold target with its `sorry` at [S5:89] |

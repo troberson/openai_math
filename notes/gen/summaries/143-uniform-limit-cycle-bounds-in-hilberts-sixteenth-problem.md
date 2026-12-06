@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3452] and the catalog abstract [S2:367] state
+The release's blurb [S1:3452] and the catalog abstract [S2:371] state
 the family's claim: the number of isolated periodic orbits of a real
 planar polynomial vector field is bounded by a finite constant
 depending only on its degree — the uniform boundedness assertion
@@ -179,7 +179,7 @@ ships no verification bundle and no reasoning trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 143 at [S1:3452] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{143} at [S2:367] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{143} at [S2:371] |
 | S3 | [`preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/build/main.tex`](../../../preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/build/main.tex) | 47 | headline manuscript root (uniform bounds); title [S3:19], date [S3:21], abstract [S3:25–30] |
 | S4 | [`preprints/two-limit-cycles-for-quintic-lienard-systems-September-24-2026/build/paper.tex`](../../../preprints/two-limit-cycles-for-quintic-lienard-systems-September-24-2026/build/paper.tex) | 42 | companion manuscript root (quintic Liénard); title [S4:22], date [S4:24], abstract [S4:28–32] |
 | S5 | [`lean/docs/143.md`](../../../lean/docs/143.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:13–15] |

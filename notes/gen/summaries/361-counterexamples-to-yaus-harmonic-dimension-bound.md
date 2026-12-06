@@ -10,7 +10,7 @@
 
 > **361. Failure of integer-degree harmonic dimension comparison.** Disproves Yau's proposed Euclidean dimension bound for harmonic functions of integer growth on manifolds with nonnegative Ricci curvature. For every sufficiently large integer *k*, a complete smooth metric on ℝ3 has at least $`(k+2)^2`$ independent harmonic functions of growth at most *k*, exceeding the Euclidean count $`(k+1)^2`$. The metric may depend on *k*. ([Lean](../../../lean/docs/361.md))
 
-[S2:822] carries the `\resultentry` with two manuscripts —
+[S2:828] carries the `\resultentry` with two manuscripts —
 manuscript 1 [S3] (the even-dimensional counterexample) and
 manuscript 2 [S4] (the three-dimensional counterexample). The scope
 note names **only** manuscript 1 [S5:5] and states the formalized
@@ -202,7 +202,7 @@ not — the scope note [S5:5] names only manuscript 1.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8756] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 361 at [S2:822] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 361 at [S2:828] |
 | S3 | [`preprints/A-counterexample-to-integer-degree-harmonic-dimension-comparison-September-25-2026/build/paper.tex`](../../../preprints/A-counterexample-to-integer-degree-harmonic-dimension-comparison-September-25-2026/build/paper.tex) | 109 | the `\documentclass` root (manuscript 1, the even-dimensional counterexample, the formalized one) — 109 lines, title [S3:83], date [S3:85], abstract [S3:89–97], 9 `input` files [S3:99–108] |
 | S4 | [`preprints/A-Three-Dimensional-Counterexample-to-Integer-Degree-Harmonic-Dimension-Comparison-September-26-2026/build/paper.tex`](../../../preprints/A-Three-Dimensional-Counterexample-to-Integer-Degree-Harmonic-Dimension-Comparison-September-26-2026/build/paper.tex) | 42 | the `\documentclass` root (manuscript 2, the three-dimensional counterexample) — 42 lines, title [S4:18], date [S4:20], abstract [S4:23–33], 8 `input` files [S4:34–41] |
 | S5 | [`lean/docs/361.md`](../../../lean/docs/361.md) | 15 | scope note — names only manuscript 1; Scope at [S5:9], comparator link at [S5:15] |

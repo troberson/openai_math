@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3972] and the catalog abstract [S2:419] state
+The release's blurb [S1:3972] and the catalog abstract [S2:423] state
 the family's claim: the chromatic quasisymmetric function of every
 **natural unit interval graph** has coefficients in the elementary
 symmetric basis in $`\mathbb N[q]`$ — the **elementary
@@ -214,7 +214,7 @@ registration, not the proof.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 169 at [S1:3972] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{169} at [S2:419] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{169} at [S2:423] |
 | S3 | [`preprints/Elementary-Positivity-of-Chromatic-Quasisymmetric-Functions-September-24-2026/build/paper.tex`](../../../preprints/Elementary-Positivity-of-Chromatic-Quasisymmetric-Functions-September-24-2026/build/paper.tex) | 64 | the single manuscript root; title [S3:43], date [S3:45], abstract [S3:49–51] |
 | S4 | [`lean/docs/169.md`](../../../lean/docs/169.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/ElementaryPositivity.lean`](../../../lean/ComparatorChallenges/ElementaryPositivity.lean) | 72 | comparator stub: the `elementaryPositivityExpansion` theorem [S5:63–70] and the `elementaryPositivityWitness` definition [S5:58–61], each with a `sorry` body |

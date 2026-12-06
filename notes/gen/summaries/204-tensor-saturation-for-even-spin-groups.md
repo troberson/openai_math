@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4666] and the catalog abstract [S2:491]
+The release's blurb [S1:4666] and the catalog abstract [S2:495]
 state the family's claim: saturation factor one for
 $`\mathrm{Spin}(2n)`$, $`n \geq 2`$ — for
 three dominant integral weights whose sum lies in the
@@ -139,5 +139,5 @@ family. The proof rests solely on the manuscript
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 204 at [S1:4666] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{204} at [S2:491] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{204} at [S2:495] |
 | S3 | [`preprints/Tensor-Saturation-for-Even-Spin-Groups-September-24-2026/build/main.tex`](../../../preprints/Tensor-Saturation-for-Even-Spin-Groups-September-24-2026/build/main.tex) | 62 | the single manuscript root; title [S3:43], date [S3:45], abstract [S3:47–50] |

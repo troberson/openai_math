@@ -10,7 +10,7 @@
 
 > **276. The classical capacity of generalized amplitude damping.** The unassisted classical capacity of any qubit generalized amplitude-damping channel equals the one-shot Holevo capacity and is determined by an explicit one-variable maximum; a binary pure-state code attains the capacity at every block length. ([Lean](../../../lean/docs/276.md))
 
-[S2:643] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:647] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript:
 
 **Classical capacity and entropy inequalities for generalized amplitude damping** [S3:33, S3:35]:
@@ -160,7 +160,7 @@ ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6956] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 276 at [S2:643] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 276 at [S2:647] |
 | S3 | [`preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/build/paper.tex`](../../../preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/build/paper.tex) | 346 | manuscript (single); title [S3:33], date [S3:36], abstract [S3:39–48] |
 | S4 | [`lean/docs/276.md`](../../../lean/docs/276.md) | 15 | scope note — links the manuscript [S4:5], the formalized scope at [S4:9], and its comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/AmplitudeDamping.lean`](../../../lean/ComparatorChallenges/AmplitudeDamping.lean) | 127 | comparator stub — `theorem main` at [S5:113] with its `sorry` at [S5:122] (registered) |

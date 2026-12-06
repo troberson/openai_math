@@ -10,7 +10,7 @@ The release's blurb
 
 > Resolves the near-boundary Birkhoff conjecture for smooth strictly convex planar billiards of positive curvature. Such a billiard is an ellipse whenever a full grazing annulus is continuously foliated by individually invariant essential curves. A continuous physical collar of smooth closed convex caustics also suffices. [S1:3516]
 
-The overview's paraphrase says the same: "Resolves the near-boundary Birkhoff conjecture for smooth strictly convex planar billiards of positive curvature. Such a billiard is an ellipse whenever a full grazing annulus is continuously foliated by individually invariant essential curves. A continuous physical collar of smooth closed convex caustics also suffices. [S2:373]" The result is split across two manuscripts: the first [S6:42–50] supplies the dynamical and geometric steps that turn a merely continuous phase foliation into a smooth physical collar, and the companion supplies the analytic inputs and the final rigidity theorem.
+The overview's paraphrase [S2:379] says the same: "Resolves the near-boundary Birkhoff conjecture for smooth strictly convex planar billiards of positive curvature. Such a billiard is an ellipse whenever a full grazing annulus is continuously foliated by individually invariant essential curves. A continuous physical collar of smooth closed convex caustics also suffices. [S2:373]" The result is split across two manuscripts: the first [S6:42–50] supplies the dynamical and geometric steps that turn a merely continuous phase foliation into a smooth physical collar, and the companion supplies the analytic inputs and the final rigidity theorem.
 
 ## Undergraduate summary
 
@@ -195,7 +195,7 @@ in the Lean library reaches it, and no certificate ships with it.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 147 at line 3516. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 373. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 379. |
 | S3 | [`README.md`](../../../README.md) | 53 | The repo readme, which attributes no reasoning trace to this family. |
 | S4 | [`preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/README.md`](../../../preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/README.md) | 18 | Citation-only manuscript readme: the title, the date, the BibTeX block, no provenance. |
 | S5 | [`preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/build/main.tex`](../../../preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/build/main.tex) | 63 | The main file: the abstract and the section order. |

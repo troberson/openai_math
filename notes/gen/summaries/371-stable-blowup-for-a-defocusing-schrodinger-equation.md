@@ -10,7 +10,7 @@
 
 > **371. Stable blowup for the defocusing Schrödinger equation.** For a sufficiently large odd nonlinearity power, constructs a nonempty open set of initial data in $`H^k(\mathbb T^{12})`$, with *k* > 8, whose solutions of the scalar defocusing nonlinear Schrödinger equation blow up in finite time. Thus finite-time blowup is stable under Sobolev perturbations in this supercritical regime. ([Lean](../../../lean/docs/371.md))
 
-[S2:845] carries the `\resultentry` with a single manuscript [S3].
+[S2:851] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The formalization constructs stable self-similar finite-time blowup for defocusing nonlinear Schrödinger equations on the twelve-dimensional torus. For every prescribed lower bound on the power, it selects an odd power at least that large and a Sobolev index $`k>8`$ for which a nonempty open set of $`H^k`$ initial data has the stated classical blowup behavior. The selected quantifier gives arbitrarily large odd powers, rather than every sufficiently large odd power. [S4:9]
@@ -168,7 +168,7 @@ with no proved Lean surface.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8970] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 371 at [S2:845] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 371 at [S2:851] |
 | S3 | [`preprints/Stable-Self-Similar-Blowup-for-a-Supercritical-Defocusing-Schrodinger-Equation-on-the-Torus-September-24-2026/build/main.tex`](../../../preprints/Stable-Self-Similar-Blowup-for-a-Supercritical-Defocusing-Schrodinger-Equation-on-the-Torus-September-24-2026/build/main.tex) | 235 | the `\documentclass` root — 235 lines, title [S3:27], date [S3:29], abstract [S3:34–41], 6 `input` files [S3:224–231] |
 | S4 | [`lean/docs/371.md`](../../../lean/docs/371.md) | 17 | scope note — names the single manuscript [S4:5]; Scope at [S4:9–11], comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/DefocusingNLS.lean`](../../../lean/ComparatorChallenges/DefocusingNLS.lean) | 305 | comparator stub — 305 lines, `def HasFiniteTimeSelfSimilarBlowup` [S5:253], `theorem stable_blowup` [S5:269], `sorry` [S5:275], `theorem gaussian_blowup` [S5:279], `sorry` [S5:291], `theorem gaussian_not_almost_sure_global` [S5:294], `sorry` [S5:299] |

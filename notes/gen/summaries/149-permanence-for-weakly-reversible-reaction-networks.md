@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3566] and the catalog abstract [S2:379] state
+The release's blurb [S1:3566] and the catalog abstract [S2:383] state
 the family's claim: the permanence conjecture holds for every finite
 weakly reversible mass-action system with fixed positive rate
 constants — every positive stoichiometric compatibility class, even
@@ -198,7 +198,7 @@ bundle and no reasoning trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 149 at [S1:3566] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{149} at [S2:379] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{149} at [S2:383] |
 | S3 | [`preprints/Uniform-Permanence-in-Weakly-Reversible-Mass-Action-Systems-October-5-2026/build/main.tex`](../../../preprints/Uniform-Permanence-in-Weakly-Reversible-Mass-Action-Systems-October-5-2026/build/main.tex) | 62 | headline manuscript root (classwise permanence); title [S3:38], date [S3:40], abstract [S3:44–51] |
 | S4 | [`preprints/Boundedness-and-persistence-of-weakly-reversible-mass-action-systems-September-25-2026/build/paper.tex`](../../../preprints/Boundedness-and-persistence-of-weakly-reversible-mass-action-systems-September-25-2026/build/paper.tex) | 47 | companion manuscript root (boundedness + persistence); title [S4:29], date [S4:31], abstract [S4:35–40] |
 | S5 | [`lean/docs/149.md`](../../../lean/docs/149.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:13–15] |

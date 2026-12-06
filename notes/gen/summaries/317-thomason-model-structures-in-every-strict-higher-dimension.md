@@ -10,7 +10,7 @@
 
 > **317. Thomason model structures in all strict higher dimensions.** Resolves the Ara–Maltsiniotis conjecture: for every *n* ≥ 1 and *n* = *ω*, small strict globular *n*-categories admit proper combinatorial Thomason model structures Quillen equivalent to simplicial sets. Thus strict higher categories model the homotopy theory of spaces in every stated dimension. ([Lean](../../../lean/docs/317.md))
 
-[S2:730] carries the `\resultentry` with the single manuscript [S3:70, S3:72]. The abstract:
+[S2:734] carries the `\resultentry` with the single manuscript [S3:70, S3:72]. The abstract:
 
 > We prove the higher-dimensional Thomason model-structure conjecture of
 Ara and Maltsiniotis. For every $`1\le n\le\infty`$, the category of small
@@ -158,7 +158,7 @@ directory.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7765] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 317 at [S2:730] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 317 at [S2:734] |
 | S3 | [`preprints/Thomason-Model-Structures-in-Every-Strict-Higher-Dimension-September-25-2026/build/paper.tex`](../../../preprints/Thomason-Model-Structures-in-Every-Strict-Higher-Dimension-September-25-2026/build/paper.tex) | 98 | manuscript; title [S3:70], date [S3:72], abstract [S3:75–84] |
 | S4 | [`lean/docs/317.md`](../../../lean/docs/317.md) | 17 | scope note — Scope at [S4:9–11] and the comparator link `ThomasonModelStructures.lean` |
 | S5 | [`lean/ComparatorChallenges/ThomasonModelStructures.lean`](../../../lean/ComparatorChallenges/ThomasonModelStructures.lean) | 2473 | comparator stub — 2473 lines, 2 `sorry` |

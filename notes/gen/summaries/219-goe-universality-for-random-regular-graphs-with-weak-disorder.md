@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:5170] and the catalog abstract [S2:523]
+The release's blurb [S1:5170] and the catalog abstract [S2:527]
 state the family's claim: for every fixed degree $`d\ge3`$, the
 bulk adjacency-eigenvalue point process of a uniform simple random
 $`d`$-regular graph converges to the Gaussian orthogonal ensemble
@@ -164,6 +164,6 @@ S4:43–51].
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 219 at [S1:5170] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{219} at [S2:523] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{219} at [S2:527] |
 | S3 | [`preprints/GOE-bulk-universality-for-fixed-degree-random-regular-graphs-September-23-2026/build/main.tex`](../../../preprints/GOE-bulk-universality-for-fixed-degree-random-regular-graphs-September-23-2026/build/main.tex) | 75 | manuscript 1 of 2 (GOE bulk universality); title [S3:59], date [S3:61], abstract [S3:65] |
 | S4 | [`preprints/Fixed-energy-universality-for-weak-Anderson-disorder-on-random-regular-graphs-October-5-2026/build/paper.tex`](../../../preprints/Fixed-energy-universality-for-weak-Anderson-disorder-on-random-regular-graphs-October-5-2026/build/paper.tex) | 64 | manuscript 2 of 2 (Anderson disorder GOE); title [S4:37], date [S4:39], abstract [S4:43–51] |

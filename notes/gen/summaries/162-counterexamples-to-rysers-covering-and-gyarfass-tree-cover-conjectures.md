@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3845] and the catalog abstract [S2:407] state
+The release's blurb [S1:3845] and the catalog abstract [S2:411] state
 the family's claim. It **disproves Ryser's covering conjecture** by
 constructing intersecting $`(q+1)`$-partite, $`(q+1)`$-uniform
 hypergraphs with covering number $`q+1`$ — not the predicted
@@ -252,7 +252,7 @@ The preprint states 35 theorem environments; the tree carries 11× as many (sour
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 162 at [S1:3845] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{162} at [S2:407] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{162} at [S2:411] |
 | S3 | [`preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/build/paper.tex`](../../../preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/build/paper.tex) | 354 | manuscript 1 (balanced): title [S3:35], date [S3:37], abstract [S3:41–45] |
 | S4 | [`preprints/A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026/build/paper.tex`](../../../preprints/A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026/build/paper.tex) | 301 | manuscript 2 (original): title [S4:40], date [S4:42], abstract [S4:47–51] |
 | S5 | [`lean/docs/162.md`](../../../lean/docs/162.md) | 20 | the formalization scope note: the balanced scope paragraph [S5:10], the rank-form paragraph [S5:12], and the comparator table [S5:16–20] |

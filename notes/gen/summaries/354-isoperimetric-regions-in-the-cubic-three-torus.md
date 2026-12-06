@@ -10,7 +10,7 @@
 
 > **354. The isoperimetric profile of the cubic three-torus.** Determines the isoperimetric profile of the unit cubic flat three-torus and classifies every finite-perimeter minimizer: balls, circular tubes around shortest closed geodesics, coordinate slabs, and their complements. The transition volumes are $`4\pi/81`$ and $`1/\pi`$, with exactly the adjacent two types minimizing at each transition.
 
-[S2:808] carries the `\resultentry` with the single manuscript.
+[S2:814] carries the `\resultentry` with the single manuscript.
 The scope note states the formalized result:
 
 > The formalization determines the isoperimetric profile and all minimizers in the unit cubic flat three-torus. At every volume $`0<V<1`$, a minimizer exists, and the minimizers, up to null-set changes, are exactly balls, circular tubes about shortest closed geodesics, coordinate slabs, and their complements in the appropriate volume ranges. [S4:9]
@@ -154,7 +154,7 @@ appear in `formalization.yaml`'s `sources:` list (there is no
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8617] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 354 at [S2:808] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 354 at [S2:814] |
 | S3 | [`preprints/The-Isoperimetric-Conjecture-for-the-Cubic-Flat-Three-Torus-September-24-2026/build/paper.tex`](../../../preprints/The-Isoperimetric-Conjecture-for-the-Cubic-Flat-Three-Torus-September-24-2026/build/paper.tex) | 201 | the `\documentclass` root — title [S3:33], date [S3:35], abstract [S3:40–45] |
 | S4 | [`lean/docs/354.md`](../../../lean/docs/354.md) | 17 | scope note — Scope at [S4:9], comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/CubicTorus.lean`](../../../lean/ComparatorChallenges/CubicTorus.lean) | 98 | comparator stub — 98 lines, `theorem unit_cubic_isoperimetric` [S5:88], `sorry` [S5:93] |

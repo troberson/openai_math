@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7699] and the catalog abstract [S2:720] state
+The release's blurb [S1:7699] and the catalog abstract [S2:726] state
 the family's claim: the degreewise finiteness question of Hovey and
 Hovey--Strickland is answered — every homotopy group of the
 $`K(n)`$-local sphere is a finitely generated $`\mathbb Z_p`$-module, for every
@@ -152,7 +152,7 @@ non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 313 at line 7699. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 720. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 726. |
 | S3 | [`preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/build/main.tex`](../../../preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/build/main.tex) | 48 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/build/sections/01-introduction.tex`](../../../preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/build/sections/01-introduction.tex) | 213 | Introduction: the setup, the main theorem, the coefficient theorem, the open-stratum argument, and the conventions. |
 | S5 | [`preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/build/sources/references.bib`](../../../preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/build/sources/references.bib) | 464 | Manuscript bibliography. |

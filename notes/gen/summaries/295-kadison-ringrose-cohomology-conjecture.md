@@ -10,7 +10,7 @@
 
 > **295. The Kadison–Ringrose cohomology conjecture.** Proves that every bounded Hochschild cocycle of degree at least two on a complex von Neumann algebra, with coefficients in the algebra itself, has a bounded primitive. Equivalently, all higher bounded Hochschild cohomology groups vanish, resolving the Kadison–Ringrose conjecture. ([Lean](../../../lean/docs/295.md))
 
-[S2:684] carries the `\resultentry` with the single manuscript [S3:40, S3:42]. The abstract 
+[S2:688] carries the `\resultentry` with the single manuscript [S3:40, S3:42]. The abstract 
 
 > We prove that every bounded Hochschild cocycle of degree at least two
 on a complex von Neumann algebra, with values in the algebra itself,
@@ -146,7 +146,7 @@ resolution family resolving the Kadison–Ringrose cohomology conjecture.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7359] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 295 at [S2:684] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 295 at [S2:688] |
 | S3 | [`preprints/Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026/build/paper.tex`](../../../preprints/Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026/build/paper.tex) | 61 | manuscript (root); title [S3:40], date [S3:42], abstract [S3:45–51] |
 | S4 | [`lean/docs/295.md`](../../../lean/docs/295.md) | 15 | scope note — Scope at [S4:9] and the comparator link `KadisonRingrose.lean` |
 | S5 | [`lean/ComparatorChallenges/KadisonRingrose.lean`](../../../lean/ComparatorChallenges/KadisonRingrose.lean) | 43 | comparator stub — 43 lines, 1 `sorry` |

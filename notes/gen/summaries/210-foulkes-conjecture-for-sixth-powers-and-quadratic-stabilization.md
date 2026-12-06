@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4798] and the catalog abstract [S2:503]
+The release's blurb [S1:4798] and the catalog abstract [S2:507]
 state the family's claim: Foulkes' conjecture for the sixth
 symmetric power, proved — for every partition of $`n`$ with
 $`n \geq 6`$ and every partition of $`6n`$, the multiplicity of the
@@ -199,7 +199,7 @@ The preprint states 18 theorem environments; the tree carries 14× as many (sour
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 210 at [S1:4798] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{210} at [S2:503] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{210} at [S2:507] |
 | S3 | [`preprints/Foulkes-Conjecture-for-the-Sixth-Symmetric-Power-September-25-2026/build/main.tex`](../../../preprints/Foulkes-Conjecture-for-the-Sixth-Symmetric-Power-September-25-2026/build/main.tex) | 120 | manuscript 1 of 2 (sixth symmetric power); title [S3:85], date [S3:87], abstract [S3:91–94] |
 | S4 | [`preprints/Quadratic-Stabilization-of-the-Canonical-Foulkes-Howe-Map-September-25-2026/build/paper.tex`](../../../preprints/Quadratic-Stabilization-of-the-Canonical-Foulkes-Howe-Map-September-25-2026/build/paper.tex) | 474 | manuscript 2 of 2 (quadratic stabilization); title [S4:46], date [S4:48], abstract [S4:52–56] |
 | S5 | [`lean/docs/210.md`](../../../lean/docs/210.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:15] |

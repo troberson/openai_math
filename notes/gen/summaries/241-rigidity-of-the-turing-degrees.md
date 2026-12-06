@@ -10,7 +10,7 @@
 
 > **241. Rigidity of the Turing degrees.** Every order automorphism of the Turing degrees is the identity, resolving their rigidity problem. Thus no nontrivial relabeling of degrees preserves the ordering by relative computability. ([Lean](../../../lean/docs/241.md))
 
-[S2:569] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:573] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Rigidity of the Turing degrees** [S3:35, S3:37]:
 
@@ -132,7 +132,7 @@ problem with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6014] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 241 at [S2:569] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 241 at [S2:573] |
 | S3 | [`preprints/Rigidity-of-the-Turing-degrees-September-24-2026/build/main.tex`](../../../preprints/Rigidity-of-the-Turing-degrees-September-24-2026/build/main.tex) | 51 | manuscript 1 of 1; title [S3:35], date [S3:37], abstract [S3:40–44] |
 | S4 | [`lean/docs/241.md`](../../../lean/docs/241.md) | 15 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/DegreeRigidity.lean`](../../../lean/ComparatorChallenges/DegreeRigidity.lean) | 44 | comparator stub — the rigidity target with its `sorry` |

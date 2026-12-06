@@ -10,7 +10,7 @@
 
 > **298. Two notions of free entropy differ even when both are finite.** Constructs a bounded self-adjoint tuple in a tracial von Neumann algebra whose microstates and nonmicrostates free entropies satisfy $`-\infty\lt \chi\lt \chi^*\lt \infty`$. This answers Voiculescu’s finite-entropy equality question negatively: the matrix-approximation and free-Fisher-information definitions differ even when both are finite. ([Lean](../../../lean/docs/298.md))
 
-[S2:690] carries the `\resultentry` with the single manuscript [S3:24, S3:26]. The abstract 
+[S2:694] carries the `\resultentry` with the single manuscript [S3:24, S3:26]. The abstract 
 
 > We answer the finite-entropy equality question for microstates and
 nonmicrostates free entropy negatively. We construct a bounded self-adjoint
@@ -152,7 +152,7 @@ Voiculescu's finite-entropy equality question.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7407] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 298 at [S2:690] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 298 at [S2:694] |
 | S3 | [`preprints/A-finite-entropy-separation-of-microstates-and-nonmicrostates-free-entropy-September-25-2026/build/paper.tex`](../../../preprints/A-finite-entropy-separation-of-microstates-and-nonmicrostates-free-entropy-September-25-2026/build/paper.tex) | 46 | manuscript (root); title [S3:24], date [S3:26], abstract [S3:29–37] |
 | S4 | [`lean/docs/298.md`](../../../lean/docs/298.md) | 15 | scope note — Scope at [S4:9] and the comparator link `FiniteEntropySeparation.lean` |
 | S5 | [`lean/ComparatorChallenges/FiniteEntropySeparation.lean`](../../../lean/ComparatorChallenges/FiniteEntropySeparation.lean) | 125 | comparator stub — 125 lines, 1 `sorry` |

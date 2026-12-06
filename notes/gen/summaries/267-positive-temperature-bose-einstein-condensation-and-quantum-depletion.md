@@ -10,7 +10,7 @@
 
 > **267. Positive-temperature Bose–Einstein condensation and exact quantum depletion.** Proves Bose–Einstein condensation for the exact canonical Gibbs state of the three-dimensional hard-sphere gas: each fixed exclusion distance and sufficiently small fixed density admit a strictly positive temperature, independent of volume, with positive condensate fraction in the thermodynamic limit. At zero temperature, proves the Bogoliubov leading quantum-depletion law for hard spheres and fixed bounded nonnegative radial finite-range potentials of positive scattering length, taking the thermodynamic limit before the dilute limit. ([Lean](../../../lean/docs/267.md))
 
-[S2:625] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:629] carries the `\resultentry`, so the release blurb and the overview agree.
 The five manuscripts:
 
 **Positive-temperature condensation (hard spheres)** [S3:54, S3:56]:
@@ -252,7 +252,7 @@ flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6704] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 267 at [S2:625] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 267 at [S2:629] |
 | S3 | [`preprints/Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026/build/main.tex`](../../../preprints/Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026/build/main.tex) | 80 | manuscript 1 of 5 (positive-temperature condensation); title [S3:54], date [S3:56], abstract [S3:59–66] |
 | S4 | [`preprints/Quantum-Depletion-and-Momentum-Distribution-in-the-Dilute-Hard-Sphere-Bose-Gas-October-5-2026/build/main.tex`](../../../preprints/Quantum-Depletion-and-Momentum-Distribution-in-the-Dilute-Hard-Sphere-Bose-Gas-October-5-2026/build/main.tex) | 64 | manuscript 2 of 5 (hard-sphere momentum distribution); title [S4:36], date [S4:38], abstract [S4:41–51] |
 | S5 | [`preprints/Quantum-Depletion-for-Fixed-Bounded-Repulsive-Potentials-October-5-2026/build/source/main.tex`](../../../preprints/Quantum-Depletion-for-Fixed-Bounded-Repulsive-Potentials-October-5-2026/build/source/main.tex) | 74 | manuscript 3 of 5 (repulsive-potential depletion); title [S5:45], date [S5:47], abstract [S5:50–61] |

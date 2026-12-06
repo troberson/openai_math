@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4033] and the catalog abstract [S2:425] state
+The release's blurb [S1:4033] and the catalog abstract [S2:429] state
 the family's two-part claim. First, a **classification**: finite
 point configurations that appear monochromatically at their original
 scale in every finite coloring of sufficiently high-dimensional
@@ -228,7 +228,7 @@ The preprint states 23 theorem environments; the tree carries 5× as many (sourc
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 172 at [S1:4033] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{172} at [S2:425] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{172} at [S2:429] |
 | S3 | [`preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026/build/main.tex`](../../../preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026/build/main.tex) | 59 | the single manuscript root; title [S3:33], date [S3:35], abstract [S3:40–47] |
 | S4 | [`lean/docs/172.md`](../../../lean/docs/172.md) | 23 | the formalization scope note: the classification paragraph [S4:9], the non-Ramsey-examples paragraph [S4:11], and the comparator table [S4:15–23] |
 | S5 | [`lean/ComparatorChallenges/EuclideanRamsey.lean`](../../../lean/ComparatorChallenges/EuclideanRamsey.lean) | 52 | registered comparator 1: the `classification` theorem [S5:42–46] with a `sorry` body |

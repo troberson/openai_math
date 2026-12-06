@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:8872] and the catalog abstract [S2:832] state
+The release's blurb [S1:8872] and the catalog abstract [S2:840] state
 the family's claim: the interior regularity conjecture for reduced
 absolute planar Mumford–Shah minimizers with bounded fidelity data is
 resolved. Locally, the closed discontinuity set is a $`C^{1,\alpha}`$
@@ -121,6 +121,6 @@ manuscript — a root `build/main.tex`, 6 `.tex` files under
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 366 at line 8872. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 832. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 840. |
 | S3 | [`preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026/build/main.tex`](../../../preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026/build/main.tex) | 46 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026/build/sections/introduction.tex`](../../../preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026/build/sections/introduction.tex) | 185 | Introduction: the variational problem, the main theorem, history, and proof strategy. |

@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7562] and the catalog abstract [S2:706] state
+The release's blurb [S1:7562] and the catalog abstract [S2:712] state
 the family's claim: the purely cosmetic surgery conjecture — distinct
 Dehn surgery slopes on a nontrivial smooth knot in $`S^3`$ never produce
 orientation-preservingly homeomorphic manifolds. The statement includes
@@ -133,7 +133,7 @@ non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 306 at line 7562. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 706. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 712. |
 | S3 | [`preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/build/main.tex`](../../../preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/build/main.tex) | 26 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/build/sections/01-introduction.tex`](../../../preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/build/sections/01-introduction.tex) | 261 | Introduction: the setup, the main theorem, the remaining case, the argument, and the organization. |
 | S5 | [`preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/build/references.bib`](../../../preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/build/references.bib) | 657 | Manuscript bibliography. |

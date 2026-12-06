@@ -10,7 +10,7 @@
 
 > **252. A torsion-free hyperbolic group that is neither residually finite nor linear over any field.** Constructs a torsion-free word-hyperbolic group that is not residually finite, answering the residual-finiteness question negatively. One fixed nonidentity element is killed by every finite-dimensional linear representation over every commutative field, so the group is not linear over any such field. ([Lean](../../../lean/docs/252.md))
 
-[S2:593] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:597] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **A torsion-free hyperbolic group that is not residually finite** [S3:42, S3:44]:
 
@@ -140,7 +140,7 @@ residual-finiteness question with "answering".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6235] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 252 at [S2:593] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 252 at [S2:597] |
 | S3 | [`preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/build/paper.tex`](../../../preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/build/paper.tex) | 105 | manuscript 1 of 1; title [S3:42], date [S3:44], abstract [S3:49] |
 | S4 | [`lean/docs/252.md`](../../../lean/docs/252.md) | 17 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/TorsionFreeHyperbolic.lean`](../../../lean/ComparatorChallenges/TorsionFreeHyperbolic.lean) | 43 | comparator stub — the non-residually-finite target with its `sorry` |

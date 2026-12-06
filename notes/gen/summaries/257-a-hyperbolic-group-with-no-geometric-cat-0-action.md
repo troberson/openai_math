@@ -10,7 +10,7 @@
 
 > **257. A hyperbolic group without a geometric CAT(0) action.** Answers negatively whether every word-hyperbolic group is a CAT(0) group. Constructs one with a finite classifying space but no proper cocompact isometric action on any proper complete CAT$`(0)`$ space, in any dimension. ([Lean](../../../lean/docs/257.md))
 
-[S2:603] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:607] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **A hyperbolic group with no geometric CAT(0) action** [S3:3, S3:5]:
 
@@ -145,7 +145,7 @@ constructive answer without naming a conjecture.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6342] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 257 at [S2:603] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 257 at [S2:607] |
 | S3 | [`preprints/A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026/build/main.tex`](../../../preprints/A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026/build/main.tex) | 23 | manuscript 1 of 1; title [S3:3], date [S3:5], abstract [S3:9] |
 | S4 | [`lean/docs/257.md`](../../../lean/docs/257.md) | 15 | scope note — the formalization's Scope at [S4:9] (with the two-dimensionality and locally-CAT(0) exclusions) and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/HyperbolicObstruction.lean`](../../../lean/ComparatorChallenges/HyperbolicObstruction.lean) | 163 | comparator stub — `theorem main` at [S5:154] with its `sorry` |

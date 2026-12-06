@@ -10,7 +10,7 @@
 
 > **235. Limiting random SAT thresholds, sharp variance and computability.** For random $`k`$-SAT with independent uniformly signed proper clauses sampled with replacement, proves finite positive limiting thresholds and hitting-time variance $`\Theta_k(n)`$ for every fixed $`k\ge3`$, and computability of the 3-SAT threshold. We credit Gaia Carenini with priority for resolving the threshold-existence conjecture in her concurrent ECCC TR26-229, made public October 5, 2026; this family supplies another proof and the sharper variance and computability results. ([Lean](../../../lean/docs/235.md))
 
-[S2:555] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:559] carries the `\resultentry`, so the release blurb and the overview agree.
 The four manuscripts:
 
 **Fixed-clause-size threshold** [S3:3, S3:5]:
@@ -203,7 +203,7 @@ conjecture with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5664] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 235 at [S2:555] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 235 at [S2:559] |
 | S3 | [`preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/build/source/paper.tex`](../../../preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/build/source/paper.tex) | 28 | manuscript 1 of 4 (fixed-clause-size threshold); title [S3:3], date [S3:5], abstract [S3:9–17] |
 | S4 | [`preprints/Linear-Variance-of-the-Random-3-SAT-Hitting-Time-October-5-2026/build/source/main.tex`](../../../preprints/Linear-Variance-of-the-Random-3-SAT-Hitting-Time-October-5-2026/build/source/main.tex) | 713 | manuscript 2 of 4 (3-SAT linear variance); title [S4:31], date [S4:33], abstract [S4:38–44] |
 | S5 | [`preprints/Variance-of-the-Random-k-SAT-Hitting-Time-September-27-2026/build/source/paper.tex`](../../../preprints/Variance-of-the-Random-k-SAT-Hitting-Time-September-27-2026/build/source/paper.tex) | 31 | manuscript 3 of 4 (k-SAT variance); title [S5:3], date [S5:5], abstract [S5:8–17] |

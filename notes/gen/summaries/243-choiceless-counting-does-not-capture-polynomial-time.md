@@ -10,7 +10,7 @@
 
 > **243. Separating choiceless counting from polynomial time and witnessed choice.** Confirms the Blass–Gurevich–Shelah noncapture conjecture: consistency of a linear system over $`\mathbb F_3`$ defines a polynomial-time query on unordered finite structures that choiceless polynomial time with counting cannot express. A separate result shows that adding witnessed symmetric choice strictly increases expressive power. Both separations hold for the full counting formalism, allowing hereditarily finite sets of arbitrary finite rank. ([Lean](../../../lean/docs/243.md))
 
-[S2:573] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:577] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Noncapture** [S3:30, S3:32]:
@@ -187,7 +187,7 @@ no reasoning trace. The shape flags are `uniform`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6046] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 243 at [S2:573] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 243 at [S2:577] |
 | S3 | [`preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026/build/main.tex`](../../../preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026/build/main.tex) | 55 | manuscript 1 of 2 (noncapture); title [S3:30], date [S3:32], abstract [S3:36–40] |
 | S4 | [`preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/build/main.tex`](../../../preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/build/main.tex) | 84 | manuscript 2 of 2 (witnessed choice); title [S4:58–59], date [S4:61], abstract [S4:65–68] |
 | S5 | [`lean/docs/243.md`](../../../lean/docs/243.md) | 19 | scope note — the CPT-separation scope at [S5:10] and the witnessed-choice scope at [S5:12] |

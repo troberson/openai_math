@@ -10,7 +10,7 @@
 
 > **357. Bi-Lipschitz coordinates at every regular RCD point.** Proves that every regular point of a noncollapsed $`\mathop{\mathrm{RCD}}\nolimits (K,n)`$ space, for *K* ∈ ℝ and integer *n* ≥ 2, has an open neighborhood bi-Lipschitz to an open subset of ℝ*n*. Regularity requires all pointed tangents to be Euclidean, the reference measure is exactly $`\mathcal H^n`$, and the chart compares ambient distances with a point-dependent finite constant.
 
-[S2:814] carries the `\resultentry` with a single manuscript [S3:44–49].
+[S2:820] carries the `\resultentry` with a single manuscript [S3:44–49].
 The family has **no** formalization in the release [S4].
 
 ## Undergraduate summary
@@ -51,7 +51,7 @@ Hausdorff measure $`\mathcal H^n`$ — the noncollapsed part. The chart
 is a comparison of the ambient distance in the space with the
 Euclidean distance in `R^n`'s chart, with a finite constant that may
 depend on the point but the bi-Lipschitz constant itself is
-dimensional [S2:814].
+dimensional [S2:820].
 
 **The neighborhood is local and distance-restricted** [S1:8674].
 The chart uses the *restricted* ambient distance — the distance
@@ -73,7 +73,7 @@ constant.
 The **novel contribution** is the **noncollapsed** resolution: with the
 reference measure pinned to $`\mathcal H^n`$ and regularity read as
 pointed-tangent Euclideanity [S3:44–49], every regular point carries a
-bi-Lipschitz chart [S2:814]. The dimensional dependence of the
+bi-Lipschitz chart [S2:820]. The dimensional dependence of the
 constant and the use of the restricted ambient distance are the
 precision of the statement [S1:8674].
 
@@ -138,6 +138,6 @@ so the only evidence for the claim is the manuscript itself [S3:44–49].
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8674] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 357 at [S2:814] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 357 at [S2:820] |
 | S3 | [`preprints/Bi-Lipschitz-Coordinates-at-Regular-Points-of-Noncollapsed-RCD-Spaces-September-25-2026/build/source/paper.tex`](../../../preprints/Bi-Lipschitz-Coordinates-at-Regular-Points-of-Noncollapsed-RCD-Spaces-September-25-2026/build/source/paper.tex) | 57 | the `\documentclass` root — 57 lines, title [S3:37–38], date [S3:40], abstract [S3:44–49] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=357`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

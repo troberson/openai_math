@@ -10,7 +10,7 @@
 
 > **336. Spectral scalar curvature, Urysohn width, and macroscopic dimension.** Every complete connected smooth boundaryless $`n`$-manifold, $`n`$ ≥ 3, satisfying $`-4\Delta+\text{Scal}\ge1`$ as a quadratic-form inequality admits a continuous map to a simplicial complex of dimension at most $`n-2`$ whose entire fibers have diameter bounded only by $`n`$ in the original metric. This strengthens Gromov's width conclusion to spectral scalar curvature. Universal covers of closed positive-scalar-curvature manifolds also have continuous macroscopic dimension at most $`n-2`$ for every $`n`$ ≥ 2.
 
-[S2:772] carries the `\resultentry` with three manuscripts.
+[S2:778] carries the `\resultentry` with three manuscripts.
 Manuscript 1 [S3:42–50] (spectral, $`n\ge4`$) carries the abstract:
 
 > For every $`n\ge4`$, a complete connected smooth Riemannian $`n`$-manifold
@@ -167,7 +167,7 @@ reasoning trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8190] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 336 at [S2:772] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 336 at [S2:778] |
 | S3 | [`preprints/Spectral-scalar-curvature-and-uniform-Urysohn-width-October-5-2026/build/main.tex`](../../../preprints/Spectral-scalar-curvature-and-uniform-Urysohn-width-October-5-2026/build/main.tex) | 61 | the `\documentclass` root (manuscript 1) — title [S3:37], date [S3:39], abstract [S3:42–50] |
 | S4 | [`preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/build/main.tex`](../../../preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/build/main.tex) | 48 | the `\documentclass` root (manuscript 2, dimension three) — title [S4:37], date [S4:39], no abstract |
 | S5 | [`preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/build/main.tex`](../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/build/main.tex) | 101 | the `\documentclass` root (manuscript 3, positive scalar curvature) — title [S5:62], date [S5:64], abstract [S5:68–77] |

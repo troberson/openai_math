@@ -10,7 +10,7 @@
 
 > **263. The ionization and generalized ionization conjectures.** For the full nonrelativistic Coulomb model with two electron spin states, proves that a molecule with $`M`$ fixed nuclei of charges at least one and total charge $`Z`$ strictly binds at most $`Z + CM`$ electrons. Neutral-atom first ionization energies and radii containing all but an expected half-electron have universal positive upper and lower bounds. The energy cost of removing $`m`$ electrons has Thomas–Fermi asymptotics as $`m \to \infty`$ and $`Z/m \to \infty`$; neutral-atom outer radii have the corresponding iterated-limit asymptotics, taking $`Z \to \infty`$ first. ([Lean](../../../lean/docs/263.md))
 
-[S2:617] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:621] carries the `\resultentry`, so the release blurb and the overview agree.
 The three manuscripts:
 
 **Generalized ionization energies (formalization source)** [S3:46, S3:48]:
@@ -251,7 +251,7 @@ generalized ionization conjecture with "proves".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6586] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 263 at [S2:617] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 263 at [S2:621] |
 | S3 | [`preprints/Generalized-ionization-energies-for-full-Coulomb-atoms-September-24-2026/build/paper.tex`](../../../preprints/Generalized-ionization-energies-for-full-Coulomb-atoms-September-24-2026/build/paper.tex) | 76 | manuscript 1 of 3 (ionization energies, the formalization source); title [S3:46], date [S3:48], abstract [S3:52–56] |
 | S4 | [`preprints/Generalized-outer-electron-radii-of-neutral-Coulomb-atoms-September-24-2026/build/paper.tex`](../../../preprints/Generalized-outer-electron-radii-of-neutral-Coulomb-atoms-September-24-2026/build/paper.tex) | 67 | manuscript 2 of 3 (outer radii); title [S4:45], date [S4:47], abstract [S4:51–55] |
 | S5 | [`preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/build/main.tex`](../../../preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/build/main.tex) | 85 | manuscript 3 of 3 (uniform excess charge, outside the formalization); title [S5:51], date [S5:53], abstract [S5:57–64] |

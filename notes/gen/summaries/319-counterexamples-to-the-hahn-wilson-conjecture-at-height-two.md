@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7831] and the catalog abstract [S2:732] state
+The release's blurb [S1:7831] and the catalog abstract [S2:738] state
 the family's claim: the Hahn--Wilson conjecture is refuted at chromatic
 height two. For every sufficiently large prime $`p`$, there is a
 connective $`p`$-complete spectrum of exact fp-type two that cannot be
@@ -154,7 +154,7 @@ bibliography; no figures — and no non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 319 at line 7831. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 732. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 738. |
 | S3 | [`preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/build/main.tex`](../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/build/main.tex) | 332 | Manuscript main file: title, abstract, and the full introduction (setup, the main theorem, and the proof outline) before the proof sections. |
 | S4 | [`preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/build/references.tex`](../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/build/references.tex) | 261 | Manuscript bibliography. |
 

@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4452] and the catalog abstract [S2:471]
+The release's blurb [S1:4452] and the catalog abstract [S2:475]
 state the family's claim: Hilbert–Samuel multiplicity
 cannot decrease under a flat local homomorphism of nonzero
 Noetherian local rings — $`e(R) \leq e(S)`$ —
@@ -189,7 +189,7 @@ Lean proof of `dutta_domain` exists in the library.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 194 at [S1:4452] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{194} at [S2:471] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{194} at [S2:475] |
 | S3 | [`preprints/Lechs-multiplicity-conjecture-September-23-2026/build/main.tex`](../../../preprints/Lechs-multiplicity-conjecture-September-23-2026/build/main.tex) | 360 | the single manuscript root; title [S3:53], date [S3:55], abstract [S3:60–63] |
 | S4 | [`lean/docs/194.md`](../../../lean/docs/194.md) | 17 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15] |
 | S5 | [`lean/ComparatorChallenges/DuttaDomain.lean`](../../../lean/ComparatorChallenges/DuttaDomain.lean) | 81 | the comparator: the `DuttaDomainClaim` definition [S5:62–70], the `dutta_domain` theorem [S5:74] and the `sorry` [S5:75] |

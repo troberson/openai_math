@@ -10,7 +10,7 @@
 
 > **221. The M\'ezard–Parisi formula for diluted spin glasses.** Proves the M\'ezard–Parisi hierarchical cavity formula for Poisson-diluted even-arity Ising models satisfying the Panchenko–Talagrand factorization and positivity assumptions, with only first-moment integrability. The limiting free energy equals the infimum over finite-depth hierarchical trial laws. This includes the Viana–Bray model, symmetric diluted even-spin models, and weighted soft even-$`K`$ satisfiability. ([Lean](../../../lean/docs/221.md))
 
-[S2:527] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:531] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript [S3:49, S3:51]:
 
 > We prove the Mézard–Parisi hierarchical cavity formula for diluted
@@ -92,7 +92,7 @@ confirm this result independently from training alone.
   required [S3:55–60].
 - **Covers named models.** The Viana–Bray model, symmetric
   diluted even-spin models, and weighted soft even-$`K`$
-  satisfiability all fall within the class [S2:527].
+  satisfiability all fall within the class [S2:531].
 
 ## Section skeleton
 
@@ -136,7 +136,7 @@ The shape flags are empty (no `resolution` tag fires), and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5229] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 221 at [S2:527] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 221 at [S2:531] |
 | S3 | [`preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/build/main.tex`](../../../preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/build/main.tex) | 75 | the manuscript; title [S3:49], date [S3:51], abstract [S3:54–60] |
 | S4 | [`preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf`](../../../preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf) | 14733 | the manuscript as shipped |
 | S5 | [`lean/docs/221.md`](../../../lean/docs/221.md) | 15 | scope note — the formalization's Scope at [S5:9] and its comparator link at [S5:15] |

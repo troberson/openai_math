@@ -10,7 +10,7 @@
 
 > **275. QMA-hardness of continuum Coulomb energy.** Proves QMA-hardness of approximating the electronic Coulomb energy infimum in three dimensions, minimizing over the full spinful fermionic continuum space. Deterministic polynomial-time reductions work even with only unit-charge nuclei at distinct rational positions, polynomially many electrons and an energy-threshold separation of at least one. ([Lean](../../../lean/docs/275.md))
 
-[S2:641] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:645] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Continuum Coulomb hardness with binary nuclear charges** [S3:3, S3:5]:
@@ -173,7 +173,7 @@ ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6931] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 275 at [S2:641] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 275 at [S2:645] |
 | S3 | [`preprints/Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026/build/paper.tex`](../../../preprints/Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026/build/paper.tex) | 19 | manuscript 1 of 2 (binary nuclear charges); title [S3:3], date [S3:5], abstract [S3:8–10] |
 | S4 | [`preprints/QMA-hardness-of-continuum-Coulomb-energy-with-unit-nuclear-charges-September-24-2026/build/paper.tex`](../../../preprints/QMA-hardness-of-continuum-Coulomb-energy-with-unit-nuclear-charges-September-24-2026/build/paper.tex) | 48 | manuscript 2 of 2 (unit nuclear charges); title [S4:23], date [S4:25], abstract [S4:28–37] |
 | S5 | [`lean/docs/275.md`](../../../lean/docs/275.md) | 21 | scope note — links both manuscripts [S5:5–6], the binary-charge formalized scope at [S5:10], the unit-charge scope at [S5:12], the companion note at [S5:14], and its two comparator links at [S5:20–21] |

@@ -10,7 +10,7 @@
 
 > **290. Relative bicentralizers and modular spectral recovery.** Proves Connes' bicentralizer conjecture for every type III1 factor with separable predual and every faithful normal state. More generally, for every inclusion $`N\subset M`$ of von Neumann algebras with separable preduals admitting a faithful normal conditional expectation, constructs an amenable expected subalgebra $`P\subset N`$ with $`P'\cap c(M)=N'\cap c(M)`$, resolving the relative bicentralizer conjecture. ([Lean](../../../lean/docs/290.md))
 
-[S2:674] carries the `\resultentry` with both manuscripts, so the release blurb and the overview agree. The two manuscripts [S3:55, S3:57, S4:3, S4:5]:
+[S2:678] carries the `\resultentry` with both manuscripts, so the release blurb and the overview agree. The two manuscripts [S3:55, S3:57, S4:3, S4:5]:
 
 > We prove that every inclusion $`N\subset M`$ of von Neumann algebras with
 separable preduals and a faithful normal conditional expectation contains
@@ -193,7 +193,7 @@ application the scope note explicitly excludes.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7234] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 290 at [S2:674] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 290 at [S2:678] |
 | S3 | [`preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/build/paper.tex`](../../../preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/build/paper.tex) | 1391 | manuscript 1 (relative bicentralizers); title [S3:55], date [S3:57], abstract [S3:60–66] |
 | S4 | [`preprints/Bounded-recovery-for-modular-spectral-averages-September-23-2026/build/paper.tex`](../../../preprints/Bounded-recovery-for-modular-spectral-averages-September-23-2026/build/paper.tex) | 24 | manuscript 2 (bounded recovery, formalized); title [S4:3], date [S4:5], abstract [S4:8–16] |
 | S5 | [`lean/docs/290.md`](../../../lean/docs/290.md) | 15 | scope note — the formalization's Scope at [S5:9] and its comparator link at [S5:15] |

@@ -10,7 +10,7 @@
 
 > **250. Boone–Higman embeddings with higher finiteness.** A finitely generated group has decidable word problem exactly when it embeds in a finitely presented simple group, proving the Boone–Higman conjecture. The target can have type $`F_\infty`$: a classifying space with finitely many cells in each dimension. A single group of type $`F_\infty`$ can also contain every finitely presented group. ([Lean](../../../lean/docs/250.md))
 
-[S2:589] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:593] carries the `\resultentry`, so the release blurb and the overview agree.
 The three manuscripts:
 
 **Finite algebraic envelopes and the Boone–Higman conjecture** [S3:33, S3:35]:
@@ -182,7 +182,7 @@ bundle and no reasoning trace. The shape flags are empty, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6176] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 250 at [S2:589] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 250 at [S2:593] |
 | S3 | [`preprints/Finite-algebraic-envelopes-and-the-Boone-Higman-conjecture-September-23-2026/build/paper.tex`](../../../preprints/Finite-algebraic-envelopes-and-the-Boone-Higman-conjecture-September-23-2026/build/paper.tex) | 60 | manuscript 1 of 3 (Boone-Higman equivalence); title [S3:33], date [S3:35], abstract [S3:39–41] |
 | S4 | [`preprints/Simple-F-infinity-overgroups-of-groups-with-decidable-word-problem-September-23-2026/build/main.tex`](../../../preprints/Simple-F-infinity-overgroups-of-groups-with-decidable-word-problem-September-23-2026/build/main.tex) | 62 | manuscript 2 of 3 (simple F-infinity overgroups); title [S4:39–41], date [S4:42], abstract [S4:46–48] |
 | S5 | [`preprints/A-universal-group-of-type-F-infinity-September-23-2026/build/main.tex`](../../../preprints/A-universal-group-of-type-F-infinity-September-23-2026/build/main.tex) | 66 | manuscript 3 of 3 (universal F-infinity group); title [S5:34], date [S5:36], abstract [S5:51–54] |

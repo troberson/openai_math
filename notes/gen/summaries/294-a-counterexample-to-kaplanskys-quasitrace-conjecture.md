@@ -10,7 +10,7 @@
 
 > **294. Kaplansky's quasitrace conjecture and failure of tensor-product stable finiteness.** Disproves Kaplansky's quasitrace conjecture by constructing a separable unital complex *C*∗-algebra admitting normalized 2-quasitraces, all of which are nonadditive. As a consequence, two unital simple stably finite *C*∗-algebras can have a properly infinite minimal tensor product, with one factor $`C_r^*(\mathbb F_2)`$. ([Lean](../../../lean/docs/294.md))
 
-[S2:682] carries the `\resultentry` with the single manuscript [S3:40, S3:42]. The abstract 
+[S2:686] carries the `\resultentry` with the single manuscript [S3:40, S3:42]. The abstract 
 
 > We refute Kaplansky's quasitrace conjecture by constructing a separable
 unital complex $`C^*`$-algebra that admits normalized $`2`$-quasitraces
@@ -171,7 +171,7 @@ Kaplansky's quasitrace conjecture.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7343] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 294 at [S2:682] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 294 at [S2:686] |
 | S3 | [`preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/paper.tex`](../../../preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/paper.tex) | 53 | manuscript (root); title [S3:40], date [S3:42] |
 | S4 | [`preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/01-introduction.tex`](../../../preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/01-introduction.tex) | 222 | abstract [S4:1–8] |
 | S5 | [`lean/docs/294.md`](../../../lean/docs/294.md) | 18 | scope note — Scope at [S5:9, S5:11] and comparator links at [S5:17–18] |

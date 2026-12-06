@@ -10,7 +10,7 @@
 
 > **358. A three-manifold without conjugate points or nonpositive curvature.** Constructs a closed connected orientable smooth three-manifold that admits a metric without conjugate points but no metric of nonpositive sectional curvature. This answers negatively, already in dimension three, whether the first metric-existence property implies the second. ([Lean](../../../lean/docs/358.md))
 
-[S2:816] carries the `\resultentry` with a single manuscript [S3].
+[S2:822] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The formalized result separates absence of conjugate points from nonpositive sectional curvature. It constructs a closed connected orientable smooth three-manifold with a smooth Riemannian metric having no conjugate points, while the same manifold admits no smooth metric of everywhere nonpositive sectional curvature. The no-conjugate-points assertion ranges over all geodesics and tangent-bundle Jacobi fields, including constant geodesics and unbounded time intervals. The separate no-focal-points and $`CAT(0)`$ consequences are not included. [S5:9]
@@ -177,7 +177,7 @@ headline construction.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8690] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 358 at [S2:816] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 358 at [S2:822] |
 | S3 | [`preprints/A-Three-Manifold-Without-Conjugate-Points-and-Without-a-Nonpositively-Curved-Metric-September-24-2026/build/main.tex`](../../../preprints/A-Three-Manifold-Without-Conjugate-Points-and-Without-a-Nonpositively-Curved-Metric-September-24-2026/build/main.tex) | 42 | the `\documentclass` root — 42 lines, title [S3:22], date [S3:24], abstract [S3:28–30] |
 | S4 | [`lean/ComparatorChallenges/ConjugatePoints.lean`](../../../lean/ComparatorChallenges/ConjugatePoints.lean) | 116 | comparator stub — 116 lines, `theorem main_theorem` [S4:109], `sorry` [S4:110] |
 | S5 | [`lean/docs/358.md`](../../../lean/docs/358.md) | 15 | scope note — Scope at [S5:9], comparator link at [S5:15] |

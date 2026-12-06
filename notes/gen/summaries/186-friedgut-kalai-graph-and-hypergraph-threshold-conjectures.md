@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4311] and the catalog abstract [S2:453]
+The release's blurb [S1:4311] and the catalog abstract [S2:457]
 state the family's claim: the Friedgut–Kalai
 threshold-width conjectures for graphs and fixed-uniformity
 hypergraphs. For fixed $`0 < \varepsilon < 1/2`$, every
@@ -215,7 +215,7 @@ entry.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 186 at [S1:4311] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{186} at [S2:453] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{186} at [S2:457] |
 | S3 | [`preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026/build/main.tex`](../../../preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026/build/main.tex) | 42 | manuscript 1 of 2: the uniform influence bound for hypergraph properties (outside the scope note); title [S3:20], date [S3:22], abstract [S3:26–34] |
 | S4 | [`preprints/A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties-September-25-2026/build/main.tex`](../../../preprints/A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties-September-25-2026/build/main.tex) | 39 | manuscript 2 of 2: the sharp threshold bound for monotone graph properties (in the scope note); title [S4:25], date [S4:27], abstract [S4:31] |
 | S5 | [`lean/docs/186.md`](../../../lean/docs/186.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:15] |

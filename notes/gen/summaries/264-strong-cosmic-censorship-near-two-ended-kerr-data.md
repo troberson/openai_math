@@ -10,7 +10,7 @@
 
 > **264. Strong cosmic censorship near two-ended Kerr data.** Proves local strong cosmic censorship near each fixed rotating subextremal Kerr bridge. A dense $`G_\delta`$ subset of a weighted smooth neighborhood of smooth complete two-ended asymptotically flat vacuum data has full maximal globally hyperbolic developments with no future continuous nondegenerate extension whose weak connection is locally square-integrable. No symmetry is imposed; extensions need not satisfy the vacuum equations.
 
-[S2:619] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:623] carries the `\resultentry`, so the release blurb and the overview agree.
 The three manuscripts:
 
 **Square-integrable-connection inextendibility** [S3:7, S3:9]:
@@ -175,7 +175,7 @@ ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6620] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 264 at [S2:619] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 264 at [S2:623] |
 | S3 | [`preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/build/main.tex`](../../../preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/build/main.tex) | 33 | manuscript 1 of 3 (square-integrable-connection inextendibility); title [S3:7], date [S3:9], abstract [S3:14–21] |
 | S4 | [`preprints/Generic-C1-Future-Inextendibility-Near-Rotating-Subextremal-Kerr-Spacetimes-September-23-2026/build/main.tex`](../../../preprints/Generic-C1-Future-Inextendibility-Near-Rotating-Subextremal-Kerr-Spacetimes-September-23-2026/build/main.tex) | 74 | manuscript 2 of 3 ($C^1$ inextendibility); title [S4:44–46], date [S4:47], abstract [S4:52–57] |
 | S5 | [`preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/build/main.tex`](../../../preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/build/main.tex) | 79 | manuscript 3 of 3 ($C^2$ inextendibility); title [S5:50–51], date [S5:52], abstract [S5:56–60] |

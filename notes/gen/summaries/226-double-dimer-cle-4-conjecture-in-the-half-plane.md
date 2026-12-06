@@ -10,7 +10,7 @@
 
 > **226. The double-dimer loop ensemble converges to CLE4.** Resolves the half-plane Temperleyan form of the double-dimer scaling-limit conjecture: the complete loop ensemble formed by two independent dimer coverings of the Temperleyan square lattice converges to nested CLE4. Convergence matches every macroscopic loop as an unparametrized curve, upgrading convergence of loop observables to convergence of the loops themselves.
 
-[S2:537] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:541] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript [S3:36, S3:38]:
 
 > We prove that the complete double-dimer loop ensemble for the Temperleyan
@@ -110,6 +110,6 @@ resolve verb.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5403] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 226 at [S2:537] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 226 at [S2:541] |
 | S3 | [`preprints/The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026/build/main.tex`](../../../preprints/The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026/build/main.tex) | 55 | the manuscript; title [S3:36], date [S3:38], abstract [S3:41–47] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=226`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

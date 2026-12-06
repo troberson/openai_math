@@ -10,7 +10,7 @@
 
 > **266. Exactly three mutually unbiased bases in dimension six.** Proves $`N(6)=3`$, resolving Zauner's dimension-six mutually unbiased bases conjecture: three such bases exist in ℭ6, but four cannot. The exclusion is a complete certified computation under the stated binary64 arithmetic and compiler conditions. An independent companion proves the Matolcsi–Ruzsa–Weiner Fourier-vanishing conjecture for order-six complex Hadamard matrices outside Tao's cubic equivalence class. ([Lean](../../../lean/docs/266.md))
 
-[S2:623] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:627] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **The maximum number of mutually unbiased bases in dimension six** [S3:49, S3:51]:
@@ -184,7 +184,7 @@ conjecture with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6679] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 266 at [S2:623] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 266 at [S2:627] |
 | S3 | [`preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/build/paper.tex`](../../../preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/build/paper.tex) | 79 | manuscript 1 of 2 (the maximum number of MUBs); title [S3:49], date [S3:51], abstract [S3:55–61] |
 | S4 | [`preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/build/paper.tex`](../../../preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/build/paper.tex) | 278 | manuscript 2 of 2 (Fourier certificates); title [S4:4], date [S4:6], abstract [S4:11–19] |
 | S5 | [`lean/docs/266.md`](../../../lean/docs/266.md) | 23 | scope note — links both manuscripts [S5:5–6], the formalized scope at [S5:10], the explicit upper-bound exclusion at [S5:12], the cube-fiber cancellation lemma at [S5:14], and its two comparator links at [S5:20–22] |

@@ -10,7 +10,7 @@
 
 > **277. Threshold repetition for entangled games.** Proves exponential threshold repetition for every finite two-player one-round game: if its entangled value is $`v<1`$, the probability of winning at least a fraction $`v+\delta`$ of $`k`$ independent repetitions decays exponentially in $`k`$, for $`0<\delta<1-v`$. Arbitrary joint finite-dimensional entangled strategies and correlated question distributions are allowed. ([Lean](../../../lean/docs/277.md))
 
-[S2:645] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:649] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript:
 
 **Threshold parallel repetition for finite-dimensional entangled games** [S3:25, S3:27]:
@@ -176,7 +176,7 @@ for every finite two-player game in a named-conjecture form.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6972] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 277 at [S2:645] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 277 at [S2:649] |
 | S3 | [`preprints/Threshold-parallel-repetition-for-finite-dimensional-entangled-games-September-25-2026/build/main.tex`](../../../preprints/Threshold-parallel-repetition-for-finite-dimensional-entangled-games-September-25-2026/build/main.tex) | 52 | manuscript (single); title [S3:25], date [S3:27], abstract [S3:31–39] |
 | S4 | [`lean/docs/277.md`](../../../lean/docs/277.md) | 15 | scope note — links the manuscript [S4:5], the formalized threshold bound at [S4:9] (excluding the distribution-dependent cubic bound), and its comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/EntangledGames.lean`](../../../lean/ComparatorChallenges/EntangledGames.lean) | 80 | comparator stub — `theorem threshold_parallel_repetition` at [S5:64] with its `sorry` at [S5:74] (registered) |

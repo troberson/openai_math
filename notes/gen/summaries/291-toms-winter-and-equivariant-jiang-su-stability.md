@@ -10,7 +10,7 @@
 
 > **291. Cuntz comparison, nuclear dimension, and equivariant Jiang–Su stability.** Proves equivariant Jiang–Su stability for every countable discrete amenable group action on a simple separable unital infinite-dimensional nuclear stably finite Jiang–Su-stable *C*∗-algebra, resolving this case of Szabó's conjecture without restrictions on trace dynamics. The family also proves the unital Toms–Winter conjecture, equating strict comparison, finite nuclear dimension and Jiang–Su stability in the simple separable unital infinite-dimensional nuclear setting. ([Lean](../../../lean/docs/291.md))
 
-[S2:676] carries the `\resultentry` with all four manuscripts, so the release blurb and the overview agree. The four manuscripts [S3:32, S3:34, S4:48, S4:50, S6:42, S6:44, S7:51, S7:53]:
+[S2:680] carries the `\resultentry` with all four manuscripts, so the release blurb and the overview agree. The four manuscripts [S3:32, S3:34, S4:48, S4:50, S6:42, S6:44, S7:51, S7:53]:
 
 > Every action of a countable discrete amenable group on a simple,
 separable, unital, infinite-dimensional, nuclear, stably finite complex
@@ -234,7 +234,7 @@ formalized. The shape flags are `resolution|uniform`, `resolves_named=1`.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7259] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 291 at [S2:676] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 291 at [S2:680] |
 | S3 | [`preprints/Equivariant-Jiang-Su-Stability-for-Amenable-Actions-in-the-Unital-Stably-Finite-Case-October-5-2026/build/paper.tex`](../../../preprints/Equivariant-Jiang-Su-Stability-for-Amenable-Actions-in-the-Unital-Stably-Finite-Case-October-5-2026/build/paper.tex) | 53 | manuscript 1 (equivariant Jiang–Su); title [S3:32], date [S3:34], abstract [S3:38–46] |
 | S4 | [`preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/paper.tex`](../../../preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/paper.tex) | 70 | manuscript 2 (Cuntz comparison and absorption); title [S4:48], date [S4:50]; no abstract in root |
 | S5 | [`preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/sections/introduction.tex`](../../../preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/sections/introduction.tex) | 399 | manuscript 2 abstract (in introduction section); abstract [S5:1–9] |

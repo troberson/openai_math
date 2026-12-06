@@ -10,7 +10,7 @@
 
 > **258. Gersten's conjecture and virtual compact specialness of one-relator groups.** Proves Gersten's conjecture: every finitely generated one-relator group containing no Baumslag–Solitar subgroup $`\mathrm{BS}(m,n)`$, with $`m,n\ne0`$, is word-hyperbolic. It also proves that every word-hyperbolic one-relator group is virtually compact special.
 
-[S2:605] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:609] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Baumslag–Solitar-free one-relator groups are hyperbolic** [S3:24, S3:26]:
@@ -138,7 +138,7 @@ conjecture with "Proves".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6358] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 258 at [S2:605] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 258 at [S2:609] |
 | S3 | [`preprints/Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026/build/source/paper.tex`](../../../preprints/Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026/build/source/paper.tex) | 46 | manuscript 1 of 2 (Gersten's conjecture); title [S3:24], date [S3:26], abstract [S3:30–32] |
 | S4 | [`preprints/Virtual-compact-specialness-of-hyperbolic-one-relator-groups-September-25-2026/build/source/main.tex`](../../../preprints/Virtual-compact-specialness-of-hyperbolic-one-relator-groups-September-25-2026/build/source/main.tex) | 79 | manuscript 2 of 2 (virtual compact specialness); title [S4:52], date [S4:54], abstract [S4:58–62] |
 | S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=258`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

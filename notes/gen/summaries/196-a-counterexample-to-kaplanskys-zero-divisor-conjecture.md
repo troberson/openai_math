@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4484] and the catalog abstract [S2:475]
+The release's blurb [S1:4484] and the catalog abstract [S2:479]
 state the family's claim: a finitely presented torsion-free
 group $`G`$ whose group algebra
 $`\mathbb{F}_2[G]`$ has nonzero zero divisors, disproving
@@ -228,7 +228,7 @@ The preprint states 12 theorem environments; the tree carries 64× as many (sour
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 196 at [S1:4484] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{196} at [S2:475] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{196} at [S2:479] |
 | S3 | [`preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/build/paper.tex`](../../../preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/build/paper.tex) | 108 | the single manuscript root; title [S3:39], date [S3:41], abstract [S3:45] |
 | S4 | [`lean/docs/196.md`](../../../lean/docs/196.md) | 17 | the formalization scope note: the scope paragraph [S4:9], the classifying-space sentence [S4:11], and the comparator table [S4:17] |
 | S5 | [`lean/ComparatorChallenges/TorsionFreeZeroDivisors.lean`](../../../lean/ComparatorChallenges/TorsionFreeZeroDivisors.lean) | 40 | the comparator: the `TorsionFree` definition [S5:8–9], the `MainTheorem` definition [S5:28–33], the `main` theorem [S5:35] and the `sorry` [S5:36] |

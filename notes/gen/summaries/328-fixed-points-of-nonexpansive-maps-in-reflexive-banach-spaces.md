@@ -10,7 +10,7 @@
 
 > **328. Nonexpansive fixed points in reflexive Banach spaces.** Resolves Kirk's reflexive-space fixed-point problem: every nonexpansive selfmap of a nonempty closed bounded convex subset of a real reflexive Banach space has a fixed point. The result uses the original norm, without assuming uniform convexity. ([Lean](../../../lean/docs/328.md))
 
-[S2:754] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract:
+[S2:760] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract:
 
 > Every nonexpansive selfmap of a nonempty closed bounded convex subset of a real reflexive Banach space has a fixed point. This resolves the reflexive-space fixed point problem for the given norm. [S3:8–11]
 
@@ -171,7 +171,7 @@ coverage document in the manuscript directory.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7995] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 328 at [S2:754] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 328 at [S2:760] |
 | S3 | [`preprints/Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026/build/paper.tex`](../../../preprints/Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026/build/paper.tex) | 20 | manuscript; title [S3:3], date [S3:5], abstract [S3:8–11] |
 | S4 | [`lean/docs/328.md`](../../../lean/docs/328.md) | 15 | scope note — Scope at [S4:9] and the comparator link `ReflexiveFixedPoints.lean` |
 | S5 | [`lean/ComparatorChallenges/ReflexiveFixedPoints.lean`](../../../lean/ComparatorChallenges/ReflexiveFixedPoints.lean) | 35 | comparator stub — 35 lines, 1 `sorry` |

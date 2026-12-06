@@ -10,7 +10,7 @@
 
 > **322. Tingley's sphere-isometry problem.** Resolves Tingley's problem: every surjective isometry between the unit spheres of nonzero real Banach spaces extends uniquely to a surjective real-linear isometry of the whole spaces. No dimension restriction is imposed, so the metric geometry of the unit sphere determines the Banach space up to linear isometry. ([Lean](../../../lean/docs/322.md))
 
-[S2:742] carries the `\resultentry` with the single manuscript [S3:38, S3:40]. The abstract:
+[S2:748] carries the `\resultentry` with the single manuscript [S3:38, S3:40]. The abstract:
 
 > Every surjective isometry between the unit spheres of real Banach spaces extends uniquely to a surjective real-linear isometry, giving an affirmative solution to Tingley's problem. If distances between different radii are not preserved, we realize the positive maximal defect in a possibly enlarged pair of Banach spaces. We then align extremal chords using common supports and Darbo's fixed-point theorem and obtain a contradiction from support and convexity estimates. [S3:43–45]
 
@@ -160,7 +160,7 @@ the manuscript directory.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7881] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 322 at [S2:742] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 322 at [S2:748] |
 | S3 | [`preprints/A-positive-solution-to-Tingleys-problem-September-23-2026/build/main.tex`](../../../preprints/A-positive-solution-to-Tingleys-problem-September-23-2026/build/main.tex) | 544 | manuscript; title [S3:38], date [S3:40], abstract [S3:43–45] |
 | S4 | [`lean/docs/322.md`](../../../lean/docs/322.md) | 15 | scope note — Scope at [S4:9] and the comparator link `TingleySphereIsometry.lean` |
 | S5 | [`lean/ComparatorChallenges/TingleySphereIsometry.lean`](../../../lean/ComparatorChallenges/TingleySphereIsometry.lean) | 41 | comparator stub — 41 lines, 1 `sorry` |

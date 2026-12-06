@@ -10,7 +10,7 @@
 
 > **227. Sherrington–Kirkpatrick heat-bath mixing across all temperatures.** Proves high-temperature spectral gap and worst-start total-variation cutoff at rates $`\log n/(2\lambda(\beta))`$ and $`n\log n/(2\lambda(\beta))`$, critical mixing $`n^{2/3+o(1)}`$, critical slowing down from typical states, subexponential low-temperature upper and stretched-exponential lower barriers, ratio-typical full support, and critical quench autocorrelation universality between Gaussian and Rademacher couplings.
 
-[S2:539] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:543] carries the `\resultentry`, so the release blurb and the overview agree.
 The eight manuscripts:
 
 **Quench autocorrelations** [S3:50, S3:52]:
@@ -314,7 +314,7 @@ The shape flags are `bound`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5419] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 227 at [S2:539] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 227 at [S2:543] |
 | S3 | [`preprints/Universality-of-critical-quench-autocorrelations-in-the-Sherrington-Kirkpatrick-model-October-5-2026/build/main.tex`](../../../preprints/Universality-of-critical-quench-autocorrelations-in-the-Sherrington-Kirkpatrick-model-October-5-2026/build/main.tex) | 85 | manuscript 1 of 8 (quench autocorrelations); title [S3:50], date [S3:52], abstract [S3:58–67] |
 | S4 | [`preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/build/main.tex`](../../../preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/build/main.tex) | 32 | manuscript 2 of 8 (functional universality); title [S4:4], date [S4:6], abstract [S4:9–15] |
 | S5 | [`preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/main.tex`](../../../preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/main.tex) | 26 | manuscript 3 of 8 (spectral gap); title [S5:3], date [S5:5], abstract [S5:9–14] |

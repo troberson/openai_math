@@ -10,7 +10,7 @@
 
 > **260. Spacetime Penrose inequalities: enclosing area, charge, rotation, and anti-de Sitter extensions.** Proves the sharp enclosing-area spacetime Penrose inequality for smooth one-ended asymptotically flat initial data in every spatial dimension $`n\geq 3`$, under dominant energy, weak future trapping, positive enclosing area, and the stated decay assumptions. It bounds invariant ADM mass below using minimum enclosing area, with equality rigidity under additional horizon hypotheses. Charged upper-area bounds treat dyonic three-dimensional data; the higher-dimensional purely electric extension uses the matched neutral theorem. ([Lean](../../../lean/docs/260.md))
 
-[S2:611] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:615] carries the `\resultentry`, so the release blurb and the overview agree.
 The family ships **13 manuscripts**; the scope note links one of them:
 
 **Area-controlled end replacement and the Bondi–Penrose inequality in the CKS class** [S3:46, S3:48]:
@@ -37,7 +37,7 @@ together behave as the system evolves. The **enclosing-area**
 formulation [S1:6399] bounds the ADM mass (the total mass
 measured at infinity) below by the area of the smallest surface
 that can enclose the trapped region. This family develops a
-network of 13 interlocking results [S2:611] covering the
+network of 13 interlocking results [S2:615] covering the
 neutral, charged, rotating, and anti-de Sitter (negatively
 curved) variants, with equality (rigidity) characterizations:
 the inequality is sharp, and equality forces the geometry to be
@@ -190,7 +190,7 @@ conjecture for resolution.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6399] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 260 at [S2:611] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 260 at [S2:615] |
 | S3 | [`preprints/Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026/build/paper.tex`](../../../preprints/Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026/build/paper.tex) | 71 | the CKS manuscript (the one the scope note links); title [S3:46], date [S3:48], abstract [S3:52–60] |
 | S4 | [`lean/docs/260.md`](../../../lean/docs/260.md) | 19 | scope note — links only the CKS manuscript [S4:5], states the formalization scope at [S4:9–11], and its one comparator link at [S4:19] |
 | S5 | [`lean/ComparatorChallenges/CKSBondiPenrose.lean`](../../../lean/ComparatorChallenges/CKSBondiPenrose.lean) | 3596 | comparator stub — `area_controlled_end_replacement` at [S5:3312] (sorry [S5:3353]) and `schwarzschild_equality_examples` at [S5:3591] (sorry [S5:3593]) |

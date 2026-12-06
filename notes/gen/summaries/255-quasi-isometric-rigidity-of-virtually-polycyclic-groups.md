@@ -10,7 +10,7 @@
 
 > **255. Quasi-isometric recognition of virtually polycyclic groups.** Proves that every finitely generated group quasi-isometric to a finitely generated virtually polycyclic group is virtually polycyclic, resolving the Eskin–Fisher–Whyte lattice-recognition conjecture. Equivalently, a group quasi-isometric to a lattice in a connected simply connected solvable Lie group is virtually a uniform lattice in some such Lie group, possibly a different one. ([Lean](../../../lean/docs/255.md))
 
-[S2:599] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:603] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Quasi-isometric recognition of virtually polycyclic groups** [S3:45, S3:47]:
 
@@ -132,7 +132,7 @@ Eskin–Fisher–Whyte lattice-recognition conjecture with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6301] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 255 at [S2:599] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 255 at [S2:603] |
 | S3 | [`preprints/quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026/build/main.tex`](../../../preprints/quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026/build/main.tex) | 73 | manuscript 1 of 1; title [S3:45], date [S3:47], abstract [S3:51–55] |
 | S4 | [`lean/docs/255.md`](../../../lean/docs/255.md) | 17 | scope note — the formalization's Scope at [S4:9–11] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/PolycyclicRecognition.lean`](../../../lean/ComparatorChallenges/PolycyclicRecognition.lean) | 249 | comparator stub — the recognition target with its three `sorry` (group recognition at [S5:209], the height uniform bound at [S5:219], lattice recognition at [S5:236]) |

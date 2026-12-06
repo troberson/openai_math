@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:8288] and the catalog abstract [S2:780] state
+The release's blurb [S1:8288] and the catalog abstract [S2:788] state
 the family's claim: every positive triple of smooth closed two-forms on
 a closed connected oriented four-manifold, normalized by
 $`\int\omega_i\wedge\omega_j=\delta_{ij}`$, deforms through positive
@@ -137,6 +137,6 @@ files under `build/sections/`, one figure `.tex`, and a
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 341 at line 8288. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 780. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 788. |
 | S3 | [`preprints/Deforming-hypersymplectic-four-manifolds-to-hyperkahler-triples-October-7-2026/build/main.tex`](../../../preprints/Deforming-hypersymplectic-four-manifolds-to-hyperkahler-triples-October-7-2026/build/main.tex) | 28 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/Deforming-hypersymplectic-four-manifolds-to-hyperkahler-triples-October-7-2026/build/sections/01-introduction.tex`](../../../preprints/Deforming-hypersymplectic-four-manifolds-to-hyperkahler-triples-October-7-2026/build/sections/01-introduction.tex) | 335 | Introduction: the main theorem, corollaries, history, and proof strategy. |

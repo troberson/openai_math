@@ -10,7 +10,7 @@
 
 > **373. Nonattainment of the three-marginal Coulomb Monge problem.** An optimal three-particle Coulomb configuration need not be a deterministic function of the first particle, even for smooth identical spatial densities. The Monge and Kantorovich infima agree, but the Monge infimum is not attained. The same phenomenon occurs for every inverse-power Riesz exponent in each dimension at least two, with a suitable density in each case. ([Lean](../../../lean/docs/373.md))
 
-[S2:851] carries the `\resultentry` with a single manuscript [S3].
+[S2:856] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The Monge ansatz asks whether an optimal multi-marginal transport plan can be induced by maps from one marginal. For the three-marginal Coulomb cost in $`\mathbb R^3`$, the formalization constructs a smooth compactly supported probability density, with smooth compactly supported square root, for which no pair of measure-preserving Borel maps attains the Kantorovich minimum. [S4:9]
@@ -176,7 +176,7 @@ proved Lean surface.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:9002] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 373 at [S2:851] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 373 at [S2:856] |
 | S3 | [`preprints/A-counterexample-to-the-Monge-ansatz-for-the-three-marginal-Coulomb-cost-September-25-2026/build/paper.tex`](../../../preprints/A-counterexample-to-the-Monge-ansatz-for-the-three-marginal-Coulomb-cost-September-25-2026/build/paper.tex) | 62 | the `\documentclass` root — 62 lines, title [S3:34], date [S3:37], abstract [S3:40–50], 7 `input` files [S3:52–58] |
 | S4 | [`lean/docs/373.md`](../../../lean/docs/373.md) | 17 | scope note — names the single manuscript [S4:5]; Scope at [S4:9–11], comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/CoulombCounterexample.lean`](../../../lean/ComparatorChallenges/CoulombCounterexample.lean) | 102 | comparator stub — 102 lines, `def HasFullCoulombConclusion` [S5:88], `theorem coulomb_counterexample_and_equal_infima` [S5:94], `sorry` [S5:96] |

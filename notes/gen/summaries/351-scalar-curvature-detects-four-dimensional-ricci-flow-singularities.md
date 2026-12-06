@@ -92,14 +92,14 @@ Inside the release, the family is at tier T0 with no formalized manuscript, no s
 
 ## Coverage
 
-The release records 3 manuscripts for this family and 0 formalized paths, 0 comparator challenges, 0 `main_results` entries, 0 scope notes, 0 verification bundles, 0 inputs, and no reasoning trace [S3:347]. The overview entry is the family's only release-level statement [S2:802]. The three manuscript abstracts are the release's own claims [S1:8542] [S1:8551] [S1:8560].
+The release records 3 manuscripts for this family and 0 formalized paths, 0 comparator challenges, 0 `main_results` entries, 0 scope notes, 0 verification bundles, 0 inputs, and no reasoning trace [S3:347]. The overview entry is the family's only release-level statement [S2:808]. The three manuscript abstracts are the release's own claims [S1:8542] [S1:8551] [S1:8560].
 
 ## Sources
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, three manuscript links, three manuscript abstracts |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 351's `\resultentry`, at line 800 |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 351's `\resultentry`, at line 808 |
 | S3 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | Reading ledger row for family 351 |
 | S4 | [`preprints/A-closed-Ricci-flow-with-bounded-scalar-curvature-and-finite-time-curvature-blowup-September-24-2026/README.md`](../../../preprints/A-closed-Ricci-flow-with-bounded-scalar-curvature-and-finite-time-curvature-blowup-September-24-2026/README.md) | 17 | Manuscript A README: date, bibtex key |
 | S5 | [`preprints/A-closed-Ricci-flow-with-bounded-scalar-curvature-and-finite-time-curvature-blowup-September-24-2026/paper.pdf`](../../../preprints/A-closed-Ricci-flow-with-bounded-scalar-curvature-and-finite-time-curvature-blowup-September-24-2026/paper.pdf) | 6262 | Manuscript A PDF |

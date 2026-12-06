@@ -10,7 +10,7 @@
 
 > **223. Random-cluster interfaces: critical, disordered, thermal, and natural-time scaling.** Proves chordal SLEκ limits for critical square-lattice random-cluster interfaces for $`0<q\le4`$, with $`\kappa=4\pi/\arccos(-\sqrt q/2)`$: bounded Jordan domains are allowed for $`q \ge 1`$, and smooth Jordan domains for $`q < 1`$, under the stated marked-boundary approximations. For $`1\le q\le4`$, complete nested plane loops converge to CLEκ.
 
-[S2:531] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:535] carries the `\resultentry`, so the release blurb and the overview agree.
 The six manuscripts:
 
 **FK interfaces and nested loops ($`1\le q<4`$)** [S3:44, S3:46]:
@@ -239,7 +239,7 @@ any kind. The shape flags are `bound`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5292] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 223 at [S2:531] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 223 at [S2:535] |
 | S3 | [`preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/build/main.tex`](../../../preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/build/main.tex) | 73 | manuscript 1 of 6 (FK interfaces and nested loops, $1\le q<4$); title [S3:44], date [S3:46], abstract [S3:49–59] |
 | S4 | [`preprints/Self-dual-random-cluster-interfaces-below-one-September-23-2026/build/main.tex`](../../../preprints/Self-dual-random-cluster-interfaces-below-one-September-23-2026/build/main.tex) | 53 | manuscript 2 of 6 (self-dual interfaces, $q<1$); title [S4:16], date [S4:18], abstract [S4:21–31] |
 | S5 | [`preprints/Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026/build/main.tex`](../../../preprints/Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026/build/main.tex) | 68 | manuscript 3 of 6 (quenched SLE, weak disorder); title [S5:47], date [S5:49], abstract [S5:52–57] |

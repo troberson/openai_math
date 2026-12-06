@@ -10,7 +10,7 @@
 
 > **299. The Kirchberg–Rørdam character criterion and infinite tensor-power Jiang–Su stability.** A nonzero unital separable complex *C*∗-algebra is Jiang–Su stable exactly when its norm central-sequence algebra has no characters, for every free ultrafilter. This answers the Kirchberg–Rørdam character question. Also, the infinite minimal tensor power of every such algebra without characters is Jiang–Su stable, answering the Dadarlat–Toms question. ([Lean](../../../lean/docs/299.md))
 
-[S2:692] carries the `\resultentry` with the single manuscript [S3:58, S3:60]. The abstract 
+[S2:696] carries the `\resultentry` with the single manuscript [S3:58, S3:60]. The abstract 
 
 > We prove the Kirchberg–Rø rdam character criterion: for every free
 ultrafilter on $`\mathbb N`$, a nonzero unital separable complex $`C^*`$-algebra
@@ -170,7 +170,7 @@ resolving the Kirchberg–Rørdam character question.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7423] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 299 at [S2:692] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 299 at [S2:696] |
 | S3 | [`preprints/The-Kirchberg-Rordam-character-criterion-September-25-2026/build/paper.tex`](../../../preprints/The-Kirchberg-Rordam-character-criterion-September-25-2026/build/paper.tex) | 78 | manuscript (root); title [S3:58], date [S3:60], abstract [S3:63–70] |
 | S4 | [`lean/docs/299.md`](../../../lean/docs/299.md) | 15 | scope note — Scope at [S4:9] and the comparator link `CharacterCriterion.lean` |
 | S5 | [`lean/ComparatorChallenges/CharacterCriterion.lean`](../../../lean/ComparatorChallenges/CharacterCriterion.lean) | 2138 | comparator stub (formalized target) — 2138 lines, 1 `sorry` |

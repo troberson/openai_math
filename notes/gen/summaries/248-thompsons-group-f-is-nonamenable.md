@@ -10,7 +10,7 @@
 
 > **248. Thompson's group $`F`$ is nonamenable.** Proves that Thompson's group $`F`$, the group of dyadic piecewise linear homeomorphisms of the interval, is nonamenable, resolving its longstanding amenability problem. ([Lean](../../../lean/docs/248.md))
 
-[S2:585] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:589] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Thompson's group $`F`$ is nonamenable** [S3:4, S3:6]:
 
@@ -131,7 +131,7 @@ problem with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6144] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 248 at [S2:585] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 248 at [S2:589] |
 | S3 | [`preprints/Thompsons-group-F-is-nonamenable-September-23-2026/build/main.tex`](../../../preprints/Thompsons-group-F-is-nonamenable-September-23-2026/build/main.tex) | 24 | manuscript 1 of 1; title [S3:4], date [S3:6], abstract [S3:10–13] |
 | S4 | [`lean/docs/248.md`](../../../lean/docs/248.md) | 15 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/ThompsonNonamenability.lean`](../../../lean/ComparatorChallenges/ThompsonNonamenability.lean) | 89 | comparator stub — the nonamenability target with its `sorry` |

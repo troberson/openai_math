@@ -10,7 +10,7 @@
 
 > **282. From scale symmetry to local conformal symmetry in four-dimensional QFT.** Under the stated bounded-local-net and field-reconstruction hypotheses, proves that scale symmetry implies local conformal symmetry for four-dimensional unitary positive-energy theories with a discrete bounded-below scaling spectrum of finite multiplicity, finite scaling support and a physical local scale current. The stress tensor has a traceless improvement with unchanged spacetime charges. The conclusion concerns local Ward identities, not a global conformal action on the whole net.
 
-[S2:657] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:660] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript:
 
 **Scale and conformal symmetry in four-dimensional operational quantum field theory** [S3:45–46, S3:47]:
@@ -154,6 +154,6 @@ form the ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7061] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 282 at [S2:657] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 282 at [S2:660] |
 | S3 | [`preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/main.tex`](../../../preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/main.tex) | 79 | manuscript (single); title [S3:45–46], date [S3:47], abstract [S3:50–67] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=282`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

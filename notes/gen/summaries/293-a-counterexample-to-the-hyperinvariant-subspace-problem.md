@@ -10,7 +10,7 @@
 
 > **293. Invariant projections, hyperinvariant subspaces, and transitive algebras.** Constructs a nonzero norm-quasinilpotent operator on every infinite-dimensional separable complex Hilbert space with no nonzero proper closed subspace invariant under every commuting operator. The construction also gives operators with no nontrivial invariant projection in the hyperfinite type II$`_1`$ factor. ([Lean](../../../lean/docs/293.md))
 
-[S2:680] carries the `\resultentry` with both manuscripts, so the release blurb and the overview agree. The two manuscripts [S3:36, S3:38, S4:28, S4:30]:
+[S2:684] carries the `\resultentry` with both manuscripts, so the release blurb and the overview agree. The two manuscripts [S3:36, S3:38, S4:28, S4:30]:
 
 > For every irrational angle, we construct a continuous nonnegative circle
 weight with exactly one zero and logarithmic integral $`-\infty`$ whose
@@ -197,7 +197,7 @@ counterexample family resolving the hyperinvariant-subspace problem.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7318] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 293 at [S2:680] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 293 at [S2:684] |
 | S3 | [`preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/build/paper.tex`](../../../preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/build/paper.tex) | 61 | manuscript 1 (irrational-rotation invariant projections); title [S3:36], date [S3:38], abstract [S3:41–48] |
 | S4 | [`preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026/build/paper.tex`](../../../preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026/build/paper.tex) | 49 | manuscript 2 (transitive commutant, formalized); title [S4:28], date [S4:30], abstract [S4:33–39] |
 | S5 | [`lean/docs/293.md`](../../../lean/docs/293.md) | 26 | scope note — Scope at [S5:10, S5:12, S5:14] and the comparator links at [S5:16] |

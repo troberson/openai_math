@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4156] and the catalog abstract [S2:437]
+The release's blurb [S1:4156] and the catalog abstract [S2:441]
 state the family's claim: for every fixed $`d \ge 3`$, a
 **deterministic algorithm** constructs a simple $`d`$-regular
 nonbipartite Ramanujan graph on every sufficiently large even
@@ -121,5 +121,5 @@ manuscripts are unformalized.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 178 at [S1:4156] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{178} at [S2:437] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{178} at [S2:441] |
 | S3 | [`preprints/Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026/build/main.tex`](../../../preprints/Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026/build/main.tex) | 71 | the single manuscript root; title [S3:35], date [S3:37], abstract [S3:47–52] |

@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4270] and the catalog abstract [S2:449]
+The release's blurb [S1:4270] and the catalog abstract [S2:453]
 state the family's dual claim. **First**, the
 Alon–Krivelevich–Sudakov coloring conjecture in
 correspondence-coloring form: graphs avoiding any fixed
@@ -297,7 +297,7 @@ The preprint states 26 theorem environments while the tree carries only 3 (0.12�
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 184 at [S1:4270] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{184} at [S2:449] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{184} at [S2:453] |
 | S3 | [`preprints/Correspondence-Coloring-Graphs-with-a-Forbidden-Clique-October-5-2026/build/main.tex`](../../../preprints/Correspondence-Coloring-Graphs-with-a-Forbidden-Clique-October-5-2026/build/main.tex) | 25 | manuscript 1 of 2: correspondence coloring with a forbidden clique (UNREGISTERED); title [S3:3], date [S3:5], abstract [S3:9–15] |
 | S4 | [`preprints/A-Logarithmic-Independence-Bound-for-Clique-Free-Graphs-September-25-2026/build/main.tex`](../../../preprints/A-Logarithmic-Independence-Bound-for-Clique-Free-Graphs-September-25-2026/build/main.tex) | 29 | manuscript 2 of 2: the logarithmic independence bound (REGISTERED); title [S4:6], date [S4:8], abstract [S4:12–16] |
 | S5 | [`lean/docs/184.md`](../../../lean/docs/184.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:13–15] |

@@ -10,7 +10,7 @@
 
 > **272. Entanglement without distillable secret key.** Constructs an entangled state on $`\mathbb C^{10}\otimes\mathbb C^{10}`$ with zero distillable secret key for the specified local-instrument protocols that complete almost surely. These allow joint local processing and authenticated two-way public communication, with no other shared private resource and an eavesdropper holding the input purification and public record. A trace-preserving PPT channel on $`M_{21}(\mathbb C)`$ whose square is not entanglement breaking disproves Christandl's PPT-square conjecture. ([Lean](../../../lean/docs/272.md))
 
-[S2:635] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:639] carries the `\resultentry`, so the release blurb and the overview agree.
 The manuscript:
 
 **Entanglement with zero distillable secret key in local dimension ten** [S3:39, S3:42]:
@@ -178,7 +178,7 @@ the ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6874] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 272 at [S2:635] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 272 at [S2:639] |
 | S3 | [`preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/build/source/main.tex`](../../../preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/build/source/main.tex) | 74 | the manuscript (entanglement, zero distillable secret key, and the PPT-square disproof); title [S3:39], date [S3:42], abstract [S3:47–56] |
 | S4 | [`lean/docs/272.md`](../../../lean/docs/272.md) | 18 | scope note — links the manuscript [S4:5], the formalized PPT-composition scope at [S4:9], the secret-key exclusion at [S4:11], and its two comparator links at [S4:17–18] |
 | S5 | [`lean/ComparatorChallenges/DimensionTenChannel.lean`](../../../lean/ComparatorChallenges/DimensionTenChannel.lean) | 55 | comparator stub — the dimension-21 PPT channel whose square is not entanglement breaking, with its `sorry` at [S5:49] (unregistered) |

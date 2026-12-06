@@ -10,7 +10,7 @@
 
 > **314. Cyclic length and chromatic fixed-point loss.** Determines the optimal chromatic loss from geometric *H*-fixed points to geometric *G*-fixed points for every subgroup *H* of a finite *p*-group *G*. At every nonnegative height, the loss equals the shortest subnormal-chain length from *H* to *G* with cyclic quotients. Each quotient counts once regardless of order, and finite spectra witness sharpness.
 
-[S2:724] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract:
+[S2:728] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract:
 
 > For a finite $`p`$-group $`G`$ and a subgroup $`H`$, we prove that the optimal chromatic fixed-point loss equals the shortest length of a subnormal chain from $`H`$ to $`G`$ with cyclic quotients. The equality holds at every prime and every nonnegative height, resolving positively the equality proposed by Kuhn and Lloyd. [S3:8–10]
 
@@ -128,6 +128,6 @@ fixed-point loss formula, with no formalization record in the release.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7717] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 314 at [S2:724] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 314 at [S2:728] |
 | S3 | [`preprints/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026/build/paper.tex`](../../../preprints/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026/build/paper.tex) | 19 | manuscript; title [S3:3], date [S3:5], abstract [S3:8–10] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=314`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

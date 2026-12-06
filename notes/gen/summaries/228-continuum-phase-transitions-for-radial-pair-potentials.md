@@ -10,7 +10,7 @@
 
 > **228. Continuum phase transitions for radial pair potentials.** Constructs stable distance-dependent pair interactions for three-dimensional classical particles with a first-order phase transition: the canonical free energy has a derivative jump at one inverse temperature throughout an open density interval. One potential has a divergent repulsive core; another is bounded and continuous with an integrable power-law tail, realizing the type of transition sought in Simon's continuum problem.
 
-[S2:541] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:545] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Divergent-core temperature singularity** [S3:34, S3:36]:
@@ -107,7 +107,7 @@ independently from training alone.
   [S4:54–59, S5:12]: the same transition, with
   the jump at $`\beta_c\in[7/8,9/8]`$ near the
   packing-density regime $`5p/3`$.
-- **Simon's continuum problem** [S2:541]: both
+- **Simon's continuum problem** [S2:545]: both
   constructions realize the type of transition
   sought — a radial, stable, three-dimensional pair
   potential with a derivative jump over a density
@@ -205,7 +205,7 @@ without a resolve verb.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5498] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 228 at [S2:541] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 228 at [S2:545] |
 | S3 | [`preprints/A-continuum-temperature-singularity-for-a-radial-pair-potential-September-24-2026/build/paper.tex`](../../../preprints/A-continuum-temperature-singularity-for-a-radial-pair-potential-September-24-2026/build/paper.tex) | 61 | manuscript 1 of 2 (divergent-core temperature singularity); title [S3:34], date [S3:36], abstract [S3:40–44] |
 | S4 | [`preprints/A-radial-continuum-phase-transition-with-algebraic-decay-September-24-2026/build/paper.tex`](../../../preprints/A-radial-continuum-phase-transition-with-algebraic-decay-September-24-2026/build/paper.tex) | 72 | manuscript 2 of 2 (bounded algebraic-decay transition); title [S4:48], date [S4:50], abstract [S4:54–59] |
 | S5 | [`lean/docs/228.md`](../../../lean/docs/228.md) | 22 | scope note — the formalization's Scope at [S5:10–14] and its three comparator links at [S5:20–22] |

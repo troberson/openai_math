@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7747] and the catalog abstract [S2:726] state
+The release's blurb [S1:7747] and the catalog abstract [S2:732] state
 the family's claim: Curtis's conjecture — in every positive degree, the
 mod-two stable Hurewicz image of the sphere is spanned by the images of
 the Hopf-invariant-one classes $`\eta,\nu,\sigma`$ and the
@@ -143,7 +143,7 @@ bibliography — and no non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 316 at line 7747. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 726. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 732. |
 | S3 | [`preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/build/paper.tex`](../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/build/paper.tex) | 30 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/build/introduction.tex`](../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/build/introduction.tex) | 216 | Introduction: the setup, the Curtis theorem, the two corollaries, the proof outline, and the conventions. |
 | S5 | [`preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/build/references.bib`](../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/build/references.bib) | 383 | Manuscript bibliography. |

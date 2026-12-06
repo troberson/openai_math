@@ -30,7 +30,7 @@ The degenerate manuscript's abstract
 
 > We construct a smooth one-periodic Hamiltonian on a closed symplectic twelve-manifold whose time-one map has fewer fixed points than the manifold's ordinary Morse number. Every fixed point is nondegenerate and has a contractible Hamiltonian trajectory. This disproves the Morse-number form of the Arnold conjecture. The deficit can be arbitrarily large among twelve-dimensional examples. [S1:8433]
 
-The catalog abstract in `overview.tex` is the blurb quoted above [S2:794]. The bibtex key the degenerate manuscript ships [S3:10–13]:
+The catalog abstract in `overview.tex` is the blurb quoted above [S2:800]. The bibtex key the degenerate manuscript ships [S3:10–13]:
 
 > @misc{OAI:A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026,
 >   author = {{OpenAI}},
@@ -266,7 +266,7 @@ The preprint states 52 theorem environments while the tree carries only 42 (0.81
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, five manuscript links, five manuscript abstracts |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 347's `\resultentry`, at line 792 |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 347's `\resultentry`, at line 800 |
 | S3 | [`preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/README.md`](../../../preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/README.md) | 18 | Degenerate manuscript README, date, bibtex key |
 | S4 | [`preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/paper.pdf`](../../../preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/paper.pdf) | 9626 | Degenerate manuscript PDF |
 | S5 | [`preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/build/main.tex`](../../../preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/build/main.tex) | 46 | Degenerate manuscript preamble, theorem environments, abstract |

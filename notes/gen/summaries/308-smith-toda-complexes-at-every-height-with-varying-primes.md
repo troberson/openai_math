@@ -10,7 +10,7 @@
 
 > **308. Finite Smith–Toda complexes at every height.** For every *n* ≥ 0, constructs a finite Smith–Toda spectrum at a prime *p* depending on *n*, with Brown–Peterson homology $`BP_*/(p,v_1,\ldots,v_n)`$ and the canonical comodule structure. Thus Smith–Toda complexes exist at every height when the prime may vary; an explicit example realizes $`V(4)`$ at *p* = 1009.
 
-[S2:712] carries the `\resultentry` with both manuscripts [S3:3, S3:5, S4:3, S4:5]. The two abstracts:
+[S2:716] carries the `\resultentry` with both manuscripts [S3:3, S3:5, S4:3, S4:5]. The two abstracts:
 
 > For every nonnegative integer $`n`$, we construct a Smith–Toda complex
 $`V(n)`$ at some prime $`p`$ depending on $`n`$. It is a finite $`p`$-local
@@ -63,7 +63,7 @@ Smith–Toda complexes are known in low heights at a fixed prime, and the
 obstruction to carrying them to higher heights at a *single* prime is the
 content of the long-standing height problem. Allowing the prime to depend
 on $`n`$ is exactly the weakening that makes every height attainable
-[S2:712]: the explicit $`V(4)`$ at $`1009`$ is the release's witness that the
+[S2:716]: the explicit $`V(4)`$ at $`1009`$ is the release's witness that the
 scheme reaches the fourth height.
 
 ## History of the conjecture
@@ -147,7 +147,7 @@ record in the release.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7612] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 308 at [S2:712] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 308 at [S2:716] |
 | S3 | [`preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/build/main.tex`](../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/build/main.tex) | 28 | manuscript 1 (varying primes); title [S3:3], date [S3:5], abstract [S3:8–15] |
 | S4 | [`preprints/A-finite-Smith-Toda-complex-V4-at-the-prime-1009-September-23-2026/build/main.tex`](../../../preprints/A-finite-Smith-Toda-complex-V4-at-the-prime-1009-September-23-2026/build/main.tex) | 27 | manuscript 2 ($V(4)$ at $1009$); title [S4:3], date [S4:5], abstract [S4:8–13] |
 | S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=308`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

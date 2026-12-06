@@ -10,7 +10,7 @@
 
 > **259. A group without fixed price.** Constructs a finitely generated group with two essentially free probability-measure-preserving actions of different costs, answering the general fixed-price problem negatively. Its Bernoulli action has cost bounded away from one, while a sequence of finite height extensions has costs tending to one.
 
-[S2:607] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:611] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **A group without fixed price** [S3:19, S3:21]:
 
@@ -114,6 +114,6 @@ names the general fixed-price problem with "answering".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6383] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 259 at [S2:607] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 259 at [S2:611] |
 | S3 | [`preprints/A-group-without-fixed-price-October-5-2026/build/paper.tex`](../../../preprints/A-group-without-fixed-price-October-5-2026/build/paper.tex) | 44 | manuscript 1 of 1; title [S3:19], date [S3:21], abstract [S3:25–30] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=259`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

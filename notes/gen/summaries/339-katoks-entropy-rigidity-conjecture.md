@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:8256] and the catalog abstract [S2:776] state
+The release's blurb [S1:8256] and the catalog abstract [S2:784] state
 the family's claim: for closed connected Riemannian manifolds of
 dimension at least three with strictly negative sectional curvature,
 normalized Liouville measure maximizes entropy for the geodesic flow if
@@ -162,6 +162,6 @@ bibliography — and no non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 339 at line 8256. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 776. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 784. |
 | S3 | [`preprints/Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026/build/main.tex`](../../../preprints/Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026/build/main.tex) | 375 | Manuscript main file: title, abstract, introduction, and the completion proof. |
 | S4 | [`preprints/Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026/build/sections/03-hulls.tex`](../../../preprints/Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026/build/sections/03-hulls.tex) | 994 | The algebraic hull construction: formal affine fields with coherent full ambient Taylor coefficients. |

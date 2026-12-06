@@ -14,7 +14,7 @@ The manuscript's abstract
 
 > Volume is measured on the domain, including covering multiplicities. The theorem resolves the stated least-volume conjecture positively. The threshold is attained by a Clifford product minimizing $`a_m`$. [S6:36–38]
 
-The catalog abstract in `overview.tex` is the blurb quoted above [S2:798]. The bibtex key the release ships [S3:10–13]:
+The catalog abstract in `overview.tex` is the blurb quoted above [S2:804]. The bibtex key the release ships [S3:10–13]:
 
 > @misc{OAI:The-Solomon-Yau-least-volume-theorem-September-23-2026,
 >   author = {{OpenAI}},
@@ -104,7 +104,7 @@ What has not been checked: no Lean, lake, or comparator run was performed, and t
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, manuscript link, manuscript abstract |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 349's `\resultentry`, at line 796 |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 349's `\resultentry`, at line 804 |
 | S3 | [`preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/README.md`](../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/README.md) | 18 | Manuscript README: date, bibtex key |
 | S4 | [`preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/paper.pdf`](../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/paper.pdf) | 13143 | Manuscript PDF |
 | S5 | [`preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/build/paper.tex`](../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/build/paper.tex) | 83 | Preamble, theorem environments, abstract |

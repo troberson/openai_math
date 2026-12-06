@@ -10,7 +10,7 @@
 
 > **363. Nonuniqueness with local conservation for the hard-sphere Boltzmann equation.** Constructs two distinct global entropy solutions of the three-dimensional periodic hard-sphere Boltzmann equation from the same nonnegative initial density, with bounded velocity support and finite mass, energy and absolute entropy. Both are strongly continuous in *L*1 and satisfy exact local conservation of mass, momentum and kinetic energy. ([Lean](../../../lean/docs/363.md))
 
-[S2:828] carries the `\resultentry` with two manuscripts —
+[S2:834] carries the `\resultentry` with two manuscripts —
 manuscript 1 [S3] (the local-conservation headline) and manuscript 2
 [S4] (the periodic result). The scope note names **only** manuscript 2
 [S5:5] and states the formalized result 
@@ -174,7 +174,7 @@ comparator's challenge only, with no proved Lean surface.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8797] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 363 at [S2:828] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 363 at [S2:834] |
 | S3 | [`preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/build/main.tex`](../../../preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/build/main.tex) | 34 | the `\documentclass` root (manuscript 1, the local-conservation headline, NOT the formalized one) — 34 lines, title [S3:3–4], date [S3:6], abstract [S3:9–18], 12 `input` files [S3:20–31] |
 | S4 | [`preprints/Nonuniqueness-for-the-periodic-hard-sphere-Boltzmann-equation-September-23-2026/build/paper.tex`](../../../preprints/Nonuniqueness-for-the-periodic-hard-sphere-Boltzmann-equation-September-23-2026/build/paper.tex) | 33 | the `\documentclass` root (manuscript 2, the periodic result, the formalized one) — 33 lines, title [S4:3], date [S4:5], abstract [S4:8–17], 10 `input` files [S4:20–29] |
 | S5 | [`lean/docs/363.md`](../../../lean/docs/363.md) | 17 | scope note — names only manuscript 2; Scope at [S5:9–11], comparator link at [S5:17] |

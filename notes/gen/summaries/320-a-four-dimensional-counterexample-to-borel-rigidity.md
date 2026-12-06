@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7847] and the catalog abstract [S2:734] state
+The release's blurb [S1:7847] and the catalog abstract [S2:740] state
 the family's claim: closed connected aspherical topological
 four-manifolds that are homotopy equivalent but not homeomorphic, with a
 common word-hyperbolic fundamental group, so the homeomorphism-existence
@@ -161,7 +161,7 @@ evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 320 at line 7847. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 734. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 740. |
 | S3 | [`preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/build/paper.tex`](../../../preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/build/paper.tex) | 63 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/build/sections/introduction.tex`](../../../preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/build/sections/introduction.tex) | 171 | Introduction: the setup, the two main theorems, the history and significance, and the construction. |
 | S5 | [`preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/build/references.tex`](../../../preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/build/references.tex) | 178 | Manuscript bibliography. |

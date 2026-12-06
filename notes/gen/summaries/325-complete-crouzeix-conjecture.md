@@ -6,11 +6,11 @@
 
 ## Original CONTENTS.md summary
 
- carries the family entry:
+[S1:754] carries the family entry:
 
 > Resolves the complete Crouzeix conjecture: for every bounded operator $`A`$ on a complex Hilbert space and every finite matrix-valued polynomial $`P`$, one has $`\lVert P[A]\rVert\le2\sup_{z\in W(A)}\lVert P(z)\rVert`$, where $`W(A)`$ is the numerical range. The constant $`2`$ is sharp, independent of the matrix size, and valid in infinite dimensions. [S1:746]
 
-The entry links the two manuscripts as "Direct proof [S1:746]" and "Structural proof [S1:746]" .
+The entry links the two manuscripts as "Direct proof [S1:746]" and "Structural proof [S1:746]" [S1:754].
 
 The first manuscript's title is "A direct proof of the complete Crouzeix
 inequality" [S2:1].
@@ -182,7 +182,7 @@ The preprint states 18 theorem environments; the tree carries 17× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`overview.tex`](../../../overview.tex) | 867 | Family entry, line 746 |
+| S1 | [`overview.tex`](../../../overview.tex) | 867 | Family entry, line 754 |
 | S2 | [`preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/README.md`](../../../preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/README.md) | 18 | Manuscript 1 title, date, citation |
 | S3 | [`preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/build/main.tex`](../../../preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/build/main.tex) | 623 | Abstract, theorem, introduction, history |
 | S4 | [`preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/build/references.tex`](../../../preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/build/references.tex) | 105 | Bibliography entries |

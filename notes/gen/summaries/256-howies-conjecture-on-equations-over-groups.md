@@ -10,7 +10,7 @@
 
 > **256. Nonsingular systems of equations over arbitrary groups.** Proves that every finite system of equations over an arbitrary group whose exponent-sum matrix has full row rank over $`\mathbb Q`$ has a simultaneous solution in an overgroup, resolving Howie's conjecture. The coefficient group embeds in the presented quotient. A companion proves Kervaire's conjecture: adjoining one generator and one relation cannot trivialize a nontrivial group. ([Lean](../../../lean/docs/256.md))
 
-[S2:601] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:605] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Nonsingular systems of equations over arbitrary groups (Howie)** [S3:30, S3:32]:
@@ -150,7 +150,7 @@ reasoning trace. The shape flags are `resolution|uniform`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6317] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 256 at [S2:601] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 256 at [S2:605] |
 | S3 | [`preprints/Nonsingular-systems-of-equations-over-arbitrary-groups-October-5-2026/build/main.tex`](../../../preprints/Nonsingular-systems-of-equations-over-arbitrary-groups-October-5-2026/build/main.tex) | 46 | manuscript 1 of 2 (Howie's conjecture); title [S3:30], date [S3:32], abstract [S3:36–38] |
 | S4 | [`preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/build/paper.tex`](../../../preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/build/paper.tex) | 47 | manuscript 2 of 2 (Kervaire's conjecture); title [S4:29], date [S4:31], abstract [S4:35–37] |
 | S5 | [`lean/docs/256.md`](../../../lean/docs/256.md) | 15 | scope note — links only the Kervaire manuscript [S5:5], states the unimodular-relator coefficient-injectivity scope at [S5:9], and its one comparator link at [S5:15] |

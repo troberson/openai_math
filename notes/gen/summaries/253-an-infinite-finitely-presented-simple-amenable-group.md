@@ -10,7 +10,7 @@
 
 > **253. An infinite finitely presented simple amenable group.** Constructs an infinite finitely presented simple amenable group, answering the longstanding question of whether these properties can occur simultaneously. ([Lean](../../../lean/docs/253.md))
 
-[S2:595] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:599] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **An infinite finitely presented simple amenable group** [S3:35, S3:37]:
 
@@ -143,7 +143,7 @@ bundle and no reasoning trace. The shape flags are empty, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6251] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 253 at [S2:595] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 253 at [S2:599] |
 | S3 | [`preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026/build/main.tex`](../../../preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026/build/main.tex) | 58 | manuscript 1 of 1; title [S3:35], date [S3:37], abstract [S3:41] |
 | S4 | [`lean/docs/253.md`](../../../lean/docs/253.md) | 17 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/SimpleAmenable.lean`](../../../lean/ComparatorChallenges/SimpleAmenable.lean) | 21 | comparator stub — the simple amenable group target with its `sorry` |

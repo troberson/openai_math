@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7100] and the catalog abstract [S2:662] state
+The release's blurb [S1:7100] and the catalog abstract [S2:668] state
 the family's claim: the coefficient-free reduced Baum--Connes conjecture
 is false — once through a failure of rational injectivity of assembly
 witnessed by a finitely generated torsion-free group, and separately
@@ -168,7 +168,7 @@ non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 285 at line 7100. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 662. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 668. |
 | S3 | [`preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/build/main.tex`](../../../preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/build/main.tex) | 77 | Baum--Connes injectivity manuscript: title and abstract. |
 | S4 | [`preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/build/sections/00_introduction.tex`](../../../preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/build/sections/00_introduction.tex) | 248 | Baum--Connes injectivity introduction: the setup, the main theorem, the distinction from earlier counterexamples, and the construction. |
 | S5 | [`preprints/A-Torsion-Free-Counterexample-to-the-Kadison-Kaplansky-Projection-Conjecture-September-23-2026/build/paper.tex`](../../../preprints/A-Torsion-Free-Counterexample-to-the-Kadison-Kaplansky-Projection-Conjecture-September-23-2026/build/paper.tex) | 30 | Kadison--Kaplansky manuscript: title and abstract. |

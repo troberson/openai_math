@@ -10,7 +10,7 @@
 
 > **265. Area laws and tensor networks for two-dimensional gapped systems.** Proves an entropy area law for unique ground states of finite-range Hamiltonians on arbitrary finite induced square-lattice domains, using only a uniform full-system spectral gap and bounds on the local interactions. On open $`L\times L`$ squares, uniformly gapped nearest-neighbor ground states also admit projected entangled-pair state approximations with polynomial bond dimension and global vector error at most *L*−1.
 
-[S2:621] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:625] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **A two-dimensional area law from a global spectral gap** [S3:43, S3:45]:
@@ -143,7 +143,7 @@ the resolve form the ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6654] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 265 at [S2:621] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 265 at [S2:625] |
 | S3 | [`preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/build/main.tex`](../../../preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/build/main.tex) | 76 | manuscript 1 of 2 (area law); title [S3:43], date [S3:45], abstract [S3:51–56] |
 | S4 | [`preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/build/main.tex`](../../../preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/build/main.tex) | 73 | manuscript 2 of 2 (PEPS approximation); title [S4:37], date [S4:39], abstract [S4:44–49] |
 | S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=265`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

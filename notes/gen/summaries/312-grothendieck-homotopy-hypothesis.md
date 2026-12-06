@@ -10,7 +10,7 @@
 
 > **312. The Grothendieck homotopy hypothesis.** Proves the Grothendieck homotopy hypothesis for ∞-groupoids associated with every Grothendieck coherator in the Ara–Henry convention: these algebraic objects recover the homotopy theory of spaces. ([Lean](../../../lean/docs/312.md))
 
-[S2:720] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract:
+[S2:724] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract:
 
 > We prove the Grothendieck homotopy hypothesis for every Grothendieck
 coherator in the Ara–Henry convention: its weak globular infinity-groupoids
@@ -167,7 +167,7 @@ in the manuscript directory.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7685] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 312 at [S2:720] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 312 at [S2:724] |
 | S3 | [`preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026/build/paper.tex`](../../../preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026/build/paper.tex) | 22 | manuscript; title [S3:3], date [S3:5], abstract [S3:8–14] |
 | S4 | [`lean/docs/312.md`](../../../lean/docs/312.md) | 17 | scope note — Scope at [S4:9], exclusion at [S4:11], comparator link `GrothendieckElementaryExpansion.lean` |
 | S5 | [`lean/ComparatorChallenges/GrothendieckElementaryExpansion.lean`](../../../lean/ComparatorChallenges/GrothendieckElementaryExpansion.lean) | 476 | comparator stub — 476 lines, 1 `sorry` |

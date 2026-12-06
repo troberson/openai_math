@@ -10,7 +10,7 @@
 
 > **273. The entropy photon-number inequality.** Proves the entropy photon-number inequality for beam-splitter mixing of two independent finite-energy bosonic inputs in any finite number of modes: the output's entropy photon number is at least the transmissivity-weighted average of the inputs'. Arbitrary entanglement within each input is allowed, and product thermal inputs attain equality even when their entropies differ. ([Lean](../../../lean/docs/273.md))
 
-[S2:637] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:641] carries the `\resultentry`, so the release blurb and the overview agree.
 The manuscript:
 
 **The entropy photon-number inequality** [S3:29, S3:31]:
@@ -165,7 +165,7 @@ does not name a conjecture in the resolve form the ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6890] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 273 at [S2:637] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 273 at [S2:641] |
 | S3 | [`preprints/The-entropy-photon-number-inequality-September-24-2026/build/main.tex`](../../../preprints/The-entropy-photon-number-inequality-September-24-2026/build/main.tex) | 47 | the manuscript; title [S3:29], date [S3:31], abstract [S3:34–36] |
 | S4 | [`lean/docs/273.md`](../../../lean/docs/273.md) | 17 | scope note — links the manuscript [S4:5], the formalized inequality scope at [S4:9], the consequences exclusion at [S4:11], and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/EntropyPhotonNumber.lean`](../../../lean/ComparatorChallenges/EntropyPhotonNumber.lean) | 112 | comparator stub — the entropy photon-number inequality target with its `sorry` at [S5:106] (unregistered) |

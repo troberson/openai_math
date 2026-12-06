@@ -10,7 +10,7 @@
 
 > **233. The joint critical Ashkin–Teller current limit.** Identifies the joint scaling limit of Ashkin–Teller heights and both complete current-cluster collections throughout the critical line, including the four-state Potts endpoint. In bounded Jordan domains with admissible lattice approximations and wired primal/free dual boundaries, the height converges to the predicted Gaussian free field, and the clusters to canonical recursive sets of that same field, retaining every nesting depth.
 
-[S2:551] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:555] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Joint Ashkin–Teller scaling limit** [S3:52, S3:54]:
 
@@ -110,6 +110,6 @@ trace. The shape flags are `bound`, and `resolves_named=0`.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5632] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 233 at [S2:551] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 233 at [S2:555] |
 | S3 | [`preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/build/main.tex`](../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/build/main.tex) | 84 | manuscript 1 of 1; title [S3:52], date [S3:54], abstract [S3:57–66] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=233`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

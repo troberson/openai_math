@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4500] and the catalog abstract [S2:477]
+The release's blurb [S1:4500] and the catalog abstract [S2:481]
 state the family's claim: a finitely presented torsion-free
 nonsofic group whose group algebra over
 $`\mathbb{F}_2`$ is not directly finite, disproving
@@ -81,7 +81,7 @@ automaton.
 **The torsion-free manuscript** (Oct 4 2026). The fourth
 manuscript constructs a finitely presented **torsion-free**
 counterexample over $`\mathbb{F}_2`$ with a finite 2D
-classifying complex [S2:477]. It is **outside** the scope
+classifying complex [S2:481]. It is **outside** the scope
 note's three registered statements [S4:5–7].
 
 **The scope of the formalization.** The scope note covers
@@ -149,7 +149,7 @@ fails [S4:25–27].
 
 **The torsion-free variant extends the disproof.** The
 fourth manuscript gives a torsion-free counterexample with
-a finite 2D classifying complex [S2:477].
+a finite 2D classifying complex [S2:481].
 
 ## Section skeleton
 
@@ -248,7 +248,7 @@ theorem finitelyPresented_counterexample :
 
 **The unregistered manuscript.** The torsion-free
 manuscript (Oct 4 2026) is the fourth manuscript
-[S2:477]. It is not in the scope note [S4:5–7], not
+[S2:481]. It is not in the scope note [S4:5–7], not
 in the yaml `sources:` listing, and carries no comparator
 registration. Its result — a finitely presented
 torsion-free nonsofic group with a finite 2D classifying
@@ -276,7 +276,7 @@ The preprint states 60 theorem environments while the tree carries only 58 (0.97
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 197 at [S1:4500] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{197} at [S2:477] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{197} at [S2:481] |
 | S3 | [`preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/build/paper.tex`](../../../preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/build/paper.tex) | 53 | manuscript 2 of 4 (char two, in the scope note); title [S3:37], date [S3:39], abstract [S3:43] |
 | S4 | [`lean/docs/197.md`](../../../lean/docs/197.md) | 36 | the formalization scope note: the char-two scope [S4:11–13], the determinant scope [S4:21–23], the odd-char scope [S4:25–27], and the comparator table [S4:33–36] |
 | S5 | [`lean/ComparatorChallenges/KaplanskyFinitelyPresented.lean`](../../../lean/ComparatorChallenges/KaplanskyFinitelyPresented.lean) | 14 | the main comparator: the `finitelyPresented_counterexample` theorem [S5:7–11] and the `sorry` [S5:12] |

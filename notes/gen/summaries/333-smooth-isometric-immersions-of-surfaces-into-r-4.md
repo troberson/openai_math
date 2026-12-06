@@ -10,7 +10,7 @@
 
 > **333. Smooth isometric immersions of surfaces into ℝ⁴.** Every closed smooth Riemannian surface admits a smooth isometric immersion into ℝ⁴, resolving the closed-surface form of the four-dimensional isometric-immersion problem. This includes nonorientable surfaces and metrics of arbitrary Gaussian curvature. ([Lean](../../../lean/docs/333.md))
 
-[S2:766] carries the `\resultentry` with the single manuscript.
+[S2:772] carries the `\resultentry` with the single manuscript.
 The abstract:
 
 > Every closed smooth Riemannian surface admits a smooth isometric immersion into
@@ -164,7 +164,7 @@ entry), so the per-manuscript formalized flag stays 0 even at tier T2.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8129] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 333 at [S2:766] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 333 at [S2:772] |
 | S3 | [`preprints/Smooth-isometric-immersions-of-closed-surfaces-into-Euclidean-four-space-September-23-2026/build/main.tex`](../../../preprints/Smooth-isometric-immersions-of-closed-surfaces-into-Euclidean-four-space-September-23-2026/build/main.tex) | 54 | the `\documentclass` root — title [S3:32], date [S3:34], abstract [S3:36–40] |
 | S4 | [`lean/docs/333.md`](../../../lean/docs/333.md) | 15 | scope note — Scope at [S4:9] and the comparator link |
 | S5 | [`lean/ComparatorChallenges/SurfaceImmersion.lean`](../../../lean/ComparatorChallenges/SurfaceImmersion.lean) | 49 | comparator stub — 49 lines, 1 `sorry` |

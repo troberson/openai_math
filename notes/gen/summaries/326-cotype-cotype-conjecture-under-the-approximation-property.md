@@ -10,7 +10,7 @@
 
 > **326. The cotype–cotype conjecture under the approximation property.** Resolves the cotype–cotype conjecture for real Banach spaces with the approximation property. Such a nonzero space is *K*-convex if and only if both it and its dual have finite Rademacher cotype, with possibly different exponents. Equivalently, these cotype assumptions force nontrivial Rademacher type. ([Lean](../../../lean/docs/326.md))
 
-[S2:750] carries the `\resultentry` with the single manuscript [S3:92, S3:94]. The abstract:
+[S2:756] carries the `\resultentry` with the single manuscript [S3:92, S3:94]. The abstract:
 
 > We prove the cotype–cotype conjecture under the ordinary approximation
 property. A nonzero real Banach space with this property is $`K`$-convex
@@ -172,7 +172,7 @@ document in the manuscript directory.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7963] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 326 at [S2:750] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 326 at [S2:756] |
 | S3 | [`preprints/The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026/build/main.tex`](../../../preprints/The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026/build/main.tex) | 117 | manuscript; title [S3:92], date [S3:94], abstract [S3:103–108] |
 | S4 | [`lean/docs/326.md`](../../../lean/docs/326.md) | 15 | scope note — Scope at [S4:9] and the comparator link `Cotype.lean` |
 | S5 | [`lean/ComparatorChallenges/Cotype.lean`](../../../lean/ComparatorChallenges/Cotype.lean) | 60 | comparator stub — 60 lines, 1 `sorry` |

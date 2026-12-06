@@ -10,7 +10,7 @@
 
 > **330. A uniformly discrete counterexample to bounded approximation in Lipschitz-free spaces.** Constructs a countable uniformly discrete metric space whose real Lipschitz-free Banach space has the approximation property but not the bounded approximation property, answering Kalton's question negatively. Finite-rank operators approximate the identity on every compact set, but their norms cannot share a finite bound. ([Lean](../../../lean/docs/330.md))
 
-[S2:758] carries the `\resultentry` with the single manuscript [S4:2, S4:4].
+[S2:764] carries the `\resultentry` with the single manuscript [S4:2, S4:4].
 The manuscript has a split LaTeX root: [S3] carries `\documentclass`
 and the preamble only, while [S4:7–13] carries the title, date, and abstract.
 The abstract:
@@ -188,7 +188,7 @@ entry), so the per-manuscript formalized flag stays 0 even at tier T2.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8027] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 330 at [S2:758] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 330 at [S2:764] |
 | S3 | [`preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/common.tex`](../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/common.tex) | 49 | the `\documentclass` root (line start) — preamble-only, ends at `\hypersetup`; no title/abstract |
 | S4 | [`preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/main.tex`](../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/main.tex) | 21 | the document body — `\input{common}` [S4:1], title [S4:2], date [S4:4], abstract [S4:7–13] |
 | S5 | [`lean/docs/330.md`](../../../lean/docs/330.md) | 18 | scope note — Scope at [S5:9] and the two comparator links |

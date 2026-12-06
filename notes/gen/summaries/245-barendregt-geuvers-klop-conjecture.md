@@ -10,7 +10,7 @@
 
 > **245. Weak and strong normalization in pure type systems.** Proves that every weakly $`eta`$-normalizing pure type system is strongly $`eta`$-normalizing. Both normalization properties quantify over all closed and all open well-typed expressions, and the conversion rule acts inside annotations. No functionality assumption is imposed, resolving the $`eta`$-Barendregt–Geuvers–Klop conjecture. ([Lean](../../../lean/docs/245.md))
 
-[S2:577] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:581] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Weak and strong normalization in pure type systems** [S3:25, S3:27]:
 
@@ -121,7 +121,7 @@ $`eta`$-Barendregt–Geuvers–Klop conjecture with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6087] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 245 at [S2:577] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 245 at [S2:581] |
 | S3 | [`preprints/Weak-and-strong-normalization-in-pure-type-systems-September-25-2026/build/paper.tex`](../../../preprints/Weak-and-strong-normalization-in-pure-type-systems-September-25-2026/build/paper.tex) | 52 | manuscript 1 of 1; title [S3:25], date [S3:27], abstract [S3:31–35] |
 | S4 | [`lean/docs/245.md`](../../../lean/docs/245.md) | 15 | scope note — the formalization's Scope at [S4:9–11] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/TypeSystemNormalization.lean`](../../../lean/ComparatorChallenges/TypeSystemNormalization.lean) | 122 | comparator stub — the strong-normalization target with its `sorry` |

@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3664] and the catalog abstract [S2:389] state
+The release's blurb [S1:3664] and the catalog abstract [S2:393] state
 the family's claim: almost-everywhere convergence of the consecutive
 multiple ergodic averages of **every** finite length for an invertible
 mixing probability-preserving transformation, to the product of the
@@ -186,7 +186,7 @@ no formalization registration of any kind.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 154 at [S1:3664] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{154} at [S2:389] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{154} at [S2:393] |
 | S3 | [`preprints/Pointwise-Multiple-Ergodic-Averages-for-Mixing-Transformations-October-4-2026/build/main.tex`](../../../preprints/Pointwise-Multiple-Ergodic-Averages-for-Mixing-Transformations-October-4-2026/build/main.tex) | 74 | manuscript 1 (the general finite-length result): title [S3:48], date [S3:50], abstract [S3:54–60] |
 | S4 | [`preprints/Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026/build/main.tex`](../../../preprints/Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026/build/main.tex) | 63 | manuscript 2 (fourfold): title [S4:41], date [S4:43], abstract [S4:47–52] |
 | S5 | [`preprints/Triple-ergodic-averages-with-distinct-integer-slopes-October-4-2026/build/main.tex`](../../../preprints/Triple-ergodic-averages-with-distinct-integer-slopes-October-4-2026/build/main.tex) | 53 | manuscript 3 (triple, distinct integer slopes): title [S5:35], date [S5:37], abstract [S5:40–43] |

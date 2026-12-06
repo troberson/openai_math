@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3616] and the catalog abstract [S2:383] state
+The release's blurb [S1:3616] and the catalog abstract [S2:387] state
 the family's claim: a noninvertible $`C^1`$ self-map of a compact smooth
 manifold has zero topological entropy but eigenvalue $`2`$ on second
 homology. This disproves the homological entropy lower bound for general
@@ -179,7 +179,7 @@ bundle and no reasoning trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 151 at [S1:3616] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{151} at [S2:383] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{151} at [S2:387] |
 | S3 | [`preprints/A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026/build/source/main.tex`](../../../preprints/A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026/build/source/main.tex) | 171 | the single manuscript root; title [S3:33], date [S3:35], abstract [S3:40–45] |
 | S4 | [`lean/docs/151.md`](../../../lean/docs/151.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/C1EntropyCounterexample.lean`](../../../lean/ComparatorChallenges/C1EntropyCounterexample.lean) | 73 | comparator stub: the `exists_C1_entropy_counterexample` theorem [S5:65–66] and the `sorry` [S5:67] |

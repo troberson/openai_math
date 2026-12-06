@@ -10,7 +10,7 @@
 
 > **337. Sharp Cartan–Hadamard isoperimetry and rigidity.** Proves generalized Cartan–Hadamard isoperimetry in every dimension: in a complete simply connected manifold with sectional curvature at most κ ≤ 0, every finite-volume finite-perimeter set satisfies the sharp comparison with the equal-volume model ball. Bounded positive-volume equality regions for κ = 0 are Euclidean balls. Also proves sharp Euclidean filling bounds for compactly supported integral $`n`$-cycles, $`n`$ ≥ 2, in arbitrary proper CAT(0) spaces.
 
-[S2:774] carries the `\resultentry` with two manuscripts.
+[S2:780] carries the `\resultentry` with two manuscripts.
 Manuscript 1 [S3] (isoperimetry and rigidity) and
 Manuscript 2 [S4] (sharp integral fillings in CAT(0) spaces).
 
@@ -181,7 +181,7 @@ even at tier T2.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8224] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 337 at [S2:774] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 337 at [S2:780] |
 | S3 | [`preprints/Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026/build/main.tex`](../../../preprints/Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026/build/main.tex) | 98 | the `\documentclass` root (manuscript 1, isoperimetry) — title [S3:68–69], date [S3:71], abstract [S3:75–84] |
 | S4 | [`preprints/Sharp-integral-fillings-in-CAT(0)-spaces-September-23-2026/build/main.tex`](<../../../preprints/Sharp-integral-fillings-in-CAT(0)-spaces-September-23-2026/build/main.tex>) | 33 | the `\documentclass` root (manuscript 2, fillings) — title [S4:4], date [S4:6], abstract [S4:10–17] |
 | S5 | [`lean/docs/337.md`](../../../lean/docs/337.md) | 18 | scope note — Scope at [S5:9] and [S5:11], comparator links at [S5:15–18] |

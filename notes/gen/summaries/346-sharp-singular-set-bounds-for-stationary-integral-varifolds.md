@@ -18,7 +18,7 @@ The second manuscript's abstract
 
 > We resolve the almost-everywhere regularity conjecture of Brena, Decio, and De Lellis for stationary integral varifolds of arbitrary positive dimension and codimension in Euclidean open sets. The singular set has zero measure in the dimension of the varifold: near almost every support point, the varifold is a constant positive integer multiple of a smooth embedded minimal submanifold. The corresponding statement also holds on round spheres. [S1:8390]
 
-The catalog abstract in `overview.tex` [S2:792] is the blurb. The bibtex keys the release ships [S3:10–13]:
+The catalog abstract in `overview.tex` [S2:798] is the blurb. The bibtex keys the release ships [S3:10–13]:
 
 > @misc{OAI:A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026,
 >   author = {{OpenAI}},
@@ -167,7 +167,7 @@ What has not been checked: no Lean, lake, or comparator run was performed, and f
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, manuscript links, both manuscript abstracts |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 346's `\resultentry`, at line 790 |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 346's `\resultentry`, at line 798 |
 | S3 | [`preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026/README.md`](../../../preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026/README.md) | 18 | First manuscript README, date, bibtex key |
 | S4 | [`preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026/varifold-singular-dimension.pdf`](../../../preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026/varifold-singular-dimension.pdf) | 15834 | First manuscript PDF |
 | S5 | [`preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026/build/main.tex`](../../../preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026/build/main.tex) | 28 | Preamble, theorem environments, section include list |

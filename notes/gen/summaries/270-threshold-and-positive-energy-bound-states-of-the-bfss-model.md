@@ -10,7 +10,7 @@
 
 > **270. Threshold and positive-energy bound states of the BFSS matrix model.** Proves that the undeformed relative $`\mathrm{SU}(N)`$ BFSS model has exactly one normalizable zero-energy state for every finite *N* ≥ 2, resolving the threshold-bound-state conjecture. For $`\mathrm{SU}(2)`$, a companion proves infinitely many normalizable positive-energy eigenstates with unbounded energies, contradicting the original BFSS paper's exclusion of additional bound states at *N* = 2.
 
-[S2:631] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:635] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **The unique threshold bound state of the SU(N) BFSS model** [S3:60, S3:62]:
@@ -140,7 +140,7 @@ names the threshold-bound-state conjecture with "resolving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6806] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 270 at [S2:631] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 270 at [S2:635] |
 | S3 | [`preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/build/manuscript/main.tex`](../../../preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/build/manuscript/main.tex) | 86 | manuscript 1 of 2 (the unique threshold bound state); title [S3:60], date [S3:62], abstract [S3:66–71] |
 | S4 | [`preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/build/positive-eigenvalues-relative-su2-bfss.tex`](../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/build/positive-eigenvalues-relative-su2-bfss.tex) | 888 | manuscript 2 of 2 (positive eigenvalues, $N=2$); title [S4:33], date [S4:36], abstract [S4:44–50] |
 | S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=270`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -10,7 +10,7 @@
 
 > **301. Trace cones and Razak–Jacelon stabilization.** Classifies separable nuclear complex *C*∗-algebras after tensoring with the Razak–Jacelon algebra and the compact operators, using their full topological cones of extended lower-semicontinuous tracial weights. This answers Robert's trace-cone question, including algebras with arbitrary ideal structure and both finite and infinite subquotients. ([Lean](../../../lean/docs/301.md))
 
-[S2:696] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract 
+[S2:700] carries the `\resultentry` with the single manuscript [S3:3, S3:5]. The abstract 
 
 > We prove that the canonical topological cone of all extended
 lower-semicontinuous tracial weights determines a separable nuclear
@@ -189,7 +189,7 @@ question, with the formalization covering its supporting lemma.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7464] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 301 at [S2:696] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 301 at [S2:700] |
 | S3 | [`preprints/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026/build/paper.tex`](../../../preprints/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026/build/paper.tex) | 36 | manuscript (root); title [S3:3], date [S3:5], abstract [S3:9–17] |
 | S4 | [`lean/docs/301.md`](../../../lean/docs/301.md) | 21 | scope note — Scope at [S4:9, S4:11, S4:13, S4:15] and the comparator link `TraceIdealTransportSupport.lean` |
 | S5 | [`lean/ComparatorChallenges/TraceIdealTransportSupport.lean`](../../../lean/ComparatorChallenges/TraceIdealTransportSupport.lean) | 237 | comparator stub (formalized target) — 237 lines, 17 `sorry` |

@@ -10,7 +10,7 @@
 
 > **234. All-temperature pressure and spectral overlaps for invariant Ising spin glasses.** Determines the limiting free-energy pressure of Haar-orthogonally invariant Ising spin glasses with a bounded limiting spectral measure and no asymptotic outliers, at every fixed positive temperature, in expectation and almost surely. It gives deterministic-field pressure limits under first-moment transport convergence, a zero-temperature ground-state energy, all-temperature spectral-overlap bounds, and an upper bound on the zero- and positive-temperature limiting magnetizations. ([Lean](../../../lean/docs/234.md))
 
-[S2:553] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:557] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Invariant Ising spin glass pressure** [S3:51, S3:53]:
 
@@ -143,7 +143,7 @@ reasoning trace. The shape flags are `bound`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5648] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 234 at [S2:553] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 234 at [S2:557] |
 | S3 | [`preprints/All-temperature-pressure-for-orthogonally-invariant-Ising-spin-glasses-September-25-2026/build/invariant-sk.tex`](../../../preprints/All-temperature-pressure-for-orthogonally-invariant-Ising-spin-glasses-September-25-2026/build/invariant-sk.tex) | 349 | manuscript 1 of 1; title [S3:51], date [S3:53], abstract [S3:64–70] |
 | S4 | [`lean/docs/234.md`](../../../lean/docs/234.md) | 17 | scope note — the formalization's Scope at [S4:9–13] and its one comparator link at [S4:16] |
 | S5 | [`lean/ComparatorChallenges/InvariantIsing.lean`](../../../lean/ComparatorChallenges/InvariantIsing.lean) | 495 | comparator stub — the pressure/overlap/magnetization targets with eleven `sorry` |

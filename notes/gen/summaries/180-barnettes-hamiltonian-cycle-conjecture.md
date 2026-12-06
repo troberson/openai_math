@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4188] and the catalog abstract [S2:441]
+The release's blurb [S1:4188] and the catalog abstract [S2:445]
 state the family's claim: every finite simple cubic bipartite
 planar $`3`$-vertex-connected graph has a Hamiltonian cycle,
 **resolving Barnette's conjecture**. Equivalently, every
@@ -202,7 +202,7 @@ without a ledger entry.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 180 at [S1:4188] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{180} at [S2:441] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{180} at [S2:445] |
 | S3 | [`preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026/build/paper.tex`](../../../preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026/build/paper.tex) | 837 | the single manuscript root; title [S3:35], date [S3:38], abstract [S3:43–44] |
 | S4 | [`lean/docs/180.md`](../../../lean/docs/180.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/BarnetteHamiltonian.lean`](../../../lean/ComparatorChallenges/BarnetteHamiltonian.lean) | 53 | the comparator: the `MainStatement` definition [S5:42–46], the `main` theorem [S5:48] and the `sorry` [S5:49] |

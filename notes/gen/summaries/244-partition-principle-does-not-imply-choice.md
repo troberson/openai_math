@@ -10,7 +10,7 @@
 
 > **244. The Partition Principle does not imply Choice.** Assuming ZF is consistent, constructs a model in which every surjective image of a set injects into that set, yet the axiom of choice fails. Choice for ordinal-indexed families still holds. From any countable transitive model of ZFC, a separate construction gives a transitive symmetric extension with these properties and no new countable sequences of ground-model elements. ([Lean](../../../lean/docs/244.md))
 
-[S2:575] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:579] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **The Partition Principle does not imply Choice** [S3:43, S3:45]:
 
@@ -155,7 +155,7 @@ resolution.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6071] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 244 at [S2:575] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 244 at [S2:579] |
 | S3 | [`preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/build/main.tex`](../../../preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/build/main.tex) | 67 | manuscript 1 of 1; title [S3:43], date [S3:45], abstract [S3:49–54] |
 | S4 | [`lean/docs/244.md`](../../../lean/docs/244.md) | 18 | scope note — the formalization's Scope at [S4:9–11] and its two comparator links at [S4:15–16] |
 | S5 | [`lean/ComparatorChallenges/PartitionPrinciple.lean`](../../../lean/ComparatorChallenges/PartitionPrinciple.lean) | 277 | comparator stub — the transitive-model target with its `sorry` |

@@ -10,7 +10,7 @@
 
 > **370. The Lane–Emden and Hénon–Lane–Emden conjectures.** Resolves the subcritical Lane–Emden conjecture and its weighted Hénon extension. For *n* ≥ 2, $`p,q\gt 0`$ and real *A*, *B*, the system $`-\Delta u=|x|^A v^p`$, $`-\Delta v=|x|^B u^q`$ has no positive entire solution when $`(n+A)/(p+1)+(n+B)/(q+1)\gt n-2`$, with solutions continuous at the origin and classical elsewhere. No symmetry or growth assumption is needed. Known radial existence gives the exact existence criterion for *n* ≥ 3 and $`A,B\gt -2`$. ([Lean](../../../lean/docs/370.md))
 
-[S2:845] carries the `\resultentry` with a single manuscript [S3].
+[S2:849] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The formalized result proves nonexistence of positive entire solutions to the subcritical Hénon–Lane–Emden system. For $`n\ge2`$, $`p,q>0`$, and real $`A,B`$ with $`(n+A)/(p+1)+(n+B)/(q+1)>n-2`$, there are no positive functions, continuous everywhere and $`C^2`$ off the origin, satisfying $`-\Delta u=|x|^A v^p`$ and $`-\Delta v=|x|^B u^q`$ away from the origin. It includes the globally $`C^2`$ unweighted case for $`n\ge3`$. The critical equality case is not included. [S4:9]
@@ -166,7 +166,7 @@ formalized statement is the manuscript's own theorem.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8954] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 370 at [S2:845] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 370 at [S2:849] |
 | S3 | [`preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/build/main.tex`](../../../preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/build/main.tex) | 91 | the `\documentclass` root — 91 lines, theorem envs + macros [S3:40–50], title [S3:66], date [S3:68], abstract [S3:71–81], 6 `input` files [S3:83–88] |
 | S4 | [`lean/docs/370.md`](../../../lean/docs/370.md) | 15 | scope note — names the single manuscript [S4:5]; Scope at [S4:9], comparator link at [S4:15] |
 | S5 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry — [S5:1312–1313] |

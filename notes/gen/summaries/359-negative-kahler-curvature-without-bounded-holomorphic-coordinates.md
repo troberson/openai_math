@@ -10,7 +10,7 @@
 
 > **359. Negative Kähler curvature without bounded holomorphic coordinates.** Constructs a contractible domain in ℂ3 with a complete negatively pinched Kähler metric but no bounded holomorphic coordinates, disproving bounded-domain uniformization in this setting. A higher-dimensional example has sectional curvature at most −1 and only constant bounded holomorphic functions; its curvature is not bounded below. ([Lean](../../../lean/docs/359.md))
 
-[S2:818] carries the `\resultentry` with two manuscripts —
+[S2:824] carries the `\resultentry` with two manuscripts —
 manuscript 1 [S3] (the negatively pinched threefold, the formalized
 construction) and manuscript 2 [S4] (the one-sided companion). The
 scope note names **only** manuscript 1 [S5:5] and states the formalized
@@ -209,7 +209,7 @@ separate."
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8706] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 359 at [S2:818] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 359 at [S2:824] |
 | S3 | [`preprints/A-negatively-pinched-Kahler-threefold-without-bounded-holomorphic-coordinates-September-25-2026/build/main.tex`](../../../preprints/A-negatively-pinched-Kahler-threefold-without-bounded-holomorphic-coordinates-September-25-2026/build/main.tex) | 64 | the `\documentclass` root (manuscript 1, the pinched construction) — 64 lines, title [S3:36], date [S3:38], abstract [S3:41–47], 10 `input` files [S3:52–61] |
 | S4 | [`preprints/One-sided-negative-sectional-curvature-and-the-holomorphic-Liouville-property-September-25-2026/build/main.tex`](../../../preprints/One-sided-negative-sectional-curvature-and-the-holomorphic-Liouville-property-September-25-2026/build/main.tex) | 59 | the `\documentclass` root (manuscript 2, the one-sided companion) — 59 lines, title [S4:30], date [S4:32], abstract [S4:35–41], 8 `input` files [S4:49–56] |
 | S5 | [`lean/docs/359.md`](../../../lean/docs/359.md) | 15 | scope note — names only manuscript 1; Scope at [S5:9], comparator link at [S5:15] |

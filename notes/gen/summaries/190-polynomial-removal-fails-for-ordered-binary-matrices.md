@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4384] and the catalog abstract [S2:461]
+The release's blurb [S1:4384] and the catalog abstract [S2:465]
 state the family's claim: a **counterexample** disproving
 polynomial removal for ordered binary matrices, built from one
 fixed $`66 \times 66`$ zero–one pattern. There are binary
@@ -231,7 +231,7 @@ The preprint states 9 theorem environments; the tree carries 45× as many (sourc
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 190 at [S1:4384] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{190} at [S2:461] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{190} at [S2:465] |
 | S3 | [`preprints/Polynomial-removal-fails-for-ordered-binary-matrices-September-25-2026/build/paper.tex`](../../../preprints/Polynomial-removal-fails-for-ordered-binary-matrices-September-25-2026/build/paper.tex) | 49 | the single manuscript root; title [S3:29], date [S3:31], abstract [S3:35–39] |
 | S4 | [`lean/docs/190.md`](../../../lean/docs/190.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15] |
 | S5 | [`lean/ComparatorChallenges/MatrixRemoval.lean`](../../../lean/ComparatorChallenges/MatrixRemoval.lean) | 77 | the comparator: the `fixedMinEdits` definition [S5:53–61], the `no_polynomial_removal_bound` theorem [S5:63–70] and the `sorry` [S5:71] |

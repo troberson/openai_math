@@ -10,7 +10,7 @@
 
 > **297. A ZFC counterexample to Naimark's problem.** Gives an alternative to Tanaka's ZFC construction of a unital infinite-dimensional simple complex *C*∗-algebra with a faithful tracial state and exactly one nonzero irreducible representation up to unitary equivalence. Thus the unrestricted compact-operator characterization fails without additional set-theoretic assumptions; the counterexample is nonseparable. ([Lean](../../../lean/docs/297.md))
 
-[S2:688] carries the `\resultentry` with the single manuscript [S3:26, S3:28]. The abstract 
+[S2:692] carries the `\resultentry` with the single manuscript [S3:26, S3:28]. The abstract 
 
 > We construct in ZFC a unital infinite-dimensional simple complex
 $`C^*`$-algebra with a faithful tracial state whose nonzero irreducible
@@ -54,7 +54,7 @@ algebra is not merely non-compact, it is a simple tracial algebra.
 
 **The ZFC point.** Earlier counterexamples to related characterizations
 required additional set-theoretic assumptions. The release's framing
-[S2:688] positions this as an alternative to a prior ZFC construction,
+[S2:692] positions this as an alternative to a prior ZFC construction,
 giving the counterexample in the base theory [S4:9].
 
 ## History of the conjecture
@@ -139,7 +139,7 @@ Naimark's problem.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7391] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 297 at [S2:688] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 297 at [S2:692] |
 | S3 | [`preprints/A-counterexample-to-Naimarks-problem-in-ZFC-September-24-2026/build/main.tex`](../../../preprints/A-counterexample-to-Naimarks-problem-in-ZFC-September-24-2026/build/main.tex) | 49 | manuscript (root); title [S3:26], date [S3:28], abstract [S3:31–36] |
 | S4 | [`lean/docs/297.md`](../../../lean/docs/297.md) | 15 | scope note — Scope at [S4:9] and the comparator link `Naimark.lean` |
 | S5 | [`lean/ComparatorChallenges/Naimark.lean`](../../../lean/ComparatorChallenges/Naimark.lean) | 57 | comparator stub — 57 lines, 1 `sorry` |

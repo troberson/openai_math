@@ -18,7 +18,7 @@ The second manuscript's blurb
 
 > We prove the quadratic strong-operator paving conjecture of Popa and Vaes. [S1:7448]
 
-The catalog abstract [S2:692] says the same thing in one entry:
+The catalog abstract [S2:698] says the same thing in one entry:
 "Proves that every self-adjoint element of a complex von Neumann algebra admits strong-operator paving relative to any maximal abelian subalgebra with $`O(\varepsilon^{-2})`$ blocks. The norm bound holds after compression by a projection arbitrarily close to the identity in the strong topology, resolving the Popa–Vaes quadratic paving conjecture. [S2:692]" The manuscripts' own titles are
 "Approximation Paving over Arbitrary Maximal Abelian Subalgebras [S3:1]" and
 "Quadratic Strong-Operator Paving over Arbitrary Maximal Abelian Subalgebras [S4:1]" .
@@ -104,7 +104,7 @@ T0: no Lean, no scope note, no comparator challenge, no reasoning trace. Nothing
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 300 at line 7430, the two manuscript links at 7437 and 7446, and the two manuscript blurbs at 7439 and 7448. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 692. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 698. |
 | S3 | [`preprints/Approximation-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/README.md`](../../../preprints/Approximation-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/README.md) | 18 | Citation-only manuscript readme: title, author, date, BibTeX block. |
 | S4 | [`preprints/Quadratic-Strong-Operator-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/README.md`](../../../preprints/Quadratic-Strong-Operator-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/README.md) | 18 | Citation-only manuscript readme: title, author, date, BibTeX block. |
 | S5 | [`preprints/Approximation-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/build/source/main.tex`](../../../preprints/Approximation-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/build/source/main.tex) | 66 | The main file: the abstract and the section order. |

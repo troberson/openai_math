@@ -10,7 +10,7 @@
 
 > **302. Radius of comparison equals half the mean dimension.** For every minimal homeomorphism *h* of an infinite compact metrizable space *X*, the radius of comparison of $`C(X)\rtimes_h\mathbb Z`$ equals $`\tfrac12\mathrm{mdim}(X,h)`$, including infinite values. Zero mean dimension is equivalent to the small boundary property, Jiang–Su stability and finite nuclear dimension; in this case nuclear dimension is at most one.
 
-[S2:698] carries the `\resultentry` with both manuscripts [S4:56, S4:58, S3:57, S3:59]. The two abstracts:
+[S2:702] carries the `\resultentry` with both manuscripts [S4:56, S4:58, S3:57, S3:59]. The two abstracts:
 
 > We prove the integer-action case of the Phillips–Toms conjecture:
 for every minimal homeomorphism of an infinite compact metrizable space,
@@ -161,7 +161,7 @@ no verification bundle attached.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7480] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 302 at [S2:698] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 302 at [S2:702] |
 | S3 | [`preprints/Radius-of-comparison-equals-half-the-mean-dimension-September-25-2026/build/paper.tex`](../../../preprints/Radius-of-comparison-equals-half-the-mean-dimension-September-25-2026/build/paper.tex) | 85 | manuscript 2 (Phillips–Toms formula); title [S3:57], date [S3:59], abstract [S3:63–71] |
 | S4 | [`preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/build/paper.tex`](../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/build/paper.tex) | 87 | manuscript 1 (boundary-preserving compression); title [S4:56], date [S4:58], abstract [S4:63–74] |
 | S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=302`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

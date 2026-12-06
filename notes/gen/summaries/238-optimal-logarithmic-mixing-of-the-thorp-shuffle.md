@@ -10,7 +10,7 @@
 
 > **238. Optimal logarithmic mixing of the Thorp shuffle.** Proves that the Thorp shuffle randomizes $`N=2^d`$ labeled cards in $`\Theta(\log N)`$ physical shuffles, settling its optimal mixing order for power-of-two deck sizes. Convergence is in total variation from the worst initial ordering and concerns the entire permutation, not just individual card positions. ([Lean](../../../lean/docs/238.md))
 
-[S2:561] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:565] carries the `\resultentry`, so the release blurb and the overview agree.
 The family ships twelve manuscripts; the main paper:
 
 **Optimal-order mixing** [S3:22, S3:24]:
@@ -166,7 +166,7 @@ reasoning trace. The shape flags are empty, and `resolves_named=0`.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5847] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 238 at [S2:561] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 238 at [S2:565] |
 | S3 | [`preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/build/main.tex`](../../../preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/build/main.tex) | 601 | manuscript 1 of 12 (optimal-order mixing; the main paper); title [S3:22], date [S3:24], abstract [S3:27–29] |
 | S4 | [`lean/docs/238.md`](../../../lean/docs/238.md) | 64 | scope note — the formalization's Scope at [S4:18–61] and its thirteen comparator links at [S4:62–64] |
 | S5 | [`lean/ComparatorChallenges/ThorpRouting.lean`](../../../lean/ComparatorChallenges/ThorpRouting.lean) | 2579 | comparator stub — the nine routing estimates target with its `sorry` |

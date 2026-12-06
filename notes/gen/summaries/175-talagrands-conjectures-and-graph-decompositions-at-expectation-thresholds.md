@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4090] and the catalog abstract [S2:431]
+The release's blurb [S1:4090] and the catalog abstract [S2:435]
 state a three-manuscript family. It **proves Talagrand's
 expectation-threshold conjecture** (integral and fractional
 thresholds differ by at most a universal factor) and **resolves
@@ -292,7 +292,7 @@ The preprint states 17 theorem environments; the tree carries 16× as many (sour
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 175 at [S1:4090] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{175} at [S2:431] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{175} at [S2:435] |
 | S3 | [`preprints/Graph-Decompositions-at-the-Integral-Expectation-Threshold-October-5-2026/build/main.tex`](../../../preprints/Graph-Decompositions-at-the-Integral-Expectation-Threshold-October-5-2026/build/main.tex) | 841 | manuscript 1 (the graph-decomposition application, not formalized): title [S3:31], date [S3:33], abstract [S3:39–45] |
 | S4 | [`preprints/Integral-and-fractional-expectation-thresholds-are-equivalent-September-23-2026/build/source/main.tex`](../../../preprints/Integral-and-fractional-expectation-thresholds-are-equivalent-September-23-2026/build/source/main.tex) | 47 | manuscript 2 (the expectation-threshold equivalence, formalized): title [S4:32], date [S4:34], abstract [S4:38–40] |
 | S5 | [`preprints/Talagrands-discrete-convexity-conjecture-September-23-2026/build/source/main.tex`](../../../preprints/Talagrands-discrete-convexity-conjecture-September-23-2026/build/source/main.tex) | 49 | manuscript 3 (the discrete-convexity conjecture, formalized): title [S5:28], date [S5:30], abstract [S5:37–41] |

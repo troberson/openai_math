@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4204] and the catalog abstract [S2:443]
+The release's blurb [S1:4204] and the catalog abstract [S2:447]
 state the family's claim: the edges of every finite simple
 undirected graph on $`n`$ vertices can be partitioned into at
 most $`Cn`$ simple cycles and single edges, for an absolute
@@ -36,7 +36,7 @@ graph in the class [S3:48–51, S2:443]. The conjecture
 asked for a bound that grew **linearly** in the number of
 vertices, not quadratically as the total edge count can be;
 the manuscript supplies it, even for the **dense** graphs with
-as many as $`\binom{n}{2}`$ edges [S2:443].
+as many as $`\binom{n}{2}`$ edges [S2:447].
 
 ## Graduate summary
 
@@ -48,7 +48,7 @@ a singleton edge [S4:9]. Edgeless and small graphs are
 included; the bound is uniform over all $`n`$. The Erd–
 Gallai cycle-decomposition conjecture, which asked for
 precisely this linear bound, is resolved positively
-[S2:443].
+[S2:447].
 
 **The method.** The proof is a **scale-hierarchy** argument:
 the graph is peeled layer by layer across geometric scales,
@@ -102,7 +102,7 @@ for an absolute constant $`C`$ [S3:48–51, S4:9, S2:443].
 
 **The bound is linear, not quadratic.** The piece count stays
 proportional to the vertex count even for the densest graphs
-with $`\Theta(n^2)`$ edges [S2:443].
+with $`\Theta(n^2)`$ edges [S2:447].
 
 **The constant is existential.** The argument produces the
 constant $`C`$ without determining its optimal value
@@ -215,7 +215,7 @@ The preprint states 16 theorem environments; the tree carries 14× as many (sour
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 181 at [S1:4204] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{181} at [S2:443] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{181} at [S2:447] |
 | S3 | [`preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/build/main.tex`](../../../preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/build/main.tex) | 260 | the single manuscript root; title [S3:40], date [S3:42], abstract [S3:48–51] |
 | S4 | [`lean/docs/181.md`](../../../lean/docs/181.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/CycleDecomposition.lean`](../../../lean/ComparatorChallenges/CycleDecomposition.lean) | 38 | the comparator: the `MainStatement` definition [S5:27–29], the `erdos_gallai` theorem [S5:31] and the `sorry` [S5:32] |

@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4436] and the catalog abstract [S2:469]
+The release's blurb [S1:4436] and the catalog abstract [S2:473]
 state the family's claim: strict positivity of Serre's
 intersection multiplicity $`\chi^R(M,N)`$ for nonzero finitely
 generated modules over any regular local ring, provided
@@ -139,5 +139,5 @@ The proof rests solely on the manuscript [S3:40–45].
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 193 at [S1:4436] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{193} at [S2:469] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{193} at [S2:473] |
 | S3 | [`preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/build/paper.tex`](../../../preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/build/paper.tex) | 53 | the single manuscript root; title [S3:35], date [S3:37], abstract [S3:40–45] |

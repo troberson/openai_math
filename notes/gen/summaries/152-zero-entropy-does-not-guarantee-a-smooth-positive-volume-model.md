@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3632] and the catalog abstract [S2:385] state
+The release's blurb [S1:3632] and the catalog abstract [S2:389] state
 the family's claim: a zero-entropy ergodic invertible transformation of
 a standard nonatomic probability space is not measurably conjugate to
 any $`C^\infty`$ diffeomorphism preserving a strictly positive smooth
@@ -187,7 +187,7 @@ bundle and no reasoning trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 152 at [S1:3632] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{152} at [S2:385] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{152} at [S2:389] |
 | S3 | [`preprints/A-finite-entropy-system-without-a-smooth-positive-volume-model-September-25-2026/build/main.tex`](../../../preprints/A-finite-entropy-system-without-a-smooth-positive-volume-model-September-25-2026/build/main.tex) | 28 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:9–15] |
 | S4 | [`lean/docs/152.md`](../../../lean/docs/152.md) | 17 | the formalization scope note: the scope paragraph [S4:9], the finite-entropy caveat [S4:11], and the comparator table [S4:15–17] |
 | S5 | [`lean/ComparatorChallenges/SmoothObstruction.lean`](../../../lean/ComparatorChallenges/SmoothObstruction.lean) | 99 | comparator stub: the `main` theorem [S5:90–94] and the `sorry` [S5:95] |

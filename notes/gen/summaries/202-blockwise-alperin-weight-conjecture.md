@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4632] and the catalog abstract [S2:487]
+The release's blurb [S1:4632] and the catalog abstract [S2:491]
 state the family's claim: the numerical blockwise Alperin
 weight conjecture, proved for every prime and every finite
 group — the number of irreducible Brauer characters in
@@ -125,5 +125,5 @@ family. The proof rests solely on the manuscript
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 202 at [S1:4632] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{202} at [S2:487] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{202} at [S2:491] |
 | S3 | [`preprints/The-Blockwise-Alperin-Weight-Conjecture-September-23-2026/build/paper.tex`](../../../preprints/The-Blockwise-Alperin-Weight-Conjecture-September-23-2026/build/paper.tex) | 103 | the single manuscript root; title [S3:69], date [S3:71], abstract [S3:74–77] |

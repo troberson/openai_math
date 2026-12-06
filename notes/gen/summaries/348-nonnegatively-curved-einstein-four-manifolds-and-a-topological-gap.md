@@ -22,7 +22,7 @@ The positively-curved manuscript's abstract
 
 > We prove the classification conjecture for connected smooth closed Einstein four-manifolds with strictly positive sectional curvature. Up to positive scaling and isometry, every such manifold is the round four-sphere, the complex projective plane with its Fubini–Study metric, or real projective four-space with its round metric. No orientability assumption is needed. [S1:8476]
 
-The three abstracts state three different results: a product-of-spheres rigidity under one zero-curvature plane, a diffeomorphism classification under a small L2 energy, and the classification conjecture under strict positivity. The catalog abstract in `overview.tex` is the blurb quoted above [S2:796]. The bibtex key the zero-plane manuscript ships [S3:10–13]:
+The three abstracts state three different results: a product-of-spheres rigidity under one zero-curvature plane, a diffeomorphism classification under a small L2 energy, and the classification conjecture under strict positivity. The catalog abstract in `overview.tex` is the blurb quoted above [S2:802]. The bibtex key the zero-plane manuscript ships [S3:10–13]:
 
 > @misc{OAI:Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026,
 >   author = {{OpenAI}},
@@ -178,7 +178,7 @@ What has not been checked: no Lean, lake, or comparator run was performed, and t
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, three manuscript links, three manuscript abstracts |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 348's `\resultentry`, at line 794 |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 348's `\resultentry`, at line 802 |
 | S3 | [`preprints/Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026/README.md`](../../../preprints/Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026/README.md) | 33 | Zero-plane README: date, bibtex key, verification command and record |
 | S4 | [`preprints/Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026/einstein-boundary.pdf`](../../../preprints/Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026/einstein-boundary.pdf) | 16656 | Zero-plane manuscript PDF |
 | S5 | [`preprints/Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026/build/paper.tex`](../../../preprints/Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026/build/paper.tex) | 54 | Zero-plane preamble, theorem environments, abstract |

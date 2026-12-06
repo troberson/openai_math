@@ -10,7 +10,7 @@
 
 > **232. Gaussian fields and interfaces for triangular-lattice Lipschitz heights.** Proves Gaussian free field limits on bounded smooth simply connected domains for triangular-lattice height models: uniform odd heights with increments $`0,\pm2`$ and two-arc boundary values $`\pm1`$, and zero-boundary integer Lipschitz heights weighted by fixed $`x\in[1/\sqrt2,1]`$. Uniform real Lipschitz heights also converge to a Gaussian field; at a tuned opposite-boundary amplitude, their interface converges to chordal $`\mathrm{SLE}_4`$, establishing Schramm’s real-field/interface predictions.
 
-[S2:549] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:553] carries the `\resultentry`, so the release blurb and the overview agree.
 The three manuscripts:
 
 **Weighted integer heights** [S3:40, S3:42]:
@@ -164,7 +164,7 @@ trace. The shape flags are `bound|uniform`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5598] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 232 at [S2:549] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 232 at [S2:553] |
 | S3 | [`preprints/Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-October-6-2026/build/main.tex`](../../../preprints/Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-October-6-2026/build/main.tex) | 73 | manuscript 1 of 3 (weighted integer heights); title [S3:40], date [S3:42], abstract [S3:46–55] |
 | S4 | [`preprints/The-Gaussian-free-field-limit-of-integer-Lipschitz-heights-with-two-arc-boundary-data-October-6-2026/build/paper.tex`](../../../preprints/The-Gaussian-free-field-limit-of-integer-Lipschitz-heights-with-two-arc-boundary-data-October-6-2026/build/paper.tex) | 120 | manuscript 2 of 3 (integer heights with two-arc boundary); title [S4:99], date [S4:101], abstract [S4:104–107] |
 | S5 | [`preprints/Uniform-real-Lipschitz-surfaces-on-the-triangular-lattice-October-6-2026/build/paper.tex`](../../../preprints/Uniform-real-Lipschitz-surfaces-on-the-triangular-lattice-October-6-2026/build/paper.tex) | 374 | manuscript 3 of 3 (uniform real Lipschitz surfaces); title [S5:37], date [S5:39], abstract [S5:42–51] |

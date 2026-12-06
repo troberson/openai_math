@@ -6,11 +6,11 @@
 
 ## Original CONTENTS.md summary
 
- carries the family entry:
+[S1:766] carries the family entry:
 
 > Constructs a real reflexive Banach space with an asymptotically midpoint uniformly convex norm but no equivalent asymptotically uniformly convex norm, extending Baudier's separation to reflexive spaces. [S1:760]
 
- carries the first manuscript entry as link text:
+[S1:766] carries the first manuscript entry as link text:
 
 > Reflexive tree-space example [S1:760]
 
@@ -63,7 +63,7 @@ The last scope paragraph is explicit that assumptions are part of the statements
 
 The separation sits on the James-tree literature. The manuscript records that for the classical binary James tree space, Girardi proved AUC of both the coordinate predual and the full dual, and that the countable branching and finite, unbounded component heights used here lead to a different behavior. [S3:93–97]
 
-The diamond-graph side comes from the countably branching diamond and the tree-space embedding literature; the manuscript's citation record names the Baudier--Lancien manuscript as the source of the problem it answers, and the release's own blurb describes the result as extending Baudier's separation to reflexive spaces. [S1:760]
+The diamond-graph side comes from the countably branching diamond and the tree-space embedding literature; the manuscript's citation record names the Baudier--Lancien manuscript as the source of the problem it answers, and the release's own blurb describes the result as extending Baudier's separation to reflexive spaces. [S1:766]
 
 The Daugavet companion sits in the Daugavet-property literature: the manuscript states its exact modulus formulas for the class of closed infinite-dimensional subspaces of $`L_1[0,1]`$ with precompact unit ball in measure, and the citation record in the manuscript's README names the citation key `DaugavetExactModuli`. [S11:37–45]
 
@@ -93,7 +93,7 @@ The preprint states 187 theorem environments; the tree carries 2× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`overview.tex`](../../../overview.tex) | 867 | Family entry, line 758 |
+| S1 | [`overview.tex`](../../../overview.tex) | 867 | Family entry, line 766 |
 | S2 | [`preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/build/main.tex`](../../../preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/build/main.tex) | 27 | Abstract, lines 6--14 |
 | S3 | [`preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/build/sections/introduction.tex`](../../../preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/build/sections/introduction.tex) | 144 | Main theorem 99--108, negative answer 110--113, Girardi 93--97 |
 | S4 | [`preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/build/sections/diamonds.tex`](../../../preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/build/sections/diamonds.tex) | 102 | Lens lemma, lines 14--24 |

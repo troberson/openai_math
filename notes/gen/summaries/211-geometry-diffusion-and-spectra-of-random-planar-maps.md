@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4823] and the catalog abstract [S2:507]
+The release's blurb [S1:4823] and the catalog abstract [S2:511]
 state the family's claim: critical Fortuin–Kasteleyn
 planar maps converge to Liouville quantum gravity spheres
 for $`0 < q \leq 4`$ and to the Brownian continuum random
@@ -65,7 +65,7 @@ LQG sphere [S3:55–63, S4:44–49, S2:507].
 
 ## Graduate summary
 
-**The surface-to-tree transition** [S2:507]. For
+**The surface-to-tree transition** [S2:511]. For
 critical FK planar maps with $`0 < q \leq 4`$, the
 rescaled metric-measure space converges in
 distribution to the LQG sphere in the Gromov–
@@ -143,7 +143,7 @@ alone.
 **The surface-to-tree transition is proved.**
 Critical FK planar maps converge to LQG spheres for
 $`q \leq 4`$ and to the Brownian CRT for $`q > 4`$
-[S2:507].
+[S2:511].
 
 **The FK–Ising walk limit is proved.** Stationary
 random walks on critical FK–Ising maps converge
@@ -152,7 +152,7 @@ to Liouville Brownian motion [S3:55–63, S2:507].
 **The spectral convergence is proved.** Eigenvalues
 and heat traces of the FK–Ising Laplacian
 converge to those of the Liouville Brownian motion
-[S2:507].
+[S2:511].
 
 **The Brownian CRT limit holds through all sizes.**
 The convergence for $`q > 4`$ is not restricted to a
@@ -213,7 +213,7 @@ stub has no OAI tree answer.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 211 at [S1:4823] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{211} at [S2:507] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{211} at [S2:511] |
 | S3 | [`preprints/Random-Walks-on-Critical-FK-Ising-Maps-and-Liouville-Brownian-Motion-October-5-2026/build/main.tex`](../../../preprints/Random-Walks-on-Critical-FK-Ising-Maps-and-Liouville-Brownian-Motion-October-5-2026/build/main.tex) | 74 | manuscript 1 of 7 (FK-Ising walk limit); title [S3:49], date [S3:51], abstract [S3:55–63] |
 | S4 | [`preprints/Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026/build/main.tex`](../../../preprints/Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026/build/main.tex) | 167 | manuscript 7 of 7 (Brownian CRT limits); title [S4:36], date [S4:38], abstract [S4:44–49] |
 | S5 | [`lean/docs/211.md`](../../../lean/docs/211.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:15] |

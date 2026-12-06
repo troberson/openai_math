@@ -10,7 +10,7 @@
 
 > **303. Weak pure infiniteness and Cuntz-algebra absorption.** Resolves the ordinary-to-strong pure-infiniteness question of Kirchberg and Rørdam for complex *C*∗-algebras. For exact algebras, proper infiniteness of one fixed finite amplification of every positive element also suffices. Consequently, every separable nuclear algebra with this property absorbs $`\mathcal O_\infty`$, without unitality or simplicity assumptions. ([Lean](../../../lean/docs/303.md))
 
-[S2:700] carries the `\resultentry` with the single manuscript [S3:103, S3:105]. The abstract 
+[S2:704] carries the `\resultentry` with the single manuscript [S3:103, S3:105]. The abstract 
 
 > We prove that every complex $`C^*`$-algebra in which each positive
 element is properly infinite is strongly purely infinite. This answers
@@ -154,7 +154,7 @@ question, with no proved OAI tree and no verification bundle.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7505] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 303 at [S2:700] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 303 at [S2:704] |
 | S3 | [`preprints/Weak-pure-infiniteness-and-O-infinity-absorption-September-25-2026/build/manuscript.tex`](../../../preprints/Weak-pure-infiniteness-and-O-infinity-absorption-September-25-2026/build/manuscript.tex) | 134 | manuscript (root); title [S3:103], date [S3:105], abstract [S3:110–119] |
 | S4 | [`lean/docs/303.md`](../../../lean/docs/303.md) | 18 | scope note — Scope at [S4:9, S4:11] and the comparator links |
 | S5 | [`lean/ComparatorChallenges/ExactInfiniteness.lean`](../../../lean/ComparatorChallenges/ExactInfiniteness.lean) | 179 | comparator stub — 179 lines, 2 `sorry` |

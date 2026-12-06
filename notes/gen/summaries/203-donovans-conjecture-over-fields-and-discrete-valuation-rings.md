@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4641] and the catalog abstract [S2:489]
+The release's blurb [S1:4641] and the catalog abstract [S2:493]
 state the family's claim: Donovan's conjecture, proved in
 bounded-defect order — over each fixed algebraically
 closed field of characteristic $`p`$, blocks of finite
@@ -171,7 +171,7 @@ family. The proof rests solely on the two manuscripts
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 203 at [S1:4641] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{203} at [S2:489] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{203} at [S2:493] |
 | S3 | [`preprints/Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026/build/main.tex`](../../../preprints/Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026/build/main.tex) | 29 | manuscript 1 of 2 (algebraically closed fields); title [S3:8], date [S3:10] |
 | S4 | [`preprints/Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026/build/sections/00_introduction.tex`](../../../preprints/Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026/build/sections/00_introduction.tex) | 242 | manuscript 1's abstract [S4:2–7] |
 | S5 | [`preprints/Integral-Donovan-Finiteness-over-Witt-Vectors-September-25-2026/build/main.tex`](../../../preprints/Integral-Donovan-Finiteness-over-Witt-Vectors-September-25-2026/build/main.tex) | 31 | manuscript 2 of 2 (Witt vectors); title [S5:4], date [S5:6], abstract [S5:8–14] |

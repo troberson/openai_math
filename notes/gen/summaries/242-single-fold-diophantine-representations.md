@@ -10,7 +10,7 @@
 
 > **242. Single-fold Diophantine representations.** Every recursively enumerable set of natural-number tuples has a polynomial Diophantine representation with exactly one complete auxiliary tuple for each member. This proves the single-fold conjecture and, consequently, the finite-fold conjecture. ([Lean](../../../lean/docs/242.md))
 
-[S2:571] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:575] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **Single-fold Diophantine representations** [S3:28, S3:30]:
 
@@ -137,7 +137,7 @@ the single-fold conjecture with "proves".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6030] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 242 at [S2:571] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 242 at [S2:575] |
 | S3 | [`preprints/Single-fold-Diophantine-representations-September-24-2026/build/main.tex`](../../../preprints/Single-fold-Diophantine-representations-September-24-2026/build/main.tex) | 293 | manuscript 1 of 1; title [S3:28], date [S3:30], abstract [S3:33–38] |
 | S4 | [`lean/docs/242.md`](../../../lean/docs/242.md) | 17 | scope note — the formalization's Scope at [S4:9–11] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/SingleFold.lean`](../../../lean/ComparatorChallenges/SingleFold.lean) | 29 | comparator stub — the single-fold target with its `sorry` |

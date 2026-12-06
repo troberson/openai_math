@@ -10,7 +10,7 @@
 
 > **261. Localization and delocalization in the Anderson model.** Resolves the predicted spectral contrast for the lattice Anderson model with independent uniform site potentials. In dimension two, every positive disorder strength gives almost surely pure-point spectrum. In every fixed dimension $`d \geq 3`$, sufficiently weak positive disorder gives purely absolutely continuous spectrum on a fixed open interval with nonzero spectral weight. ([Lean](../../../lean/docs/261.md))
 
-[S2:613] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:617] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Pure-point spectrum, two-dimensional Anderson model** [S3:45, S3:47]:
@@ -162,7 +162,7 @@ flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6527] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 261 at [S2:613] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 261 at [S2:617] |
 | S3 | [`preprints/Pure-Point-Spectrum-for-the-Two-Dimensional-Anderson-Model-at-Every-Positive-Disorder-September-23-2026/build/paper.tex`](../../../preprints/Pure-Point-Spectrum-for-the-Two-Dimensional-Anderson-Model-at-Every-Positive-Disorder-September-23-2026/build/paper.tex) | 69 | manuscript 1 of 2 (pure-point, the one the scope note links); title [S3:45], date [S3:47], abstract [S3:51–55] |
 | S4 | [`preprints/Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026/build/paper.tex`](../../../preprints/Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026/build/paper.tex) | 61 | manuscript 2 of 2 (absolutely continuous); title [S4:35], date [S4:37], abstract [S4:41–47] |
 | S5 | [`lean/docs/261.md`](../../../lean/docs/261.md) | 17 | scope note — links only the pure-point manuscript [S5:5], states the supporting spectral-set scope at [S5:9], notes the pure-point exclusion at [S5:11], and its one comparator link at [S5:17] |

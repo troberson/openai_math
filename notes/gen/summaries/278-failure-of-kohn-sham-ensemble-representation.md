@@ -10,7 +10,7 @@
 
 > **278. Failure of Kohn–Sham ensemble representation.** Constructs a three-electron Coulomb molecule with two equal positive-integer-charge nuclei whose absolute ground-state density has no noninteracting ground-state ensemble representation by a single real spin-independent local potential in $`L^{3/2}(\mathbb R^3)+L^\infty(\mathbb R^3)`$. This disproves Kohn–Sham ensemble representability for that potential class; the required nuclear charge is specified nonnumerically.
 
-[S2:647] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:651] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript:
 
 **A Coulomb ground-state density without Kohn--Sham ensemble representation** [S3:80–81, S3:82]:
@@ -130,6 +130,6 @@ conjecture in the resolve form the ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6988] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 278 at [S2:647] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 278 at [S2:651] |
 | S3 | [`preprints/A-Coulomb-Ground-State-Density-without-Kohn-Sham-Ensemble-Representation-September-25-2026/build/main.tex`](../../../preprints/A-Coulomb-Ground-State-Density-without-Kohn-Sham-Ensemble-Representation-September-25-2026/build/main.tex) | 344 | manuscript (single); title [S3:80–81], date [S3:83], abstract [S3:84–89] |
 | S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=278`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

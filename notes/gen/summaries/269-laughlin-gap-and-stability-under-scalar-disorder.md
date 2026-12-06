@@ -10,7 +10,7 @@
 
 > **269. Uniform Laughlin gap and stability under bounded scalar disorder.** Proves the fermionic Laughlin spectral-gap conjecture for the full *V*1 interaction at filling 1/3 on the round sphere. The unique ground state remains uniformly gapped under sufficiently weak bounded real scalar one-body potentials projected to the lowest Landau level. Both the gap and disorder threshold are uniform over all sufficiently large particle numbers and all normalized potential profiles. ([Lean](../../../lean/docs/269.md))
 
-[S2:629] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:633] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Uniform stability of the spherical Laughlin gap (under disorder)** [S3:22, S3:24]:
@@ -218,7 +218,7 @@ fermionic Laughlin spectral-gap conjecture with "Proves".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6781] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 269 at [S2:629] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 269 at [S2:633] |
 | S3 | [`preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/paper.tex`](../../../preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/paper.tex) | 50 | manuscript 1 of 2 (uniform stability under scalar disorder); title [S3:22], date [S3:24], abstract [S3:27–37] |
 | S4 | [`preprints/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026/build/main.tex`](../../../preprints/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026/build/main.tex) | 109 | manuscript 2 of 2 (Fock-space inequality); title [S4:80], date [S4:82], abstract [S4:89–97] |
 | S5 | [`lean/docs/269.md`](../../../lean/docs/269.md) | 25 | scope note — links both manuscripts [S5:5–6], the unperturbed gap scope at [S5:10], the scope exclusion at [S5:12], the finite spherical bound and Fock inequality at [S5:14], and its four comparator links at [S5:22–25] |

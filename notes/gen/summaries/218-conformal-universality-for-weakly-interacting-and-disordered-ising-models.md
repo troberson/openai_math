@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:5109] and the catalog abstract [S2:521]
+The release's blurb [S1:5109] and the catalog abstract [S2:525]
 state the family's claim: six results in the universality
 theory of the weakly perturbed square-lattice Ising
 model. Weak finite-range square-symmetric even
@@ -246,7 +246,7 @@ and `review: status: unchecked`.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 218 at [S1:5109] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{218} at [S2:521] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{218} at [S2:525] |
 | S3 | [`preprints/Quenched-SLE3-limits-for-general-weak-random-bond-Ising-models-October-5-2026/build/main.tex`](../../../preprints/Quenched-SLE3-limits-for-general-weak-random-bond-Ising-models-October-5-2026/build/main.tex) | 64 | manuscript 1 of 6; title [S3:42], date [S3:44], abstract [S3:47–54] |
 | S4 | [`preprints/Quenched-SLE3-Universality-for-the-Weak-Random-Bond-Ising-Model-October-5-2026/build/main.tex`](../../../preprints/Quenched-SLE3-Universality-for-the-Weak-Random-Bond-Ising-Model-October-5-2026/build/main.tex) | 60 | manuscript 2 of 6; title [S4:37], date [S4:39], abstract [S4:42–48] |
 | S5 | [`preprints/Logarithmic-Relative-Fluctuations-in-the-Weakly-Disordered-Planar-Ising-Model-October-5-2026/build/main.tex`](../../../preprints/Logarithmic-Relative-Fluctuations-in-the-Weakly-Disordered-Planar-Ising-Model-October-5-2026/build/main.tex) | 66 | manuscript 3 of 6; title [S5:38], date [S5:40], abstract [S5:43–51] |

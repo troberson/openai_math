@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3727] and the catalog abstract [S2:395] state
+The release's blurb [S1:3727] and the catalog abstract [S2:399] state
 the family's claim: a compact subset of $`\mathbb R^9`$ that cannot be
 covered by ten sets of strictly smaller diameter, disproving Borsuk's
 covering assertion already in dimension nine. The example is the
@@ -188,7 +188,7 @@ The preprint states 16 theorem environments; the tree carries 245× as many (sou
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 156 at [S1:3727] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{156} at [S2:395] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{156} at [S2:399] |
 | S3 | [`preprints/A-nine-dimensional-counterexample-to-Borsuks-covering-assertion-September-23-2026/build/main.tex`](../../../preprints/A-nine-dimensional-counterexample-to-Borsuks-covering-assertion-September-23-2026/build/main.tex) | 29 | the single manuscript root; title [S3:6], date [S3:8], abstract [S3:12–15] |
 | S4 | [`lean/docs/156.md`](../../../lean/docs/156.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/BorsukNine.lean`](../../../lean/ComparatorChallenges/BorsukNine.lean) | 34 | comparator stub: the `main_theorem` [S5:25–29] and the `sorry` [S5:30] |

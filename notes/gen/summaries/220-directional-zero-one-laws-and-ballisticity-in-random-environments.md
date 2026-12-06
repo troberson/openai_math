@@ -10,7 +10,7 @@
 
 > **220. Directional zero–one laws beyond iid environments and iid ballisticity.** On $`\mathbb Z^d`$, $`d\ge3`$, directional escape has probability zero or one for iid strictly elliptic nearest-neighbor environments, and for stationary ergodic finite-range-dependent environments under uniform ellipticity. In iid uniformly elliptic environments with $`d\ge2`$, almost-sure directional transience implies a deterministic limiting velocity with positive projection in that direction, resolving the ballisticity conjecture.
 
-[S2:525] carries the `\resultentry`, so the release blurb and the overview agree. The family ships three manuscripts:
+[S2:529] carries the `\resultentry`, so the release blurb and the overview agree. The family ships three manuscripts:
 
 **Strict-ellipticity zero–one law** [S3:30, S3:32]:
 
@@ -207,7 +207,7 @@ with a resolve verb.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5195] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's \resultentry list — 220 at [S2:525] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's \resultentry list — 220 at [S2:529] |
 | S3 | [`preprints/A-directional-zero-one-law-under-strict-ellipticity-September-23-2026/build/main.tex`](../../../preprints/A-directional-zero-one-law-under-strict-ellipticity-September-23-2026/build/main.tex) | 54 | manuscript 1 of 3 (strict-ellipticity zero–one law); title [S3:30], date [S3:32], abstract [S3:35–41] |
 | S4 | [`preprints/Directional-transience-implies-ballisticity-September-23-2026/build/main.tex`](../../../preprints/Directional-transience-implies-ballisticity-September-23-2026/build/main.tex) | 45 | manuscript 2 of 3 (transience implies ballisticity); title [S4:22], date [S4:24], abstract [S4:27–33] |
 | S5 | [`preprints/A-directional-zero-one-law-for-finite-range-dependent-random-environments-October-5-2026/build/manuscript/main.tex`](../../../preprints/A-directional-zero-one-law-for-finite-range-dependent-random-environments-October-5-2026/build/manuscript/main.tex) | 197 | manuscript 3 of 3 (finite-range-dependent zero–one law); title [S5:31], date [S5:33], abstract [S5:36–44] |

@@ -10,7 +10,7 @@
 
 > **356. Gigli's characterization of Alexandrov curvature.** Proves Gigli's conjecture: in every integer dimension $`n \ge 2`$, Alexandrov curvature at least $`\kappa`$ is characterized by the full-support $`\mathrm{RCD}((n-1)\kappa,n)`$ condition with reference measure $`\mathcal H^n`$ and distributional sectional curvature at least $`\kappa`$ in the original global test classes. The RCD condition is unreduced.
 
-[S2:812] carries the `\resultentry` with two manuscripts.
+[S2:818] carries the `\resultentry` with two manuscripts.
 Manuscript 1 [S3] (the characterization, the headline result) and
 manuscript 2 [S4] (a supporting weak-Hessian lemma). The scope note
 names **only** manuscript 2 [S6:5] and states the formalized result
@@ -201,7 +201,7 @@ is 1 (the lemma's manuscript), not 2.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8649] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 356 at [S2:812] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 356 at [S2:818] |
 | S3 | [`preprints/Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026/build/main.tex`](../../../preprints/Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026/build/main.tex) | 40 | the `\documentclass` root (manuscript 1, the characterization) — title [S3:3], date [S3:5], abstract [S3:8–15] |
 | S4 | [`preprints/Weak-Hessian-bounds-along-every-geodesic-in-RCD-spaces-September-24-2026/build/main.tex`](../../../preprints/Weak-Hessian-bounds-along-every-geodesic-in-RCD-spaces-September-24-2026/build/main.tex) | 23 | the `\documentclass` root (manuscript 2, the formalized lemma) — title [S4:3], date [S4:5], abstract [S4:8–14] |
 | S5 | [`lean/ComparatorChallenges/WeakHessian.lean`](../../../lean/ComparatorChallenges/WeakHessian.lean) | 233 | comparator stub — 233 lines, `theorem every_geodesic` [S5:220], `sorry` [S5:227] |

@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4609] and the catalog abstract [S2:485]
+The release's blurb [S1:4609] and the catalog abstract [S2:489]
 state the family's claim: a countable characteristic-zero
 division ring that is algebraic over its center, generated
 by two elements over that center, but infinite-dimensional
@@ -142,5 +142,5 @@ family. The proof rests solely on the manuscript
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 201 at [S1:4609] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{201} at [S2:485] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{201} at [S2:489] |
 | S3 | [`preprints/A-Counterexample-to-Kuroshs-Division-Ring-Problem-September-23-2026/build/main.tex`](../../../preprints/A-Counterexample-to-Kuroshs-Division-Ring-Problem-September-23-2026/build/main.tex) | 34 | the single manuscript root; title [S3:6], date [S3:8], abstract [S3:12–15] |

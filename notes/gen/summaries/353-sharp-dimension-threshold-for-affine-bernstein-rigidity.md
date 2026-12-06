@@ -10,7 +10,7 @@
 
 > **353. Affine Bernstein rigidity through dimension nine and a smooth dimension-ten counterexample.** Proves that every smooth locally uniformly convex affine-maximal graph of dimension three through nine, complete for its induced Euclidean metric, is an elliptic paraboloid. A smooth entire nonquadratic example in dimension ten makes this range sharp. In dimensions three through nine, the paraboloid classification also holds for connected open locally uniformly convex affine-maximal hypersurfaces complete for the affine Berwald–Blaschke metric.
 
-[S2:806] carries the `\resultentry` with two manuscripts.
+[S2:812] carries the `\resultentry` with two manuscripts.
 Manuscript 1 [S3] (the rigidity theorem in dimensions three through
 nine) and manuscript 2 [S4] (the smooth dimension-ten
 counterexample). The scope note [S5:9] states the formalized
@@ -183,7 +183,7 @@ manuscript 1 [S3] as its accompanying paper; manuscript 2 [S4]
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8592] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 353 at [S2:806] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 353 at [S2:812] |
 | S3 | [`preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/build/main.tex`](../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/build/main.tex) | 235 | the `\documentclass` root (manuscript 1, rigidity) — title [S3:40–41], date [S3:43], abstract [S3:47–55] |
 | S4 | [`preprints/Smooth-Nonquadratic-Affine-Maximal-Graph-in-Dimension-Ten-October-5-2026/build/source/main.tex`](../../../preprints/Smooth-Nonquadratic-Affine-Maximal-Graph-in-Dimension-Ten-October-5-2026/build/source/main.tex) | 481 | the `\documentclass` root (manuscript 2, dimension-ten counterexample) — title [S4:18], date [S4:20], abstract [S4:24–31] |
 | S5 | [`lean/docs/353.md`](../../../lean/docs/353.md) | 17 | scope note — Scope at [S5:9], exclusion at [S5:11], comparator link at [S5:17] |

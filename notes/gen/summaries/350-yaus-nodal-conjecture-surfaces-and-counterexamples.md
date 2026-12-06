@@ -10,7 +10,7 @@
 
 > **350. Yau's nodal bounds: surfaces and higher dimensions.** Proves the sharp $`C\sqrt\lambda`$ upper bound for nodal length on every fixed smooth closed surface, completing Yau's conjecture there. The upper bound fails for fixed smooth metrics in dimensions three and four, including metrics on $`S^3`$ arbitrarily close to round. In dimension five, nodal measure can grow faster than $`\lambda^{1/2+\varepsilon_0}`$ for some fixed $`\varepsilon_0>0`$, ruling out even arbitrarily small power losses.
 
-[S2:800] carries the `\resultentry` with three manuscripts.
+[S2:806] carries the `\resultentry` with three manuscripts.
 Manuscript 1 [S3] (the sharp surface bound), manuscript 2 [S4]
 (dimension-3–4 smooth counterexamples), manuscript 3 [S5] (the
 dimension-5 power-law violation). The scope note [S6:9] states the
@@ -233,7 +233,7 @@ three.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8508] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 350 at [S2:800] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 350 at [S2:806] |
 | S3 | [`preprints/Sharp-nodal-length-on-smooth-surfaces-September-23-2026/build/paper.tex`](../../../preprints/Sharp-nodal-length-on-smooth-surfaces-September-23-2026/build/paper.tex) | 21 | the `\documentclass` root (manuscript 1, surface bound) — title [S3:3], date [S3:5], abstract [S3:9–14] |
 | S4 | [`preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/build/paper.tex`](../../../preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/build/paper.tex) | 67 | the `\documentclass` root (manuscript 2, dimensions 3–4) — title [S4:45–46], date [S4:48], abstract [S4:51–54] |
 | S5 | [`preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/build/main.tex`](../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/build/main.tex) | 89 | the `\documentclass` root (manuscript 3, dimension 5) — title [S5:69–70], date [S5:72], abstract [S5:74–80] |

@@ -18,7 +18,7 @@ into" ℓ1 "extends to the whole Hilbert space with a universal
 multiplicative loss in its Lipschitz constant, resolving Ball's extension
 problem for this target." The manuscript names the target of the extension
 as the whole Hilbert space. The release's blurb and the overview's
-paraphrase both say the extension reaches "the whole space [S2:760]",
+paraphrase [S2:768] both say the extension reaches "the whole space [S2:760]",
 dropping the word "Hilbert" from the target the manuscript names.
 
 ## Undergraduate summary
@@ -181,7 +181,7 @@ and no certificate ships with it.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 332 at line 8104. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 760. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 768. |
 | S3 | [`README.md`](../../../README.md) | 53 | The repo readme, which attributes no reasoning trace to this family. |
 | S4 | [`preprints/Metric-Markov-Cotype-Two-of-l1-October-5-2026/README.md`](../../../preprints/Metric-Markov-Cotype-Two-of-l1-October-5-2026/README.md) | 18 | Citation-only manuscript readme: the result, the method, the scope, no provenance. |
 | S5 | [`preprints/Metric-Markov-Cotype-Two-of-l1-October-5-2026/build/main.tex`](../../../preprints/Metric-Markov-Cotype-Two-of-l1-October-5-2026/build/main.tex) | 648 | The abstract, the definition, the theorem, the mechanism, the three sections, the remark, and the two corollaries. |

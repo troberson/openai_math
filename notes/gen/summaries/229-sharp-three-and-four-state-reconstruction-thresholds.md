@@ -10,7 +10,7 @@
 
 > **229. Exact three- and four-state reconstruction thresholds and four-state tree capacity.** Proves the exact reconstruction threshold $`d\lambda^2>1`$, with nonreconstruction at equality, for three-state symmetric and four-state ferromagnetic broadcasting on regular trees ($`d\ge2`$) and observed Poisson trees (mean $`d>1`$ and $`d>0`$, respectively), with Poisson advantage averaged without conditioning on survival. The three-state theorem allows both signs of $`\lambda`$ and gives the exact weak-recovery threshold for the symmetric three-community stochastic block model. ([Lean](../../../lean/docs/229.md))
 
-[S2:543] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:547] carries the `\resultentry`, so the release blurb and the overview agree.
 The three manuscripts:
 
 **Four-state Potts threshold** [S3:37, S3:40]:
@@ -215,7 +215,7 @@ flags are empty, and `resolves_named=0`.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5523] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 229 at [S2:543] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 229 at [S2:547] |
 | S3 | [`preprints/The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026/build/main.tex`](../../../preprints/The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026/build/main.tex) | 62 | manuscript 1 of 3 (four-state Potts threshold); title [S3:37], date [S3:40], abstract [S3:44–51] |
 | S4 | [`preprints/A-Capacity-Criterion-for-Four-State-Potts-Reconstruction-on-Trees-October-5-2026/build/main.tex`](../../../preprints/A-Capacity-Criterion-for-Four-State-Potts-Reconstruction-on-Trees-October-5-2026/build/main.tex) | 758 | manuscript 2 of 3 (four-state capacity criterion); title [S4:27], date [S4:29], abstract [S4:35–40] |
 | S5 | [`preprints/The-exact-reconstruction-threshold-for-the-three-state-symmetric-channel-September-25-2026/build/main.tex`](../../../preprints/The-exact-reconstruction-threshold-for-the-three-state-symmetric-channel-September-25-2026/build/main.tex) | 43 | manuscript 3 of 3 (three-state symmetric threshold); title [S5:3], date [S5:5], abstract [S5:9–24] |

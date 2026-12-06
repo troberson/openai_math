@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:5015] and the catalog abstract [S2:517]
+The release's blurb [S1:5015] and the catalog abstract [S2:521]
 state the family's claim: a family of sharp critical results
 for the nearest-neighbor planar XY model on the square
 lattice. The two-point spin correlation at criticality
@@ -92,7 +92,7 @@ a large box decays as $`n^{-1/8}(\log n)^{1/16}`$
 imaginary exponential of a Gaussian free field
 [S5:52–63]. All six results are for the
 nearest-neighbor model on the square lattice
-[S2:517].
+[S2:521].
 
 ## Graduate summary
 
@@ -242,7 +242,7 @@ S6:47–58, S7:45–52, S8:49].
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 216 at [S1:5015] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{216} at [S2:517] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{216} at [S2:521] |
 | S3 | [`preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/build/paper.tex`](../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/build/paper.tex) | 73 | manuscript 1 of 6; title [S3:46], date [S3:48], abstract [S3:52–63] |
 | S4 | [`preprints/Critical-Center-Magnetization-in-the-Planar-XY-Model-October-5-2026/build/main.tex`](../../../preprints/Critical-Center-Magnetization-in-the-Planar-XY-Model-October-5-2026/build/main.tex) | 52 | manuscript 2 of 6; title [S4:29], date [S4:31], abstract [S4:34–41] |
 | S5 | [`preprints/The-Critical-Spin-Field-of-the-Planar-XY-Model-October-5-2026/build/main.tex`](../../../preprints/The-Critical-Spin-Field-of-the-Planar-XY-Model-October-5-2026/build/main.tex) | 73 | manuscript 3 of 6; title [S5:47], date [S5:49], abstract [S5:52–63] |

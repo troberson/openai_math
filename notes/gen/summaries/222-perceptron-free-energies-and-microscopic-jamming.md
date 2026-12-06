@@ -10,7 +10,7 @@
 
 > **222. Percepton free energies and microscopic jamming exponents.** Determines finite-temperature variational free energies for Gaussian Ising perceptrons with bounded Borel log-potentials and Gaussian spherical perceptrons with bounded continuous potentials, at every positive pattern density. A spherical extension treats bi-orthogonally invariant disorder with compact limiting singular-value distributions and no outliers. At margin −1, the quadratic-penalty spherical model has a sharp feasibility threshold and limiting gap and force laws, with system size, zero temperature, and critical density taken in that order. ([Lean](../../../lean/docs/222.md))
 
-[S2:529] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:533] carries the `\resultentry`, so the release blurb and the overview agree.
 The four manuscripts:
 
 **Ising perceptron free energy** [S3:3, S3:5]:
@@ -197,7 +197,7 @@ and no reasoning trace. The shape flags are
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5245] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 222 at [S2:529] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 222 at [S2:533] |
 | S3 | [`preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/build/main.tex`](../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/build/main.tex) | 26 | manuscript 1 of 4 (Ising perceptron free energy); title [S3:3], date [S3:5], abstract [S3:8–13] |
 | S4 | [`preprints/Microscopic-jamming-in-the-negative-spherical-perceptron-September-24-2026/build/main.tex`](../../../preprints/Microscopic-jamming-in-the-negative-spherical-perceptron-September-24-2026/build/main.tex) | 10355 | manuscript 2 of 4 (negative spherical perceptron jamming); title [S4:43], date [S4:45], abstract [S4:48–62] |
 | S5 | [`preprints/The-spherical-perceptron-with-bi-orthogonally-invariant-disorder-September-24-2026/build/paper.tex`](../../../preprints/The-spherical-perceptron-with-bi-orthogonally-invariant-disorder-September-24-2026/build/paper.tex) | 1465 | manuscript 3 of 4 (bi-orthogonally invariant disorder); title [S5:36], date [S5:38], abstract [S5:41–46] |

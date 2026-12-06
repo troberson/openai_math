@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7651] and the catalog abstract [S2:714] state
+The release's blurb [S1:7651] and the catalog abstract [S2:720] state
 the family's claim: Quillen's conjecture is proved for every finite
 group and every prime in its stronger rational-homology form. If the
 largest normal $`p`$-subgroup $`O_p(G)`$ is trivial, the poset of
@@ -144,7 +144,7 @@ one `glyph-mappings.tex`, one figure under `build/figures/`, and a
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 310 at line 7651. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 714. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 720. |
 | S3 | [`preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/build/paper.tex`](../../../preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/build/paper.tex) | 94 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/build/sections/01-introduction.tex`](../../../preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/build/sections/01-introduction.tex) | 182 | Introduction: the setup, the main theorem, the background and reductions, the cycle construction, the passage from a coefficient to homology, and the organization. |
 | S5 | [`preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/build/references.bib`](../../../preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/build/references.bib) | 243 | Manuscript bibliography. |

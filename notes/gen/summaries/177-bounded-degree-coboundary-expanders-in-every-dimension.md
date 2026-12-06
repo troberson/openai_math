@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4140] and the catalog abstract [S2:435]
+The release's blurb [S1:4140] and the catalog abstract [S2:439]
 state the family's claim: for every $`d \ge 3`$ there exist
 arbitrarily large finite $`d`$-dimensional simplicial complexes with
 **uniformly bounded vertex degrees** and **uniform
@@ -204,7 +204,7 @@ the result the tree carries without a ledger entry.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 177 at [S1:4140] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{177} at [S2:435] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{177} at [S2:439] |
 | S3 | [`preprints/Bounded-degree-coboundary-expanders-in-every-dimension-September-24-2026/build/source/main.tex`](../../../preprints/Bounded-degree-coboundary-expanders-in-every-dimension-September-24-2026/build/source/main.tex) | 81 | the single manuscript root; title [S3:62], date [S3:64], abstract [S3:68–73] |
 | S4 | [`lean/docs/177.md`](../../../lean/docs/177.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15] |
 | S5 | [`lean/ComparatorChallenges/CoboundaryExpanders.lean`](../../../lean/ComparatorChallenges/CoboundaryExpanders.lean) | 98 | the comparator: the `MainStatement` definition [S5:80–89], the `main` theorem [S5:91] and the `sorry` [S5:92] |

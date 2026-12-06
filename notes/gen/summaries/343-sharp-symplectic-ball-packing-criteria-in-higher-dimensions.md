@@ -10,7 +10,7 @@
 
 > **343. Symplectic ball packing in higher dimensions.** Resolves the Siegel–Yao conjecture for arbitrary capacities in every dimension $`2n\ge6`$. Finitely many closed symplectic balls of capacities $`R_1,\ldots,R_k`$ embed disjointly into an open ball of capacity $`R`$ exactly when $`\sum_i R_i^n<R^n`$ and $`R_i+R_j<R`$ for every distinct pair $`i, j`$.
 
-[S2:786] carries the `\resultentry` with the single manuscript.
+[S2:792] carries the `\resultentry` with the single manuscript.
 The scope note states the formalized criterion:
 
 > The formalization proves Siegel and Yao's ball-packing criterion in every symplectic dimension $`2n`$ with $`n\ge3`$. For $`k\ge1`$ closed standard balls of positive capacities $`R_1,\ldots,R_k`$, disjoint symplectic embeddings into the interior of a ball of capacity $`R`$ exist exactly when $`\sum_i R_i^n<R^n`$ and $`R_i+R_j<R`$ for all $`i\ne j`$. Capacity is $`\pi`$ times squared Euclidean radius, and each embedding is defined on a neighborhood of its closed source ball. The linked statements include both the full equivalence and the necessity direction. [S4:9]
@@ -160,7 +160,7 @@ entry), so the per-manuscript formalized flag stays 0 even at tier T2.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8329] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 343 at [S2:786] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 343 at [S2:792] |
 | S3 | [`preprints/Symplectic-Ball-Packings-in-Higher-Dimensions-September-23-2026/build/main.tex`](../../../preprints/Symplectic-Ball-Packings-in-Higher-Dimensions-September-23-2026/build/main.tex) | 50 | the `\documentclass` root — title [S3:21], date [S3:23], abstract [S3:26–36] |
 | S4 | [`lean/docs/343.md`](../../../lean/docs/343.md) | 18 | scope note — Scope at [S4:9], comparator links at [S4:15–17] |
 | S5 | [`lean/ComparatorChallenges/BallPacking.lean`](../../../lean/ComparatorChallenges/BallPacking.lean) | 43 | comparator stub 1 (exact criterion) — 43 lines, 1 `sorry` |

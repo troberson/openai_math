@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3648] and the catalog abstract [S2:387] state
+The release's blurb [S1:3648] and the catalog abstract [S2:391] state
 the family's claim: an arithmetic classification of the singular and
 absolutely continuous unbiased Bernoulli convolutions for every
 parameter $`\lambda\in(0,1)`$, plus singular examples beyond the
@@ -171,7 +171,7 @@ bounds that relate these finite calculations to the infinite products
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 153 at [S1:3648] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{153} at [S2:387] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{153} at [S2:391] |
 | S3 | [`preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/main.tex`](../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/main.tex) | 80 | the manuscript root: title [S3:31], date [S3:33], abstract [S3:37] |
 | S4 | [`preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/classification.tex`](../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/classification.tex) | 704 | the arithmetic criterion [S4:48–60] |
 | S5 | [`preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/nonpisot.tex`](../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/nonpisot.tex) | 675 | the degree-31 non-Pisot theorem [S5:25–29] |

@@ -10,7 +10,7 @@
 
 > **279. Exact quantum factoring over a fixed finite gate set.** Gives a polynomial-time uniform quantum circuit family that outputs the complete prime factorization of every integer with probability one. Both gate count and qubit count are polynomial in the input length, and one fixed finite gate set suffices. ([Lean](../../../lean/docs/279.md))
 
-[S2:649] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:653] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript:
 
 **Exact quantum factoring over a fixed finite gate set** [S3:57, S3:59]:
@@ -146,7 +146,7 @@ naming a conjecture in the resolve form the ledger flags.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7004] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 279 at [S2:649] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 279 at [S2:653] |
 | S3 | [`preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/build/main.tex`](../../../preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/build/main.tex) | 75 | manuscript (single); title [S3:57], date [S3:59], abstract [S3:62–64] |
 | S4 | [`lean/docs/279.md`](../../../lean/docs/279.md) | 15 | scope note — links the manuscript [S4:5], the formalized scope at [S4:9], and its comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/ExactQuantumFactoring.lean`](../../../lean/ComparatorChallenges/ExactQuantumFactoring.lean) | 154 | comparator stub — `theorem exact_quantum_factoring` at [S5:149] with its `sorry` at [S5:150] (unregistered) |

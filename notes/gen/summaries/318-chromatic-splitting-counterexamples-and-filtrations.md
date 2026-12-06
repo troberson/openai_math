@@ -10,7 +10,7 @@
 
 > **318. Chromatic splitting: filtrations and counterexamples.** Disproves strong chromatic splitting at height three for primes *p* ≥ 5, and weak splitting for the derived *p*-completed sphere at heights *p* (*p* ≥ 5) and $`p+1`$ (*p* ≥ 7). Nevertheless, for *n* ≥ 1 and $`p\gt n+1`$, the overlap $`L_{n-1}L_{K(n)}S_p^\wedge`$ admits a $`2^n`$-stage filtration by the predicted localized-sphere pieces. At height three and prime three, even finite assembly from such pieces fails in the category of $`E(2)`$-local modules over the derived completed sphere.
 
-[S2:732] carries the `\resultentry` with all five manuscripts [S3:3, S4:3, S5:3, S6:47, S7:3]. The five abstracts:
+[S2:736] carries the `\resultentry` with all five manuscripts [S3:3, S4:3, S5:3, S6:47, S7:3]. The five abstracts:
 
 > For every $`n\geq1`$ and prime $`p>n+1`$, we construct a
 $`2^n`$-stage ordered filtration of $`L_{n-1}L_{K(n)}S_p^\wedge`$ with the
@@ -203,7 +203,7 @@ coverage document in the manuscript directories.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7781] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 318 at [S2:732] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 318 at [S2:736] |
 | S3 | [`preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/build/paper.tex`](../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/build/paper.tex) | 30 | manuscript 1 (filtered splitting); title [S3:3], date [S3:5], abstract [S3:8–13] |
 | S4 | [`preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/build/paper.tex`](../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/build/paper.tex) | 35 | manuscript 2 (height-three filtration); title [S4:3], date [S4:5], abstract [S4:9–17] |
 | S5 | [`preprints/A-rational-obstruction-to-strong-chromatic-splitting-at-height-three-September-25-2026/build/main.tex`](../../../preprints/A-rational-obstruction-to-strong-chromatic-splitting-at-height-three-September-25-2026/build/main.tex) | 33 | manuscript 3 (rational obstruction); title [S5:3], date [S5:5], abstract [S5:8–14] |

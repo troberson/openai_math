@@ -188,7 +188,7 @@ The manuscript's bibliography names the companion paper
 
 > OpenAI, _Quantitative Superexponential Bounds for van der Waerden Numbers_, [S10:197]
 
-which is family 160 in the same release "Superexponential van der Waerden numbers [S24:401]". The ledger records no companion link for either family, because the companion column is computed from the CONTENTS.md blurb and that blurb does not name the companion.
+which is family 160 in the same release [S24:405]: "Superexponential van der Waerden numbers [S24:401]". The ledger records no companion link for either family, because the companion column is computed from the CONTENTS.md blurb and that blurb does not name the companion.
 
 ## Consequences
 
@@ -249,7 +249,7 @@ Its README gives the release date "Date: September 23, 2026 [S3:5]".
 | S21 | [`lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean`](../../../lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean) | 45 | Conjunction of both theorems |
 | S22 | [`lean/OAI/Combinatorics/Progressions/Results/Reciprocal.lean`](../../../lean/OAI/Combinatorics/Progressions/Results/Reciprocal.lean) | 96 | Reciprocal-sum conclusion |
 | S23 | [`lean/OAI/Combinatorics/Progressions/Estimates/UniformRelativePatchSource.lean`](../../../lean/OAI/Combinatorics/Progressions/Estimates/UniformRelativePatchSource.lean) | 561 | Log log → polylog → dyadic bridge |
-| S24 | [`overview.tex`](../../../overview.tex) | 867 | Release entry list (family 159 at line 399) |
+| S24 | [`overview.tex`](../../../overview.tex) | 867 | Release entry list (family 159 at line 405) |
 | S25 | [`reasoning_traces/quasipolynomial-arithmetic-progressions.pdf`](../../../reasoning_traces/quasipolynomial-arithmetic-progressions.pdf) | 7552 | Published reasoning trace |
 
 ## Bibliography

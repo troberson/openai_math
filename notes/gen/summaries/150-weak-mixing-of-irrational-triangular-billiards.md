@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3591] and the catalog abstract [S2:381] state
+The release's blurb [S1:3591] and the catalog abstract [S2:385] state
 the family's claim: the billiard flow in every nondegenerate Euclidean
 triangle with at least one angle irrational relative to $`\pi`$ is weakly
 mixing for normalized area times uniform direction. This strengthens
@@ -179,7 +179,7 @@ bundle and no reasoning trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 150 at [S1:3591] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{150} at [S2:381] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{150} at [S2:385] |
 | S3 | [`preprints/Weak-mixing-of-triangular-billiards-with-an-irrational-angle-October-5-2026/build/main.tex`](../../../preprints/Weak-mixing-of-triangular-billiards-with-an-irrational-angle-October-5-2026/build/main.tex) | 43 | headline manuscript root (weak mixing); title [S3:25], date [S3:27], abstract [S3:30–34] |
 | S4 | [`preprints/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026/build/source/main.tex`](../../../preprints/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026/build/source/main.tex) | 825 | companion manuscript root (ergodicity); title [S4:34], date [S4:36], abstract [S4:41–46] |
 | S5 | [`lean/docs/150.md`](../../../lean/docs/150.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:13–15] |

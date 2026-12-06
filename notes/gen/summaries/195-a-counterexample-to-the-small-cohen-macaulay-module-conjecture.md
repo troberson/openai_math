@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4468] and the catalog abstract [S2:473]
+The release's blurb [S1:4468] and the catalog abstract [S2:477]
 state the family's claim: a three-dimensional complete Noetherian
 normal local domain over $`\mathbb{C}`$ with no nonzero finitely
 generated maximal Cohen–Macaulay module, plus a three-
@@ -54,7 +54,7 @@ generated $`R`$-module is maximal Cohen–Macaulay
 generated $`R`$-module has depth $`< 3 = \dim R`$. The
 construction also yields a three-dimensional local domain
 **essentially of finite type** over $`\mathbb{C}`$ with the
-same property [S2:473].
+same property [S2:477].
 
 **The scope of the formalization.** The scope note states
 the linked formalization **verifies only the ring-
@@ -116,7 +116,7 @@ $`\mathbb{C}`$ with no nonzero finitely generated MCM module
 **The counterexample extends to the essentially-of-finite-
 type setting.** A 3-dimensional local domain essentially
 of finite type over $`\mathbb{C}`$ has the same property
-[S2:473].
+[S2:477].
 
 **The formalization covers only the ring, not the
 counterexample.** The registered Lean result asserts
@@ -244,7 +244,7 @@ The preprint states 8 theorem environments; the tree carries 21× as many (sourc
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 195 at [S1:4468] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{195} at [S2:473] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{195} at [S2:477] |
 | S3 | [`preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/build/paper.tex`](../../../preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/build/paper.tex) | 698 | the single manuscript root; title [S3:32], date [S3:34], abstract [S3:38–41] |
 | S4 | [`lean/docs/195.md`](../../../lean/docs/195.md) | 19 | the formalization scope note: the scope paragraph [S4:9], the exclusion paragraph [S4:13], and the comparator table [S4:17] |
 | S5 | [`lean/ComparatorChallenges/SurfaceConeCandidateSupport.lean`](../../../lean/ComparatorChallenges/SurfaceConeCandidateSupport.lean) | 18 | the comparator: the `candidate_ring_properties` theorem [S5:8–13] and the `sorry` [S5:14] |

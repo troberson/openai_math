@@ -10,7 +10,7 @@
 
 > **224. Critical and quenched near-critical universality for Poisson–Voronoi percolation.** Proves Cardy's formula for annealed critical Poisson–Voronoi crossing probabilities in every bounded Jordan quadrilateral. With each model normalized by its own expected unit-square pivotal count, the conditional joint near-critical crossing-threshold laws for rational polygonal quads converge in environment probability to the triangular-lattice reference law. This establishes quenched near-critical universality for crossing thresholds.
 
-[S2:533] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:537] carries the `\resultentry`, so the release blurb and the overview agree.
 The three manuscripts:
 
 **Quenched near-critical universality** [S3:31, S3:33]:
@@ -157,7 +157,7 @@ any kind. The shape flags are `bound`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5353] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 224 at [S2:533] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 224 at [S2:537] |
 | S3 | [`preprints/From-critical-crossings-to-quenched-near-critical-universality-in-Voronoi-percolation-October-5-2026/build/paper.tex`](../../../preprints/From-critical-crossings-to-quenched-near-critical-universality-in-Voronoi-percolation-October-5-2026/build/paper.tex) | 53 | manuscript 1 of 3 (quenched near-critical universality); title [S3:31], date [S3:33], abstract [S3:36–43] |
 | S4 | [`preprints/A-Pivotal-Amplitude-for-Voronoi-Percolation-from-Cardys-Formula-October-5-2026/build/paper.tex`](../../../preprints/A-Pivotal-Amplitude-for-Voronoi-Percolation-from-Cardys-Formula-October-5-2026/build/paper.tex) | 62 | manuscript 2 of 3 (pivotal amplitude); title [S4:38], date [S4:40], abstract [S4:43–49] |
 | S5 | [`preprints/Cardys-formula-for-critical-Poisson-Voronoi-percolation-September-23-2026/build/paper.tex`](../../../preprints/Cardys-formula-for-critical-Poisson-Voronoi-percolation-September-23-2026/build/paper.tex) | 73 | manuscript 3 of 3 (Cardy's formula); title [S5:50], date [S5:52], abstract [S5:55–58] |

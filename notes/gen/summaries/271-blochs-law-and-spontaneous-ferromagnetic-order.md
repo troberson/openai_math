@@ -10,7 +10,7 @@
 
 > **271. Bloch's law, its lattice correction, and the spherical magnetization law.** Proves Bloch's $`T^{3/2}`$ law with its exact coefficient for three-dimensional quantum Heisenberg ferromagnets at every positive quantum spin, allowing nonnegative symmetric finite-range couplings whose support generates $`\mathbb Z^3`$. The thermodynamic limit precedes the zero-field derivative and low-temperature limit. The family also proves spontaneous magnetization for nearest-neighbor models in every dimension $`d \geq 3`$ and determines the first lattice correction for three-dimensional nearest-neighbor couplings. ([Lean](../../../lean/docs/271.md))
 
-[S2:633] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:637] carries the `\resultentry`, so the release blurb and the overview agree.
 The four manuscripts:
 
 **Bloch's law for finite-range Heisenberg ferromagnets** [S3:37, S3:39]:
@@ -256,7 +256,7 @@ the ledger flags, so `resolves_named=0`.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6831] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 271 at [S2:633] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 271 at [S2:637] |
 | S3 | [`preprints/Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026/build/main.tex`](../../../preprints/Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026/build/main.tex) | 61 | manuscript 1 of 4 (Bloch's $T^{3/2}$ law); title [S3:37], date [S3:39], abstract [S3:42–51] |
 | S4 | [`preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/build/main.tex`](../../../preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/build/main.tex) | 70 | manuscript 2 of 4 (first lattice correction); title [S4:43], date [S4:45], abstract [S4:48–58] |
 | S5 | [`preprints/The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026/build/main.tex`](../../../preprints/The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026/build/main.tex) | 74 | manuscript 3 of 4 (spherical magnetization law); title [S5:47], date [S5:49], abstract [S5:52–62] |

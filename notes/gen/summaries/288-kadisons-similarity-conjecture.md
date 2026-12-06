@@ -10,7 +10,7 @@
 
 > **288. Kadison's similarity conjecture.** Proves Kadison's similarity conjecture: every bounded complex-linear unital algebra homomorphism from a unital complex *C*^*-algebra to operators on a Hilbert space becomes a *$`*`$*-homomorphism after conjugation by a bounded invertible operator. ([Lean](../../../lean/docs/288.md))
 
-[S2:670] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:674] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript [S3:3, S3:5]:
 
 > We prove that every bounded complex-linear unital algebra homomorphism from a unital
@@ -150,7 +150,7 @@ OAI proof. The shape flags are `bound`, `resolves_named=1`.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7184] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 288 at [S2:670] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 288 at [S2:674] |
 | S3 | [`preprints/Kadisons-similarity-theorem-through-uniform-derivation-estimates-September-23-2026/build/main.tex`](../../../preprints/Kadisons-similarity-theorem-through-uniform-derivation-estimates-September-23-2026/build/main.tex) | 28 | the manuscript; title [S3:3], date [S3:5], abstract [S3:8–14] |
 | S4 | [`lean/docs/288.md`](../../../lean/docs/288.md) | 18 | scope note — the formalization's Scope at [S4:9] and its comparator links at [S4:17–18] |
 | S5 | [`lean/ComparatorChallenges/KadisonSimilarity.lean`](../../../lean/ComparatorChallenges/KadisonSimilarity.lean) | 122 | comparator stub 1 — the similarity statement; 3 `sorry` |

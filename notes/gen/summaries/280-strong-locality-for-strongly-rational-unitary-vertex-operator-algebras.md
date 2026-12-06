@@ -10,7 +10,7 @@
 
 > **280. Unitary vertex operator algebras and conformal nets.** Proves the strongly rational case of the strong-locality conjecture: every simple unitary strongly rational complex vertex operator algebra generates a completely rational conformal net. Its simple modules are unitarizable, and its representation category agrees with the net's finite-index sectors as a braided unitary tensor category. ([Lean](../../../lean/docs/280.md))
 
-[S2:651] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:655] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript:
 
 **Strongly rational unitary vertex operator algebras and conformal nets** [S3:40–41, S3:42]:
@@ -157,7 +157,7 @@ states it is proved in the strongly rational case.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7020] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 280 at [S2:651] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 280 at [S2:655] |
 | S3 | [`preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/build/main.tex`](../../../preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/build/main.tex) | 150 | manuscript (single); title [S3:40–41], date [S3:42], abstract [S3:45–47] |
 | S4 | [`lean/docs/280.md`](../../../lean/docs/280.md) | 17 | scope note — links the manuscript [S4:5], the formalized first construction step at [S4:9], the explicit exclusion of complete rationality, unitarizability, the braided equivalence and the local-extension classification at [S4:11], and its comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/VertexAlgebraNet.lean`](../../../lean/ComparatorChallenges/VertexAlgebraNet.lean) | 830 | comparator stub — `theorem main` at [S5:822] with its `sorry` at [S5:826] (unregistered) |

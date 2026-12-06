@@ -10,7 +10,7 @@
 
 > **329. A counterexample to metric-entropy duality.** Disproves Pietsch's dimension-free duality conjecture for metric entropy. Origin-symmetric convex bodies violate every proposed choice of universal constants in the conjectured comparison between covering numbers and those of the polar bodies, even when the covering body is a cube. ([Lean](../../../lean/docs/329.md))
 
-[S2:756] carries the `\resultentry` with the single manuscript [S3:4, S3:6]. The abstract:
+[S2:762] carries the `\resultentry` with the single manuscript [S3:4, S3:6]. The abstract:
 
 > We disprove Pietsch's dimension-free duality conjecture for metric entropy.
 For every proposed pair of universal constants, we construct
@@ -194,7 +194,7 @@ in the manuscript directory.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8011] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 329 at [S2:756] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 329 at [S2:762] |
 | S3 | [`preprints/Counterexamples-to-the-duality-conjecture-for-metric-entropy-September-24-2026/build/paper.tex`](../../../preprints/Counterexamples-to-the-duality-conjecture-for-metric-entropy-September-24-2026/build/paper.tex) | 25 | manuscript; title [S3:4], date [S3:6], abstract [S3:9–14] |
 | S4 | [`lean/docs/329.md`](../../../lean/docs/329.md) | 15 | scope note — Scope at [S4:9] and the comparator link `MetricEntropyDuality.lean` |
 | S5 | [`lean/ComparatorChallenges/MetricEntropyDuality.lean`](../../../lean/ComparatorChallenges/MetricEntropyDuality.lean) | 59 | comparator stub — 59 lines, 1 `sorry` |

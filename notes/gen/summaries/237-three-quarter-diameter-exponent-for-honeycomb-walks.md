@@ -10,7 +10,7 @@
 
 > **237. The three-quarter diameter exponent for honeycomb walks.** Proves the diameter form of Nienhuis's predicted three-quarter exponent: a uniformly chosen $`n`$-step self-avoiding walk on the honeycomb lattice has diameter $`n^{3/4+o(1)}`$. Its local mass and covering numbers have exponent $`4/3`$. These estimates hold at every sufficiently large fixed length, simultaneously across scales, with arbitrarily high polynomial probability. ([Lean](../../../lean/docs/237.md))
 
-[S2:559] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:563] carries the `\resultentry`, so the release blurb and the overview agree.
 The family ships thirteen manuscripts; the two headline papers:
 
 **Radial transfer and polygon length laws** [S3:40, S3:42]:
@@ -178,7 +178,7 @@ trace. The shape flags are `uniform`, and
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5723] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 237 at [S2:559] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 237 at [S2:563] |
 | S3 | [`preprints/Radial-transfer-estimates-and-polygon-length-laws-for-honeycomb-walks-September-26-2026/build/main.tex`](../../../preprints/Radial-transfer-estimates-and-polygon-length-laws-for-honeycomb-walks-September-26-2026/build/main.tex) | 77 | manuscript 1 of 13 (radial transfer and polygon length laws); title [S3:40], date [S3:42], abstract [S3:45–47] |
 | S4 | [`preprints/Critical-honeycomb-chords-with-prescribed-boundary-endpoints-September-26-2026/build/main.tex`](../../../preprints/Critical-honeycomb-chords-with-prescribed-boundary-endpoints-September-26-2026/build/main.tex) | 39 | manuscript 2 of 13 (critical honeycomb chords); title [S4:22], date [S4:23], abstract [S4:25–27] |
 | S5 | [`lean/docs/237.md`](../../../lean/docs/237.md) | 35 | scope note — the formalization's Scope at [S5:12–26] and its four comparator links at [S5:30–35] |

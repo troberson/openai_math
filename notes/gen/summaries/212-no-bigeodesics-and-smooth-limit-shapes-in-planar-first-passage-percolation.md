@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4893] and the catalog abstract [S2:509]
+The release's blurb [S1:4893] and the catalog abstract [S2:513]
 state the family's claim: two results in planar first-passage
 percolation. First, planar FPP with i.i.d. nonnegative nonatomic
 edge weights has almost surely no doubly infinite geodesic
@@ -230,7 +230,7 @@ The preprint states 88 theorem environments; the tree carries 5× as many (sourc
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 212 at [S1:4893] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{212} at [S2:509] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{212} at [S2:513] |
 | S3 | [`preprints/No-bigeodesics-in-planar-first-passage-percolation-September-24-2026/build/main.tex`](../../../preprints/No-bigeodesics-in-planar-first-passage-percolation-September-24-2026/build/main.tex) | 60 | manuscript 1 of 2 (no bigeodesics); title [S3:34], date [S3:36], abstract [S3:39–44] |
 | S4 | [`preprints/Strict-convexity-and-differentiability-of-the-planar-exponential-first-passage-limit-shape-September-24-2026/build/main.tex`](../../../preprints/Strict-convexity-and-differentiability-of-the-planar-exponential-first-passage-limit-shape-September-24-2026/build/main.tex) | 90 | manuscript 2 of 2 (strict convexity and differentiability); title [S4:49], date [S4:51], abstract [S4:55–61] |
 | S5 | [`lean/docs/212.md`](../../../lean/docs/212.md) | 18 | the formalization scope note: the scope paragraph [S5:9], the exclusion [S5:11], and the comparator table [S5:17–18] |

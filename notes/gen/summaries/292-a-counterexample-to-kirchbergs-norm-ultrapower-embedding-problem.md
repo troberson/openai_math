@@ -10,7 +10,7 @@
 
 > **292. Kirchberg's $`\mathcal O_2`$ norm-ultrapower embedding problem.** Constructs an explicit separable unital full group *C*^*-algebra that cannot embed unitally into the norm ultrapower of any fixed nonzero unital nuclear *C*^*-algebra, for any free ultrafilter on the natural numbers. Taking the target to be $`\mathcal O_2`$ answers Kirchberg's norm-ultrapower embedding problem negatively. ([Lean](../../../lean/docs/292.md))
 
-[S2:678] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:682] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript [S3:32, S3:34]:
 
 > We give a negative answer to Kirchberg's norm-ultrapower embedding problem.
@@ -150,7 +150,7 @@ conjecture.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7302] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 292 at [S2:678] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 292 at [S2:682] |
 | S3 | [`preprints/An-explicit-obstruction-to-nuclear-norm-ultrapower-embeddings-September-23-2026/build/paper.tex`](../../../preprints/An-explicit-obstruction-to-nuclear-norm-ultrapower-embeddings-September-23-2026/build/paper.tex) | 53 | the manuscript; title [S3:32], date [S3:34], abstract [S3:37–42] |
 | S4 | [`lean/docs/292.md`](../../../lean/docs/292.md) | 15 | scope note — the formalization's Scope at [S4:9] and its comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/NuclearUltrapower.lean`](../../../lean/ComparatorChallenges/NuclearUltrapower.lean) | 213 | comparator stub — `main_no_embedding` at [S5:208] with its `sorry` at [S5:209] |

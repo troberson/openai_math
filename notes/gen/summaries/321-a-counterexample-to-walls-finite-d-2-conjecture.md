@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7856] and the catalog abstract [S2:736] state
+The release's blurb [S1:7856] and the catalog abstract [S2:742] state
 the family's claim: a finite connected three-dimensional CW complex
 whose universal cover has no integral homology above degree two and
 whose third cohomology vanishes for every local coefficient module, yet
@@ -134,7 +134,7 @@ and no non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 321 at line 7856. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 736. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 742. |
 | S3 | [`preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/main.tex`](../../../preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/main.tex) | 20 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/sections/01-introduction.tex`](../../../preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/sections/01-introduction.tex) | 131 | Introduction: the D(2) condition, the main theorem, background on positive results and prior candidates, and the proof structure. |
 | S5 | [`preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/references.bib`](../../../preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/references.bib) | 148 | Manuscript bibliography. |

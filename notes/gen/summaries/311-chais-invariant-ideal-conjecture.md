@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7667] and the catalog abstract [S2:716] state
+The release's blurb [S1:7667] and the catalog abstract [S2:722] state
 the family's claim: Chai's invariant-ideal conjecture is proved for
 Lubin--Tate deformation rings over finite residue fields, at every
 prime and positive height, and through the Barthel--Heard--Naumann
@@ -156,7 +156,7 @@ bibliography — and no non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 311 at line 7667. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 716. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 722. |
 | S3 | [`preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/build/paper.tex`](../../../preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/build/paper.tex) | 71 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/build/sections/01-introduction.tex`](../../../preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/build/sections/01-introduction.tex) | 242 | Introduction: the setup, the two classification theorems, the history and the two classification problems, and the argument. |
 | S5 | [`preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/build/references.bib`](../../../preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/build/references.bib) | 231 | Manuscript bibliography. |

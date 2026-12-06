@@ -10,7 +10,7 @@
 
 > **246. Cannon's conjecture.** Every word-hyperbolic group with boundary homeomorphic to $`S^2`$ admits a proper cocompact isometric action on hyperbolic three-space with finite kernel, proving Cannon's conjecture. Every torsion-free such group is therefore the fundamental group of a closed hyperbolic three-manifold. ([Lean](../../../lean/docs/246.md))
 
-[S2:581] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
+[S2:585] carries the `\resultentry`, so the release blurb and the overview agree. The single manuscript:
 
 **A Modulus Proof of Cannon's Conjecture** [S3:63, S3:65]:
 
@@ -115,7 +115,7 @@ with "proving".
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6103] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 246 at [S2:581] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 246 at [S2:585] |
 | S3 | [`preprints/A-Modulus-Proof-of-Cannons-Conjecture-September-23-2026/build/main.tex`](../../../preprints/A-Modulus-Proof-of-Cannons-Conjecture-September-23-2026/build/main.tex) | 321 | manuscript 1 of 1; title [S3:63], date [S3:65], abstract [S3:70–73] |
 | S4 | [`lean/docs/246.md`](../../../lean/docs/246.md) | 15 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/CannonGeometricAction.lean`](../../../lean/ComparatorChallenges/CannonGeometricAction.lean) | 99 | comparator stub — the geometric-action target with its `sorry` |

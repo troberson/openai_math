@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:4368] and the catalog abstract [S2:459]
+The release's blurb [S1:4368] and the catalog abstract [S2:463]
 state the family's claim: the Erd–Faudree–Rousseau–
 Schelp cycle–clique Ramsey conjecture,
 $`R(C_m,K_n)=(m-1)(n-1)+1`$ for every $`m \geq n \geq 3`$,
@@ -211,7 +211,7 @@ the result the tree carries without a ledger entry.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 189 at [S1:4368] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{189} at [S2:459] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{189} at [S2:463] |
 | S3 | [`preprints/Cycle-clique-Ramsey-numbers-September-25-2026/build/main.tex`](../../../preprints/Cycle-clique-Ramsey-numbers-September-25-2026/build/main.tex) | 62 | the single manuscript root; title [S3:26], date [S3:28], abstract [S3:32–40] |
 | S4 | [`lean/docs/189.md`](../../../lean/docs/189.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15] |
 | S5 | [`lean/ComparatorChallenges/CycleCliqueRamsey.lean`](../../../lean/ComparatorChallenges/CycleCliqueRamsey.lean) | 31 | the comparator: the `cycleCliqueRamsey` definition [S5:18–19], the `thm_main` theorem [S5:23–26] and the `sorry` [S5:27] |

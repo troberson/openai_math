@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3509] and the catalog abstract [S2:373] state
+The release's blurb [S1:3509] and the catalog abstract [S2:377] state
 the family's claim: the standard sine map on the two-dimensional torus
 has positive metric entropy with respect to area for every
 sufficiently large positive parameter — Sinai's
@@ -159,7 +159,7 @@ bundle and no reasoning trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 146 at [S1:3509] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{146} at [S2:373] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{146} at [S2:377] |
 | S3 | [`preprints/Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026/build/paper.tex`](../../../preprints/Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026/build/paper.tex) | 75 | the single manuscript root; title [S3:54], date [S3:56], abstract [S3:60–64] |
 | S4 | [`lean/docs/146.md`](../../../lean/docs/146.md) | 19 | the formalization scope note: the scope paragraph [S4:9], the component paragraph [S4:11], and the three-row comparator table [S4:15–19] |
 | S5 | [`lean/ComparatorChallenges/StandardMapEntropy.lean`](../../../lean/ComparatorChallenges/StandardMapEntropy.lean) | 53 | comparator stub: the `main_entropy` theorem [S5:48] and the `sorry` [S5:49] |

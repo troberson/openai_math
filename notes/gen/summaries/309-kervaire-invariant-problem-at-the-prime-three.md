@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:7628] and the catalog abstract [S2:712] state
+The release's blurb [S1:7628] and the catalog abstract [S2:718] state
 the family's claim: the Kervaire invariant problem is solved at the
 prime three for the standard Kervaire classes in the mod-three Adams
 spectral sequence. The classes survive precisely at indices $`0`$, $`2`$,
@@ -121,7 +121,7 @@ one `pdf-glyphs.tex`, one figure under `build/figures/`, and a
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 309 at line 7628. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 712. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 718. |
 | S3 | [`preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/build/paper.tex`](../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/build/paper.tex) | 76 | Manuscript main file: title and documentclass. |
 | S4 | [`preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/build/sections/introduction.tex`](../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/build/sections/introduction.tex) | 131 | Introduction: the abstract, the setup, the main classification theorem, the unstable consequences, the prior work and prime-three obstruction, the proof structure, and the conventions. |
 | S5 | [`preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/build/references.tex`](../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/build/references.tex) | 256 | Manuscript bibliography. |

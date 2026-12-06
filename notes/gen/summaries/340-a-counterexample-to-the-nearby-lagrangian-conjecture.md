@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:8272] and the catalog abstract [S2:778] state
+The release's blurb [S1:8272] and the catalog abstract [S2:786] state
 the family's claim: a disproof of the unrestricted nearby Lagrangian
 conjecture, by constructing for some sufficiently large even $`N`$ a
 closed exact embedded Lagrangian in $`T^*(S^9\times S^{N-1})`$ that is
@@ -156,7 +156,7 @@ bibliography — and no non-LaTeX evidence.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 340 at line 8272. |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 778. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 786. |
 | S3 | [`preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026/build/main.tex`](../../../preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026/build/main.tex) | 26 | Manuscript main file: title and abstract. |
 | S4 | [`preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026/build/sections/introduction.tex`](../../../preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026/build/sections/introduction.tex) | 173 | Introduction: the main theorem, context, and the proof strategy in generating-family language. |
 | S5 | [`preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026/build/sections/tubes.tex`](../../../preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026/build/sections/tubes.tex) | 258 | Stable tube spaces: the nonzero kernel class whose fibration is trivial. |

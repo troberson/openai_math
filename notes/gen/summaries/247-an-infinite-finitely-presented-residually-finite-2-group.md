@@ -10,7 +10,7 @@
 
 > **247. An infinite finitely presented periodic group and a residually finite 2-group.** Constructs an infinite group with an ordinary finite presentation in which every element has finite order, answering the finitely presented Burnside question negatively. A second manuscript proves that the infinite Steinberg group from the first is residually finite, with a finite-index subgroup whose elements all have finite 2-power order. ([Lean](../../../lean/docs/247.md))
 
-[S2:583] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:587] carries the `\resultentry`, so the release blurb and the overview agree.
 The two manuscripts:
 
 **Infinite finitely presented periodic group** [S3:43, S3:45]:
@@ -151,7 +151,7 @@ resolution.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6119] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 247 at [S2:583] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 247 at [S2:587] |
 | S3 | [`preprints/An-infinite-finitely-presented-periodic-group-September-23-2026/build/paper.tex`](../../../preprints/An-infinite-finitely-presented-periodic-group-September-23-2026/build/paper.tex) | 312 | manuscript 1 of 2 (infinite finitely presented periodic group); title [S3:43], date [S3:45], abstract [S3:49–59] |
 | S4 | [`preprints/An-infinite-finitely-presented-residually-finite-2-group-October-5-2026/build/main.tex`](../../../preprints/An-infinite-finitely-presented-residually-finite-2-group-October-5-2026/build/main.tex) | 66 | manuscript 2 of 2 (residually finite 2-group); title [S4:38], date [S4:40], abstract [S4:43–53] |
 | S5 | [`lean/docs/247.md`](../../../lean/docs/247.md) | 15 | scope note — the formalization's Scope at [S5:9] and its one comparator link at [S5:15] |

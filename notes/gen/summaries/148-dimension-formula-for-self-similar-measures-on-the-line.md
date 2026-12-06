@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:3550] and the catalog abstract [S2:377] state
+The release's blurb [S1:3550] and the catalog abstract [S2:381] state
 the family's claim: for every self-similar measure on the line generated
 by finitely many contracting similarities, the Hausdorff dimension
 equals
@@ -190,7 +190,7 @@ trace.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 148 at [S1:3550] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{148} at [S2:377] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{148} at [S2:381] |
 | S3 | [`preprints/The-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line-September-24-2026/build/main.tex`](../../../preprints/The-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line-September-24-2026/build/main.tex) | 61 | the single manuscript root; title [S3:39], date [S3:41], abstract [S3:46–50] |
 | S4 | [`lean/docs/148.md`](../../../lean/docs/148.md) | 18 | the formalization scope note: the scope paragraph [S4:9], the consequences paragraph [S4:11], and the two-row comparator table [S4:15–18] |
 | S5 | [`lean/OAI/MeasureTheory/SelfSimilar/Main.lean`](../../../lean/OAI/MeasureTheory/SelfSimilar/Main.lean) | 69 | the OAI proven `entropy_rate_dimension` theorem [S5:59–65] |

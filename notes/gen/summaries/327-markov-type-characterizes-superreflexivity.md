@@ -10,7 +10,7 @@
 
 > **327. Markov type characterizes superreflexivity.** Proves that every real Banach space with Markov type *p* for some *p* > 1 admits an equivalent uniformly convex norm, answering Naor's renorming question. Together with the known converse, this characterizes superreflexivity by nontrivial Markov type. ([Lean](../../../lean/docs/327.md))
 
-[S2:752] carries the `\resultentry` with the single manuscript [S3:51, S3:54]. The abstract:
+[S2:758] carries the `\resultentry` with the single manuscript [S3:51, S3:54]. The abstract:
 
 > We prove that every real Banach space with Markov type $`p>1`$ is
 superreflexive. Together with the known converse, this characterizes
@@ -193,7 +193,7 @@ the manuscript directory.
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7979] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 327 at [S2:752] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 327 at [S2:758] |
 | S3 | [`preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/build/main.tex`](../../../preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/build/main.tex) | 1020 | manuscript; title [S3:51], date [S3:54], abstract [S3:58–64] |
 | S4 | [`lean/docs/327.md`](../../../lean/docs/327.md) | 15 | scope note — Scope at [S4:9] and the comparator link `MarkovType.lean` |
 | S5 | [`lean/ComparatorChallenges/MarkovType.lean`](../../../lean/ComparatorChallenges/MarkovType.lean) | 79 | comparator stub — 79 lines, 1 `sorry` |

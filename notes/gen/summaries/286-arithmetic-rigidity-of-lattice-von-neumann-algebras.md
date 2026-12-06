@@ -10,7 +10,7 @@
 
 > **286. Rigidity and arithmetic of lattice von Neumann algebras.** Classifies finite-index bimodules between scalar-twisted group factors of ICC groups commensurable with property-$`(T)`$ lattices over characteristic-zero local fields and arbitrary ICC group factors. Every such bimodule is a summand of finite sums of models arising from finite-index subgroup isomorphisms and finite-dimensional projective representations. The classification also recovers the group, scalar cocycle and amplification scale up to the stated stable equivalence.
 
-[S2:666] carries the `\resultentry` with both manuscripts, so the release blurb and the overview agree.
+[S2:670] carries the `\resultentry` with both manuscripts, so the release blurb and the overview agree.
 The two companion manuscripts [S3:47, S3:49, S4:84, S4:86]:
 
 > We prove arithmetic exhaustion for bifinite correspondences between
@@ -177,7 +177,7 @@ checking workflow. The shape flags are `classification|uniform`,
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
 | S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7143] |
-| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 286 at [S2:666] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 286 at [S2:670] |
 | S3 | [`preprints/Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026/build/main.tex`](../../../preprints/Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026/build/main.tex) | 87 | manuscript 1 (arithmetic exhaustion); title [S3:47], date [S3:49], abstract [S3:52–62] |
 | S4 | [`preprints/The-arithmetic-category-and-stable-recovery-of-lattice-factors-September-23-2026/build/paper.tex`](../../../preprints/The-arithmetic-category-and-stable-recovery-of-lattice-factors-September-23-2026/build/paper.tex) | 112 | manuscript 2 (stable recovery); title [S4:84], date [S4:86], abstract [S4:89–101] |
 | S5 | [`preprints/Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026/build/sections/00-introduction.tex`](../../../preprints/Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026/build/sections/00-introduction.tex) | 335 | manuscript 1 introduction; lattice class [S5:14–30] |
