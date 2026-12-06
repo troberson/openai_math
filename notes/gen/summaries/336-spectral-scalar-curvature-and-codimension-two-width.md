@@ -166,9 +166,9 @@ reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8190] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 336 at [S2:772] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8190] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 336 at [S2:772] |
 | S3 | [`preprints/Spectral-scalar-curvature-and-uniform-Urysohn-width-October-5-2026/build/main.tex`](../../../preprints/Spectral-scalar-curvature-and-uniform-Urysohn-width-October-5-2026/build/main.tex) | 61 | the `\documentclass` root (manuscript 1) — title [S3:37], date [S3:39], abstract [S3:42–50] |
 | S4 | [`preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/build/main.tex`](../../../preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/build/main.tex) | 48 | the `\documentclass` root (manuscript 2, dimension three) — title [S4:37], date [S4:39], no abstract |
 | S5 | [`preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/build/main.tex`](../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/build/main.tex) | 101 | the `\documentclass` root (manuscript 3, positive scalar curvature) — title [S5:62], date [S5:64], abstract [S5:68–77] |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=336`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=336`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

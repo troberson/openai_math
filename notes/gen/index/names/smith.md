@@ -1,10 +1,10 @@
 # Name: smith
 
-30 families · subject name · 3 carried by a title or a declaration · 27 by prose · 15 by bibliography author
+31 families · subject name · 3 carried by a title or a declaration · 28 by prose · 15 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 143 capitalized occurrences, 86 of them mid-sentence, 2 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 145 capitalized occurrences, 87 of them mid-sentence, 2 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 143 capitalized occurrences, 86 of them mid-sentence, 2 lowercase.
 | `M` — Manuscript title | title | 2 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 27 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 28 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 15 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -51,6 +51,7 @@ Prose counts: 143 capitalized occurrences, 86 of them mid-sentence, 2 lowercase.
 | [338](../differential-geometry/338-yaus-uniformization-conjecture.md) | Yau's uniformization conjecture | — | — | — | — | yes | — |
 | [340](../differential-geometry/340-a-counterexample-to-the-nearby-lagrangian-conjecture.md) | A counterexample to the nearby Lagrangian conjecture | — | — | — | — | yes | yes |
 | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | Counterexamples to strong forms of Arnold's fixed-point conjecture | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -72,6 +73,7 @@ Prose counts: 143 capitalized occurrences, 86 of them mid-sentence, 2 lowercase.
 | [`Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026`](../../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/) | [330](../functional-analysis/330-a-negative-answer-to-kaltons-lipschitz-free-approximation-question.md) | prose | [main.pdf](../../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/main.pdf) |
 | [`Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026`](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/) | [302](../operator-algebras/302-phillips-toms-formula-for-minimal-integer-actions.md) | prose | [paper.pdf](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/paper.pdf) |
 | [`Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026`](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/) | [308](../topology/308-smith-toda-complexes-at-every-height-with-varying-primes.md) | prose + title | [paper.pdf](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/paper.pdf) |
+| [`Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026`](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf) |
 | [`Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026`](../../../../preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026/) | [006](../number-theory/006-goldfelds-conjecture.md) | prose | [paper.pdf](../../../../preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026/paper.pdf) |
 | [`Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-September-23-2026`](../../../../preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-September-23-2026/) | — | prose | — |
 | [`Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-October-5-2026`](../../../../preprints/Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-October-5-2026/) | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | prose | [paper.pdf](../../../../preprints/Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-October-5-2026/paper.pdf) |

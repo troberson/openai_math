@@ -1,10 +1,10 @@
 # Name: diophantine
 
-9 families · subject name · 1 carried by a title or a declaration · 9 by prose · 0 by bibliography author
+10 families · subject name · 1 carried by a title or a declaration · 10 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 64 capitalized occurrences, 58 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 65 capitalized occurrences, 59 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 64 capitalized occurrences, 58 of them mid-sentence, 5 lowercase. 
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 0 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 9 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 10 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -30,6 +30,7 @@ Prose counts: 64 capitalized occurrences, 58 of them mid-sentence, 5 lowercase. 
 | [206](../algebra/206-finite-lattice-representation-counterexamples-and-undecidability.md) | Finite lattice representation: counterexamples and undecidability | — | — | — | — | yes | — |
 | [242](../mathematical-logic/242-single-fold-diophantine-representations.md) | Single-fold Diophantine representations | yes | yes | — | — | yes | — |
 | [293](../operator-algebras/293-a-counterexample-to-the-hyperinvariant-subspace-problem.md) | A counterexample to the hyperinvariant-subspace problem | — | — | — | — | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -44,6 +45,7 @@ Prose counts: 64 capitalized occurrences, 58 of them mid-sentence, 5 lowercase. 
 | [`Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026`](../../../../preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/) | [293](../operator-algebras/293-a-counterexample-to-the-hyperinvariant-subspace-problem.md) | prose | [paper.pdf](../../../../preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/paper.pdf) |
 | [`Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026`](../../../../preprints/Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026/) | [154](../dynamical-systems-and-ergodic-theory/154-pointwise-multiple-ergodic-averages-for-mixing-transformations.md) | prose | [fourfold-ergodic-averages.pdf](../../../../preprints/Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026/fourfold-ergodic-averages.pdf) |
 | [`Single-fold-Diophantine-representations-September-24-2026`](../../../../preprints/Single-fold-Diophantine-representations-September-24-2026/) | [242](../mathematical-logic/242-single-fold-diophantine-representations.md) | prose + title | [paper.pdf](../../../../preprints/Single-fold-Diophantine-representations-September-24-2026/paper.pdf) |
+| [`Strongly-polynomial-linear-programming-November-24-2026`](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/) | [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | prose | [paper.pdf](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) |
 | [`The-weak-inhomogeneous-Duffin-Schaeffer-conjecture-September-25-2026`](../../../../preprints/The-weak-inhomogeneous-Duffin-Schaeffer-conjecture-September-25-2026/) | [022](../number-theory/022-weak-inhomogeneous-duffin-schaeffer-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-weak-inhomogeneous-Duffin-Schaeffer-conjecture-September-25-2026/paper.pdf) |
 
 `title` means the name is in the manuscript directory name; `prose` means it appears capitalized in that manuscript's body text with its bibliography stripped. A `prose`-only row is a citation.

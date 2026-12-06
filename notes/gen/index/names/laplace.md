@@ -1,10 +1,10 @@
 # Name: laplace
 
-39 families · subject name · 5 carried by a title or a declaration · 39 by prose · 0 by bibliography author
+40 families · subject name · 5 carried by a title or a declaration · 40 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 353 capitalized occurrences, 321 of them mid-sentence, 47 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 355 capitalized occurrences, 323 of them mid-sentence, 47 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 353 capitalized occurrences, 321 of them mid-sentence, 47 lowercas
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 5 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 39 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 40 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -60,6 +60,7 @@ Prose counts: 353 capitalized occurrences, 321 of them mid-sentence, 47 lowercas
 | [371](../partial-differential-equations/371-stable-blowup-for-a-defocusing-schrodinger-equation.md) | Stable blowup for a defocusing Schrödinger equation | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
 | [377](../partial-differential-equations/377-interior-c-1-regularity-for-infinity-harmonic-functions.md) | Interior $C^{1,\alpha}$ regularity for infinity-harmonic functions | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -124,6 +125,7 @@ Prose counts: 353 capitalized occurrences, 321 of them mid-sentence, 47 lowercas
 | [`The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026`](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/) | [211](../probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md) | prose | [main.pdf](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/main.pdf) |
 | [`The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026`](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/paper.pdf) |
 | [`The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026`](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-free-energy-of-the-Ising-random-perceptron-September-24-2026`](../../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/) | [222](../probability-and-statistical-mechanics/222-perceptron-free-energies-and-microscopic-jamming.md) | prose | [The-free-energy-of-the-Ising-random-perceptron-September-24-2026.pdf](../../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/The-free-energy-of-the-Ising-random-perceptron-September-24-2026.pdf) |
 | [`The-free-energy-of-the-spherical-random-perceptron-September-24-2026`](../../../../preprints/The-free-energy-of-the-spherical-random-perceptron-September-24-2026/) | [222](../probability-and-statistical-mechanics/222-perceptron-free-energies-and-microscopic-jamming.md) | prose | [The-free-energy-of-the-spherical-random-perceptron-September-24-2026.pdf](../../../../preprints/The-free-energy-of-the-spherical-random-perceptron-September-24-2026/The-free-energy-of-the-spherical-random-perceptron-September-24-2026.pdf) |
 | [`The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026`](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/) | [233](../probability-and-statistical-mechanics/233-joint-critical-ashkin-teller-scaling-limit.md) | prose | [main.pdf](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/main.pdf) |

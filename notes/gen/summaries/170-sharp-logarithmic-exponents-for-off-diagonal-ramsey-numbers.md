@@ -202,8 +202,8 @@ registration, not the proof.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 170 at [S1:3988] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{170} at [S2:421] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 170 at [S1:3988] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{170} at [S2:421] |
 | S3 | [`preprints/The-Sharp-Logarithmic-Exponent-of-r-5-t-September-24-2026/build/paper.tex`](../../../preprints/The-Sharp-Logarithmic-Exponent-of-r-5-t-September-24-2026/build/paper.tex) | 79 | manuscript 1 (r(5,t)): title [S3:51], date [S3:53], abstract [S3:58–63] |
 | S4 | [`preprints/Sharp-Logarithmic-Exponents-for-Fixed-Off-Diagonal-Ramsey-Numbers-September-24-2026/build/main.tex`](../../../preprints/Sharp-Logarithmic-Exponents-for-Fixed-Off-Diagonal-Ramsey-Numbers-September-24-2026/build/main.tex) | 56 | manuscript 2 (fixed s>=6): title [S4:33], date [S4:35], abstract [S4:39–44] |
 | S5 | [`lean/docs/170.md`](../../../lean/docs/170.md) | 23 | the formalization scope note: the r(5,t) scope paragraph [S5:10–12], the s>=6 paragraph [S5:14–16], and the comparator table [S5:20–23] |

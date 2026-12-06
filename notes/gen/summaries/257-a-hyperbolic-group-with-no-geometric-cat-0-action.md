@@ -98,7 +98,7 @@ stronger claims that the witness is two-dimensional and that those
 models admit no locally CAT(0) metric are outside the formalized
 statement.
 
-The `main_results` entry [S7:1327–1328] names
+The `main_results` entry [S7:1328] names
 `OAI.HyperbolicObstruction.main` in
 `lean/OAI/Geometry/HyperbolicGroups/Main.lean`. In the source, the
 theorem `main` is stated at [S6:15]. `grep` finds **zero** `sorry` in
@@ -144,11 +144,11 @@ constructive answer without naming a conjecture.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6342] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 257 at [S2:603] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6342] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 257 at [S2:603] |
 | S3 | [`preprints/A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026/build/main.tex`](../../../preprints/A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026/build/main.tex) | 23 | manuscript 1 of 1; title [S3:3], date [S3:5], abstract [S3:9] |
 | S4 | [`lean/docs/257.md`](../../../lean/docs/257.md) | 15 | scope note — the formalization's Scope at [S4:9] (with the two-dimensionality and locally-CAT(0) exclusions) and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/HyperbolicObstruction.lean`](../../../lean/ComparatorChallenges/HyperbolicObstruction.lean) | 163 | comparator stub — `theorem main` at [S5:154] with its `sorry` |
 | S6 | [`lean/OAI/Geometry/HyperbolicGroups/Main.lean`](../../../lean/OAI/Geometry/HyperbolicGroups/Main.lean) | 35 | the formalized file — `theorem main` at [S6:15] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.HyperbolicObstruction.main`, at [S7:1327–1328] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=257`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.HyperbolicObstruction.main`, at [S7:1328] |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=257`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

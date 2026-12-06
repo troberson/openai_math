@@ -167,10 +167,10 @@ document in the manuscript directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7587] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 307 at [S2:710] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7587] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 307 at [S2:710] |
 | S3 | [`preprints/Failure-of-rational-injectivity-for-maximal-coarse-assembly-October-5-2026/build/main.tex`](../../../preprints/Failure-of-rational-injectivity-for-maximal-coarse-assembly-October-5-2026/build/main.tex) | 22 | manuscript 1 (maximal coarse assembly); title [S3:3], date [S3:5], abstract [S3:8–14] |
 | S4 | [`preprints/A-counterexample-to-the-coarse-Novikov-conjecture-September-23-2026/build/main.tex`](../../../preprints/A-counterexample-to-the-coarse-Novikov-conjecture-September-23-2026/build/main.tex) | 56 | manuscript 2 (coarse Novikov conjecture, formalized); title [S4:30], date [S4:32], abstract [S4:35–42] |
 | S5 | [`lean/docs/307.md`](../../../lean/docs/307.md) | 15 | scope note — Scope at [S5:9] and the comparator link `CoarseAssembly.lean` |
 | S6 | [`lean/ComparatorChallenges/CoarseAssembly.lean`](../../../lean/ComparatorChallenges/CoarseAssembly.lean) | 6648 | comparator stub (formalized target) — 6648 lines, 1 `sorry` |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=307`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=307`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

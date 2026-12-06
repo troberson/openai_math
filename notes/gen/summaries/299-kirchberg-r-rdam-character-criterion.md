@@ -169,9 +169,9 @@ resolving the Kirchberg–Rørdam character question.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7423] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 299 at [S2:692] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7423] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 299 at [S2:692] |
 | S3 | [`preprints/The-Kirchberg-Rordam-character-criterion-September-25-2026/build/paper.tex`](../../../preprints/The-Kirchberg-Rordam-character-criterion-September-25-2026/build/paper.tex) | 78 | manuscript (root); title [S3:58], date [S3:60], abstract [S3:63–70] |
 | S4 | [`lean/docs/299.md`](../../../lean/docs/299.md) | 15 | scope note — Scope at [S4:9] and the comparator link `CharacterCriterion.lean` |
 | S5 | [`lean/ComparatorChallenges/CharacterCriterion.lean`](../../../lean/ComparatorChallenges/CharacterCriterion.lean) | 2138 | comparator stub (formalized target) — 2138 lines, 1 `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=299`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=299`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

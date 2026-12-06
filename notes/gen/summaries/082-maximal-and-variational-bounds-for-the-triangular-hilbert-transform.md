@@ -236,8 +236,8 @@ trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 082 at [S1:2029] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry for 082 at [S2:238] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 082 at [S1:2029] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry for 082 at [S2:238] |
 | S3 | [`preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/build/main.tex`](../../../preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/build/main.tex) | 25 | v1 (maximal) manuscript root; title [S3:2], date [S3:4], abstract [S3:7–14] |
 | S4 | [`preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/build/sections/introduction.tex`](../../../preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/build/sections/introduction.tex) | 145 | v1 introduction; the main theorem [S4:16–24], the truncation strength and principal value [S4:26–32] |
 | S5 | [`preprints/Annular-variation-of-the-triangular-Hilbert-transform-at-the-symmetric-point-October-5-2026/build/sections/introduction.tex`](../../../preprints/Annular-variation-of-the-triangular-Hilbert-transform-at-the-symmetric-point-October-5-2026/build/sections/introduction.tex) | 201 | v2 (annular variation) introduction; the full variation theorem [S5:27–33], the maximal consequence [S5:36–39] |

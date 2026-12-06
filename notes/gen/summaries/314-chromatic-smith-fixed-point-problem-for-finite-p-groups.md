@@ -127,7 +127,7 @@ fixed-point loss formula, with no formalization record in the release.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7717] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 314 at [S2:724] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7717] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 314 at [S2:724] |
 | S3 | [`preprints/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026/build/paper.tex`](../../../preprints/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026/build/paper.tex) | 19 | manuscript; title [S3:3], date [S3:5], abstract [S3:8–10] |
-| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=314`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=314`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

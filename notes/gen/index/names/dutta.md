@@ -1,10 +1,10 @@
 # Name: dutta
 
-7 families · subject name · 1 carried by a title or a declaration · 6 by prose · 4 by bibliography author
+8 families · subject name · 1 carried by a title or a declaration · 6 by prose · 5 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 21 capitalized occurrences, 12 of them mid-sentence, 4 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 22 capitalized occurrences, 12 of them mid-sentence, 4 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -15,7 +15,7 @@ Prose counts: 21 capitalized occurrences, 12 of them mid-sentence, 4 lowercase. 
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
 | `b` — Body prose | body | 6 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 4 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `B` — Bib author | body | 5 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -28,6 +28,7 @@ Prose counts: 21 capitalized occurrences, 12 of them mid-sentence, 4 lowercase. 
 | [184](../combinatorics/184-coloring-and-independence-in-graphs-with-forbidden-subgraphs.md) | Coloring and independence in graphs with forbidden subgraphs | — | — | — | — | yes | yes |
 | [193](../algebra/193-serres-intersection-multiplicity-conjecture.md) | Serre's intersection-multiplicity conjecture | — | — | — | — | yes | — |
 | [194](../algebra/194-lechs-multiplicity-conjecture.md) | Lech's multiplicity conjecture | — | — | yes | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | — | yes |
 
 ## Manuscripts
 
@@ -39,6 +40,7 @@ Prose counts: 21 capitalized occurrences, 12 of them mid-sentence, 4 lowercase. 
 | [`Lechs-multiplicity-conjecture-September-23-2026`](../../../../preprints/Lechs-multiplicity-conjecture-September-23-2026/) | [194](../algebra/194-lechs-multiplicity-conjecture.md) | prose | [paper.pdf](../../../../preprints/Lechs-multiplicity-conjecture-September-23-2026/paper.pdf) |
 | [`Positivity-of-Serres-Intersection-Multiplicity-September-23-2026`](../../../../preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/) | [193](../algebra/193-serres-intersection-multiplicity-conjecture.md) | prose | [paper.pdf](../../../../preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf) |
 | [`The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026`](../../../../preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/) | [097](../convex-and-metric-geometry/097-euclidean-steinitz-bergstrom-conjecture.md) | prose | [The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026.pdf](../../../../preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026.pdf) |
+| [`VP-and-VNP-are-different-November-23-2026`](../../../../preprints/VP-and-VNP-are-different-November-23-2026/) | — | prose | — |
 
 `title` means the name is in the manuscript directory name; `prose` means it appears capitalized in that manuscript's body text with its bibliography stripped. A `prose`-only row is a citation.
 

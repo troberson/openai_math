@@ -123,7 +123,7 @@ comparable to $`N^{-1/4}`$ and displacement moment
 comparable to $`N^{3/4}`$; and the bridge mass estimate
 $`B_h = (1+h)^{-1/4+o(1)}`$.
 
-The `main_results` entry [S11:1319–1321] names
+The `main_results` entry [S11:1320–1321] names
 `OAI.CriticalHoneycomb.finiteBridgeMassEstimate` in
 `lean/OAI/Combinatorics/HoneycombChords/BridgeMass.lean`.
 In the source, the theorem is stated and closed at
@@ -177,8 +177,8 @@ trace. The shape flags are `uniform`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5723] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 237 at [S2:559] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5723] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 237 at [S2:559] |
 | S3 | [`preprints/Radial-transfer-estimates-and-polygon-length-laws-for-honeycomb-walks-September-26-2026/build/main.tex`](../../../preprints/Radial-transfer-estimates-and-polygon-length-laws-for-honeycomb-walks-September-26-2026/build/main.tex) | 77 | manuscript 1 of 13 (radial transfer and polygon length laws); title [S3:40], date [S3:42], abstract [S3:45–47] |
 | S4 | [`preprints/Critical-honeycomb-chords-with-prescribed-boundary-endpoints-September-26-2026/build/main.tex`](../../../preprints/Critical-honeycomb-chords-with-prescribed-boundary-endpoints-September-26-2026/build/main.tex) | 39 | manuscript 2 of 13 (critical honeycomb chords); title [S4:22], date [S4:23], abstract [S4:25–27] |
 | S5 | [`lean/docs/237.md`](../../../lean/docs/237.md) | 35 | scope note — the formalization's Scope at [S5:12–26] and its four comparator links at [S5:30–35] |
@@ -187,5 +187,5 @@ trace. The shape flags are `uniform`, and
 | S8 | [`lean/ComparatorChallenges/CriticalStripMass.lean`](../../../lean/ComparatorChallenges/CriticalStripMass.lean) | 82 | comparator stub — the strip mass and displacement moment target with its `sorry` |
 | S9 | [`lean/ComparatorChallenges/HoneycombBridgeMassSupport.lean`](../../../lean/ComparatorChallenges/HoneycombBridgeMassSupport.lean) | 78 | comparator stub — the bridge mass of order $(1+h)^{-1/4}$ target with its `sorry` |
 | S10 | [`lean/OAI/Combinatorics/HoneycombChords/BridgeMass.lean`](../../../lean/OAI/Combinatorics/HoneycombChords/BridgeMass.lean) | 147 | the formalized file — `finiteBridgeMassEstimate` proved at [S10:114] |
-| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming the declaration, at [S11:1319–1321] |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=237`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming the declaration, at [S11:1320–1321] |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=237`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

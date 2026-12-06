@@ -248,8 +248,8 @@ The preprint states 16 theorem environments; the tree carries 88× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 198 at [S1:4543] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{198} at [S2:479] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 198 at [S1:4543] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{198} at [S2:479] |
 | S3 | [`preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/build/paper.tex`](../../../preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/build/paper.tex) | 21 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:9–11] |
 | S4 | [`lean/docs/198.md`](../../../lean/docs/198.md) | 18 | the formalization scope note: the scope paragraph [S4:9–11] and the comparator table [S4:15–18] |
 | S5 | [`lean/ComparatorChallenges/LittleFinitistic.lean`](../../../lean/ComparatorChallenges/LittleFinitistic.lean) | 37 | the main comparator: the `exists_counterexample` theorem [S5:23–28] and the `sorry` [S5:29] |

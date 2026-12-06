@@ -1,10 +1,10 @@
 # Name: martin
 
-28 families · subject name · 1 carried by a title or a declaration · 24 by prose · 12 by bibliography author
+29 families · subject name · 1 carried by a title or a declaration · 25 by prose · 12 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 101 capitalized occurrences, 81 of them mid-sentence, 0 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 104 capitalized occurrences, 81 of them mid-sentence, 0 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 101 capitalized occurrences, 81 of them mid-sentence, 0 lowercase.
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 24 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 25 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 12 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -49,6 +49,7 @@ Prose counts: 101 capitalized occurrences, 81 of them mid-sentence, 0 lowercase.
 | [305](../topology/305-counterexamples-to-disk-embedding-and-walls-manifold-conjecture.md) | Counterexamples to disk embedding and Wall's manifold conjecture | — | — | — | — | yes | — |
 | [323](../functional-analysis/323-relative-independence-of-the-separable-quotient-problem.md) | Relative independence of the separable quotient problem | — | — | — | — | yes | — |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -68,7 +69,9 @@ Prose counts: 101 capitalized occurrences, 81 of them mid-sentence, 0 lowercase.
 | [`Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026`](../../../../preprints/Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026/) | [203](../algebra/203-donovans-conjecture-over-fields-and-discrete-valuation-rings.md) | prose | [main.pdf](../../../../preprints/Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026/main.pdf) |
 | [`Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026`](../../../../preprints/Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026/) | [115](../theoretical-computer-science/115-sampling-and-counting-contingency-tables-with-arbitrary-margins.md) | prose | [main.pdf](../../../../preprints/Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026/main.pdf) |
 | [`Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026`](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/) | [215](../probability-and-statistical-mechanics/215-massive-continuum-limits-and-exact-mass-asymptotics-for-planar-o-n-models.md) | prose | [exact-mass-o4.pdf](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`Global-Arthur-Enhancements-of-Cuspidal-Excursion-Parameters-October-5-2026`](../../../../preprints/Global-Arthur-Enhancements-of-Cuspidal-Excursion-Parameters-October-5-2026/) | [014](../number-theory/014-restricted-geometric-langlands-generic-ramanujan-and-arthur-parameters.md) | prose | [manuscript.pdf](../../../../preprints/Global-Arthur-Enhancements-of-Cuspidal-Excursion-Parameters-October-5-2026/manuscript.pdf) |
+| [`Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026`](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf) |
 | [`Metric-measure-limits-of-subcritical-FK-and-spanning-tree-planar-maps-September-24-2026`](../../../../preprints/Metric-measure-limits-of-subcritical-FK-and-spanning-tree-planar-maps-September-24-2026/) | [211](../probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md) | prose | [main.pdf](../../../../preprints/Metric-measure-limits-of-subcritical-FK-and-spanning-tree-planar-maps-September-24-2026/main.pdf) |
 | [`Parabolic-intersections-in-Artin-groups-September-23-2026`](../../../../preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/) | [254](../group-theory/254-classifying-spaces-and-geometric-obstructions-for-artin-groups.md) | prose | [paper.pdf](../../../../preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/paper.pdf) |
 | [`Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026`](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/) | [270](../mathematical-physics/270-threshold-and-positive-energy-bound-states-of-the-bfss-model.md) | prose | [positive-eigenvalues-relative-su2-bfss.pdf](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/positive-eigenvalues-relative-su2-bfss.pdf) |

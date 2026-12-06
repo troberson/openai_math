@@ -189,10 +189,10 @@ conjecture for resolution.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6399] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 260 at [S2:611] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6399] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 260 at [S2:611] |
 | S3 | [`preprints/Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026/build/paper.tex`](../../../preprints/Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026/build/paper.tex) | 71 | the CKS manuscript (the one the scope note links); title [S3:46], date [S3:48], abstract [S3:52–60] |
 | S4 | [`lean/docs/260.md`](../../../lean/docs/260.md) | 19 | scope note — links only the CKS manuscript [S4:5], states the formalization scope at [S4:9–11], and its one comparator link at [S4:19] |
 | S5 | [`lean/ComparatorChallenges/CKSBondiPenrose.lean`](../../../lean/ComparatorChallenges/CKSBondiPenrose.lean) | 3596 | comparator stub — `area_controlled_end_replacement` at [S5:3312] (sorry [S5:3353]) and `schwarzschild_equality_examples` at [S5:3591] (sorry [S5:3593]) |
-| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | no `main_results` entry names this family — the yaml carries no CKS or Penrose reference |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=260`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | no `main_results` entry names this family — the yaml carries no CKS or Penrose reference |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=260`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

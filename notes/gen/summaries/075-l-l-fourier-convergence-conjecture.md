@@ -272,8 +272,8 @@ no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 075 at [S1:1872] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry for 075 at [S2:224] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 075 at [S1:1872] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry for 075 at [S2:224] |
 | S3 | [`preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/build/main.tex`](../../../preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/build/main.tex) | 44 | manuscript root; title at [S3:23], date [S3:25], abstract [S3:28–30] |
 | S4 | [`preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/build/sections/01-introduction.tex`](../../../preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/build/sections/01-introduction.tex) | 197 | the main theorem [S4:17–26]; the good-set estimate [S4:70–75]; the literature history [S4:28–56]; the structural argument [S4:96–165] |
 | S5 | [`preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/build/sections/02-preliminaries.tex`](../../../preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/build/sections/02-preliminaries.tex) | 73 | unit-period coordinates, characters, and the entropy notation [S5:1–73] |

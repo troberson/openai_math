@@ -1,10 +1,10 @@
 # Name: hessian
 
-87 families · subject name · 9 carried by a title or a declaration · 87 by prose · 0 by bibliography author
+88 families · subject name · 9 carried by a title or a declaration · 88 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 1408 capitalized occurrences, 1273 of them mid-sentence, 349 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 1411 capitalized occurrences, 1276 of them mid-sentence, 349 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 1408 capitalized occurrences, 1273 of them mid-sentence, 349 lower
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 9 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 87 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 88 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -108,6 +108,7 @@ Prose counts: 1408 capitalized occurrences, 1273 of them mid-sentence, 349 lower
 | [373](../partial-differential-equations/373-nonattainment-in-three-marginal-coulomb-transport.md) | Nonattainment in three-marginal Coulomb transport | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
 | [376](../partial-differential-equations/376-universal-computation-in-forced-navier-stokes-flows.md) | Universal computation in forced Navier--Stokes flows | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -234,6 +235,7 @@ Prose counts: 1408 capitalized occurrences, 1273 of them mid-sentence, 349 lower
 | [`The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026`](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/) | [367](../partial-differential-equations/367-critical-dimension-for-the-one-phase-bernoulli-problem.md) | prose | [The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf) |
 | [`The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026`](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/paper.pdf) |
 | [`The-entropy-photon-number-inequality-September-24-2026`](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/) | [273](../mathematical-physics/273-entropy-photon-number-inequality.md) | prose | [paper.pdf](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-free-energy-of-the-Ising-random-perceptron-September-24-2026`](../../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/) | [222](../probability-and-statistical-mechanics/222-perceptron-free-energies-and-microscopic-jamming.md) | prose | [The-free-energy-of-the-Ising-random-perceptron-September-24-2026.pdf](../../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/The-free-energy-of-the-Ising-random-perceptron-September-24-2026.pdf) |
 | [`The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026`](../../../../preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/) | [166](../combinatorics/166-higher-dimensional-erdos-distinct-distances-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/paper.pdf) |
 | [`The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026`](../../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/) | [091](../convex-and-metric-geometry/091-logarithmic-brunn-minkowski-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/paper.pdf) |

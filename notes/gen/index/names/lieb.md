@@ -1,10 +1,10 @@
 # Name: lieb
 
-34 families · subject name · 1 carried by a title or a declaration · 32 by prose · 24 by bibliography author
+35 families · subject name · 1 carried by a title or a declaration · 33 by prose · 24 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 243 capitalized occurrences, 186 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 245 capitalized occurrences, 188 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 243 capitalized occurrences, 186 of them mid-sentence, 5 lowercase
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 0 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 32 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 33 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 24 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -55,6 +55,7 @@ Prose counts: 243 capitalized occurrences, 186 of them mid-sentence, 5 lowercase
 | [278](../mathematical-physics/278-failure-of-kohn-sham-ensemble-representation.md) | Failure of Kohn--Sham ensemble representation | — | — | — | — | yes | — |
 | [331](../functional-analysis/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md) | Asymptotic midpoint uniform convexity without asymptotically uniformly convex renorming | — | — | — | — | yes | yes |
 | [337](../differential-geometry/337-cartan-hadamard-isoperimetry-and-cat-0-fillings.md) | Cartan--Hadamard isoperimetry and CAT$(0)$ fillings | — | — | — | — | yes | yes |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -84,6 +85,7 @@ Prose counts: 243 capitalized occurrences, 186 of them mid-sentence, 5 lowercase
 | [`Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026`](../../../../preprints/Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026/paper.pdf) |
 | [`Exact-asymptotic-moduli-in-a-Daugavet-subspace-of-L1-September-27-2026`](../../../../preprints/Exact-asymptotic-moduli-in-a-Daugavet-subspace-of-L1-September-27-2026/) | [331](../functional-analysis/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md) | prose | [manuscript.pdf](../../../../preprints/Exact-asymptotic-moduli-in-a-Daugavet-subspace-of-L1-September-27-2026/manuscript.pdf) |
 | [`Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026`](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/) | [215](../probability-and-statistical-mechanics/215-massive-continuum-limits-and-exact-mass-asymptotics-for-planar-o-n-models.md) | prose | [exact-mass-o4.pdf](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`Fixed-energy-universality-for-weak-Anderson-disorder-on-random-regular-graphs-October-5-2026`](../../../../preprints/Fixed-energy-universality-for-weak-Anderson-disorder-on-random-regular-graphs-October-5-2026/) | [219](../probability-and-statistical-mechanics/219-goe-universality-for-random-regular-graphs-with-weak-disorder.md) | prose | [fixed-energy-universality-weak-anderson-disorder-random-regular-graphs.pdf](../../../../preprints/Fixed-energy-universality-for-weak-Anderson-disorder-on-random-regular-graphs-October-5-2026/fixed-energy-universality-weak-anderson-disorder-random-regular-graphs.pdf) |
 | [`Frobenius-Structures-on-Tame-Hecke-Eigensheaves-October-5-2026`](../../../../preprints/Frobenius-Structures-on-Tame-Hecke-Eigensheaves-October-5-2026/) | [014](../number-theory/014-restricted-geometric-langlands-generic-ramanujan-and-arthur-parameters.md) | prose | [tame-hecke-frobenius.pdf](../../../../preprints/Frobenius-Structures-on-Tame-Hecke-Eigensheaves-October-5-2026/tame-hecke-frobenius.pdf) |
 | [`Functional-universality-of-critical-SK-autocorrelations-October-5-2026`](../../../../preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/) | [227](../probability-and-statistical-mechanics/227-dynamical-phase-transition-in-the-sherrington-kirkpatrick-model.md) | prose | [critical-sk-autocorrelations.pdf](../../../../preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/critical-sk-autocorrelations.pdf) |

@@ -117,8 +117,8 @@ verification bundle. No reasoning trace. The shape flags are
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5962] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 239 at [S2:563] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5962] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 239 at [S2:563] |
 | S3 | [`preprints/The-sharp-exponential-rate-of-singularity-for-symmetric-Bernoulli-matrices-October-3-2026/build/main.tex`](../../../preprints/The-sharp-exponential-rate-of-singularity-for-symmetric-Bernoulli-matrices-October-3-2026/build/main.tex) | 81 | manuscript 1 of 2 (uniform symmetric signs); title [S3:49–50], date [S3:52], abstract [S3:57–63] |
 | S4 | [`preprints/The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026/build/main.tex`](../../../preprints/The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026/build/main.tex) | 63 | manuscript 2 of 2 (biased symmetric signs); title [S4:43], date [S4:45], abstract [S4:48–54] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=239`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=239`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

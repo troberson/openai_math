@@ -157,14 +157,14 @@ formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 012 at line 300) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 012 at line 300) |
 | S2 | [`preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/main.tex`](../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/main.tex) | 31 | Main file: abstract, section inputs |
 | S3 | [`preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/sections/introduction.tex`](../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/sections/introduction.tex) | 304 | Joint Dickman law + comparison corollary |
 | S4 | [`lean/docs/012.md`](../../../lean/docs/012.md) | 17 | Scope note |
 | S5 | [`lean/ComparatorChallenges/JointDickman.lean`](../../../lean/ComparatorChallenges/JointDickman.lean) | 65 | Challenge stub (joint_law + sorry) |
 | S6 | [`preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf`](../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf) | 16677 | Compiled manuscript |
 | S7 | [`preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/references.bib`](../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/references.bib) | 338 | Bibliography |
-| S8 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 012 at line 100) |
+| S8 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 012 at line 100) |
 
 ## Bibliography
 

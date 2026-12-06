@@ -164,9 +164,9 @@ does not name a conjecture in the resolve form the ledger flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6890] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 273 at [S2:637] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6890] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 273 at [S2:637] |
 | S3 | [`preprints/The-entropy-photon-number-inequality-September-24-2026/build/main.tex`](../../../preprints/The-entropy-photon-number-inequality-September-24-2026/build/main.tex) | 47 | the manuscript; title [S3:29], date [S3:31], abstract [S3:34–36] |
 | S4 | [`lean/docs/273.md`](../../../lean/docs/273.md) | 17 | scope note — links the manuscript [S4:5], the formalized inequality scope at [S4:9], the consequences exclusion at [S4:11], and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/EntropyPhotonNumber.lean`](../../../lean/ComparatorChallenges/EntropyPhotonNumber.lean) | 112 | comparator stub — the entropy photon-number inequality target with its `sorry` at [S5:106] (unregistered) |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=273`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=273`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -1,6 +1,6 @@
 # Topic: convex-geometry
 
-20 families · pattern `convex bod|brunn--minkowski|convex geometr|polytope|zonotope|simplex|covering density|steinitz|mahler|petty|isotropic|log-concave|subgaussian|slicing|projection-volume|intersection body|illumination|bang|propeller|dimension reduction|logarithmic sobolev` · hits by layer: title 12 · abstract 12 · scope 16 · path 3
+21 families · pattern `convex bod|brunn--minkowski|convex geometr|polytope|zonotope|simplex|covering density|steinitz|mahler|petty|isotropic|log-concave|subgaussian|slicing|projection-volume|intersection body|illumination|bang|propeller|dimension reduction|logarithmic sobolev` · hits by layer: title 12 · abstract 13 · scope 17 · path 3
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -26,4 +26,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [329](../functional-analysis/329-a-counterexample-to-pietschs-metric-entropy-duality-conjecture.md) | A counterexample to Pietsch's metric-entropy duality conjecture | — | yes | yes | — |
 | [372](../partial-differential-equations/372-global-uniqueness-in-smooth-isotropic-elasticity.md) | Global uniqueness in smooth isotropic elasticity | yes | — | yes | — |
 | [374](../partial-differential-equations/374-sharp-one-third-stability-of-optimal-transport-maps.md) | Sharp one-third stability of optimal transport maps | — | yes | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | yes | yes | — |
 

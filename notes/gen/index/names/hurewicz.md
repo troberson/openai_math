@@ -1,10 +1,10 @@
 # Name: hurewicz
 
-19 families · subject name · 1 carried by a title or a declaration · 19 by prose · 0 by bibliography author
+20 families · subject name · 1 carried by a title or a declaration · 20 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 107 capitalized occurrences, 93 of them mid-sentence, 4 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 109 capitalized occurrences, 94 of them mid-sentence, 4 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 107 capitalized occurrences, 93 of them mid-sentence, 4 lowercase.
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 19 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 20 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -40,6 +40,7 @@ Prose counts: 107 capitalized occurrences, 93 of them mid-sentence, 4 lowercase.
 | [321](../topology/321-a-counterexample-to-walls-finite-d-2-conjecture.md) | A counterexample to Wall's finite D(2) conjecture | — | — | — | — | yes | — |
 | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | The metric Blaschke conjecture | — | — | — | — | yes | — |
 | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | Counterexamples to strong forms of Arnold's fixed-point conjecture | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -56,6 +57,7 @@ Prose counts: 107 capitalized occurrences, 93 of them mid-sentence, 4 lowercase.
 | [`Commuting-Division-Coefficient-Forms-and-the-Artinian-Eisenbud-Green-Harris-Conjecture-September-23-2026`](../../../../preprints/Commuting-Division-Coefficient-Forms-and-the-Artinian-Eisenbud-Green-Harris-Conjecture-September-23-2026/) | [200](../algebra/200-eisenbud-green-harris-and-lex-plus-powers-in-characteristic-zero.md) | prose | [paper.pdf](../../../../preprints/Commuting-Division-Coefficient-Forms-and-the-Artinian-Eisenbud-Green-Harris-Conjecture-September-23-2026/paper.pdf) |
 | [`Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026`](../../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/) | [319](../topology/319-counterexamples-to-the-hahn-wilson-conjecture-at-height-two.md) | prose | [paper.pdf](../../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/paper.pdf) |
 | [`Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026`](../../../../preprints/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026/) | [314](../topology/314-chromatic-smith-fixed-point-problem-for-finite-p-groups.md) | prose | [Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026.pdf](../../../../preprints/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`Filtered-chromatic-splitting-at-generic-primes-September-25-2026`](../../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/paper.pdf) |
 | [`Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026`](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/) | [302](../operator-algebras/302-phillips-toms-formula-for-minimal-integer-actions.md) | prose | [paper.pdf](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/paper.pdf) |
 | [`Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026`](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/) | [308](../topology/308-smith-toda-complexes-at-every-height-with-varying-primes.md) | prose | [paper.pdf](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/paper.pdf) |
@@ -65,6 +67,7 @@ Prose counts: 107 capitalized occurrences, 93 of them mid-sentence, 4 lowercase.
 | [`Simple-F-infinity-overgroups-of-groups-with-decidable-word-problem-September-23-2026`](../../../../preprints/Simple-F-infinity-overgroups-of-groups-with-decidable-word-problem-September-23-2026/) | [250](../group-theory/250-boone-higman-conjecture-and-higher-finiteness.md) | prose | [paper.pdf](../../../../preprints/Simple-F-infinity-overgroups-of-groups-with-decidable-word-problem-September-23-2026/paper.pdf) |
 | [`The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026`](../../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/) | [309](../topology/309-kervaire-invariant-problem-at-the-prime-three.md) | prose | [paper.pdf](../../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/paper.pdf) |
 | [`The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026`](../../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/) | [316](../topology/316-curtiss-conjecture.md) | prose + title | [paper.pdf](../../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026`](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/paper.pdf) |
 | [`The-metric-Blaschke-theorem-September-23-2026`](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/) | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf) |
 | [`Two-step-monodromy-of-special-quasi-projective-varieties-September-24-2026`](../../../../preprints/Two-step-monodromy-of-special-quasi-projective-varieties-September-24-2026/) | [057](../algebraic-and-complex-geometry/057-campanas-abelianity-conjecture-and-special-varieties.md) | prose | [paper.pdf](../../../../preprints/Two-step-monodromy-of-special-quasi-projective-varieties-September-24-2026/paper.pdf) |

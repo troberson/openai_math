@@ -177,11 +177,11 @@ the ledger flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6874] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 272 at [S2:635] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6874] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 272 at [S2:635] |
 | S3 | [`preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/build/source/main.tex`](../../../preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/build/source/main.tex) | 74 | the manuscript (entanglement, zero distillable secret key, and the PPT-square disproof); title [S3:39], date [S3:42], abstract [S3:47–56] |
 | S4 | [`lean/docs/272.md`](../../../lean/docs/272.md) | 18 | scope note — links the manuscript [S4:5], the formalized PPT-composition scope at [S4:9], the secret-key exclusion at [S4:11], and its two comparator links at [S4:17–18] |
 | S5 | [`lean/ComparatorChallenges/DimensionTenChannel.lean`](../../../lean/ComparatorChallenges/DimensionTenChannel.lean) | 55 | comparator stub — the dimension-21 PPT channel whose square is not entanglement breaking, with its `sorry` at [S5:49] (unregistered) |
 | S6 | [`lean/ComparatorChallenges/DimensionTenPair.lean`](../../../lean/ComparatorChallenges/DimensionTenPair.lean) | 125 | comparator stub — the dimension-10 PPT pair with non-entanglement-breaking composition, with its `sorry` at [S6:120] (unregistered) |
 | S7 | [`lean/OAI/InformationTheory/DimensionTen/ChoiTransfer.lean`](../../../lean/OAI/InformationTheory/DimensionTen/ChoiTransfer.lean) | 113 | a file in the unregistered `lean/OAI/InformationTheory/` support trees (`DimensionTen/` 4 files, `Entanglement/` 151 files, `SecretKey/` 15 files, all zero `sorry`) |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=272`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=272`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

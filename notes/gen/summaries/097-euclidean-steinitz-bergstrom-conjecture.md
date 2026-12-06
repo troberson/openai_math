@@ -170,8 +170,8 @@ bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 097 at [S1:2386] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{097} at [S2:270] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 097 at [S1:2386] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{097} at [S2:270] |
 | S3 | [`preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/build/main.tex`](../../../preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/build/main.tex) | 60 | the single manuscript root; title [S3:34], date [S3:36], abstract [S3:40–47] |
 | S4 | [`preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/build/introduction.tex`](../../../preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/build/introduction.tex) | 206 | introduction; the prescribed-order signed-prefix theorem [S4:10–20] and the Steinitz–Bergstr\H{o}m bound [S4:35–45] |
 | S5 | [`lean/docs/097.md`](../../../lean/docs/097.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:13–15] |

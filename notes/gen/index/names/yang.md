@@ -1,10 +1,10 @@
 # Name: yang
 
-39 families · subject name · 1 carried by a title or a declaration · 37 by prose · 20 by bibliography author
+40 families · subject name · 1 carried by a title or a declaration · 38 by prose · 20 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 164 capitalized occurrences, 120 of them mid-sentence, 8 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 166 capitalized occurrences, 121 of them mid-sentence, 8 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 164 capitalized occurrences, 120 of them mid-sentence, 8 lowercase
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 37 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 38 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 20 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -60,6 +60,7 @@ Prose counts: 164 capitalized occurrences, 120 of them mid-sentence, 8 lowercase
 | [369](../partial-differential-equations/369-hot-spots-conjecture-for-simply-connected-planar-domains.md) | The hot spots conjecture for simply connected planar domains | — | — | — | — | yes | yes |
 | [372](../partial-differential-equations/372-global-uniqueness-in-smooth-isotropic-elasticity.md) | Global uniqueness in smooth isotropic elasticity | — | — | — | — | yes | — |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -99,6 +100,7 @@ Prose counts: 164 capitalized occurrences, 120 of them mid-sentence, 8 lowercase
 | [`Natural-Occupation-Measures-for-Critical-Square-Lattice-FK-Interfaces-October-5-2026`](../../../../preprints/Natural-Occupation-Measures-for-Critical-Square-Lattice-FK-Interfaces-October-5-2026/) | [223](../probability-and-statistical-mechanics/223-conformal-limits-of-square-lattice-random-cluster-interfaces.md) | prose | [natural-occupation-measures-critical-square-lattice-fk-interfaces.pdf](../../../../preprints/Natural-Occupation-Measures-for-Critical-Square-Lattice-FK-Interfaces-October-5-2026/natural-occupation-measures-critical-square-lattice-fk-interfaces.pdf) |
 | [`Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026`](../../../../preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/) | [363](../partial-differential-equations/363-boltzmann-nonuniqueness-with-exact-local-conservation.md) | prose | [paper.pdf](../../../../preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/paper.pdf) |
 | [`Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026`](../../../../preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/) | [088](../convex-and-metric-geometry/088-pettys-projection-volume-conjecture-and-simplex-counterexamples.md) | prose | [paper.pdf](../../../../preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Polynomial-vacuum-representations-and-bridge-mass-for-honeycomb-walks-September-26-2026`](../../../../preprints/Polynomial-vacuum-representations-and-bridge-mass-for-honeycomb-walks-September-26-2026/) | [237](../probability-and-statistical-mechanics/237-three-quarter-diameter-exponent-for-honeycomb-walks.md) | prose | [main.pdf](../../../../preprints/Polynomial-vacuum-representations-and-bridge-mass-for-honeycomb-walks-September-26-2026/main.pdf) |
 | [`Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026`](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/) | [270](../mathematical-physics/270-threshold-and-positive-energy-bound-states-of-the-bfss-model.md) | prose | [positive-eigenvalues-relative-su2-bfss.pdf](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/positive-eigenvalues-relative-su2-bfss.pdf) |
 | [`Positively-curved-Einstein-four-manifolds-September-23-2026`](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/) | [348](../differential-geometry/348-nonnegatively-curved-einstein-four-manifolds-and-a-topological-gap.md) | prose | [paper.pdf](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/paper.pdf) |

@@ -1,10 +1,10 @@
 # Name: wang
 
-75 families · subject name · 2 carried by a title or a declaration · 66 by prose · 53 by bibliography author
+77 families · subject name · 2 carried by a title or a declaration · 68 by prose · 54 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 297 capitalized occurrences, 203 of them mid-sentence, 8 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 299 capitalized occurrences, 204 of them mid-sentence, 8 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,8 +14,8 @@ Prose counts: 297 capitalized occurrences, 203 of them mid-sentence, 8 lowercase
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 66 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 53 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `b` — Body prose | body | 68 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `B` — Bib author | body | 54 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -96,6 +96,8 @@ Prose counts: 297 capitalized occurrences, 203 of them mid-sentence, 8 lowercase
 | [367](../partial-differential-equations/367-critical-dimension-for-the-one-phase-bernoulli-problem.md) | The critical dimension for the one-phase Bernoulli problem | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | yes |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | yes |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -114,6 +116,7 @@ Prose counts: 297 capitalized occurrences, 203 of them mid-sentence, 8 lowercase
 | [`Abundance-after-nonvanishing-for-compact-Kahler-fourfolds-September-27-2026`](../../../../preprints/Abundance-after-nonvanishing-for-compact-Kahler-fourfolds-September-27-2026/) | [034](../algebraic-and-complex-geometry/034-log-abundance-and-effective-iitaka-fibrations.md) | prose | [paper.pdf](../../../../preprints/Abundance-after-nonvanishing-for-compact-Kahler-fourfolds-September-27-2026/paper.pdf) |
 | [`All-temperature-pressure-for-orthogonally-invariant-Ising-spin-glasses-September-25-2026`](../../../../preprints/All-temperature-pressure-for-orthogonally-invariant-Ising-spin-glasses-September-25-2026/) | [234](../probability-and-statistical-mechanics/234-all-temperature-pressure-for-orthogonally-invariant-ising-spin-glasses.md) | prose | [paper.pdf](../../../../preprints/All-temperature-pressure-for-orthogonally-invariant-Ising-spin-glasses-September-25-2026/paper.pdf) |
 | [`Ambiently-homeomorphic-isolated-hypersurfaces-of-multiplicities-two-and-three-September-24-2026`](../../../../preprints/Ambiently-homeomorphic-isolated-hypersurfaces-of-multiplicities-two-and-three-September-24-2026/) | [059](../algebraic-and-complex-geometry/059-counterexamples-to-zariskis-multiplicity-conjecture.md) | prose | [paper.pdf](../../../../preprints/Ambiently-homeomorphic-isolated-hypersurfaces-of-multiplicities-two-and-three-September-24-2026/paper.pdf) |
+| [`An-exponential-bound-for-sunflowers-November-24-2026`](../../../../preprints/An-exponential-bound-for-sunflowers-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf) |
 | [`An-integral-scalar-curvature-bound-for-real-simplicial-volume-October-5-2026`](../../../../preprints/An-integral-scalar-curvature-bound-for-real-simplicial-volume-October-5-2026/) | [335](../differential-geometry/335-gromovs-integral-scalar-curvature-inequality.md) | prose | [v126-proof.pdf](../../../../preprints/An-integral-scalar-curvature-bound-for-real-simplicial-volume-October-5-2026/v126-proof.pdf) |
 | [`Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026`](../../../../preprints/Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026/paper.pdf) |
 | [`B-semiampleness-for-compact-log-smooth-Kahler-fibrations-September-10-2026`](../../../../preprints/B-semiampleness-for-compact-log-smooth-Kahler-fibrations-September-10-2026/) | [033](../algebraic-and-complex-geometry/033-campanas-orbifold-iitaka-conjecture-and-logarithmic-subadditivity.md) | prose | [paper.pdf](../../../../preprints/B-semiampleness-for-compact-log-smooth-Kahler-fibrations-September-10-2026/paper.pdf) |
@@ -187,6 +190,7 @@ Prose counts: 297 capitalized occurrences, 203 of them mid-sentence, 8 lowercase
 | [`The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026`](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/) | [211](../probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md) | prose | [main.pdf](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/main.pdf) |
 | [`The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026`](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/) | [367](../partial-differential-equations/367-critical-dimension-for-the-one-phase-bernoulli-problem.md) | prose | [The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf) |
 | [`The-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line-September-24-2026`](../../../../preprints/The-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line-September-24-2026/) | [148](../dynamical-systems-and-ergodic-theory/148-dimension-formula-for-self-similar-measures-on-the-line.md) | prose | [main.pdf](../../../../preprints/The-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line-September-24-2026/main.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-joint-Dickman-law-for-consecutive-integers-September-24-2026`](../../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/) | [012](../number-theory/012-independent-largest-prime-factors-of-consecutive-integers.md) | prose | [paper.pdf](../../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf) |
 | [`The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026`](../../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/) | [091](../convex-and-metric-geometry/091-logarithmic-brunn-minkowski-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/paper.pdf) |
 | [`The-metric-Blaschke-theorem-September-23-2026`](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/) | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf) |

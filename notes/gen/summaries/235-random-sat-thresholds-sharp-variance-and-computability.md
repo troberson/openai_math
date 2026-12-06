@@ -202,8 +202,8 @@ conjecture with "resolving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5664] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 235 at [S2:555] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5664] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 235 at [S2:555] |
 | S3 | [`preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/build/source/paper.tex`](../../../preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/build/source/paper.tex) | 28 | manuscript 1 of 4 (fixed-clause-size threshold); title [S3:3], date [S3:5], abstract [S3:9–17] |
 | S4 | [`preprints/Linear-Variance-of-the-Random-3-SAT-Hitting-Time-October-5-2026/build/source/main.tex`](../../../preprints/Linear-Variance-of-the-Random-3-SAT-Hitting-Time-October-5-2026/build/source/main.tex) | 713 | manuscript 2 of 4 (3-SAT linear variance); title [S4:31], date [S4:33], abstract [S4:38–44] |
 | S5 | [`preprints/Variance-of-the-Random-k-SAT-Hitting-Time-September-27-2026/build/source/paper.tex`](../../../preprints/Variance-of-the-Random-k-SAT-Hitting-Time-September-27-2026/build/source/paper.tex) | 31 | manuscript 3 of 4 (k-SAT variance); title [S5:3], date [S5:5], abstract [S5:8–17] |
@@ -213,4 +213,4 @@ conjecture with "resolving".
 | S9 | [`lean/ComparatorChallenges/SATSharpness.lean`](../../../lean/ComparatorChallenges/SATSharpness.lean) | 78 | comparator stub — the sharpness target with its `sorry` |
 | S10 | [`lean/ComparatorChallenges/SATVariance.lean`](../../../lean/ComparatorChallenges/SATVariance.lean) | 70 | comparator stub — the variance target with its `sorry` |
 | S11 | [`lean/ComparatorChallenges/SATComputability.lean`](../../../lean/ComparatorChallenges/SATComputability.lean) | 50 | comparator stub — the computability target with its `sorry` |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=235`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=235`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

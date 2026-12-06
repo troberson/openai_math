@@ -229,8 +229,8 @@ The preprint states 8 theorem environments; the tree carries 67× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 179 at [S1:4172] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{179} at [S2:439] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 179 at [S1:4172] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{179} at [S2:439] |
 | S3 | [`preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/main.tex`](../../../preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/main.tex) | 62 | the single manuscript root; title [S3:29], date [S3:31], abstract [S3:47–50] |
 | S4 | [`lean/docs/179.md`](../../../lean/docs/179.md) | 18 | the formalization scope note: the circulant-Hadamard paragraph [S4:9], the even-Barker paragraph [S4:11], and the comparator table [S4:15–18] |
 | S5 | [`lean/ComparatorChallenges/CirculantHadamard.lean`](../../../lean/ComparatorChallenges/CirculantHadamard.lean) | 30 | registered comparator: the `exists_iff_order_one_or_four` theorem [S5:24–25] and the `sorry` [S5:26] |

@@ -146,8 +146,8 @@ The family ships no verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 145 at [S1:3493] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{145} at [S2:371] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 145 at [S1:3493] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{145} at [S2:371] |
 | S3 | [`preprints/Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026/build/main.tex`](../../../preprints/Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026/build/main.tex) | 27 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:14] |
 | S4 | [`lean/docs/145.md`](../../../lean/docs/145.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/Rokhlin.lean`](../../../lean/ComparatorChallenges/Rokhlin.lean) | 37 | comparator stub: the `mixing_all_finite_orders` theorem [S5:30–32] and the `sorry` [S5:33] |

@@ -57,7 +57,7 @@ the `sorry` at [S4:110]. The `MainStatement` is the conjunction:
 there exists an oriented smooth three-manifold carrying a smooth
 metric with no conjugate points, and no smooth metric of everywhere
 nonpositive sectional curvature. The `main_results` entry
-[S6:1131–1133] resolves the declaration
+[S6:1132–1133] resolves the declaration
 `OAI.ThreeManifold.main_theorem` to
 `lean/OAI/Geometry/ConjugatePoints/ThreeManifold.lean` [S7] (271
 lines), the entry point of a 19-file OAI tree carrying 0 `sorry`.
@@ -122,7 +122,7 @@ verification bundle.**
 
 The release formalizes this family at tier **T3** with a scope note
 [S5:9], one comparator stub [S4], **one** `main_results` entry
-[S6:1131–1133], and one proved OAI tree [S7]. The T3 shape is "scope
+[S6:1132–1133], and one proved OAI tree [S7]. The T3 shape is "scope
 note, comparator stub, `main_results` entry, and proved OAI tree (0
 `sorry`)."
 
@@ -137,7 +137,7 @@ structure, the `SmoothMetric` type, the `NoConjugatePoints` and
 `theorem main_theorem : MainStatement` [S4:109] with the `sorry` at
 [S4:110].
 
-The `main_results` entry [S6:1131–1133] resolves the declaration
+The `main_results` entry [S6:1132–1133] resolves the declaration
 `OAI.ThreeManifold.main_theorem` to
 `lean/OAI/Geometry/ConjugatePoints/ThreeManifold.lean` [S7] (271
 lines), the entry point of a 19-file OAI tree carrying 0 `sorry`.
@@ -176,11 +176,11 @@ headline construction.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8690] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 358 at [S2:816] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8690] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 358 at [S2:816] |
 | S3 | [`preprints/A-Three-Manifold-Without-Conjugate-Points-and-Without-a-Nonpositively-Curved-Metric-September-24-2026/build/main.tex`](../../../preprints/A-Three-Manifold-Without-Conjugate-Points-and-Without-a-Nonpositively-Curved-Metric-September-24-2026/build/main.tex) | 42 | the `\documentclass` root — 42 lines, title [S3:22], date [S3:24], abstract [S3:28–30] |
 | S4 | [`lean/ComparatorChallenges/ConjugatePoints.lean`](../../../lean/ComparatorChallenges/ConjugatePoints.lean) | 116 | comparator stub — 116 lines, `theorem main_theorem` [S4:109], `sorry` [S4:110] |
 | S5 | [`lean/docs/358.md`](../../../lean/docs/358.md) | 15 | scope note — Scope at [S5:9], comparator link at [S5:15] |
-| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry — [S6:1131–1133] |
+| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry — [S6:1132–1133] |
 | S7 | [`lean/OAI/Geometry/ConjugatePoints/ThreeManifold.lean`](../../../lean/OAI/Geometry/ConjugatePoints/ThreeManifold.lean) | 271 | proved OAI declaration — 271 lines, 0 `sorry`; 19 files under the tree |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=358`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=358`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -1,10 +1,10 @@
 # Name: milnor
 
-31 families · subject name · 2 carried by a title or a declaration · 29 by prose · 19 by bibliography author
+32 families · subject name · 2 carried by a title or a declaration · 30 by prose · 19 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 264 capitalized occurrences, 192 of them mid-sentence, 22 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 272 capitalized occurrences, 195 of them mid-sentence, 22 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 264 capitalized occurrences, 192 of them mid-sentence, 22 lowercas
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 29 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 30 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 19 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -52,6 +52,7 @@ Prose counts: 264 capitalized occurrences, 192 of them mid-sentence, 22 lowercas
 | [346](../differential-geometry/346-sharp-singular-set-bounds-for-stationary-integral-varifolds.md) | Sharp singular-set bounds for stationary integral varifolds | — | — | — | — | yes | yes |
 | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | Counterexamples to strong forms of Arnold's fixed-point conjecture | — | — | — | — | yes | yes |
 | [358](../differential-geometry/358-a-three-manifold-with-no-conjugate-points-and-no-nonpositively-curved-metric.md) | A three-manifold with no conjugate points and no nonpositively curved metric | — | — | — | — | yes | yes |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -77,6 +78,7 @@ Prose counts: 264 capitalized occurrences, 192 of them mid-sentence, 22 lowercas
 | [`Constructible-tame-Hecke-eigensheaves-in-positive-characteristic-October-5-2026`](../../../../preprints/Constructible-tame-Hecke-eigensheaves-in-positive-characteristic-October-5-2026/) | [014](../number-theory/014-restricted-geometric-langlands-generic-ramanujan-and-arthur-parameters.md) | prose | [constructible-tame-hecke-eigensheaves-positive-characteristic.pdf](../../../../preprints/Constructible-tame-Hecke-eigensheaves-in-positive-characteristic-October-5-2026/constructible-tame-hecke-eigensheaves-positive-characteristic.pdf) |
 | [`Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026`](../../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/) | [319](../topology/319-counterexamples-to-the-hahn-wilson-conjecture-at-height-two.md) | prose | [paper.pdf](../../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/paper.pdf) |
 | [`Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026`](../../../../preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/) | [262](../mathematical-physics/262-sharp-one-dimensional-lieb-thirring-inequalities.md) | prose | [sharp-one-dimensional-lieb-thirring-inequalities-matrix-potentials.pdf](../../../../preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/sharp-one-dimensional-lieb-thirring-inequalities-matrix-potentials.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026`](../../../../preprints/Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026/paper.pdf) |
 | [`Filtered-chromatic-splitting-at-generic-primes-September-25-2026`](../../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/paper.pdf) |
 | [`Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026`](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/) | [308](../topology/308-smith-toda-complexes-at-every-height-with-varying-primes.md) | prose | [paper.pdf](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/paper.pdf) |
@@ -98,6 +100,7 @@ Prose counts: 264 capitalized occurrences, 192 of them mid-sentence, 22 lowercas
 | [`The-Kervaire-Theorem-for-Groups-September-24-2026`](../../../../preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/) | [256](../group-theory/256-howies-conjecture-on-equations-over-groups.md) | prose | [The-Kervaire-Theorem-for-Groups-September-24-2026.pdf](../../../../preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/The-Kervaire-Theorem-for-Groups-September-24-2026.pdf) |
 | [`The-Margulis-Platonov-conjecture-over-number-fields-September-23-2026`](../../../../preprints/The-Margulis-Platonov-conjecture-over-number-fields-September-23-2026/) | [018](../number-theory/018-margulis-platonov-conjecture-over-global-fields.md) | prose | [paper.pdf](../../../../preprints/The-Margulis-Platonov-conjecture-over-number-fields-September-23-2026/paper.pdf) |
 | [`The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026`](../../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/) | [316](../topology/316-curtiss-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/paper.pdf) |
+| [`The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026`](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf) |
 | [`The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026`](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/paper.pdf) |
 | [`The-metric-Blaschke-theorem-September-23-2026`](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/) | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf) |
 | [`Topological-triviality-of-mu-constant-families-of-surface-singularities-September-24-2026`](../../../../preprints/Topological-triviality-of-mu-constant-families-of-surface-singularities-September-24-2026/) | [064](../algebraic-and-complex-geometry/064-constant-problem-for-surface-singularities.md) | prose | [main.pdf](../../../../preprints/Topological-triviality-of-mu-constant-families-of-surface-singularities-September-24-2026/main.pdf) |

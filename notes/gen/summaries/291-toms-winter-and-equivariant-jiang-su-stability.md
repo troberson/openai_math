@@ -233,8 +233,8 @@ formalized. The shape flags are `resolution|uniform`, `resolves_named=1`.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7259] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 291 at [S2:676] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7259] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 291 at [S2:676] |
 | S3 | [`preprints/Equivariant-Jiang-Su-Stability-for-Amenable-Actions-in-the-Unital-Stably-Finite-Case-October-5-2026/build/paper.tex`](../../../preprints/Equivariant-Jiang-Su-Stability-for-Amenable-Actions-in-the-Unital-Stably-Finite-Case-October-5-2026/build/paper.tex) | 53 | manuscript 1 (equivariant Jiang–Su); title [S3:32], date [S3:34], abstract [S3:38–46] |
 | S4 | [`preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/paper.tex`](../../../preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/paper.tex) | 70 | manuscript 2 (Cuntz comparison and absorption); title [S4:48], date [S4:50]; no abstract in root |
 | S5 | [`preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/sections/introduction.tex`](../../../preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/build/sections/introduction.tex) | 399 | manuscript 2 abstract (in introduction section); abstract [S5:1–9] |
@@ -242,4 +242,4 @@ formalized. The shape flags are `resolution|uniform`, `resolves_named=1`.
 | S7 | [`preprints/Tracial-projection-methods-and-uniform-property-Gamma-September-23-2026/build/main.tex`](../../../preprints/Tracial-projection-methods-and-uniform-property-Gamma-September-23-2026/build/main.tex) | 87 | manuscript 4 (tracial projection methods, formalized); title [S7:51], date [S7:53], abstract [S7:56–67] |
 | S8 | [`lean/docs/291.md`](../../../lean/docs/291.md) | 17 | scope note — the formalization's Scope at [S8:9] and its comparator link at [S8:15] |
 | S9 | [`lean/ComparatorChallenges/UniformGamma.lean`](../../../lean/ComparatorChallenges/UniformGamma.lean) | 607 | comparator stub — `CurrentMain.main` at [S9:600] with its `sorry` at [S9:601] |
-| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=291`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=291`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

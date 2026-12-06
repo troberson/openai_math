@@ -1,10 +1,10 @@
 # Name: chern
 
-52 families · subject name · 3 carried by a title or a declaration · 52 by prose · 5 by bibliography author
+53 families · subject name · 3 carried by a title or a declaration · 53 by prose · 5 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 917 capitalized occurrences, 853 of them mid-sentence, 34 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 956 capitalized occurrences, 889 of them mid-sentence, 34 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 917 capitalized occurrences, 853 of them mid-sentence, 34 lowercas
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 3 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 52 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 53 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 5 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -73,6 +73,7 @@ Prose counts: 917 capitalized occurrences, 853 of them mid-sentence, 34 lowercas
 | [348](../differential-geometry/348-nonnegatively-curved-einstein-four-manifolds-and-a-topological-gap.md) | Nonnegatively curved Einstein four-manifolds and a topological gap | — | — | — | — | yes | — |
 | [351](../differential-geometry/351-scalar-curvature-detects-four-dimensional-ricci-flow-singularities.md) | Scalar curvature detects four-dimensional Ricci-flow singularities | — | — | — | — | yes | yes |
 | [353](../differential-geometry/353-sharp-dimension-threshold-for-affine-bernstein-rigidity.md) | The sharp dimension threshold for affine Bernstein rigidity | — | — | — | — | yes | yes |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -128,6 +129,7 @@ Prose counts: 917 capitalized occurrences, 853 of them mid-sentence, 34 lowercas
 | [`Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-4-2026`](../../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-4-2026/) | — | prose | — |
 | [`Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026`](../../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/) | [036](../algebraic-and-complex-geometry/036-numerical-semiampleness-and-generalized-minimal-models.md) | prose | [numerical-generalized-abundance.pdf](../../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/numerical-generalized-abundance.pdf) |
 | [`P-equals-W-in-composite-rank-for-fixed-determinant-September-24-2026`](../../../../preprints/P-equals-W-in-composite-rank-for-fixed-determinant-September-24-2026/) | [043](../algebraic-and-complex-geometry/043-p-w-for-fixed-determinant-moduli-spaces.md) | prose | [P-equals-W-in-composite-rank-for-fixed-determinant-September-24-2026.pdf](../../../../preprints/P-equals-W-in-composite-rank-for-fixed-determinant-September-24-2026/P-equals-W-in-composite-rank-for-fixed-determinant-September-24-2026.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Positivity-of-Serres-Intersection-Multiplicity-September-23-2026`](../../../../preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/) | [193](../algebra/193-serres-intersection-multiplicity-conjecture.md) | prose | [paper.pdf](../../../../preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf) |
 | [`Prescribed-large-volume-charges-on-threefolds-with-trivial-canonical-bundle-September-24-2026`](../../../../preprints/Prescribed-large-volume-charges-on-threefolds-with-trivial-canonical-bundle-September-24-2026/) | [055](../algebraic-and-complex-geometry/055-todas-gepner-conjecture-and-large-volume-stability.md) | prose | [paper.pdf](../../../../preprints/Prescribed-large-volume-charges-on-threefolds-with-trivial-canonical-bundle-September-24-2026/paper.pdf) |
 | [`Projective-Hodge-lines-and-ordinary-Iitaka-subadditivity-September-27-2026`](../../../../preprints/Projective-Hodge-lines-and-ordinary-Iitaka-subadditivity-September-27-2026/) | [033](../algebraic-and-complex-geometry/033-campanas-orbifold-iitaka-conjecture-and-logarithmic-subadditivity.md) | prose | [paper.pdf](../../../../preprints/Projective-Hodge-lines-and-ordinary-Iitaka-subadditivity-September-27-2026/paper.pdf) |
@@ -153,6 +155,7 @@ Prose counts: 917 capitalized occurrences, 853 of them mid-sentence, 34 lowercas
 | [`The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026`](../../../../preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/) | [057](../algebraic-and-complex-geometry/057-campanas-abelianity-conjecture-and-special-varieties.md) | prose | [paper.pdf](../../../../preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/paper.pdf) |
 | [`The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026`](../../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/) | [353](../differential-geometry/353-sharp-dimension-threshold-for-affine-bernstein-rigidity.md) | prose | [main.pdf](../../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/main.pdf) |
 | [`The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026`](../../../../preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/) | [044](../algebraic-and-complex-geometry/044-equivariant-cohomological-hikita-conjecture-for-quivers.md) | prose | [main.pdf](../../../../preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/main.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026`](../../../../preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/) | [207](../algebra/207-1-bass-and-complex-bass-trace-conjectures.md) | prose | [l1-bass-conjecture.pdf](../../../../preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/l1-bass-conjecture.pdf) |
 | [`The-metric-Blaschke-theorem-September-23-2026`](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/) | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf) |
 | [`The-ordinary-double-point-gap-in-every-dimension-September-24-2026`](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/) | [037](../algebraic-and-complex-geometry/037-sharp-ordinary-double-point-volume-gap.md) | prose | [paper.pdf](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/paper.pdf) |

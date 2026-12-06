@@ -1,10 +1,10 @@
 # Name: brown
 
-30 families · subject name · 1 carried by a title or a declaration · 30 by prose · 11 by bibliography author
+31 families · subject name · 1 carried by a title or a declaration · 31 by prose · 11 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 153 capitalized occurrences, 97 of them mid-sentence, 3 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 160 capitalized occurrences, 100 of them mid-sentence, 3 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 153 capitalized occurrences, 97 of them mid-sentence, 3 lowercase.
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 30 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 31 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 11 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -51,6 +51,7 @@ Prose counts: 153 capitalized occurrences, 97 of them mid-sentence, 3 lowercase.
 | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | Chromatic splitting: counterexamples and filtrations | — | — | — | — | yes | — |
 | [319](../topology/319-counterexamples-to-the-hahn-wilson-conjecture-at-height-two.md) | Counterexamples to the Hahn--Wilson conjecture at height two | — | — | — | — | yes | — |
 | [368](../partial-differential-equations/368-three-dimensional-ball-evans-approximation-problem.md) | The three-dimensional Ball--Evans approximation problem | — | — | — | — | yes | yes |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -69,6 +70,7 @@ Prose counts: 153 capitalized occurrences, 97 of them mid-sentence, 3 lowercase.
 | [`Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026`](../../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/) | [319](../topology/319-counterexamples-to-the-hahn-wilson-conjecture-at-height-two.md) | prose | [paper.pdf](../../../../preprints/Counterexamples-to-the-Hahn-Wilson-conjecture-at-height-two-September-26-2026/paper.pdf) |
 | [`Counterexamples-to-weak-chromatic-splitting-sphere-kernels-and-descent-exponents-September-27-2026`](../../../../preprints/Counterexamples-to-weak-chromatic-splitting-sphere-kernels-and-descent-exponents-September-27-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/Counterexamples-to-weak-chromatic-splitting-sphere-kernels-and-descent-exponents-September-27-2026/paper.pdf) |
 | [`Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026`](../../../../preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/) | [291](../operator-algebras/291-toms-winter-and-equivariant-jiang-su-stability.md) | prose | [paper.pdf](../../../../preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/paper.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026`](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/) | [302](../operator-algebras/302-phillips-toms-formula-for-minimal-integer-actions.md) | prose | [paper.pdf](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/paper.pdf) |
 | [`Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026`](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/) | [308](../topology/308-smith-toda-complexes-at-every-height-with-varying-primes.md) | prose | [paper.pdf](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/paper.pdf) |
 | [`Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026`](../../../../preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/) | [004](../number-theory/004-hilberts-tenth-problem-over-q.md) | prose | [main.pdf](../../../../preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/main.pdf) |
@@ -88,6 +90,7 @@ Prose counts: 153 capitalized occurrences, 97 of them mid-sentence, 3 lowercase.
 | [`The-Quasi-Riemann-Hypothesis-October-5-2026`](../../../../preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/) | [003](../number-theory/003-quasi-riemann-hypothesis.md) | prose | [paper2.pdf](../../../../preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf) |
 | [`The-Quasi-Riemann-Hypothesis-September-30-2026`](../../../../preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/) | [003](../number-theory/003-quasi-riemann-hypothesis.md) | prose | [paper.pdf](../../../../preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf) |
 | [`The-Singer-conjecture-in-dimension-four-September-25-2026`](../../../../preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/) | [315](../topology/315-four-dimensional-singer-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/paper.pdf) |
+| [`The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026`](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf) |
 | [`The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026`](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026/) | [006](../number-theory/006-goldfelds-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026/paper.pdf) |
 | [`The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026`](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026/) | — | prose | — |
 | [`Thompsons-group-F-is-nonamenable-September-23-2026`](../../../../preprints/Thompsons-group-F-is-nonamenable-September-23-2026/) | [248](../group-theory/248-thompsons-group-f-is-nonamenable.md) | prose | [paper.pdf](../../../../preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf) |

@@ -208,8 +208,8 @@ The preprint states 35 theorem environments; the tree carries 20× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 213 at [S1:4918] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{213} at [S2:511] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 213 at [S1:4918] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{213} at [S2:511] |
 | S3 | [`preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/build/critical-percolation-z3.tex`](../../../preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/build/critical-percolation-z3.tex) | 50 | manuscript 1 of 2 (cubic lattice); title [S3:30], date [S3:32], abstract [S3:36–39] |
 | S4 | [`preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/build/main.tex`](../../../preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/build/main.tex) | 61 | manuscript 2 of 2 (quasi-transitive graphs); title [S4:37], date [S4:39], abstract [S4:43–46] |
 | S5 | [`lean/docs/213.md`](../../../lean/docs/213.md) | 19 | the formalization scope note: the Z3 scope [S5:10], the quasi-transitive scope [S5:12], and the comparator table [S5:18–19] |

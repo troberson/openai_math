@@ -1,10 +1,10 @@
 # Name: morse
 
-22 families · subject name · 3 carried by a title or a declaration · 22 by prose · 0 by bibliography author
+23 families · subject name · 3 carried by a title or a declaration · 23 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 298 capitalized occurrences, 246 of them mid-sentence, 41 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 315 capitalized occurrences, 262 of them mid-sentence, 41 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 298 capitalized occurrences, 246 of them mid-sentence, 41 lowercas
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 22 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 23 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -43,6 +43,7 @@ Prose counts: 298 capitalized occurrences, 246 of them mid-sentence, 41 lowercas
 | [345](../differential-geometry/345-infinitely-many-closed-geodesics-on-spheres-and-three-manifolds.md) | Infinitely many closed geodesics on spheres and three-manifolds | — | — | — | — | yes | — |
 | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | Counterexamples to strong forms of Arnold's fixed-point conjecture | — | yes | — | — | yes | — |
 | [349](../differential-geometry/349-solomon-yau-least-volume-conjecture.md) | The Solomon--Yau least-volume conjecture | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -65,10 +66,12 @@ Prose counts: 298 capitalized occurrences, 246 of them mid-sentence, 41 lowercas
 | [`Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-5-2026`](../../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-5-2026/) | — | prose | — |
 | [`Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-6-2026`](../../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-6-2026/) | [056](../algebraic-and-complex-geometry/056-termination-of-fourfold-minimal-model-programs.md) | prose | [paper.pdf](../../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-6-2026/paper.pdf) |
 | [`Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026`](../../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026/) | [056](../algebraic-and-complex-geometry/056-termination-of-fourfold-minimal-model-programs.md) | prose | [paper.pdf](../../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026/paper.pdf) |
+| [`Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026`](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf) |
 | [`Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-October-5-2026`](../../../../preprints/Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-October-5-2026/) | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | prose + title | [paper.pdf](../../../../preprints/Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-October-5-2026/paper.pdf) |
 | [`Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-in-Dimension-Twenty-Two-October-5-2026`](../../../../preprints/Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-in-Dimension-Twenty-Two-October-5-2026/) | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | prose + title | [hamiltonian-fixed-points-below-stable-morse-number.pdf](../../../../preprints/Hamiltonian-Fixed-Points-Below-the-Stable-Morse-Number-in-Dimension-Twenty-Two-October-5-2026/hamiltonian-fixed-points-below-stable-morse-number.pdf) |
 | [`Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026`](../../../../preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/) | [254](../group-theory/254-classifying-spaces-and-geometric-obstructions-for-artin-groups.md) | prose | [paper.pdf](../../../../preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/paper.pdf) |
 | [`Infinitely-many-closed-geodesic-images-on-every-Riemannian-sphere-September-24-2026`](../../../../preprints/Infinitely-many-closed-geodesic-images-on-every-Riemannian-sphere-September-24-2026/) | [345](../differential-geometry/345-infinitely-many-closed-geodesics-on-spheres-and-three-manifolds.md) | prose | [paper.pdf](../../../../preprints/Infinitely-many-closed-geodesic-images-on-every-Riemannian-sphere-September-24-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026`](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/) | [336](../differential-geometry/336-spectral-scalar-curvature-and-codimension-two-width.md) | prose | [paper.pdf](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/paper.pdf) |
 | [`Sharpness-of-the-Cyclic-Integral-Floer-Bound-Below-the-Stable-Morse-Number-October-5-2026`](../../../../preprints/Sharpness-of-the-Cyclic-Integral-Floer-Bound-Below-the-Stable-Morse-Number-October-5-2026/) | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | prose + title | [sharp-cyclic-integral-floer-bound-below-stable-morse-number.pdf](../../../../preprints/Sharpness-of-the-Cyclic-Integral-Floer-Bound-Below-the-Stable-Morse-Number-October-5-2026/sharp-cyclic-integral-floer-bound-below-stable-morse-number.pdf) |
 | [`Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026`](../../../../preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/) | [336](../differential-geometry/336-spectral-scalar-curvature-and-codimension-two-width.md) | prose | [spectral-urysohn-three-manifolds.pdf](../../../../preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/spectral-urysohn-three-manifolds.pdf) |

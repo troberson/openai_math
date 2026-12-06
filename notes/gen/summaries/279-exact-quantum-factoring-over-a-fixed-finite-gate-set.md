@@ -145,10 +145,10 @@ naming a conjecture in the resolve form the ledger flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7004] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 279 at [S2:649] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7004] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 279 at [S2:649] |
 | S3 | [`preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/build/main.tex`](../../../preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/build/main.tex) | 75 | manuscript (single); title [S3:57], date [S3:59], abstract [S3:62–64] |
 | S4 | [`lean/docs/279.md`](../../../lean/docs/279.md) | 15 | scope note — links the manuscript [S4:5], the formalized scope at [S4:9], and its comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/ExactQuantumFactoring.lean`](../../../lean/ComparatorChallenges/ExactQuantumFactoring.lean) | 154 | comparator stub — `theorem exact_quantum_factoring` at [S5:149] with its `sorry` at [S5:150] (unregistered) |
 | S6 | [`lean/OAI/Computability/QuantumFactoring/Basic.lean`](../../../lean/OAI/Computability/QuantumFactoring/Basic.lean) | 151 | a file in the unregistered `lean/OAI/Computability/QuantumFactoring/` support tree (552 `.lean` files, zero `sorry`) |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=279`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=279`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -106,7 +106,7 @@ cardinal, construct a transitive model of the Partition Principle
 without Choice. The paper's stronger transitive-model preservation
 assertions are outside that selected construction [S4:11].
 
-The `main_results` entry [S8:1495–1497] names `OAI.PartitionPilot.Forcin
+The `main_results` entry [S8:1496–1497] names `OAI.PartitionPilot.Forcin
 g.TransitiveGround.exists_model_partitionPrinciple_without_choice` in
 `lean/OAI/SetTheory/PartitionPrinciple/Models/Separation.lean`. In the
 source, the theorem is stated at [S7:34] and closed. `grep` finds
@@ -154,12 +154,12 @@ resolution.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6071] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 244 at [S2:575] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6071] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 244 at [S2:575] |
 | S3 | [`preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/build/main.tex`](../../../preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/build/main.tex) | 67 | manuscript 1 of 1; title [S3:43], date [S3:45], abstract [S3:49–54] |
 | S4 | [`lean/docs/244.md`](../../../lean/docs/244.md) | 18 | scope note — the formalization's Scope at [S4:9–11] and its two comparator links at [S4:15–16] |
 | S5 | [`lean/ComparatorChallenges/PartitionPrinciple.lean`](../../../lean/ComparatorChallenges/PartitionPrinciple.lean) | 277 | comparator stub — the transitive-model target with its `sorry` |
 | S6 | [`lean/ComparatorChallenges/PartitionConsistency.lean`](../../../lean/ComparatorChallenges/PartitionConsistency.lean) | 324 | comparator stub — the relative-consistency target with its `sorry` |
 | S7 | [`lean/OAI/SetTheory/PartitionPrinciple/Models/Separation.lean`](../../../lean/OAI/SetTheory/PartitionPrinciple/Models/Separation.lean) | 51 | the formalized file — `exists_model_partitionPrinciple_without_choice` at [S7:34] |
-| S8 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.PartitionPilot.Forcing.TransitiveGround.exists_model_partitionPrinciple_without_choice`, at [S8:1495–1497] |
-| S9 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=244`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.PartitionPilot.Forcing.TransitiveGround.exists_model_partitionPrinciple_without_choice`, at [S8:1496–1497] |
+| S9 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=244`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

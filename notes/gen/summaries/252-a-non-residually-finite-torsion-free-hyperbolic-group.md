@@ -95,7 +95,7 @@ conclusion of the statement linked below" [S4:11] — the formalization
 covers only the non-residual-finiteness claim, not the nonlinearity over
 fields that the CONTENTS.md blurb also states.
 
-The `main_results` entry [S7:1747–1749] names `OAI.Release075.main` in
+The `main_results` entry [S7:1748–1749] names `OAI.Release075.main` in
 `lean/OAI/GroupTheory/Hyperbolic/Main.lean`. In the source, the theorem
 `main` is stated at [S6:7], asserting the existence of a torsion-free
 word-hyperbolic group that is not residually finite. `grep` finds
@@ -139,11 +139,11 @@ residual-finiteness question with "answering".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6235] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 252 at [S2:593] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6235] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 252 at [S2:593] |
 | S3 | [`preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/build/paper.tex`](../../../preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/build/paper.tex) | 105 | manuscript 1 of 1; title [S3:42], date [S3:44], abstract [S3:49] |
 | S4 | [`lean/docs/252.md`](../../../lean/docs/252.md) | 17 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/TorsionFreeHyperbolic.lean`](../../../lean/ComparatorChallenges/TorsionFreeHyperbolic.lean) | 43 | comparator stub — the non-residually-finite target with its `sorry` |
 | S6 | [`lean/OAI/GroupTheory/Hyperbolic/Main.lean`](../../../lean/OAI/GroupTheory/Hyperbolic/Main.lean) | 20 | the formalized file — `main` at [S6:7] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.Release075.main`, at [S7:1747–1749] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=252`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.Release075.main`, at [S7:1748–1749] |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=252`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

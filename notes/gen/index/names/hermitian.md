@@ -1,10 +1,10 @@
 # Name: hermitian
 
-86 families · subject name · 1 carried by a title or a declaration · 86 by prose · 0 by bibliography author
+87 families · subject name · 1 carried by a title or a declaration · 87 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 952 capitalized occurrences, 854 of them mid-sentence, 99 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 975 capitalized occurrences, 875 of them mid-sentence, 99 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 952 capitalized occurrences, 854 of them mid-sentence, 99 lowercas
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 86 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 87 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -107,6 +107,7 @@ Prose counts: 952 capitalized occurrences, 854 of them mid-sentence, 99 lowercas
 | [371](../partial-differential-equations/371-stable-blowup-for-a-defocusing-schrodinger-equation.md) | Stable blowup for a defocusing Schrödinger equation | — | — | — | — | yes | — |
 | [372](../partial-differential-equations/372-global-uniqueness-in-smooth-isotropic-elasticity.md) | Global uniqueness in smooth isotropic elasticity | — | — | — | — | yes | — |
 | [376](../partial-differential-equations/376-universal-computation-in-forced-navier-stokes-flows.md) | Universal computation in forced Navier--Stokes flows | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -181,6 +182,7 @@ Prose counts: 952 capitalized occurrences, 854 of them mid-sentence, 99 lowercas
 | [`Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026`](../../../../preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/) | [033](../algebraic-and-complex-geometry/033-campanas-orbifold-iitaka-conjecture-and-logarithmic-subadditivity.md) | prose | [paper.pdf](../../../../preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/paper.pdf) |
 | [`Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026`](../../../../preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/) | [265](../mathematical-physics/265-two-dimensional-gapped-area-law.md) | prose | [paper.pdf](../../../../preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/paper.pdf) |
 | [`Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026`](../../../../preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/) | [283](../mathematical-physics/283-polynomial-time-constant-error-unitary-synthesis-from-a-boolean-oracle.md) | prose | [paper.pdf](../../../../preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026`](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/) | [270](../mathematical-physics/270-threshold-and-positive-energy-bound-states-of-the-bfss-model.md) | prose | [positive-eigenvalues-relative-su2-bfss.pdf](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/positive-eigenvalues-relative-su2-bfss.pdf) |
 | [`Positively-curved-Einstein-four-manifolds-September-23-2026`](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/) | [348](../differential-geometry/348-nonnegatively-curved-einstein-four-manifolds-and-a-topological-gap.md) | prose | [paper.pdf](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/paper.pdf) |
 | [`Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026`](../../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/) | [350](../differential-geometry/350-yaus-nodal-conjecture-surfaces-and-counterexamples.md) | prose | [paper.pdf](../../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/paper.pdf) |
@@ -230,6 +232,7 @@ Prose counts: 952 capitalized occurrences, 854 of them mid-sentence, 99 lowercas
 | [`The-complete-Crouzeix-theorem-September-23-2026`](../../../../preprints/The-complete-Crouzeix-theorem-September-23-2026/) | [325](../functional-analysis/325-complete-crouzeix-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-complete-Crouzeix-theorem-September-23-2026/paper.pdf) |
 | [`The-entropy-photon-number-inequality-September-24-2026`](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/) | [273](../mathematical-physics/273-entropy-photon-number-inequality.md) | prose | [paper.pdf](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/paper.pdf) |
 | [`The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026`](../../../../preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/) | [044](../algebraic-and-complex-geometry/044-equivariant-cohomological-hikita-conjecture-for-quivers.md) | prose | [main.pdf](../../../../preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/main.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-free-uniform-spanning-forest-is-a-factor-of-IID-September-25-2026`](../../../../preprints/The-free-uniform-spanning-forest-is-a-factor-of-IID-September-25-2026/) | [231](../probability-and-statistical-mechanics/231-free-uniform-spanning-forest-is-a-factor-of-iid.md) | prose | [The-free-uniform-spanning-forest-is-a-factor-of-IID-September-25-2026.pdf](../../../../preprints/The-free-uniform-spanning-forest-is-a-factor-of-IID-September-25-2026/The-free-uniform-spanning-forest-is-a-factor-of-IID-September-25-2026.pdf) |
 | [`The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026`](../../../../preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/) | [082](../real-and-complex-analysis/082-maximal-and-variational-bounds-for-the-triangular-hilbert-transform.md) | prose | [paper.pdf](../../../../preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/paper.pdf) |
 | [`The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026`](../../../../preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/) | [266](../mathematical-physics/266-exactly-three-mutually-unbiased-bases-in-dimension-six.md) | prose | [The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026.pdf](../../../../preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026.pdf) |

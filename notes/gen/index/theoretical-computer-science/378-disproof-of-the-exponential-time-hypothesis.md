@@ -9,7 +9,7 @@
 | Comparator configs | 1 (1 with a `main_results` declaration) |
 | Reasoning trace | — |
 | Verification bundles | 0 |
-| Cited by / cites | 0 in · 0 out |
+| Cited by / cites | 4 in · 0 out |
 | Claim shapes | bound, uniform |
 | Topics | [complexity-theory](../topics/complexity-theory.md) · [algorithms](../topics/algorithms.md) |
 | Companion families | — |

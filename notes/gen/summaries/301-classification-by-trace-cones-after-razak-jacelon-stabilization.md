@@ -188,9 +188,9 @@ question, with the formalization covering its supporting lemma.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7464] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 301 at [S2:696] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7464] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 301 at [S2:696] |
 | S3 | [`preprints/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026/build/paper.tex`](../../../preprints/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026/build/paper.tex) | 36 | manuscript (root); title [S3:3], date [S3:5], abstract [S3:9–17] |
 | S4 | [`lean/docs/301.md`](../../../lean/docs/301.md) | 21 | scope note — Scope at [S4:9, S4:11, S4:13, S4:15] and the comparator link `TraceIdealTransportSupport.lean` |
 | S5 | [`lean/ComparatorChallenges/TraceIdealTransportSupport.lean`](../../../lean/ComparatorChallenges/TraceIdealTransportSupport.lean) | 237 | comparator stub (formalized target) — 237 lines, 17 `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=301`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=301`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

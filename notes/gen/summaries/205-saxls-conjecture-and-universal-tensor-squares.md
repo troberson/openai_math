@@ -247,8 +247,8 @@ The preprint states 42 theorem environments; the tree carries 2× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 205 at [S1:4682] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{205} at [S2:493] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 205 at [S1:4682] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{205} at [S2:493] |
 | S3 | [`preprints/Universal-Tensor-Squares-for-Symmetric-Groups-September-24-2026/build/main.tex`](../../../preprints/Universal-Tensor-Squares-for-Symmetric-Groups-September-24-2026/build/main.tex) | 108 | manuscript 1 of 2 (universal tensor squares); title [S3:51], date [S3:53], abstract [S3:56–58] |
 | S4 | [`preprints/A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026/build/paper.tex`](../../../preprints/A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026/build/paper.tex) | 68 | manuscript 2 of 2 (cyclic polytabloid proof of Saxl); title [S4:50], date [S4:52], abstract [S4:55–57] |
 | S5 | [`lean/docs/205.md`](../../../lean/docs/205.md) | 21 | the formalization scope note: the universal scope [S5:10], the Saxl scope [S5:12], the exclusion [S5:14], and the comparator table [S5:20–21] |

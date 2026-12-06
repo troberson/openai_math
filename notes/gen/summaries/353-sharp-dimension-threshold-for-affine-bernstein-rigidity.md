@@ -182,10 +182,10 @@ manuscript 1 [S3] as its accompanying paper; manuscript 2 [S4]
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8592] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 353 at [S2:806] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8592] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 353 at [S2:806] |
 | S3 | [`preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/build/main.tex`](../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/build/main.tex) | 235 | the `\documentclass` root (manuscript 1, rigidity) — title [S3:40–41], date [S3:43], abstract [S3:47–55] |
 | S4 | [`preprints/Smooth-Nonquadratic-Affine-Maximal-Graph-in-Dimension-Ten-October-5-2026/build/source/main.tex`](../../../preprints/Smooth-Nonquadratic-Affine-Maximal-Graph-in-Dimension-Ten-October-5-2026/build/source/main.tex) | 481 | the `\documentclass` root (manuscript 2, dimension-ten counterexample) — title [S4:18], date [S4:20], abstract [S4:24–31] |
 | S5 | [`lean/docs/353.md`](../../../lean/docs/353.md) | 17 | scope note — Scope at [S5:9], exclusion at [S5:11], comparator link at [S5:17] |
 | S6 | [`lean/ComparatorChallenges/AffineBernstein.lean`](../../../lean/ComparatorChallenges/AffineBernstein.lean) | 94 | comparator stub — 94 lines, `theorem affine_bernstein` [S6:73], `sorry` [S6:88] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=353`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=353`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -138,7 +138,7 @@ The two `main_results` entries [S12] name
 `OAI.HarmonicArtin.salvetti_cover_contractible` in `lean/OAI/Topology/Ar
 tinGroups/Realizations/SalvettiCoverContractible.lean` ([S12:1300–1301])
 and `OAI.ArtinCAT0.main` in `lean/OAI/GroupTheory/ArtinCAT0/Main.lean`
-([S12:1004–1005]). In the first, the theorem
+([S12:1004]). In the first, the theorem
 `salvetti_cover_contractible` is stated and closed at [S10:11]. In the
 second, the theorem `main` is stated at [S11:53]. `grep` finds **zero**
 `sorry` in the whole `lean/OAI/Topology/ArtinGroups/` tree and the
@@ -187,8 +187,8 @@ the Artin $`K(\pi,1)`$ conjecture with "proving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6267] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 254 at [S2:597] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6267] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 254 at [S2:597] |
 | S3 | [`preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/build/main.tex`](../../../preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/build/main.tex) | 67 | manuscript 1 of 3 (Artin K(pi,1)); title [S3:41], date [S3:43], abstract [S3:47–49] |
 | S4 | [`preprints/An-Artin-group-with-no-geometric-CAT-0-action-September-23-2026/build/main.tex`](../../../preprints/An-Artin-group-with-no-geometric-CAT-0-action-September-23-2026/build/main.tex) | 22 | manuscript 2 of 3 (no CAT(0) action); title [S4:3], date [S4:5], abstract [S4:9–11] |
 | S5 | [`preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/build/paper.tex`](../../../preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/build/paper.tex) | 72 | manuscript 3 of 3 (parabolic intersections); title [S5:45], date [S5:47], abstract [S5:52–54] |
@@ -198,5 +198,5 @@ the Artin $`K(\pi,1)`$ conjecture with "proving".
 | S9 | [`lean/ComparatorChallenges/ArtinParabolicIntersections.lean`](../../../lean/ComparatorChallenges/ArtinParabolicIntersections.lean) | 129 | comparator stub — the parabolic intersection target with its four `sorry` |
 | S10 | [`lean/OAI/Topology/ArtinGroups/Realizations/SalvettiCoverContractible.lean`](../../../lean/OAI/Topology/ArtinGroups/Realizations/SalvettiCoverContractible.lean) | 21 | the formalized file — `salvetti_cover_contractible` at [S10:11] |
 | S11 | [`lean/OAI/GroupTheory/ArtinCAT0/Main.lean`](../../../lean/OAI/GroupTheory/ArtinCAT0/Main.lean) | 64 | the formalized file — `main` at [S11:53] |
-| S12 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the two `main_results` entries, at [S12:1004–1005] (ArtinCAT0) and [S12:1300–1301] (HarmonicArtin) |
-| S13 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=254`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S12 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the two `main_results` entries, at [S12:1004] (ArtinCAT0) and [S12:1300–1301] (HarmonicArtin) |
+| S13 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=254`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

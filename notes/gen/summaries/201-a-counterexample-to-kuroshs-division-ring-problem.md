@@ -141,6 +141,6 @@ family. The proof rests solely on the manuscript
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 201 at [S1:4609] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{201} at [S2:485] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 201 at [S1:4609] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{201} at [S2:485] |
 | S3 | [`preprints/A-Counterexample-to-Kuroshs-Division-Ring-Problem-September-23-2026/build/main.tex`](../../../preprints/A-Counterexample-to-Kuroshs-Division-Ring-Problem-September-23-2026/build/main.tex) | 34 | the single manuscript root; title [S3:6], date [S3:8], abstract [S3:12–15] |

@@ -183,11 +183,11 @@ conjecture with "resolving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6679] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 266 at [S2:623] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6679] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 266 at [S2:623] |
 | S3 | [`preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/build/paper.tex`](../../../preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/build/paper.tex) | 79 | manuscript 1 of 2 (the maximum number of MUBs); title [S3:49], date [S3:51], abstract [S3:55–61] |
 | S4 | [`preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/build/paper.tex`](../../../preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/build/paper.tex) | 278 | manuscript 2 of 2 (Fourier certificates); title [S4:4], date [S4:6], abstract [S4:11–19] |
 | S5 | [`lean/docs/266.md`](../../../lean/docs/266.md) | 23 | scope note — links both manuscripts [S5:5–6], the formalized scope at [S5:10], the explicit upper-bound exclusion at [S5:12], the cube-fiber cancellation lemma at [S5:14], and its two comparator links at [S5:20–22] |
 | S6 | [`lean/ComparatorChallenges/MUBSix.lean`](../../../lean/ComparatorChallenges/MUBSix.lean) | 66 | comparator stub — `fourier_and_family_bound` at [S6:56] with its `sorry` at [S6:60] (unregistered) |
 | S7 | [`lean/ComparatorChallenges/HadamardCubeFiber.lean`](../../../lean/ComparatorChallenges/HadamardCubeFiber.lean) | 37 | comparator stub — the cube-fiber cancellation target with its `sorry` at [S7:33] (unregistered) |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=266`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=266`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

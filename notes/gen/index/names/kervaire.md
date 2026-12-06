@@ -1,10 +1,10 @@
 # Name: kervaire
 
-4 families · subject name · 2 carried by a title or a declaration · 4 by prose · 1 by bibliography author
+5 families · subject name · 2 carried by a title or a declaration · 5 by prose · 1 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 65 capitalized occurrences, 52 of them mid-sentence, 4 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 67 capitalized occurrences, 53 of them mid-sentence, 4 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 65 capitalized occurrences, 52 of them mid-sentence, 4 lowercase. 
 | `M` — Manuscript title | title | 2 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 4 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 5 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 1 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -25,6 +25,7 @@ Prose counts: 65 capitalized occurrences, 52 of them mid-sentence, 4 lowercase. 
 | [309](../topology/309-kervaire-invariant-problem-at-the-prime-three.md) | The Kervaire invariant problem at the prime three | yes | yes | yes | — | yes | — |
 | [314](../topology/314-chromatic-smith-fixed-point-problem-for-finite-p-groups.md) | The chromatic Smith fixed-point problem for finite $p$-groups | — | — | — | — | yes | — |
 | [316](../topology/316-curtiss-conjecture.md) | Curtis’s conjecture | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -35,6 +36,7 @@ Prose counts: 65 capitalized occurrences, 52 of them mid-sentence, 4 lowercase. 
 | [`The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026`](../../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/) | [309](../topology/309-kervaire-invariant-problem-at-the-prime-three.md) | prose + title | [paper.pdf](../../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/paper.pdf) |
 | [`The-Kervaire-Theorem-for-Groups-September-24-2026`](../../../../preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/) | [256](../group-theory/256-howies-conjecture-on-equations-over-groups.md) | prose + title | [The-Kervaire-Theorem-for-Groups-September-24-2026.pdf](../../../../preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/The-Kervaire-Theorem-for-Groups-September-24-2026.pdf) |
 | [`The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026`](../../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/) | [316](../topology/316-curtiss-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/paper.pdf) |
+| [`The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026`](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf) |
 
 `title` means the name is in the manuscript directory name; `prose` means it appears capitalized in that manuscript's body text with its bibliography stripped. A `prose`-only row is a citation.
 

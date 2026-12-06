@@ -269,8 +269,8 @@ The preprint states 40 theorem environments; the tree carries 2× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 207 at [S1:4732] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{207} at [S2:497] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 207 at [S1:4732] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{207} at [S2:497] |
 | S3 | [`preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/build/main.tex`](../../../preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/build/main.tex) | 27 | manuscript 1 of 2 (l1-Bass); title [S3:6], date [S3:8], abstract [S3:13–16] |
 | S4 | [`preprints/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026/build/main.tex`](../../../preprints/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026/build/main.tex) | 63 | manuscript 2 of 2 (complex Bass trace); title [S4:38], date [S4:40], abstract [S4:44–50] |
 | S5 | [`lean/docs/207.md`](../../../lean/docs/207.md) | 18 | the formalization scope note: the trace-vanishing scope [S5:9], the torsion-free/Kaplansky scope [S5:11], and the comparator table [S5:17–18] |

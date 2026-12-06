@@ -1,10 +1,10 @@
 # Name: hermite
 
-21 families · subject name · 3 carried by a title or a declaration · 21 by prose · 0 by bibliography author
+23 families · subject name · 4 carried by a title or a declaration · 23 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 111 capitalized occurrences, 97 of them mid-sentence, 36 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 113 capitalized occurrences, 98 of them mid-sentence, 38 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -12,9 +12,9 @@ Prose counts: 111 capitalized occurrences, 97 of them mid-sentence, 36 lowercase
 |---|---|---|---|
 | `F` — Family title | title | 0 | The release named the family after it — the strongest subject evidence there is. |
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
-| `E` — Theorem title | title | 3 | A statement environment carries it in its optional title, so a theorem is named for it. |
+| `E` — Theorem title | title | 4 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 21 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 23 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -42,6 +42,8 @@ Prose counts: 111 capitalized occurrences, 97 of them mid-sentence, 36 lowercase
 | [298](../operator-algebras/298-a-counterexample-to-voiculescus-free-entropy-equality-conjecture.md) | A counterexample to Voiculescu’s free-entropy equality conjecture | — | — | — | — | yes | — |
 | [351](../differential-geometry/351-scalar-curvature-detects-four-dimensional-ricci-flow-singularities.md) | Scalar curvature detects four-dimensional Ricci-flow singularities | — | — | — | — | yes | — |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | — | — | yes | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | yes | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -72,7 +74,9 @@ Prose counts: 111 capitalized occurrences, 97 of them mid-sentence, 36 lowercase
 | [`The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026`](../../../../preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/) | [087](../convex-and-metric-geometry/087-mahler-conjectures-and-symplectic-width.md) | prose | [paper.pdf](../../../../preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/paper.pdf) |
 | [`The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026`](../../../../preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/) | [002](../number-theory/002-full-birch-swinnerton-dyer-formula-in-selmer-coranks-zero-and-one.md) | prose | [main.pdf](../../../../preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf) |
 | [`The-Selmer-converse-for-elliptic-curves-at-every-prime-September-24-2026`](../../../../preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-September-24-2026/) | — | prose | — |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-irrationality-exponent-of-pi-is-2-September-24-2026`](../../../../preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/) | [017](../number-theory/017-irrationality-exponent-of-is-2.md) | prose | [paper.pdf](../../../../preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf) |
+| [`The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026`](../../../../preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf) |
 
 `title` means the name is in the manuscript directory name; `prose` means it appears capitalized in that manuscript's body text with its bibliography stripped. A `prose`-only row is a citation.
 
@@ -87,6 +91,7 @@ Up to 8 of the statement-environment titles that carry the name, verbatim with a
 | Family | Environment title |
 |---|---|
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Tapered Hermite recovery |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Full-rate Hermite repair |
 | [093](../convex-and-metric-geometry/093-dimension-free-logarithmic-sobolev-inequality-for-subgaussian-log-concave-measures.md) | Hermite expansion of the stationary evolution |
 | [227](../probability-and-statistical-mechanics/227-dynamical-phase-transition-in-the-sherrington-kirkpatrick-model.md) | Hermite resolvent estimates |
 

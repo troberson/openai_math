@@ -1,10 +1,10 @@
 # Name: ramsey
 
-19 families · subject name · 5 carried by a title or a declaration · 18 by prose · 8 by bibliography author
+20 families · subject name · 5 carried by a title or a declaration · 19 by prose · 8 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 163 capitalized occurrences, 142 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 164 capitalized occurrences, 143 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 163 capitalized occurrences, 142 of them mid-sentence, 5 lowercase
 | `M` — Manuscript title | title | 4 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 18 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 19 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 8 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -40,6 +40,7 @@ Prose counts: 163 capitalized occurrences, 142 of them mid-sentence, 5 lowercase
 | [248](../group-theory/248-thompsons-group-f-is-nonamenable.md) | Thompson's group $F$ is nonamenable | — | — | — | — | yes | — |
 | [323](../functional-analysis/323-relative-independence-of-the-separable-quotient-problem.md) | Relative independence of the separable quotient problem | — | — | — | — | yes | — |
 | [327](../functional-analysis/327-markov-type-characterizes-superreflexivity.md) | Markov type characterizes superreflexivity | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -50,6 +51,7 @@ Prose counts: 163 capitalized occurrences, 142 of them mid-sentence, 5 lowercase
 | [`A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026`](../../../../preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026/) | [172](../combinatorics/172-classification-of-finite-euclidean-ramsey-configurations.md) | prose + title | [paper.pdf](../../../../preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026/paper.pdf) |
 | [`A-pointwise-2-converse-for-elliptic-curves-with-rational-two-torsion-October-7-2026`](../../../../preprints/A-pointwise-2-converse-for-elliptic-curves-with-rational-two-torsion-October-7-2026/) | [004](../number-theory/004-hilberts-tenth-problem-over-q.md) | prose | [paper.pdf](../../../../preprints/A-pointwise-2-converse-for-elliptic-curves-with-rational-two-torsion-October-7-2026/paper.pdf) |
 | [`A-pointwise-2-converse-for-elliptic-curves-with-rational-two-torsion-September-24-2026`](../../../../preprints/A-pointwise-2-converse-for-elliptic-curves-with-rational-two-torsion-September-24-2026/) | — | prose | — |
+| [`Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026`](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf) |
 | [`Constant-factor-hardness-of-directed-feedback-vertex-set-September-23-2026`](../../../../preprints/Constant-factor-hardness-of-directed-feedback-vertex-set-September-23-2026/) | [102](../theoretical-computer-science/102-unique-games-conjecture-and-optimal-approximation-thresholds.md) | prose | [paper.pdf](../../../../preprints/Constant-factor-hardness-of-directed-feedback-vertex-set-September-23-2026/paper.pdf) |
 | [`Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026`](../../../../preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/) | [079](../real-and-complex-analysis/079-local-smoothing-for-the-euclidean-wave-equation.md) | prose | [paper.pdf](../../../../preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/paper.pdf) |
 | [`Cycle-clique-Ramsey-numbers-September-25-2026`](../../../../preprints/Cycle-clique-Ramsey-numbers-September-25-2026/) | [189](../combinatorics/189-exact-cycle-clique-ramsey-numbers.md) | prose + title | [Cycle-clique-Ramsey-numbers-September-25-2026.pdf](../../../../preprints/Cycle-clique-Ramsey-numbers-September-25-2026/Cycle-clique-Ramsey-numbers-September-25-2026.pdf) |

@@ -185,7 +185,7 @@ reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 025 at line 634) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 025 at line 634) |
 | S2 | [`preprints/Short-Egyptian-fractions-September-25-2026/build/main.tex`](../../../preprints/Short-Egyptian-fractions-September-25-2026/build/main.tex) | 62 | Main file: abstract, section inputs |
 | S3 | [`preprints/Short-Egyptian-fractions-September-25-2026/build/introduction.tex`](../../../preprints/Short-Egyptian-fractions-September-25-2026/build/introduction.tex) | 242 | Main theorem (double-log worst-case length) |
 | S4 | [`lean/docs/025.md`](../../../lean/docs/025.md) | 18 | Scope note |
@@ -194,7 +194,7 @@ reasoning trace.
 | S7 | [`lean/OAI/NumberTheory/EgyptianFractions/Main.lean`](../../../lean/OAI/NumberTheory/EgyptianFractions/Main.lean) | 135 | Proved version in the Lean tree (3 declarations, 0 sorry) |
 | S8 | [`preprints/Short-Egyptian-fractions-September-25-2026/build/references.bib`](../../../preprints/Short-Egyptian-fractions-September-25-2026/build/references.bib) | 249 | Bibliography |
 | S9 | [`preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf`](../../../preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf) | 14975 | Compiled manuscript |
-| S10 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 025 at line 126) |
+| S10 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 025 at line 126) |
 
 ## Bibliography
 

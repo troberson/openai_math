@@ -135,14 +135,14 @@ The shape flags are empty (no `resolution` tag fires), and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5229] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 221 at [S2:527] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5229] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 221 at [S2:527] |
 | S3 | [`preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/build/main.tex`](../../../preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/build/main.tex) | 75 | the manuscript; title [S3:49], date [S3:51], abstract [S3:54–60] |
 | S4 | [`preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf`](../../../preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf) | 14733 | the manuscript as shipped |
 | S5 | [`lean/docs/221.md`](../../../lean/docs/221.md) | 15 | scope note — the formalization's Scope at [S5:9] and its comparator link at [S5:15] |
 | S6 | [`lean/ComparatorChallenges/DilutedSpin.lean`](../../../lean/ComparatorChallenges/DilutedSpin.lean) | 154 | the comparator stub — `mezard_parisi` at [S6:148–150] with its `sorry` at [S6:150] |
 | S7 | [`reasoning_traces/mezard-parisi-formula.tex`](../../../reasoning_traces/mezard-parisi-formula.tex) | 211 | the published reasoning trace (LaTeX source); the PDF is `mezard-parisi-formula.pdf` |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=221`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=221`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
 
 ## Bibliography
 

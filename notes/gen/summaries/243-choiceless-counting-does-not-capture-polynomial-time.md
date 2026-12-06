@@ -132,7 +132,7 @@ separately scoped [S5:12]: one fixed sentence with exactly one
 witnessed-choice occurrence gives a Boolean answer on every finite input
 that no original-formalism sentence defines.
 
-The `main_results` entry [S9:1087–1089] names `OAI.CPTSeparation.main`
+The `main_results` entry [S9:1088–1089] names `OAI.CPTSeparation.main`
 in `lean/OAI/ModelTheory/Choiceless/Separation.lean`. In the source, the
 theorem is stated as a conjunction of three facts — isomorphism
 invariance, polynomial-time decidability, and non-definability in the
@@ -186,13 +186,13 @@ no reasoning trace. The shape flags are `uniform`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6046] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 243 at [S2:573] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6046] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 243 at [S2:573] |
 | S3 | [`preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026/build/main.tex`](../../../preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026/build/main.tex) | 55 | manuscript 1 of 2 (noncapture); title [S3:30], date [S3:32], abstract [S3:36–40] |
 | S4 | [`preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/build/main.tex`](../../../preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/build/main.tex) | 84 | manuscript 2 of 2 (witnessed choice); title [S4:58–59], date [S4:61], abstract [S4:65–68] |
 | S5 | [`lean/docs/243.md`](../../../lean/docs/243.md) | 19 | scope note — the CPT-separation scope at [S5:10] and the witnessed-choice scope at [S5:12] |
 | S6 | [`lean/ComparatorChallenges/ChoicelessPolynomialTime.lean`](../../../lean/ComparatorChallenges/ChoicelessPolynomialTime.lean) | 560 | comparator stub — the noncapture target with its `sorry` |
 | S7 | [`lean/ComparatorChallenges/WitnessedChoice.lean`](../../../lean/ComparatorChallenges/WitnessedChoice.lean) | 474 | comparator stub — the witnessed-choice target with its `sorry` |
 | S8 | [`lean/OAI/ModelTheory/Choiceless/Separation.lean`](../../../lean/OAI/ModelTheory/Choiceless/Separation.lean) | 28 | the formalized file — `CPTSeparation.main` proved |
-| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.CPTSeparation.main`, at [S9:1087–1089] |
-| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=243`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.CPTSeparation.main`, at [S9:1088–1089] |
+| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=243`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -1,10 +1,10 @@
 # Name: yau
 
-37 families · subject name · 6 carried by a title or a declaration · 34 by prose · 24 by bibliography author
+38 families · subject name · 6 carried by a title or a declaration · 35 by prose · 24 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 366 capitalized occurrences, 299 of them mid-sentence, 16 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 374 capitalized occurrences, 303 of them mid-sentence, 16 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 366 capitalized occurrences, 299 of them mid-sentence, 16 lowercas
 | `M` — Manuscript title | title | 2 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 34 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 35 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 24 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -58,6 +58,7 @@ Prose counts: 366 capitalized occurrences, 299 of them mid-sentence, 16 lowercas
 | [359](../differential-geometry/359-negative-kahler-curvature-without-bounded-holomorphic-coordinates.md) | Negative Kähler curvature without bounded holomorphic coordinates | — | — | — | — | yes | yes |
 | [361](../differential-geometry/361-counterexamples-to-yaus-harmonic-dimension-bound.md) | Counterexamples to Yau's harmonic dimension bound | yes | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | yes |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -100,6 +101,7 @@ Prose counts: 366 capitalized occurrences, 299 of them mid-sentence, 16 lowercas
 | [`Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-4-2026`](../../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-4-2026/) | — | prose | — |
 | [`Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026`](../../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/) | [036](../algebraic-and-complex-geometry/036-numerical-semiampleness-and-generalized-minimal-models.md) | prose | [numerical-generalized-abundance.pdf](../../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/numerical-generalized-abundance.pdf) |
 | [`One-sided-negative-sectional-curvature-and-the-holomorphic-Liouville-property-September-25-2026`](../../../../preprints/One-sided-negative-sectional-curvature-and-the-holomorphic-Liouville-property-September-25-2026/) | [359](../differential-geometry/359-negative-kahler-curvature-without-bounded-holomorphic-coordinates.md) | prose | [paper.pdf](../../../../preprints/One-sided-negative-sectional-curvature-and-the-holomorphic-Liouville-property-September-25-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026`](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/) | [336](../differential-geometry/336-spectral-scalar-curvature-and-codimension-two-width.md) | prose | [paper.pdf](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/paper.pdf) |
 | [`Positive-scalar-curvature-forces-rational-inessentiality-September-23-2026`](../../../../preprints/Positive-scalar-curvature-forces-rational-inessentiality-September-23-2026/) | [335](../differential-geometry/335-gromovs-integral-scalar-curvature-inequality.md) | prose | [paper.pdf](../../../../preprints/Positive-scalar-curvature-forces-rational-inessentiality-September-23-2026/paper.pdf) |
 | [`Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026`](../../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/) | [350](../differential-geometry/350-yaus-nodal-conjecture-surfaces-and-counterexamples.md) | prose | [paper.pdf](../../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/paper.pdf) |
@@ -111,6 +113,7 @@ Prose counts: 366 capitalized occurrences, 299 of them mid-sentence, 16 lowercas
 | [`Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026`](../../../../preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/) | [336](../differential-geometry/336-spectral-scalar-curvature-and-codimension-two-width.md) | prose | [spectral-urysohn-three-manifolds.pdf](../../../../preprints/Spectral-scalar-curvature-and-Urysohn-width-in-dimension-three-October-5-2026/spectral-urysohn-three-manifolds.pdf) |
 | [`The-Solomon-Yau-least-volume-theorem-September-23-2026`](../../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/) | [349](../differential-geometry/349-solomon-yau-least-volume-conjecture.md) | prose + title | [paper.pdf](../../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/paper.pdf) |
 | [`The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026`](../../../../preprints/The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026/) | [041](../algebraic-and-complex-geometry/041-hyperkahler-syz-and-projective-space-bases.md) | prose | [main.pdf](../../../../preprints/The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026/main.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-normalized-volume-gap-in-dimension-four-September-24-2026`](../../../../preprints/The-normalized-volume-gap-in-dimension-four-September-24-2026/) | [037](../algebraic-and-complex-geometry/037-sharp-ordinary-double-point-volume-gap.md) | prose | [paper.pdf](../../../../preprints/The-normalized-volume-gap-in-dimension-four-September-24-2026/paper.pdf) |
 | [`The-ordinary-double-point-gap-in-every-dimension-September-24-2026`](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/) | [037](../algebraic-and-complex-geometry/037-sharp-ordinary-double-point-volume-gap.md) | prose | [paper.pdf](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/paper.pdf) |
 | [`The-spacetime-Penrose-inequality-and-enclosing-area-September-27-2026`](../../../../preprints/The-spacetime-Penrose-inequality-and-enclosing-area-September-27-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/The-spacetime-Penrose-inequality-and-enclosing-area-September-27-2026/paper.pdf) |

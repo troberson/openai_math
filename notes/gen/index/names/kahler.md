@@ -1,10 +1,10 @@
 # Name: kahler
 
-38 families · subject name · 12 carried by a title or a declaration · 38 by prose · 0 by bibliography author
+39 families · subject name · 12 carried by a title or a declaration · 39 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 3221 capitalized occurrences, 2995 of them mid-sentence, 14 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 3248 capitalized occurrences, 3020 of them mid-sentence, 14 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 3221 capitalized occurrences, 2995 of them mid-sentence, 14 lowerc
 | `M` — Manuscript title | title | 9 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 7 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 38 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 39 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -59,6 +59,7 @@ Prose counts: 3221 capitalized occurrences, 2995 of them mid-sentence, 14 lowerc
 | [351](../differential-geometry/351-scalar-curvature-detects-four-dimensional-ricci-flow-singularities.md) | Scalar curvature detects four-dimensional Ricci-flow singularities | — | — | — | — | yes | — |
 | [352](../differential-geometry/352-finite-time-singularity-of-calabi-flow.md) | Finite-time singularity of Calabi flow | — | — | — | — | yes | — |
 | [359](../differential-geometry/359-negative-kahler-curvature-without-bounded-holomorphic-coordinates.md) | Negative Kähler curvature without bounded holomorphic coordinates | yes | yes | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -126,6 +127,7 @@ Prose counts: 3221 capitalized occurrences, 2995 of them mid-sentence, 14 lowerc
 | [`The-Singer-conjecture-in-dimension-four-September-25-2026`](../../../../preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/) | [315](../topology/315-four-dimensional-singer-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/paper.pdf) |
 | [`The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026`](../../../../preprints/The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026/) | [041](../algebraic-and-complex-geometry/041-hyperkahler-syz-and-projective-space-bases.md) | prose | [main.pdf](../../../../preprints/The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026/main.pdf) |
 | [`The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026`](../../../../preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/) | [057](../algebraic-and-complex-geometry/057-campanas-abelianity-conjecture-and-special-varieties.md) | prose + title | [paper.pdf](../../../../preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-normalized-volume-gap-in-dimension-four-September-24-2026`](../../../../preprints/The-normalized-volume-gap-in-dimension-four-September-24-2026/) | [037](../algebraic-and-complex-geometry/037-sharp-ordinary-double-point-volume-gap.md) | prose | [paper.pdf](../../../../preprints/The-normalized-volume-gap-in-dimension-four-September-24-2026/paper.pdf) |
 | [`The-ordinary-double-point-gap-in-every-dimension-September-24-2026`](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/) | [037](../algebraic-and-complex-geometry/037-sharp-ordinary-double-point-volume-gap.md) | prose | [paper.pdf](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/paper.pdf) |
 | [`The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026`](../../../../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/) | [032](../algebraic-and-complex-geometry/032-rational-hodge-conjecture-for-cm-abelian-varieties.md) | prose | [paper.pdf](../../../../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf) |

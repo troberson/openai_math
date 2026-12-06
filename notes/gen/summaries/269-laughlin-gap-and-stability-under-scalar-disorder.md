@@ -166,7 +166,7 @@ $`\gamma_*
 = 4616733319001/10^{14} > 1/25`$,
 independently of particle number [S5:14].
 
-The `main_results` entry [S11:1395–1397] names
+The `main_results` entry [S11:1396–1397] names
 `OAI.Laughlin.mainTarget_proved` in
 `lean/OAI/Analysis/Laughlin/Main.lean`, where the theorem
 `mainTarget_proved` is stated and closed at [S10:19]. `grep` finds
@@ -217,8 +217,8 @@ fermionic Laughlin spectral-gap conjecture with "Proves".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6781] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 269 at [S2:629] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6781] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 269 at [S2:629] |
 | S3 | [`preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/paper.tex`](../../../preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/paper.tex) | 50 | manuscript 1 of 2 (uniform stability under scalar disorder); title [S3:22], date [S3:24], abstract [S3:27–37] |
 | S4 | [`preprints/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026/build/main.tex`](../../../preprints/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026/build/main.tex) | 109 | manuscript 2 of 2 (Fock-space inequality); title [S4:80], date [S4:82], abstract [S4:89–97] |
 | S5 | [`lean/docs/269.md`](../../../lean/docs/269.md) | 25 | scope note — links both manuscripts [S5:5–6], the unperturbed gap scope at [S5:10], the scope exclusion at [S5:12], the finite spherical bound and Fock inequality at [S5:14], and its four comparator links at [S5:22–25] |
@@ -227,5 +227,5 @@ fermionic Laughlin spectral-gap conjecture with "Proves".
 | S8 | [`lean/ComparatorChallenges/LaughlinFock.lean`](../../../lean/ComparatorChallenges/LaughlinFock.lean) | 66 | comparator stub — `thm_fock` at [S8:58] with its `sorry` (unregistered) |
 | S9 | [`lean/ComparatorChallenges/LaughlinPlanar.lean`](../../../lean/ComparatorChallenges/LaughlinPlanar.lean) | 82 | comparator stub — `planar_gap` at [S9:76] with its `sorry` (unregistered) |
 | S10 | [`lean/OAI/Analysis/Laughlin/Main.lean`](../../../lean/OAI/Analysis/Laughlin/Main.lean) | 46 | the formalized file — `mainTarget_proved` at [S10:19] |
-| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.Laughlin.mainTarget_proved`, at [S11:1395–1397] |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=269`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.Laughlin.mainTarget_proved`, at [S11:1396–1397] |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=269`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

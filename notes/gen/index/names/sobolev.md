@@ -1,10 +1,10 @@
 # Name: sobolev
 
-76 families · subject name · 16 carried by a title or a declaration · 76 by prose · 0 by bibliography author
+77 families · subject name · 16 carried by a title or a declaration · 77 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 1129 capitalized occurrences, 978 of them mid-sentence, 185 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 1160 capitalized occurrences, 1006 of them mid-sentence, 185 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 1129 capitalized occurrences, 978 of them mid-sentence, 185 lowerc
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 14 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 76 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 77 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -97,6 +97,7 @@ Prose counts: 1129 capitalized occurrences, 978 of them mid-sentence, 185 lowerc
 | [372](../partial-differential-equations/372-global-uniqueness-in-smooth-isotropic-elasticity.md) | Global uniqueness in smooth isotropic elasticity | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
 | [376](../partial-differential-equations/376-universal-computation-in-forced-navier-stokes-flows.md) | Universal computation in forced Navier--Stokes flows | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -178,6 +179,7 @@ Prose counts: 1129 capitalized occurrences, 978 of them mid-sentence, 185 lowerc
 | [`Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026`](../../../../preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/) | [363](../partial-differential-equations/363-boltzmann-nonuniqueness-with-exact-local-conservation.md) | prose | [paper.pdf](../../../../preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/paper.pdf) |
 | [`Path-selection-and-an-elliptic-inequality-on-degenerating-Ricci-flat-trees-September-24-2026`](../../../../preprints/Path-selection-and-an-elliptic-inequality-on-degenerating-Ricci-flat-trees-September-24-2026/) | [351](../differential-geometry/351-scalar-curvature-detects-four-dimensional-ricci-flow-singularities.md) | prose | [paper.pdf](../../../../preprints/Path-selection-and-an-elliptic-inequality-on-degenerating-Ricci-flat-trees-September-24-2026/paper.pdf) |
 | [`Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026`](../../../../preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/) | [088](../convex-and-metric-geometry/088-pettys-projection-volume-conjecture-and-simplex-counterexamples.md) | prose | [paper.pdf](../../../../preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026`](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/) | [336](../differential-geometry/336-spectral-scalar-curvature-and-codimension-two-width.md) | prose | [paper.pdf](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/paper.pdf) |
 | [`Positively-curved-Einstein-four-manifolds-September-23-2026`](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/) | [348](../differential-geometry/348-nonnegatively-curved-einstein-four-manifolds-and-a-topological-gap.md) | prose | [paper.pdf](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/paper.pdf) |
 | [`Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026`](../../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/) | [350](../differential-geometry/350-yaus-nodal-conjecture-surfaces-and-counterexamples.md) | prose | [paper.pdf](../../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/paper.pdf) |
@@ -223,6 +225,7 @@ Prose counts: 1129 capitalized occurrences, 978 of them mid-sentence, 185 lowerc
 | [`The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026`](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/) | [367](../partial-differential-equations/367-critical-dimension-for-the-one-phase-bernoulli-problem.md) | prose | [The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf) |
 | [`The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026`](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/paper.pdf) |
 | [`The-entropy-photon-number-inequality-September-24-2026`](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/) | [273](../mathematical-physics/273-entropy-photon-number-inequality.md) | prose | [paper.pdf](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026`](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/) | [233](../probability-and-statistical-mechanics/233-joint-critical-ashkin-teller-scaling-limit.md) | prose | [main.pdf](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/main.pdf) |
 | [`The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-September-25-2026`](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-September-25-2026/) | — | prose | — |
 | [`The-metric-Blaschke-theorem-September-23-2026`](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/) | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf) |

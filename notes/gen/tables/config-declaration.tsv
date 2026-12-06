@@ -1,6 +1,7 @@
 config	fam	declaration	file	module_dir
 AbhyankarSathaye	049	OAI.AbhyankarSathaye.exists_noncoordinate_polynomial	OAI/AlgebraicGeometry/AbhyankarSathaye/Counterexample.lean	OAI/AlgebraicGeometry/AbhyankarSathaye
 AmplitudeDamping	276	OAI.GAD.main	OAI/InformationTheory/AmplitudeDamping/Main.lean	OAI/InformationTheory/AmplitudeDamping
+ArithmeticHierarchy	379	OAI.Hierarchy.Valiant.strict_inclusions	OAI/Hierarchy/Strict.lean	OAI/Hierarchy
 ArnoldCounterexample	347	OAI.ArnoldCounterexample.main	OAI/Geometry/Arnold/Main.lean	OAI/Geometry/Arnold
 ArtinCAT0	254	OAI.ArtinCAT0.main	OAI/GroupTheory/ArtinCAT0/Main.lean	OAI/GroupTheory/ArtinCAT0
 AsymptoticallyMinimalLittlewood	076	OAI.AsymptoticallyMinimalLittlewood.main	OAI/Analysis/Littlewood/Main.lean	OAI/Analysis/Littlewood
@@ -60,7 +61,9 @@ EgyptianFractions	025	OAI.Problem337.prescribed_denominator_corollary	OAI/Number
 EntangledGames	277	OAI.ThresholdParallelRepetition.threshold_parallel_repetition	OAI/Probability/EntangledGames/Main.lean	OAI/Probability/EntangledGames
 EuclideanFiveColor	158	OAI.EuclideanFiveColor.no_proper_five_coloring	OAI/Geometry/PlaneColoring/Five.lean	OAI/Geometry/PlaneColoring
 EuclideanRamsey	172	OAI.EuclideanRamsey.classification	OAI/Combinatorics/EuclideanRamsey/Main.lean	OAI/Combinatorics/EuclideanRamsey
-ExactFourier	130	OAI.ExactFourier.main_theorem	OAI/Computability/FourierCircuit/Main.lean	OAI/Computability/FourierCircuit
+ExactFourier	130|379	OAI.ExactFourier.main_theorem	OAI/Computability/FourierCircuit/Main.lean	OAI/Computability/FourierCircuit
+ExactFourier	130|379	OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity	OAI/LinearAlgebra/FiniteFourier/BatchedTheorem.lean	OAI/LinearAlgebra/FiniteFourier
+ExactFourier	130|379	OAI.LinearAlgebra.FiniteFourier.fourierComplexity	OAI/LinearAlgebra/FiniteFourier/Main.lean	OAI/LinearAlgebra/FiniteFourier
 FactorGeneration	296	OAI.Generator.single_generation_of_II1_separable_predual	OAI/Analysis/FactorGeneration/Main.lean	OAI/Analysis/FactorGeneration
 FinitisticAsymmetry	198	OAI.LittleFinitistic.extreme_left_right_asymmetry	OAI/Algebra/FinitisticAsymmetry/Main.lean	OAI/Algebra/FinitisticAsymmetry
 ForestSpace	331	OAI.ForestSpace.main_theorem	OAI/Analysis/ForestSpace/Main.lean	OAI/Analysis/ForestSpace
@@ -80,6 +83,12 @@ HarmonicArtin	254	OAI.HarmonicArtin.salvetti_cover_contractible	OAI/Topology/Art
 HarmonicGrowth	361	OAI.HarmonicCounterexample.main	OAI/Geometry/HarmonicGrowth/Main.lean	OAI/Geometry/HarmonicGrowth
 HeckeSevenEighths	003	OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re	OAI/NumberTheory/DirichletL/Hecke/Nonvanishing.lean	OAI/NumberTheory/DirichletL/Hecke
 HenonEmden	370	OAI.HenonLaneEmden.main_nonexistence	OAI/Analysis/HenonEmden/Main.lean	OAI/Analysis/HenonEmden
+Hirsch	380	OAI.Geometry.Hirsch.graph_diameter_beats_polynomials	OAI/Geometry/Hirsch/Main.lean	OAI/Geometry/Hirsch
+Hirsch	380	OAI.Geometry.Hirsch.main	OAI/Geometry/Hirsch/Main.lean	OAI/Geometry/Hirsch
+Hirsch	380	OAI.Geometry.Hirsch.not_polynomialHirsch	OAI/Geometry/Hirsch/Main.lean	OAI/Geometry/Hirsch
+Hirsch	380	OAI.Geometry.Hirsch.superpolynomial_graph_diameter	OAI/Geometry/Hirsch/Main.lean	OAI/Geometry/Hirsch
+Hirsch	380	OAI.Geometry.Hirsch.theorem_1_1	OAI/Geometry/Hirsch/Main.lean	OAI/Geometry/Hirsch
+Hirsch	380	OAI.Geometry.Hirsch.theorem_1_2	OAI/Geometry/Hirsch/Main.lean	OAI/Geometry/Hirsch
 HoneycombBridgeMassSupport	237	OAI.CriticalHoneycomb.finiteBridgeMassEstimate	OAI/Combinatorics/HoneycombChords/BridgeMass.lean	OAI/Combinatorics/HoneycombChords
 HyperbolicCones	095	OAI.Paper256.main_result	OAI/Analysis/HyperbolicCones/Main.lean	OAI/Analysis/HyperbolicCones
 HyperbolicObstruction	257	OAI.HyperbolicObstruction.main	OAI/Geometry/HyperbolicGroups/Main.lean	OAI/Geometry/HyperbolicGroups
@@ -95,6 +104,8 @@ KaplanskyFinitelyPresented	197	OAI.KaplanskyCounterexample.finitelyPresented_cou
 KaplanskyQuasitrace	294	OAI.Kaplansky.kaplansky_quasitrace_counterexample	OAI/Analysis/Kaplansky/Main.lean	OAI/Analysis/Kaplansky
 Laughlin	269	OAI.Laughlin.mainTarget_proved	OAI/Analysis/Laughlin/Main.lean	OAI/Analysis/Laughlin
 LiebThirring	262	OAI.SharpLiebThirring.sharp_lieb_thirring	OAI/Analysis/LiebThirring/Main.lean	OAI/Analysis/LiebThirring
+LinearProgramming	380	OAI.Optimization.LinearProgramming.strongly_polynomial_feasibility	OAI/Optimization/LinearProgramming/Feasibility.lean	OAI/Optimization/LinearProgramming
+LinearProgramming	380	OAI.Optimization.LinearProgramming.strongly_polynomial_optimization	OAI/Optimization/LinearProgramming/Optimization.lean	OAI/Optimization/LinearProgramming
 LipschitzEquivalence	324	OAI.LipschitzCounterexample.main	OAI/Analysis/LipschitzEquivalence/Main.lean	OAI/Analysis/LipschitzEquivalence
 LittleFinitistic	198	OAI.LittleFinitistic.Main.exists_counterexample	OAI/Algebra/Finitistic/Main.lean	OAI/Algebra/Finitistic
 LocalSmoothing	079	OAI.Analysis.Fourier.LocalSmoothing.Comparator.bochner_riesz	OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean	OAI/Analysis/Fourier/LocalSmoothing
@@ -109,16 +120,20 @@ LogspaceEquality	103	OAI.ExactDerandomization.exact_logarithmic_space_derandomiz
 MahlerConjecture	087	OAI.SymmetricMahler.symmetric_mahler	OAI/Analysis/Mahler/MainTheorem.lean	OAI/Analysis/Mahler
 MarkovType	327	OAI.MarkovSuperreflexivity.hasNontrivialMarkovType_iff_hasEquivalentUCNorm	OAI/Analysis/MarkovType/Main.lean	OAI/Analysis/MarkovType
 MatchingEntropy	113	OAI.MatchingEntropy.entropy_main	OAI/Combinatorics/PerfectMatching/Main.lean	OAI/Combinatorics/PerfectMatching
-MatrixFields	107	OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant	OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean	OAI/LinearAlgebra/MatrixFields/Conclusions
-MatrixMultiplication	107	OAI.MatrixMultiplication.complex_alpha_gt_93_div_200	OAI/LinearAlgebra/MatrixMultiplication/Main.lean	OAI/LinearAlgebra/MatrixMultiplication
-MatrixMultiplication	107	OAI.MatrixMultiplication.complex_omega_le_nine_quarters	OAI/LinearAlgebra/MatrixMultiplication/Main.lean	OAI/LinearAlgebra/MatrixMultiplication
-MatrixMultiplication	107	OAI.MatrixMultiplication.complex_rectangular_omega_lt_523_div_250	OAI/LinearAlgebra/MatrixMultiplication/Main.lean	OAI/LinearAlgebra/MatrixMultiplication
+MatrixExponent	107|379	OAI.LinearAlgebra.SpectralBooks.dual_exponent	OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean	OAI/LinearAlgebra/SpectralBooks
+MatrixExponent	107|379	OAI.LinearAlgebra.SpectralBooks.rectangular_exponent	OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean	OAI/LinearAlgebra/SpectralBooks
+MatrixExponent	107|379	OAI.LinearAlgebra.SpectralBooks.square_exponent	OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean	OAI/LinearAlgebra/SpectralBooks
+MatrixFields		OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant	OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean	OAI/LinearAlgebra/MatrixFields/Conclusions
 MatrixRemoval	190	OAI.Problem348.no_polynomial_removal_bound	OAI/Combinatorics/MatrixRemoval/Main.lean	OAI/Combinatorics/MatrixRemoval
 MaximalSeshadriConstants	039	OAI.MaximalSeshadri.Geometry.maximalSeshadriConstants	OAI/AlgebraicGeometry/Seshadri/Main.lean	OAI/AlgebraicGeometry/Seshadri
 MemoryPrecision	140	OAI.MemoryPrecision.main	OAI/Probability/MemoryPrecision/Main.lean	OAI/Probability/MemoryPrecision
 MetricEntropyDuality	329	OAI.MetricEntropyDuality.exists_entropy_duality_counterexample_with_covers	OAI/Analysis/MetricEntropy/Main.lean	OAI/Analysis/MetricEntropy
 MidpointLenses	331	OAI.SegmentLenses.midpoint_lens_main	OAI/Analysis/SegmentLenses/Main.lean	OAI/Analysis/SegmentLenses
+MultitapeWeakETH	109|379	OAI.Computability.MultitapeWeakETH.main_of_weakETH	OAI/Computability/MultitapeWeakETH/Main.lean	OAI/Computability/MultitapeWeakETH
+MultitapeWeakETH	109|379	OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH	OAI/Computability/MultitapeWeakETH/NearRoot.lean	OAI/Computability/MultitapeWeakETH
 Nagata	039	OAI.Nagata.nagata_conjecture	OAI/AlgebraicGeometry/PlaneCurves/Nagata.lean	OAI/AlgebraicGeometry/PlaneCurves
+NearSquareRootMultiplication	109|379	OAI.Computability.IntegerMultiplication.sub_nlogn_integer_multiplication	OAI/Computability/IntegerMultiplication/Main.lean	OAI/Computability/IntegerMultiplication
+NearSquareRootMultiplication	109|379	OAI.Computability.NearSquareRoot.uniformIntegerMultiplication	OAI/Computability/NearSquareRoot/Main.lean	OAI/Computability/NearSquareRoot
 OddKaplansky	197	OAI.OddKaplansky.main_theorem	OAI/Algebra/OddKaplansky/Main.lean	OAI/Algebra/OddKaplansky
 OneTapeSpace	137	OAI.Fifths.Single.capped	OAI/Computability/SpaceSimulation/Main.lean	OAI/Computability/SpaceSimulation
 OneTapeSpace	137	OAI.Fifths.Single.unknown	OAI/Computability/SpaceSimulation/Main.lean	OAI/Computability/SpaceSimulation
@@ -164,6 +179,7 @@ SimpleAmenable	253	OAI.SimpleAmenable.main	OAI/GroupTheory/SimpleAmenable/Main.l
 SingleFold	242	OAI.SingleFold.main	OAI/NumberTheory/SingleFold/Main.lean	OAI/NumberTheory/SingleFold
 SingleLatticeCovering	092	OAI.SingleLatticeCovering.single_lattice_covering	OAI/Geometry/LatticeCovering/Main.lean	OAI/Geometry/LatticeCovering
 SingletonLoopMatching	113	OAI.LoopMatching.fullEndpoint	OAI/Computability/LoopMatching/Main.lean	OAI/Computability/LoopMatching
+SmoothPoincare	381	OAI.Geometry.SmoothPoincare.smooth_dimension_four_false	OAI/Geometry/SmoothPoincare.lean	OAI/Geometry
 SmoothYau	350	OAI.YauCounterexamples.sphere_three	OAI/Geometry/SmoothYau/SphereMetric/ThreeSphere.lean	OAI/Geometry/SmoothYau/SphereMetric
 SmoothYau	350	OAI.YauCounterexamples.sphere_two_torus_two	OAI/Geometry/SmoothYau/ProductMetric/SphereProduct.lean	OAI/Geometry/SmoothYau/ProductMetric
 StableCoordinateFour	049	OAI.StableCoordinate.principal_package	OAI/AlgebraicGeometry/StableCoordinate/Principal.lean	OAI/AlgebraicGeometry/StableCoordinate
@@ -174,6 +190,7 @@ StructuralCrouzeix	325	OAI.StructuralCrouzeixReference.challenge	OAI/Analysis/St
 SubexponentialSAT	378	OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.exact_count_and_sat	OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean	OAI/Algorithms/SubexponentialSAT/SqrtLogSpace
 SubpolynomialLp	094	OAI.SubpolynomialLp.source_main	OAI/Analysis/LpDimension/Main.lean	OAI/Analysis/LpDimension
 SubsphereCurrent	140	OAI.SubsphereCurrent.full_current_main_scope	OAI/Probability/Subsphere/Main.lean	OAI/Probability/Subsphere
+Sunflower	379	OAI.Combinatorics.Sunflower.erdosRadoSunflower	OAI/Combinatorics/Sunflower/FixedBase.lean	OAI/Combinatorics/Sunflower
 Superstring	128	OAI.Superstring.main	OAI/Computability/Superstring/Main.lean	OAI/Computability/Superstring
 SurfaceConeCandidateSupport	195	OAI.SmallCM.candidate_ring_properties	OAI/AlgebraicGeometry/SurfaceCones/CandidateRing.lean	OAI/AlgebraicGeometry/SurfaceCones
 SymmetricDomains	058	OAI.Release061.main	OAI/Analysis/SymmetricDomains/Main.lean	OAI/Analysis/SymmetricDomains
@@ -195,12 +212,13 @@ TraceIdealTransportSupport	301	OAI.TraceConeClassification.closed_ideal_weight_e
 TriangularHilbert	082	OAI.TriangularHilbert.main_estimate	OAI/Analysis/TriangularHilbert/Main.lean	OAI/Analysis/TriangularHilbert
 TwoWayComplementation	129	OAI.TwoWayComplementation.complementation_lower_bound_finite	OAI/Combinatorics/TwoWayAutomata/Main.lean	OAI/Combinatorics/TwoWayAutomata
 TwoWayDeterminization	129	OAI.TwoWayComplementation.explicit_family_main	OAI/Combinatorics/TwoWayAutomata/ExplicitFamily.lean	OAI/Combinatorics/TwoWayAutomata
-UniformFourier	130	OAI.PowerSaving.convolution_main	OAI/Computability/FourierTransform/Main.lean	OAI/Computability/FourierTransform
-UniformFourier	130	OAI.PowerSaving.transform_main	OAI/Computability/FourierTransform/Main.lean	OAI/Computability/FourierTransform
+UniformFourier	130|379	OAI.PowerSaving.convolution_main	OAI/Computability/FourierTransform/Main.lean	OAI/Computability/FourierTransform
+UniformFourier	130|379	OAI.PowerSaving.transform_main	OAI/Computability/FourierTransform/Main.lean	OAI/Computability/FourierTransform
 UniformGamma	291	OAI.ComparatorModel.CurrentMain.main	OAI/Analysis/TracialSplitting/Challenge.lean	OAI/Analysis/TracialSplitting
 UniformSparsestCut	117	OAI.UniformSparsestCut.mainGap	OAI/Combinatorics/SparsestCut/Main.lean	OAI/Combinatorics/SparsestCut
 UniqueGamesTheorem	102	OAI.UniqueGamesTheorem.theorem11	OAI/Computability/UniqueGames/Theorem.lean	OAI/Computability/UniqueGames
 UniversalFInfinity	250	OAI.UniversalFInfinity.universal_group_of_type_FInfinity	OAI/GroupTheory/UniversalGroup/Main.lean	OAI/GroupTheory/UniversalGroup
+VPVNP	379	OAI.Computability.VPVNP.Standalone.vp_ne_vnp	OAI/Computability/VPVNP/ClassSeparation.lean	OAI/Computability/VPVNP
 VertexCover	102	OAI.VertexCover.every_fixed_factor_below_two	OAI/Computability/VertexCover/Main.lean	OAI/Computability/VertexCover
 VlasovMaxwell	362	OAI.RVM.global_classical_solution	OAI/Analysis/VlasovMaxwell/Main.lean	OAI/Analysis/VlasovMaxwell
 WeakHessian	356	OAI.WeakHessian.every_geodesic	OAI/Geometry/WeakHessian/Main.lean	OAI/Geometry/WeakHessian

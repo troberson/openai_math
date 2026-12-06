@@ -238,7 +238,7 @@ scope note describes an intended target, not a landed formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 033 at line 807) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 033 at line 807) |
 | S2 | [`preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/build/main.tex`](../../../preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/build/main.tex) | 87 | Manuscript 1: abstract, section inputs |
 | S3 | [`preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/build/sections/introduction.tex`](../../../preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/build/sections/introduction.tex) | 312 | Manuscript 1: orbifold subadditivity theorem |
 | S4 | [`preprints/Logarithmic-Kodaira-dimension-and-whole-fiber-variation-September-26-2026/build/main.tex`](../../../preprints/Logarithmic-Kodaira-dimension-and-whole-fiber-variation-September-26-2026/build/main.tex) | 89 | Manuscript 2: abstract, section inputs |
@@ -248,4 +248,4 @@ scope note describes an intended target, not a landed formalization.
 | S8 | [`preprints/B-semiampleness-for-compact-log-smooth-Kahler-fibrations-September-10-2026/build/paper.tex`](../../../preprints/B-semiampleness-for-compact-log-smooth-Kahler-fibrations-September-10-2026/build/paper.tex) | 85 | Manuscript 5: abstract, section inputs |
 | S9 | [`lean/docs/033.md`](../../../lean/docs/033.md) | 17 | Scope note |
 | S10 | [`lean/ComparatorChallenges/LogKodairaFiberNegative.lean`](../../../lean/ComparatorChallenges/LogKodairaFiberNegative.lean) | 245 | Challenge stub (negative-fiber branch, sorry) |
-| S11 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 033 at line 144) |
+| S11 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 033 at line 144) |

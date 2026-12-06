@@ -186,8 +186,8 @@ bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 152 at [S1:3632] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{152} at [S2:385] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 152 at [S1:3632] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{152} at [S2:385] |
 | S3 | [`preprints/A-finite-entropy-system-without-a-smooth-positive-volume-model-September-25-2026/build/main.tex`](../../../preprints/A-finite-entropy-system-without-a-smooth-positive-volume-model-September-25-2026/build/main.tex) | 28 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:9–15] |
 | S4 | [`lean/docs/152.md`](../../../lean/docs/152.md) | 17 | the formalization scope note: the scope paragraph [S4:9], the finite-entropy caveat [S4:11], and the comparator table [S4:15–17] |
 | S5 | [`lean/ComparatorChallenges/SmoothObstruction.lean`](../../../lean/ComparatorChallenges/SmoothObstruction.lean) | 99 | comparator stub: the `main` theorem [S5:90–94] and the `sorry` [S5:95] |

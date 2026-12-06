@@ -164,10 +164,10 @@ resolution family resolving the generator problem for finite factors.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7375] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 296 at [S2:686] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7375] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 296 at [S2:686] |
 | S3 | [`preprints/Relative-generation-and-the-generator-problem-for-finite-factors-September-23-2026/build/main.tex`](../../../preprints/Relative-generation-and-the-generator-problem-for-finite-factors-September-23-2026/build/main.tex) | 27 | manuscript (root); title [S3:3], date [S3:5], abstract [S3:8–14] |
 | S4 | [`lean/docs/296.md`](../../../lean/docs/296.md) | 18 | scope note — Scope at [S4:9, S4:11] and the comparator links |
 | S5 | [`lean/ComparatorChallenges/FactorGeneration.lean`](../../../lean/ComparatorChallenges/FactorGeneration.lean) | 50 | comparator stub (formalized target) — 50 lines, 1 `sorry` |
 | S6 | [`lean/ComparatorChallenges/RelativeGeneration.lean`](../../../lean/ComparatorChallenges/RelativeGeneration.lean) | 110 | comparator stub — 110 lines, 1 `sorry` |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=296`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=296`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

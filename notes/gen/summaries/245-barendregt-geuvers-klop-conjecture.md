@@ -120,9 +120,9 @@ $`eta`$-Barendregt–Geuvers–Klop conjecture with "resolving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6087] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 245 at [S2:577] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6087] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 245 at [S2:577] |
 | S3 | [`preprints/Weak-and-strong-normalization-in-pure-type-systems-September-25-2026/build/paper.tex`](../../../preprints/Weak-and-strong-normalization-in-pure-type-systems-September-25-2026/build/paper.tex) | 52 | manuscript 1 of 1; title [S3:25], date [S3:27], abstract [S3:31–35] |
 | S4 | [`lean/docs/245.md`](../../../lean/docs/245.md) | 15 | scope note — the formalization's Scope at [S4:9–11] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/TypeSystemNormalization.lean`](../../../lean/ComparatorChallenges/TypeSystemNormalization.lean) | 122 | comparator stub — the strong-normalization target with its `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=245`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=245`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

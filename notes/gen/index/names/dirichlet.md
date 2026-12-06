@@ -1,10 +1,10 @@
 # Name: dirichlet
 
-85 families · subject name · 10 carried by a title or a declaration · 85 by prose · 0 by bibliography author
+87 families · subject name · 11 carried by a title or a declaration · 87 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 1281 capitalized occurrences, 1172 of them mid-sentence, 129 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 1324 capitalized occurrences, 1214 of them mid-sentence, 129 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -12,9 +12,9 @@ Prose counts: 1281 capitalized occurrences, 1172 of them mid-sentence, 129 lower
 |---|---|---|---|
 | `F` — Family title | title | 0 | The release named the family after it — the strongest subject evidence there is. |
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
-| `E` — Theorem title | title | 9 | A statement environment carries it in its optional title, so a theorem is named for it. |
+| `E` — Theorem title | title | 10 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 85 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 87 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -106,6 +106,8 @@ Prose counts: 1281 capitalized occurrences, 1172 of them mid-sentence, 129 lower
 | [371](../partial-differential-equations/371-stable-blowup-for-a-defocusing-schrodinger-equation.md) | Stable blowup for a defocusing Schrödinger equation | — | — | — | — | yes | — |
 | [372](../partial-differential-equations/372-global-uniqueness-in-smooth-isotropic-elasticity.md) | Global uniqueness in smooth isotropic elasticity | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | yes | — | yes | — |
 
 ## Manuscripts
 
@@ -150,6 +152,7 @@ Prose counts: 1281 capitalized occurrences, 1172 of them mid-sentence, 129 lower
 | [`Bounded-scalar-curvature-and-smooth-extension-of-four-dimensional-Ricci-flow-September-24-2026`](../../../../preprints/Bounded-scalar-curvature-and-smooth-extension-of-four-dimensional-Ricci-flow-September-24-2026/) | [351](../differential-geometry/351-scalar-curvature-detects-four-dimensional-ricci-flow-singularities.md) | prose | [paper.pdf](../../../../preprints/Bounded-scalar-curvature-and-smooth-extension-of-four-dimensional-Ricci-flow-September-24-2026/paper.pdf) |
 | [`Canonical-conformal-limits-of-subcritical-FK-planar-maps-September-24-2026`](../../../../preprints/Canonical-conformal-limits-of-subcritical-FK-planar-maps-September-24-2026/) | [211](../probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md) | prose | [main.pdf](../../../../preprints/Canonical-conformal-limits-of-subcritical-FK-planar-maps-September-24-2026/main.pdf) |
 | [`Catalans-constant-is-irrational-September-24-2026`](../../../../preprints/Catalans-constant-is-irrational-September-24-2026/) | [005](../number-theory/005-irrationality-of-catalans-constant.md) | prose | [paper.pdf](../../../../preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf) |
+| [`Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026`](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf) |
 | [`Computing-the-Random-3-SAT-Threshold-September-27-2026`](../../../../preprints/Computing-the-Random-3-SAT-Threshold-September-27-2026/) | [235](../probability-and-statistical-mechanics/235-random-sat-thresholds-sharp-variance-and-computability.md) | prose | [article.pdf](../../../../preprints/Computing-the-Random-3-SAT-Threshold-September-27-2026/article.pdf) |
 | [`Conformal-Limits-of-Critical-Square-Lattice-Random-Cluster-Interfaces-October-5-2026`](../../../../preprints/Conformal-Limits-of-Critical-Square-Lattice-Random-Cluster-Interfaces-October-5-2026/) | [223](../probability-and-statistical-mechanics/223-conformal-limits-of-square-lattice-random-cluster-interfaces.md) | prose | [paper.pdf](../../../../preprints/Conformal-Limits-of-Critical-Square-Lattice-Random-Cluster-Interfaces-October-5-2026/paper.pdf) |
 | [`Conformal-flow-and-the-Riemannian-Penrose-inequality-with-minimizing-frontiers-September-27-2026`](../../../../preprints/Conformal-flow-and-the-Riemannian-Penrose-inequality-with-minimizing-frontiers-September-27-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/Conformal-flow-and-the-Riemannian-Penrose-inequality-with-minimizing-frontiers-September-27-2026/paper.pdf) |
@@ -167,6 +170,7 @@ Prose counts: 1281 capitalized occurrences, 1172 of them mid-sentence, 129 lower
 | [`Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026`](../../../../preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/) | [103](../theoretical-computer-science/103-derandomization-of-logarithmic-space-l-rl-bpl.md) | prose | [paper.pdf](../../../../preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf) |
 | [`Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026`](../../../../preprints/Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026/) | [115](../theoretical-computer-science/115-sampling-and-counting-contingency-tables-with-arbitrary-margins.md) | prose | [main.pdf](../../../../preprints/Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026/main.pdf) |
 | [`Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026`](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/) | [215](../probability-and-statistical-mechanics/215-massive-continuum-limits-and-exact-mass-asymptotics-for-planar-o-n-models.md) | prose | [exact-mass-o4.pdf](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026`](../../../../preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/) | [010](../number-theory/010-fontaine-mazur-modularity-at-the-prime-2-and-2-adic-pro-modularity.md) | prose | [paper.pdf](../../../../preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) |
 | [`Fontaine-Mazur-modularity-at-the-prime-2-September-23-2026`](../../../../preprints/Fontaine-Mazur-modularity-at-the-prime-2-September-23-2026/) | — | prose | — |
 | [`Functional-universality-of-critical-SK-autocorrelations-October-5-2026`](../../../../preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/) | [227](../probability-and-statistical-mechanics/227-dynamical-phase-transition-in-the-sherrington-kirkpatrick-model.md) | prose | [critical-sk-autocorrelations.pdf](../../../../preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/critical-sk-autocorrelations.pdf) |
@@ -234,10 +238,12 @@ Prose counts: 1281 capitalized occurrences, 1172 of them mid-sentence, 129 lower
 | [`The-Singer-conjecture-in-dimension-four-September-25-2026`](../../../../preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/) | [315](../topology/315-four-dimensional-singer-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/paper.pdf) |
 | [`The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026`](../../../../preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/) | [215](../probability-and-statistical-mechanics/215-massive-continuum-limits-and-exact-mass-asymptotics-for-planar-o-n-models.md) | prose | [massive-continuum-o3.pdf](../../../../preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf) |
 | [`The-complete-Crouzeix-theorem-September-23-2026`](../../../../preprints/The-complete-Crouzeix-theorem-September-23-2026/) | [325](../functional-analysis/325-complete-crouzeix-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-complete-Crouzeix-theorem-September-23-2026/paper.pdf) |
+| [`The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026`](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf) |
 | [`The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026`](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/) | [211](../probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md) | prose | [main.pdf](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/main.pdf) |
 | [`The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026`](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/paper.pdf) |
 | [`The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026`](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/) | [367](../partial-differential-equations/367-critical-dimension-for-the-one-phase-bernoulli-problem.md) | prose | [The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf](../../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf) |
 | [`The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026`](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-first-lattice-correction-to-Blochs-law-October-5-2026`](../../../../preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/) | [271](../mathematical-physics/271-blochs-law-and-spontaneous-ferromagnetic-order.md) | prose | [first-lattice-correction-bloch-law.pdf](../../../../preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/first-lattice-correction-bloch-law.pdf) |
 | [`The-irrationality-exponent-of-pi-is-2-September-24-2026`](../../../../preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/) | [017](../number-theory/017-irrationality-exponent-of-is-2.md) | prose | [paper.pdf](../../../../preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf) |
 | [`The-joint-Dickman-law-for-consecutive-integers-September-24-2026`](../../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/) | [012](../number-theory/012-independent-largest-prime-factors-of-consecutive-integers.md) | prose | [paper.pdf](../../../../preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf) |
@@ -280,6 +286,7 @@ Up to 8 of the statement-environment titles that carry the name, verbatim with a
 
 | Family | Environment title |
 |---|---|
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Dirichlet cutting |
 | [361](../differential-geometry/361-counterexamples-to-yaus-harmonic-dimension-bound.md) | Invariant spaces for the exact Dirichlet maps |
 | [093](../convex-and-metric-geometry/093-dimension-free-logarithmic-sobolev-inequality-for-subgaussian-log-concave-measures.md) | Dirichlet operator and stationary diffusion |
 | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | Dirichlet and torus transfer |
@@ -287,7 +294,6 @@ Up to 8 of the statement-environment titles that carry the name, verbatim with a
 | [079](../real-and-complex-analysis/079-local-smoothing-for-the-euclidean-wave-equation.md) | Periodic Dirichlet problem |
 | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | The scalar Dirichlet solve without a floor |
 | [011](../number-theory/011-ford-konyagin-luca-conjecture-on-prime-predecessors.md) | Divisor moments and Dirichlet mean squares |
-| [006](../number-theory/006-goldfelds-conjecture.md) | Dirichlet-polynomial second moments |
 
 ## Spelling variants
 

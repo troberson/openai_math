@@ -255,8 +255,8 @@ the ledger flags, so `resolves_named=0`.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6831] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 271 at [S2:633] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6831] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 271 at [S2:633] |
 | S3 | [`preprints/Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026/build/main.tex`](../../../preprints/Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026/build/main.tex) | 61 | manuscript 1 of 4 (Bloch's $T^{3/2}$ law); title [S3:37], date [S3:39], abstract [S3:42–51] |
 | S4 | [`preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/build/main.tex`](../../../preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/build/main.tex) | 70 | manuscript 2 of 4 (first lattice correction); title [S4:43], date [S4:45], abstract [S4:48–58] |
 | S5 | [`preprints/The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026/build/main.tex`](../../../preprints/The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026/build/main.tex) | 74 | manuscript 3 of 4 (spherical magnetization law); title [S5:47], date [S5:49], abstract [S5:52–62] |
@@ -264,4 +264,4 @@ the ledger flags, so `resolves_named=0`.
 | S7 | [`lean/docs/271.md`](../../../lean/docs/271.md) | 17 | scope note — links only the spontaneous-magnetization manuscript [S7:5], the formalized scope at [S7:9], the convergence statement at [S7:11], and its one comparator link at [S7:17] |
 | S8 | [`lean/ComparatorChallenges/Heisenberg.lean`](../../../lean/ComparatorChallenges/Heisenberg.lean) | 218 | comparator stub — the spontaneous-magnetization target with its `sorry` at [S8:212] (unregistered) |
 | S9 | [`reasoning_traces/spontaneous-magnetization-quantum-heisenberg-ferromagnet.pdf`](../../../reasoning_traces/spontaneous-magnetization-quantum-heisenberg-ferromagnet.pdf) | 2407 | the family's published reasoning trace |
-| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=271`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=271`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

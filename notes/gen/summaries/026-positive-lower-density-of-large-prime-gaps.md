@@ -143,14 +143,14 @@ formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 026 at line 650) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 026 at line 650) |
 | S2 | [`preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/build/main.tex`](../../../preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/build/main.tex) | 44 | Main file: abstract, section inputs |
 | S3 | [`preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/build/sections/01-introduction.tex`](../../../preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/build/sections/01-introduction.tex) | 137 | Main theorem (density of large gaps) + prime-ratio corollary |
 | S4 | [`lean/docs/026.md`](../../../lean/docs/026.md) | 15 | Scope note |
 | S5 | [`lean/ComparatorChallenges/PrimeGaps.lean`](../../../lean/ComparatorChallenges/PrimeGaps.lean) | 47 | Challenge stub (large gaps + ratio density, sorry) |
 | S6 | [`preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/build/references.bib`](../../../preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/build/references.bib) | 215 | Bibliography |
 | S7 | [`preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/main.pdf`](../../../preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/main.pdf) | 12043 | Compiled manuscript |
-| S8 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 026 at line 128) |
+| S8 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 026 at line 128) |
 
 ## Bibliography
 

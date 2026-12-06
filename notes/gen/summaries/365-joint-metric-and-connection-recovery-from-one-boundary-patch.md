@@ -83,7 +83,7 @@ The scope note names only manuscript 3 [S6:5]. The comparator stub
 `Conductivity.lean` (83 lines) states
 `theorem main_nonuniqueness : MainStatement` [S8:77] with the
 `sorry` at [S8:78] (1 in this stub). The `main_results` entry
-[S7:1127–1129] resolves the declaration
+[S7:1128–1129] resolves the declaration
 `OAI.ScalarConductivity.main_nonuniqueness` to
 `lean/OAI/Analysis/Conductivity/Main.lean` [S9] (84 lines), entry
 of a 595-file OAI tree carrying 0 `sorry`. The two smooth-side
@@ -195,13 +195,13 @@ not — the scope note [S6:5] names only manuscript 3.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8847] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 365 at [S2:832] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8847] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 365 at [S2:832] |
 | S3 | [`preprints/Determination-of-a-metric-and-a-unitary-connection-from-one-boundary-patch-October-5-2026/build/paper.tex`](../../../preprints/Determination-of-a-metric-and-a-unitary-connection-from-one-boundary-patch-October-5-2026/build/paper.tex) | 27 | the `\documentclass` root (manuscript 1, the metric + connection headline, NOT the formalized one) — 27 lines, title [S3:3], date [S3:5], abstract [S3:8–16], 7 `input` files [S3:18–24] |
 | S4 | [`preprints/Smooth-Anisotropic-Uniqueness-in-the-Calderon-Problem-from-One-Boundary-Patch-September-24-2026/build/paper.tex`](../../../preprints/Smooth-Anisotropic-Uniqueness-in-the-Calderon-Problem-from-One-Boundary-Patch-September-24-2026/build/paper.tex) | 28 | the `\documentclass` root (manuscript 2, smooth anisotropic uniqueness) — 28 lines, title [S4:3], date [S4:5], abstract [S4:8–15], 8 `input` files [S4:18–25] |
 | S5 | [`preprints/Nonuniqueness-for-Bounded-Measurable-Scalar-Conductivities-in-Three-Dimensions-September-23-2026/build/paper.tex`](../../../preprints/Nonuniqueness-for-Bounded-Measurable-Scalar-Conductivities-in-Three-Dimensions-September-23-2026/build/paper.tex) | 334 | the `\documentclass` root (manuscript 3, the measurable nonuniqueness, the formalized one) — 334 lines, title [S5:42], date [S5:44], abstract [S5:48–54], theorem [S5:79–89], 3 `input` files [S5:326–328] |
 | S6 | [`lean/docs/365.md`](../../../lean/docs/365.md) | 15 | scope note — names only manuscript 3; Scope at [S6:9], comparator link at [S6:15] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry — [S7:1127–1129] |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry — [S7:1128–1129] |
 | S8 | [`lean/ComparatorChallenges/Conductivity.lean`](../../../lean/ComparatorChallenges/Conductivity.lean) | 83 | comparator stub — 83 lines, `def MainStatement` [S8:66], `theorem main_nonuniqueness` [S8:77], `sorry` [S8:78] |
 | S9 | [`lean/OAI/Analysis/Conductivity/Main.lean`](../../../lean/OAI/Analysis/Conductivity/Main.lean) | 84 | proved OAI declaration — 84 lines, 0 `sorry`; 595 files under the tree |
-| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=365`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=365`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

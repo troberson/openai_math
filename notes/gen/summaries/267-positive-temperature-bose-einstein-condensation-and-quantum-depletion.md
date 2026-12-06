@@ -251,8 +251,8 @@ flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6704] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 267 at [S2:625] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6704] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 267 at [S2:625] |
 | S3 | [`preprints/Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026/build/main.tex`](../../../preprints/Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026/build/main.tex) | 80 | manuscript 1 of 5 (positive-temperature condensation); title [S3:54], date [S3:56], abstract [S3:59–66] |
 | S4 | [`preprints/Quantum-Depletion-and-Momentum-Distribution-in-the-Dilute-Hard-Sphere-Bose-Gas-October-5-2026/build/main.tex`](../../../preprints/Quantum-Depletion-and-Momentum-Distribution-in-the-Dilute-Hard-Sphere-Bose-Gas-October-5-2026/build/main.tex) | 64 | manuscript 2 of 5 (hard-sphere momentum distribution); title [S4:36], date [S4:38], abstract [S4:41–51] |
 | S5 | [`preprints/Quantum-Depletion-for-Fixed-Bounded-Repulsive-Potentials-October-5-2026/build/source/main.tex`](../../../preprints/Quantum-Depletion-for-Fixed-Bounded-Repulsive-Potentials-October-5-2026/build/source/main.tex) | 74 | manuscript 3 of 5 (repulsive-potential depletion); title [S5:45], date [S5:47], abstract [S5:50–61] |
@@ -261,4 +261,4 @@ flags.
 | S8 | [`lean/docs/267.md`](../../../lean/docs/267.md) | 17 | scope note — links only the ground-state manuscript [S8:5], the formalized ground-state scope at [S8:9], the ground-state-only exclusion at [S8:11], and its one comparator link at [S8:17] |
 | S9 | [`lean/ComparatorChallenges/HardSphere.lean`](../../../lean/ComparatorChallenges/HardSphere.lean) | 386 | comparator stub — the ground-state condensation target with its `sorry` at [S9:384] (unregistered) |
 | S10 | [`lean/OAI/Analysis/HardSphere/Main.lean`](../../../lean/OAI/Analysis/HardSphere/Main.lean) | 50 | a file in the unregistered `lean/OAI/Analysis/HardSphere/` support tree (466 `.lean` files, zero `sorry`) |
-| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=267`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=267`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

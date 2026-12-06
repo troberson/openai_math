@@ -1,6 +1,6 @@
 # Topic: metric-geometry
 
-25 families · pattern `metric space|gromov|cat\(0\)|cat\(-1\)|distortion|embedding of|embeddings of|warped metric|quasi-isometr|coarse|bi-lipschitz|markov type|edit distance|treewidth|nonexpansive` · hits by layer: title 10 · abstract 19 · scope 21 · path 3
+26 families · pattern `metric space|gromov|cat\(0\)|cat\(-1\)|distortion|embedding of|embeddings of|warped metric|quasi-isometr|coarse|bi-lipschitz|markov type|edit distance|treewidth|nonexpansive` · hits by layer: title 10 · abstract 19 · scope 22 · path 3
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -31,4 +31,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | The metric Blaschke conjecture | — | yes | — | — |
 | [357](../differential-geometry/357-bi-lipschitz-coordinates-at-every-regular-rcd-point.md) | Bi-Lipschitz coordinates at every regular RCD point | yes | yes | — | — |
 | [358](../differential-geometry/358-a-three-manifold-with-no-conjugate-points-and-no-nonpositively-curved-metric.md) | A three-manifold with no conjugate points and no nonpositively curved metric | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | yes | — |
 

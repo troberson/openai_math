@@ -159,7 +159,7 @@ solely on the two manuscripts
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 217 at [S1:5084] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{217} at [S2:519] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 217 at [S1:5084] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{217} at [S2:519] |
 | S3 | [`preprints/The-low-temperature-Sherrington-Kirkpatrick-free-energy-limiting-law-September-24-2026/build/main.tex`](../../../preprints/The-low-temperature-Sherrington-Kirkpatrick-free-energy-limiting-law-September-24-2026/build/main.tex) | 72 | manuscript 1 of 2 (free-energy limiting law); title [S3:42], date [S3:44], abstract [S3:47–49] |
 | S4 | [`preprints/The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026/build/paper.tex`](../../../preprints/The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026/build/paper.tex) | 58 | manuscript 2 of 2 (fluctuation scale); title [S4:36], date [S4:38], abstract [S4:41–43] |

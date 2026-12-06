@@ -189,8 +189,8 @@ bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 099 at [S1:2418] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{099} at [S2:274] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 099 at [S1:2418] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{099} at [S2:274] |
 | S3 | [`preprints/Edit-Distance-in-l1-Matching-Bounds-up-to-Constants-in-the-Exponent-September-27-2026/build/main.tex`](../../../preprints/Edit-Distance-in-l1-Matching-Bounds-up-to-Constants-in-the-Exponent-September-27-2026/build/main.tex) | 58 | headline manuscript root; title [S3:35], date [S3:38], abstract [S3:42–49] |
 | S4 | [`preprints/Finite-Circle-Obstructions-Binary-Codes-and-Histogram-Embeddings-for-Edit-Distance-September-27-2026/build/main.tex`](../../../preprints/Finite-Circle-Obstructions-Binary-Codes-and-Histogram-Embeddings-for-Edit-Distance-September-27-2026/build/main.tex) | 62 | companion manuscript root (finite circles); title [S4:34], date [S4:37], abstract [S4:42–50] |
 | S5 | [`preprints/Tree-Constructions-for-the-l1-Distortion-of-Binary-Edit-Distance-September-27-2026/build/main.tex`](../../../preprints/Tree-Constructions-for-the-l1-Distortion-of-Binary-Edit-Distance-September-27-2026/build/main.tex) | 64 | companion manuscript root (tree constructions); title [S5:38], date [S5:41], abstract [S5:45–51] |

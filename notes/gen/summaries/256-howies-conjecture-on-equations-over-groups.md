@@ -149,11 +149,11 @@ reasoning trace. The shape flags are `resolution|uniform`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6317] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 256 at [S2:601] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6317] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 256 at [S2:601] |
 | S3 | [`preprints/Nonsingular-systems-of-equations-over-arbitrary-groups-October-5-2026/build/main.tex`](../../../preprints/Nonsingular-systems-of-equations-over-arbitrary-groups-October-5-2026/build/main.tex) | 46 | manuscript 1 of 2 (Howie's conjecture); title [S3:30], date [S3:32], abstract [S3:36–38] |
 | S4 | [`preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/build/paper.tex`](../../../preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/build/paper.tex) | 47 | manuscript 2 of 2 (Kervaire's conjecture); title [S4:29], date [S4:31], abstract [S4:35–37] |
 | S5 | [`lean/docs/256.md`](../../../lean/docs/256.md) | 15 | scope note — links only the Kervaire manuscript [S5:5], states the unimodular-relator coefficient-injectivity scope at [S5:9], and its one comparator link at [S5:15] |
 | S6 | [`lean/ComparatorChallenges/Kervaire.lean`](../../../lean/ComparatorChallenges/Kervaire.lean) | 39 | comparator stub — the `coefficient_injective` theorem at [S6:31] with its `sorry` at [S6:33] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | no `main_results` entry names this family — the yaml carries no reference to a Howie or Kervaire declaration |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=256`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | no `main_results` entry names this family — the yaml carries no reference to a Howie or Kervaire declaration |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=256`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

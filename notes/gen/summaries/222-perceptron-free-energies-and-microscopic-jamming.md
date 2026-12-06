@@ -196,8 +196,8 @@ and no reasoning trace. The shape flags are
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5245] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 222 at [S2:529] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5245] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 222 at [S2:529] |
 | S3 | [`preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/build/main.tex`](../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/build/main.tex) | 26 | manuscript 1 of 4 (Ising perceptron free energy); title [S3:3], date [S3:5], abstract [S3:8–13] |
 | S4 | [`preprints/Microscopic-jamming-in-the-negative-spherical-perceptron-September-24-2026/build/main.tex`](../../../preprints/Microscopic-jamming-in-the-negative-spherical-perceptron-September-24-2026/build/main.tex) | 10355 | manuscript 2 of 4 (negative spherical perceptron jamming); title [S4:43], date [S4:45], abstract [S4:48–62] |
 | S5 | [`preprints/The-spherical-perceptron-with-bi-orthogonally-invariant-disorder-September-24-2026/build/paper.tex`](../../../preprints/The-spherical-perceptron-with-bi-orthogonally-invariant-disorder-September-24-2026/build/paper.tex) | 1465 | manuscript 3 of 4 (bi-orthogonally invariant disorder); title [S5:36], date [S5:38], abstract [S5:41–46] |
@@ -206,7 +206,7 @@ and no reasoning trace. The shape flags are
 | S8 | [`lean/ComparatorChallenges/IsingFiniteness.lean`](../../../lean/ComparatorChallenges/IsingFiniteness.lean) | 94 | comparator stub — `variationalValue_real_of_continuous` at [S8:86–89] with its `sorry` at [S8:89] |
 | S9 | [`lean/ComparatorChallenges/PerceptronFreeEnergy.lean`](../../../lean/ComparatorChallenges/PerceptronFreeEnergy.lean) | 111 | comparator stub — the variational formula theorem at [S9:98–105] with its `sorry` at [S9:105] |
 | S10 | [`lean/ComparatorChallenges/SphericalField.lean`](../../../lean/ComparatorChallenges/SphericalField.lean) | 557 | comparator stub — `spherical_linear_field_formula` at [S10:552–554] with its `sorry` at [S10:554] |
-| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=222`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=222`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
 
 ## Bibliography
 

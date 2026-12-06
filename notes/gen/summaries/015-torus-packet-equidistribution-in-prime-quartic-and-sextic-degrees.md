@@ -198,7 +198,7 @@ at all.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 015 at line 411) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 015 at line 411) |
 | S2 | [`preprints/Equidistribution-of-Prime-Degree-Torus-Packets-with-Arbitrary-Local-Type-September-24-2026/build/paper.tex`](../../../preprints/Equidistribution-of-Prime-Degree-Torus-Packets-with-Arbitrary-Local-Type-September-24-2026/build/paper.tex) | 247 | Prime-degree manuscript: abstract, main theorem |
 | S3 | [`preprints/Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026/build/manuscript/main.tex`](../../../preprints/Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026/build/manuscript/main.tex) | 30 | Quartic manuscript: abstract |
 | S4 | [`preprints/Equidistribution-of-Primitive-Sextic-Torus-Packets-October-5-2026/build/main.tex`](../../../preprints/Equidistribution-of-Primitive-Sextic-Torus-Packets-October-5-2026/build/main.tex) | 88 | Sextic manuscript: abstract |
@@ -208,7 +208,7 @@ at all.
 | S8 | [`preprints/Equidistribution-of-Prime-Degree-Torus-Packets-with-Arbitrary-Local-Type-September-24-2026/paper.pdf`](../../../preprints/Equidistribution-of-Prime-Degree-Torus-Packets-with-Arbitrary-Local-Type-September-24-2026/paper.pdf) | 11360 | Compiled prime-degree manuscript |
 | S9 | [`preprints/Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026/quartic-torus-packets.pdf`](../../../preprints/Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026/quartic-torus-packets.pdf) | 21589 | Compiled quartic manuscript |
 | S10 | [`preprints/Equidistribution-of-Primitive-Sextic-Torus-Packets-October-5-2026/primitive-sextic-torus-packets.pdf`](../../../preprints/Equidistribution-of-Primitive-Sextic-Torus-Packets-October-5-2026/primitive-sextic-torus-packets.pdf) | 20218 | Compiled sextic manuscript |
-| S11 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 015 at line 106) |
+| S11 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 015 at line 106) |
 
 ## Bibliography
 

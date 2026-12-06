@@ -97,7 +97,7 @@ polynomial-time decision algorithm for 3SAT." ([S8:17]) Min-UnCut is recorded as
 hardness for every fixed approximation factor greater than one." ([S8:19]) and directed feedback
 vertex set as "The formalization proves hardness of approximating the minimum such set within any
 fixed constant factor." ([S8:21]) The `main_results` entries name the declarations, e.g.
-"declaration: OAI.UniqueGamesTheorem.theorem11 [S9:1796]" ([S9:1795–1797]); the Min-UnCut and directed
+"declaration: OAI.UniqueGamesTheorem.theorem11 [S9:1796]" ([S9:1796–1797]); the Min-UnCut and directed
 feedback vertex set manuscripts are absent from the YAML bibliography entirely, which is consistent
 with the ledger's count of 3 formalized manuscripts. Each of the five results has its own comparator
 challenge configuration naming the module, the theorem and definition names, and permitting only
@@ -210,15 +210,15 @@ The preprint states 103 theorem environments; the tree carries 82× as many (sou
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb, family 102 at line 2502 |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | LaTeX entry `\resultentry{102}`, line 282 |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, family 102 at line 2502 |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | LaTeX entry `\resultentry{102}`, line 282 |
 | S3 | [`README.md`](../../../README.md) | 53 | Trace attribution, line 31 |
 | S4 | [`preprints/The-Unique-Games-Theorem-September-23-2026/README.md`](../../../preprints/The-Unique-Games-Theorem-September-23-2026/README.md) | 18 | Manuscript README (title, date, bibtex stub) |
 | S5 | [`preprints/The-Unique-Games-Theorem-September-23-2026/build/main.tex`](../../../preprints/The-Unique-Games-Theorem-September-23-2026/build/main.tex) | 89 | Main paper: title line 56, abstract 63–66 |
 | S6 | [`preprints/The-Unique-Games-Theorem-September-23-2026/build/sections/00-introduction.tex`](../../../preprints/The-Unique-Games-Theorem-September-23-2026/build/sections/00-introduction.tex) | 323 | Theorem statement, prior work, proof strategy |
 | S7 | [`preprints/The-Unique-Games-Theorem-September-23-2026/build/sections/07-consequences.tex`](../../../preprints/The-Unique-Games-Theorem-September-23-2026/build/sections/07-consequences.tex) | 331 | Consequences of the proved conjecture |
 | S8 | [`lean/docs/102.md`](../../../lean/docs/102.md) | 31 | Scope note: what is formalized, per result |
-| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | `main_results`, bibliography, automation and review |
+| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | `main_results`, bibliography, automation and review |
 | S10 | [`lean/ComparatorChallenges/UniqueGamesTheorem.json`](../../../lean/ComparatorChallenges/UniqueGamesTheorem.json) | 14 | Comparator config, main theorem |
 | S11 | [`lean/ComparatorChallenges/OptimalMaxCut.json`](../../../lean/ComparatorChallenges/OptimalMaxCut.json) | 14 | Comparator config, Max-Cut |
 | S12 | [`lean/ComparatorChallenges/VertexCover.json`](../../../lean/ComparatorChallenges/VertexCover.json) | 15 | Comparator config, Vertex Cover |

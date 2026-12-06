@@ -150,7 +150,7 @@ note describes an intended target, not a landed formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 013 at line 316) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 013 at line 316) |
 | S2 | [`preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/paper.tex`](../../../preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/paper.tex) | 80 | Main file: abstract, section inputs |
 | S3 | [`preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/sections/01-introduction.tex`](../../../preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/sections/01-introduction.tex) | 141 | Ostmann's conjecture statement |
 | S4 | [`lean/docs/013.md`](../../../lean/docs/013.md) | 16 | Scope note |
@@ -158,7 +158,7 @@ note describes an intended target, not a landed formalization.
 | S6 | [`lean/ComparatorChallenges/OstmannPrimes.lean`](../../../lean/ComparatorChallenges/OstmannPrimes.lean) | 15 | Challenge stub (prime indecomposability, sorry) |
 | S7 | [`preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/references.bib`](../../../preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/references.bib) | 398 | Bibliography |
 | S8 | [`preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf`](../../../preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf) | 21824 | Compiled manuscript |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 013 at line 102) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 013 at line 102) |
 
 ## Bibliography
 

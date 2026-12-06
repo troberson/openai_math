@@ -157,9 +157,9 @@ directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7765] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 317 at [S2:730] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7765] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 317 at [S2:730] |
 | S3 | [`preprints/Thomason-Model-Structures-in-Every-Strict-Higher-Dimension-September-25-2026/build/paper.tex`](../../../preprints/Thomason-Model-Structures-in-Every-Strict-Higher-Dimension-September-25-2026/build/paper.tex) | 98 | manuscript; title [S3:70], date [S3:72], abstract [S3:75–84] |
 | S4 | [`lean/docs/317.md`](../../../lean/docs/317.md) | 17 | scope note — Scope at [S4:9–11] and the comparator link `ThomasonModelStructures.lean` |
 | S5 | [`lean/ComparatorChallenges/ThomasonModelStructures.lean`](../../../lean/ComparatorChallenges/ThomasonModelStructures.lean) | 2473 | comparator stub — 2473 lines, 2 `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=317`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=317`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

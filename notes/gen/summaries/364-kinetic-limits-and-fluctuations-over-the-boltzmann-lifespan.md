@@ -194,8 +194,8 @@ is the two manuscripts themselves [S3, S4].
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8822] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 364 at [S2:830] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8822] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 364 at [S2:830] |
 | S3 | [`preprints/The-Boltzmann-Grad-limit-for-stable-radial-potentials-on-regular-kinetic-intervals-September-23-2026/build/paper.tex`](../../../preprints/The-Boltzmann-Grad-limit-for-stable-radial-potentials-on-regular-kinetic-intervals-September-23-2026/build/paper.tex) | 153 | the `\documentclass` root (manuscript 1, the Boltzmann–Grad limit) — 153 lines, title [S3:122–123], date [S3:125], abstract [S3:128–140], 7 `input` files [S3:143–150] |
 | S4 | [`preprints/Hard-sphere-fluctuations-on-the-regular-Boltzmann-lifespan-September-23-2026/build/main.tex`](../../../preprints/Hard-sphere-fluctuations-on-the-regular-Boltzmann-lifespan-September-23-2026/build/main.tex) | 92 | the `\documentclass` root (manuscript 2, the hard-sphere fluctuations) — 92 lines, title [S4:63], date [S4:65], abstract [S4:68–78], 8 `input` files [S4:82–89] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=364`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=364`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

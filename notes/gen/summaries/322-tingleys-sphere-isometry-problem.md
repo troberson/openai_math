@@ -159,10 +159,10 @@ the manuscript directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7881] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 322 at [S2:742] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7881] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 322 at [S2:742] |
 | S3 | [`preprints/A-positive-solution-to-Tingleys-problem-September-23-2026/build/main.tex`](../../../preprints/A-positive-solution-to-Tingleys-problem-September-23-2026/build/main.tex) | 544 | manuscript; title [S3:38], date [S3:40], abstract [S3:43–45] |
 | S4 | [`lean/docs/322.md`](../../../lean/docs/322.md) | 15 | scope note — Scope at [S4:9] and the comparator link `TingleySphereIsometry.lean` |
 | S5 | [`lean/ComparatorChallenges/TingleySphereIsometry.lean`](../../../lean/ComparatorChallenges/TingleySphereIsometry.lean) | 41 | comparator stub — 41 lines, 1 `sorry` |
 | S6 | [`lean/OAI/Analysis/SphereIsometry/Extension.lean`](../../../lean/OAI/Analysis/SphereIsometry/Extension.lean) | 120 | proved OAI declaration `OAI.Tingley.tingley_sphere_isometry_full` [S6:101] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=322`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=322`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -192,8 +192,8 @@ The release records `scope: "Partial progress."` and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 214 at [S1:4943] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{214} at [S2:513] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 214 at [S1:4943] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{214} at [S2:513] |
 | S3 | [`preprints/Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026/build/main.tex`](../../../preprints/Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026/build/main.tex) | 164 | the manuscript; title [S3:127], date [S3:130], abstract [S3:135–140] |
 | S4 | [`lean/docs/214.md`](../../../lean/docs/214.md) | 18 | the formalization scope note: the scope paragraph [S4:9], the critical estimates [S4:11], and the comparator table [S4:17–18] |
 | S5 | [`lean/ComparatorChallenges/BenjaminiSchramm.lean`](../../../lean/ComparatorChallenges/BenjaminiSchramm.lean) | 240 | comparator 1 of 2: the `theorem full_main` [S5:217] and the `sorry` [S5:220] |

@@ -226,8 +226,8 @@ family ships no verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 083 at [S1:2063] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry for 083 at [S2:240] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 083 at [S1:2063] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry for 083 at [S2:240] |
 | S3 | [`preprints/A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026/build/main.tex`](../../../preprints/A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026/build/main.tex) | 31 | manuscript root; title [S3:3], date [S3:5], abstract [S3:7–14] |
 | S4 | [`preprints/A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026/build/sections/01-introduction.tex`](../../../preprints/A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026/build/sections/01-introduction.tex) | 298 | introduction; the main theorem [S4:17–35], the Stein's-conjecture context [S4:48–59] |
 | S5 | [`lean/docs/083.md`](../../../lean/docs/083.md) | 17 | the formalization scope note: the short-scale uniform L² bound and the excluded full-scale question |

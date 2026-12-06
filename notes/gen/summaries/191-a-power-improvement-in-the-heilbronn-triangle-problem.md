@@ -190,8 +190,8 @@ library.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 191 at [S1:4400] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{191} at [S2:463] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 191 at [S1:4400] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{191} at [S2:463] |
 | S3 | [`preprints/A-power-improvement-in-the-Heilbronn-triangle-lower-bound-September-25-2026/build/main.tex`](../../../preprints/A-power-improvement-in-the-Heilbronn-triangle-lower-bound-September-25-2026/build/main.tex) | 86 | the single manuscript root; title [S3:57], date [S3:59], abstract [S3:63–67] |
 | S4 | [`lean/docs/191.md`](../../../lean/docs/191.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15] |
 | S5 | [`lean/ComparatorChallenges/HeilbronnTriangle.lean`](../../../lean/ComparatorChallenges/HeilbronnTriangle.lean) | 68 | the comparator: the `heilbronnExponent` definition [S5:39–40], the `heilbronn_power_lower_bound` theorem [S5:51–57] and the `almost_n_minus_two_refuted` theorem [S5:59–62], both with bare `sorry` bodies |

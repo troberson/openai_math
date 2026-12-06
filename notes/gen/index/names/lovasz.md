@@ -1,10 +1,10 @@
 # Name: lovasz
 
-22 families · subject name · 1 carried by a title or a declaration · 20 by prose · 18 by bibliography author
+23 families · subject name · 1 carried by a title or a declaration · 21 by prose · 18 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 55 capitalized occurrences, 43 of them mid-sentence, 7 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 57 capitalized occurrences, 43 of them mid-sentence, 7 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 55 capitalized occurrences, 43 of them mid-sentence, 7 lowercase. 
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 20 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 21 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 18 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -43,6 +43,7 @@ Prose counts: 55 capitalized occurrences, 43 of them mid-sentence, 7 lowercase. 
 | [237](../probability-and-statistical-mechanics/237-three-quarter-diameter-exponent-for-honeycomb-walks.md) | The three-quarter diameter exponent for honeycomb walks | — | — | — | — | yes | — |
 | [285](../operator-algebras/285-counterexamples-to-baum-connes-and-kadison-kaplansky.md) | Counterexamples to Baum--Connes and Kadison--Kaplansky | — | — | — | — | yes | yes |
 | [368](../partial-differential-equations/368-three-dimensional-ball-evans-approximation-problem.md) | The three-dimensional Ball--Evans approximation problem | — | — | — | — | yes | yes |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -70,6 +71,7 @@ Prose counts: 55 capitalized occurrences, 43 of them mid-sentence, 7 lowercase. 
 | [`Generalized-Star-Height-at-Most-Three-September-25-2026`](../../../../preprints/Generalized-Star-Height-at-Most-Three-September-25-2026/) | [134](../theoretical-computer-science/134-generalized-star-height-at-most-three.md) | prose | [article.pdf](../../../../preprints/Generalized-Star-Height-at-Most-Three-September-25-2026/article.pdf) |
 | [`Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026`](../../../../preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026/) | [160](../combinatorics/160-superexponential-van-der-waerden-numbers.md) | prose | [paper.pdf](../../../../preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026/paper.pdf) |
 | [`Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026`](../../../../preprints/Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026/) | [368](../partial-differential-equations/368-three-dimensional-ball-evans-approximation-problem.md) | prose | [main.pdf](../../../../preprints/Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026/main.pdf) |
+| [`Strongly-polynomial-linear-programming-November-24-2026`](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/) | [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | prose | [paper.pdf](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) |
 | [`The-Factor-Two-Hardness-Threshold-for-Vertex-Cover-September-23-2026`](../../../../preprints/The-Factor-Two-Hardness-Threshold-for-Vertex-Cover-September-23-2026/) | [102](../theoretical-computer-science/102-unique-games-conjecture-and-optimal-approximation-thresholds.md) | prose | [paper.pdf](../../../../preprints/The-Factor-Two-Hardness-Threshold-for-Vertex-Cover-September-23-2026/paper.pdf) |
 | [`The-Unique-Games-Theorem-September-23-2026`](../../../../preprints/The-Unique-Games-Theorem-September-23-2026/) | [102](../theoretical-computer-science/102-unique-games-conjecture-and-optimal-approximation-thresholds.md) | prose | [paper.pdf](../../../../preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf) |
 | [`The-hypercube-Ramsey-number-has-linear-order-September-23-2026`](../../../../preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/) | [171](../combinatorics/171-hypercube-ramsey-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/paper.pdf) |

@@ -200,8 +200,8 @@ verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 100 at [S1:2452] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{100} at [S2:276] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 100 at [S1:2452] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{100} at [S2:276] |
 | S3 | [`preprints/Finite-angular-cylinder-covers-below-the-half-area-bound-September-27-2026/build/main.tex`](../../../preprints/Finite-angular-cylinder-covers-below-the-half-area-bound-September-27-2026/build/main.tex) | 34 | headline angular-covers manuscript; title [S3:8], date [S3:10], abstract [S3:14–18] |
 | S4 | [`preprints/Finite-cylinder-approximation-of-ruled-sets-September-27-2026/build/main.tex`](../../../preprints/Finite-cylinder-approximation-of-ruled-sets-September-27-2026/build/main.tex) | 68 | ruled-set approximation manuscript; title [S4:43], date [S4:45], abstract [S4:49–57] |
 | S5 | [`preprints/Slope-field-perturbations-of-the-two-cylinder-covering-September-27-2026/build/main.tex`](../../../preprints/Slope-field-perturbations-of-the-two-cylinder-covering-September-27-2026/build/main.tex) | 56 | slope-field perturbations manuscript; title [S5:30], date [S5:32], abstract [S5:36–41] |

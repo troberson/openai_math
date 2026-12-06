@@ -166,7 +166,7 @@ No `verification/` bundle, no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 021 at line 570) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 021 at line 570) |
 | S2 | [`preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/main.tex`](../../../preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/main.tex) | 68 | Main file: abstract, section inputs |
 | S3 | [`preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/sections/introduction.tex`](../../../preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/sections/introduction.tex) | 269 | Main theorem (iterated-log Jacobsthal bound) |
 | S4 | [`lean/docs/021.md`](../../../lean/docs/021.md) | 16 | Scope note |
@@ -175,7 +175,7 @@ No `verification/` bundle, no reasoning trace.
 | S7 | [`lean/OAI/NumberTheory/Jacobsthal/Conclusions/QuadraticBound.lean`](../../../lean/OAI/NumberTheory/Jacobsthal/Conclusions/QuadraticBound.lean) | 23 | Proved quadratic bound in the Lean tree (0 sorry) |
 | S8 | [`preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/references.bib`](../../../preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/references.bib) | 378 | Bibliography |
 | S9 | [`preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf`](../../../preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf) | 23449 | Compiled manuscript |
-| S10 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 021 at line 118) |
+| S10 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 021 at line 118) |
 
 ## Bibliography
 

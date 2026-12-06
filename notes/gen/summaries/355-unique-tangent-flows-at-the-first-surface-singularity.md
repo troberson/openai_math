@@ -144,7 +144,7 @@ as expected at tier T0.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8633] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 355 at [S2:810] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8633] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 355 at [S2:810] |
 | S3 | [`preprints/Tangent-flow-uniqueness-2026-09-24/build/paper.tex`](../../../preprints/Tangent-flow-uniqueness-2026-09-24/build/paper.tex) | 95 | the `\documentclass` root — title [S3:66], date [S3:68], abstract [S3:71–77] |
-| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=355`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=355`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -33,7 +33,7 @@ circuit cost is $`o(n\log n)`$.
 
 The catch is the **model**: exact complex arithmetic, unrestricted
 coefficients, a supplied root of unity, and logarithmic-word indexing
-[S6:10]. The result is an asymptotic existence statement — the constants
+[S6:11]. The result is an asymptotic existence statement — the constants
 are enormous — not a practical speedup over the FFT.
 
 ## Graduate summary
@@ -92,10 +92,10 @@ proofs.
   $`O(n(\log n)^{1-10^{-13}})`$ operations [S4:85–99].
 - **The model is exact and unrestricted.** Exact complex arithmetic,
   unrestricted coefficients, a supplied root of unity, logarithmic-word
-  indexing; scalar preparation and indexing work are counted [S6:10].
+  indexing; scalar preparation and indexing work are counted [S6:11].
 - **Convolution is covered too.** The uniform formalization also gives a
   bilinear program for the full length-$`n`$ convolution at the same
-  asymptotic bound [S6:12].
+  asymptotic bound [S6:13].
 - **No practical crossover.** The constants are enormous; the results are
   asymptotic existence and explicitness, not a floating-point speedup or
   a bit-complexity claim [S4:101].
@@ -125,10 +125,10 @@ The release formalizes this family at tier T3 with one scope note [S6],
 formalization is **complete at the declaration level**.
 
 The scope note [S6] describes two layers of formalized content:
-[S6:10] the subsequential result — for every $`c>0`$ and cutoff $`N_0\ge2`$,
+[S6:11] the subsequential result — for every $`c>0`$ and cutoff $`N_0\ge2`$,
 some $`n\ge N_0`$ has a circuit computing the unnormalized DFT with fewer
 than $`cn\log_2 n`$ gates, with addition, subtraction, and scalar
-multiplication each costing one gate; and [S6:12] the uniform
+multiplication each costing one gate; and [S6:13] the uniform
 formalization — fixed deterministic programs for every positive length $`n`$
 computing the canonical DFT and the full convolution exactly, at
 $`O(n(\log n)^{1-10^{-13}})=o(n\log n)`$ work.
@@ -183,15 +183,15 @@ resolution of a named conjecture; `counterex_broad=0`.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:3136], manuscript link [S1:3136] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 130 at [S2:337] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:3136], manuscript link [S1:3136] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 130 at [S2:337] |
 | S3 | [`preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/main.tex`](../../../preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/main.tex) | 57 | MS1 document root; abstract [S3:41–43]; five section `\input` directives plus a synthesis appendix [S3:44–50]; 57 lines |
 | S4 | [`preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/sections/introduction.tex`](../../../preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/sections/introduction.tex) | 160 | MS1 `thm:main` [S4:85–91], `cor:decimal` [S4:93–99]; 160 lines |
 | S5 | [`preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/main.pdf`](../../../preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/main.pdf) | 12925 | MS1 as shipped |
-| S6 | [`lean/docs/130.md`](../../../lean/docs/130.md) | 19 | scope note — Scope at [S6:10] (subsequential) and [S6:12] (uniform), comparator links at [S6:18–19] |
+| S6 | [`lean/docs/130.md`](../../../lean/docs/130.md) | 22 | scope note — Scope at [S6:11] (subsequential) and [S6:13] (uniform), comparator links at [S6:18–19] |
 | S7 | [`preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/main.tex`](../../../preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/main.tex) | 71 | MS2 document root; abstract [S7:51–59]; eight section `\input` directives [S7:61–68]; 71 lines |
 | S8 | [`preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/sections/01-introduction.tex`](../../../preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/sections/01-introduction.tex) | 263 | MS2 `thm:main` [S8:46–54]; 263 lines |
 | S9 | [`preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/main.pdf`](../../../preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/main.pdf) | 17794 | MS2 as shipped |
-| S10 | [`lean/ComparatorChallenges/ExactFourier.lean`](../../../lean/ComparatorChallenges/ExactFourier.lean) | 62 | comparator — `MainStatement` [S10:52–55], `main_theorem` [S10:57–58], `sorry` at [S10:58]; 62 lines |
+| S10 | [`lean/ComparatorChallenges/ExactFourier.lean`](../../../lean/ComparatorChallenges/ExactFourier.lean) | 315 | comparator — `MainStatement` [S10:52–55], `main_theorem` [S10:57–58], `sorry` at [S10:58]; 62 lines |
 | S11 | [`lean/ComparatorChallenges/UniformFourier.lean`](../../../lean/ComparatorChallenges/UniformFourier.lean) | 336 | comparator — `transform_main` [S11:326–327], `convolution_main` [S11:330–331], `sorry` at [S11:327] and [S11:331]; 336 lines |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=130`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=130`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

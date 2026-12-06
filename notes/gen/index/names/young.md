@@ -1,10 +1,10 @@
 # Name: young
 
-62 families · subject name · 3 carried by a title or a declaration · 60 by prose · 5 by bibliography author
+63 families · subject name · 3 carried by a title or a declaration · 61 by prose · 5 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 348 capitalized occurrences, 235 of them mid-sentence, 33 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 349 capitalized occurrences, 236 of them mid-sentence, 33 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 348 capitalized occurrences, 235 of them mid-sentence, 33 lowercas
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 3 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 60 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 61 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 5 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -83,6 +83,7 @@ Prose counts: 348 capitalized occurrences, 235 of them mid-sentence, 33 lowercas
 | [367](../partial-differential-equations/367-critical-dimension-for-the-one-phase-bernoulli-problem.md) | The critical dimension for the one-phase Bernoulli problem | — | — | — | — | yes | — |
 | [371](../partial-differential-equations/371-stable-blowup-for-a-defocusing-schrodinger-equation.md) | Stable blowup for a defocusing Schrödinger equation | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -169,6 +170,7 @@ Prose counts: 348 capitalized occurrences, 235 of them mid-sentence, 33 lowercas
 | [`The-entropy-photon-number-inequality-September-24-2026`](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/) | [273](../mathematical-physics/273-entropy-photon-number-inequality.md) | prose | [paper.pdf](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/paper.pdf) |
 | [`The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026`](../../../../preprints/The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026/) | [217](../probability-and-statistical-mechanics/217-low-temperature-sherrington-kirkpatrick-fluctuation-law.md) | prose | [The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026.pdf](../../../../preprints/The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026/The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026.pdf) |
 | [`The-low-temperature-Sherrington-Kirkpatrick-free-energy-limiting-law-September-24-2026`](../../../../preprints/The-low-temperature-Sherrington-Kirkpatrick-free-energy-limiting-law-September-24-2026/) | [217](../probability-and-statistical-mechanics/217-low-temperature-sherrington-kirkpatrick-fluctuation-law.md) | prose | [The-low-temperature-Sherrington-Kirkpatrick-free-energy-limiting-law-September-24-2026.pdf](../../../../preprints/The-low-temperature-Sherrington-Kirkpatrick-free-energy-limiting-law-September-24-2026/The-low-temperature-Sherrington-Kirkpatrick-free-energy-limiting-law-September-24-2026.pdf) |
+| [`The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026`](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) |
 | [`The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026`](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026/) | [006](../number-theory/006-goldfelds-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026/paper.pdf) |
 | [`The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026`](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026/) | — | prose | — |
 | [`The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026`](../../../../preprints/The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026/paper.pdf) |

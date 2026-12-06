@@ -241,8 +241,8 @@ The preprint states 58 theorem environments; the tree carries 2× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 174 at [S1:4065] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{174} at [S2:429] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 174 at [S1:4065] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{174} at [S2:429] |
 | S3 | [`preprints/The-strong-thin-tree-conjecture-September-23-2026/build/source/main.tex`](../../../preprints/The-strong-thin-tree-conjecture-September-23-2026/build/source/main.tex) | 147 | manuscript 1 (the bound): title [S3:121], date [S3:123], abstract [S3:126–130] |
 | S4 | [`preprints/A-polynomial-time-construction-of-strong-thin-trees-September-23-2026/build/source/main.tex`](../../../preprints/A-polynomial-time-construction-of-strong-thin-trees-September-23-2026/build/source/main.tex) | 33 | manuscript 2 (the polynomial-time construction): title [S4:6], date [S4:8], abstract [S4:14–19] |
 | S5 | [`lean/docs/174.md`](../../../lean/docs/174.md) | 19 | the formalization scope note: the bound paragraph [S5:10], the polynomial-time paragraph [S5:12], and the comparator table [S5:16–19] |

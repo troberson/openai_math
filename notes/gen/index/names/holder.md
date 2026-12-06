@@ -1,10 +1,10 @@
 # Name: holder
 
-115 families · subject name · 4 carried by a title or a declaration · 115 by prose · 0 by bibliography author
+116 families · subject name · 4 carried by a title or a declaration · 116 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 1161 capitalized occurrences, 903 of them mid-sentence, 93 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 1164 capitalized occurrences, 906 of them mid-sentence, 93 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 1161 capitalized occurrences, 903 of them mid-sentence, 93 lowerca
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 4 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 115 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 116 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -136,6 +136,7 @@ Prose counts: 1161 capitalized occurrences, 903 of them mid-sentence, 93 lowerca
 | [374](../partial-differential-equations/374-sharp-one-third-stability-of-optimal-transport-maps.md) | Sharp one-third stability of optimal transport maps | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
 | [377](../partial-differential-equations/377-interior-c-1-regularity-for-infinity-harmonic-functions.md) | Interior $C^{1,\alpha}$ regularity for infinity-harmonic functions | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -308,6 +309,7 @@ Prose counts: 1161 capitalized occurrences, 903 of them mid-sentence, 93 lowerca
 | [`The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026`](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/paper.pdf) |
 | [`The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026`](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/paper.pdf) |
 | [`The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026`](../../../../preprints/The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026/) | [226](../probability-and-statistical-mechanics/226-double-dimer-cle-4-conjecture-in-the-half-plane.md) | prose | [paper.pdf](../../../../preprints/The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-free-energy-of-the-Ising-random-perceptron-September-24-2026`](../../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/) | [222](../probability-and-statistical-mechanics/222-perceptron-free-energies-and-microscopic-jamming.md) | prose | [The-free-energy-of-the-Ising-random-perceptron-September-24-2026.pdf](../../../../preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/The-free-energy-of-the-Ising-random-perceptron-September-24-2026.pdf) |
 | [`The-free-energy-of-the-spherical-random-perceptron-September-24-2026`](../../../../preprints/The-free-energy-of-the-spherical-random-perceptron-September-24-2026/) | [222](../probability-and-statistical-mechanics/222-perceptron-free-energies-and-microscopic-jamming.md) | prose | [The-free-energy-of-the-spherical-random-perceptron-September-24-2026.pdf](../../../../preprints/The-free-energy-of-the-spherical-random-perceptron-September-24-2026/The-free-energy-of-the-spherical-random-perceptron-September-24-2026.pdf) |
 | [`The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026`](../../../../preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/) | [166](../combinatorics/166-higher-dimensional-erdos-distinct-distances-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/paper.pdf) |

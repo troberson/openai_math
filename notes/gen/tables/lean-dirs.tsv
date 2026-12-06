@@ -80,22 +80,37 @@ OAI/AlgebraicGeometry/Stability	AlgebraicGeometry	Stability	1	0
 OAI/AlgebraicGeometry/StableCoordinate	AlgebraicGeometry	StableCoordinate	118	1	OAI.StableCoordinate.principal_package
 OAI/AlgebraicGeometry/Stratification	AlgebraicGeometry	Stratification	6	0	
 OAI/AlgebraicGeometry/SurfaceCones	AlgebraicGeometry	SurfaceCones	66	1	OAI.SmallCM.candidate_ring_properties
+OAI/AlgebraicTopology/AugmentedComplex	AlgebraicTopology	AugmentedComplex	8	0	
+OAI/AlgebraicTopology/AugmentedSingular	AlgebraicTopology	AugmentedSingular	22	0	
 OAI/AlgebraicTopology/CWComplex	AlgebraicTopology	CWComplex	5	0	
+OAI/AlgebraicTopology/ChartEngulfing	AlgebraicTopology	ChartEngulfing	1	0	
 OAI/AlgebraicTopology/Cohomology	AlgebraicTopology	Cohomology	119	0	
+OAI/AlgebraicTopology/Compactification	AlgebraicTopology	Compactification	1	0	
 OAI/AlgebraicTopology/Cubical	AlgebraicTopology	Cubical	7	0	
 OAI/AlgebraicTopology/DeRham	AlgebraicTopology	DeRham	155	0	
 OAI/AlgebraicTopology/Duality	AlgebraicTopology	Duality	92	0	
+OAI/AlgebraicTopology/Engulfing	AlgebraicTopology	Engulfing	1	0	
+OAI/AlgebraicTopology/FaceSystem	AlgebraicTopology	FaceSystem	5	0	
 OAI/AlgebraicTopology/FundamentalClass	AlgebraicTopology	FundamentalClass	25	0	
+OAI/AlgebraicTopology/GeneralPosition	AlgebraicTopology	GeneralPosition	1	0	
+OAI/AlgebraicTopology/HomotopySphere	AlgebraicTopology	HomotopySphere	6	0	
 OAI/AlgebraicTopology/Integral	AlgebraicTopology	Integral	1	0	
 OAI/AlgebraicTopology/IntegralHomology	AlgebraicTopology	IntegralHomology	31	0	
 OAI/AlgebraicTopology/Kunneth	AlgebraicTopology	Kunneth	45	0	
-OAI/AlgebraicTopology/LocalHomology	AlgebraicTopology	LocalHomology	21	0	
+OAI/AlgebraicTopology/LocalHomology	AlgebraicTopology	LocalHomology	30	0	
+OAI/AlgebraicTopology/OpenCell	AlgebraicTopology	OpenCell	4	0	
+OAI/AlgebraicTopology/PathDescent	AlgebraicTopology	PathDescent	10	0	
 OAI/AlgebraicTopology/Products	AlgebraicTopology	Products	25	0	
 OAI/AlgebraicTopology/Sheaf	AlgebraicTopology	Sheaf	22	0	
+OAI/AlgebraicTopology/SimplexGeometry	AlgebraicTopology	SimplexGeometry	1	0	
+OAI/AlgebraicTopology/SimplexHomotopy	AlgebraicTopology	SimplexHomotopy	13	0	
 OAI/AlgebraicTopology/Simplicial	AlgebraicTopology	Simplicial	1	0	
 OAI/AlgebraicTopology/SimplicialSet	AlgebraicTopology	SimplicialSet	1	0	
 OAI/AlgebraicTopology/Singular	AlgebraicTopology	Singular	46	0	
+OAI/AlgebraicTopology/SingularChains	AlgebraicTopology	SingularChains	15	0	
+OAI/AlgebraicTopology/SphereEngulfing	AlgebraicTopology	SphereEngulfing	1	0	
 OAI/AlgebraicTopology/Support	AlgebraicTopology	Support	29	0	
+OAI/AlgebraicTopology/VanKampen	AlgebraicTopology	VanKampen	8	0	
 OAI/Algorithms/SubexponentialSAT	Algorithms	SubexponentialSAT	3977	0	
 OAI/Analysis/AffineBernstein	Analysis	AffineBernstein	326	0	
 OAI/Analysis/AllenCahn	Analysis	AllenCahn	53	0	
@@ -133,6 +148,7 @@ OAI/Analysis/Foundations	Analysis	Foundations	2	0
 OAI/Analysis/Fourier	Analysis	Fourier	683	0	
 OAI/Analysis/FourierExtension	Analysis	FourierExtension	14	0	
 OAI/Analysis/FourierLLogL	Analysis	FourierLLogL	155	1	OAI.FourierLLogL.paperMain
+OAI/Analysis/Fredholm	Analysis	Fredholm	5	0	
 OAI/Analysis/FreeEntropy	Analysis	FreeEntropy	153	0	
 OAI/Analysis/FreeGroupFactor	Analysis	FreeGroupFactor	27	0	
 OAI/Analysis/FreeWords	Analysis	FreeWords	267	0	
@@ -140,6 +156,7 @@ OAI/Analysis/Graph	Analysis	Graph	1	0
 OAI/Analysis/GroupDeterminants	Analysis	GroupDeterminants	34	1	OAI.GroupRingDeterminant.main
 OAI/Analysis/HardSphere	Analysis	HardSphere	466	0	
 OAI/Analysis/HenonEmden	Analysis	HenonEmden	96	1	OAI.HenonLaneEmden.main_nonexistence
+OAI/Analysis/Hilbert	Analysis	Hilbert	2	0	
 OAI/Analysis/HilbertCrouzeix	Analysis	HilbertCrouzeix	7	0	
 OAI/Analysis/HodgeTheory	Analysis	HodgeTheory	247	0	
 OAI/Analysis/HotSpots	Analysis	HotSpots	31	0	
@@ -166,6 +183,7 @@ OAI/Analysis/LipschitzEquivalence	Analysis	LipschitzEquivalence	60	1	OAI.Lipschi
 OAI/Analysis/LipschitzFree	Analysis	LipschitzFree	34	0	
 OAI/Analysis/LipschitzHilbert	Analysis	LipschitzHilbert	1910	0	
 OAI/Analysis/Littlewood	Analysis	Littlewood	27	1	OAI.AsymptoticallyMinimalLittlewood.main
+OAI/Analysis/LocalFlow	Analysis	LocalFlow	6	0	
 OAI/Analysis/LpDimension	Analysis	LpDimension	45	1	OAI.SubpolynomialLp.source_main
 OAI/Analysis/Mahler	Analysis	Mahler	243	2	OAI.SymmetricMahler.symmetric_mahler|OAI.SymmetricMahler.symmetric_mahler_equality
 OAI/Analysis/MarkovType	Analysis	MarkovType	212	1	OAI.MarkovSuperreflexivity.hasNontrivialMarkovType_iff_hasEquivalentUCNorm
@@ -210,6 +228,7 @@ OAI/Analysis/RecursivePotentials	Analysis	RecursivePotentials	12	1	OAI.Comparato
 OAI/Analysis/RelativeGeneration	Analysis	RelativeGeneration	9	0	
 OAI/Analysis/RieszRectifiability	Analysis	RieszRectifiability	824	0	
 OAI/Analysis/RotationWeights	Analysis	RotationWeights	51	0	
+OAI/Analysis/Sard	Analysis	Sard	5	0	
 OAI/Analysis/Schwartz	Analysis	Schwartz	1	0	
 OAI/Analysis/SegmentLenses	Analysis	SegmentLenses	35	1	OAI.SegmentLenses.midpoint_lens_main
 OAI/Analysis/SeparableQuotients	Analysis	SeparableQuotients	76	0	
@@ -310,6 +329,7 @@ OAI/Combinatorics/SquareDifference	Combinatorics	SquareDifference	81	0
 OAI/Combinatorics/StableGraphs	Combinatorics	StableGraphs	1	0	
 OAI/Combinatorics/StripMass	Combinatorics	StripMass	130	0	
 OAI/Combinatorics/SumProduct	Combinatorics	SumProduct	259	0	
+OAI/Combinatorics/Sunflower	Combinatorics	Sunflower	31	1	OAI.Combinatorics.Sunflower.erdosRadoSunflower
 OAI/Combinatorics/ThinTrees	Combinatorics	ThinTrees	183	1	OAI.StrongThinTree.strongThinTree
 OAI/Combinatorics/TreeEdit	Combinatorics	TreeEdit	30	0	
 OAI/Combinatorics/TreewidthL1	Combinatorics	TreewidthL1	33	1	OAI.BoundedTreewidthL1.main_theorem
@@ -320,6 +340,7 @@ OAI/Combinatorics/UniformKServer	Combinatorics	UniformKServer	410	0
 OAI/Combinatorics/VariableWL	Combinatorics	VariableWL	61	0	
 OAI/Combinatorics/YoungDiagram	Combinatorics	YoungDiagram	7	0	
 OAI/Computability/BinPacking	Computability	BinPacking	284	1	OAI.BinPackingGap.main_results
+OAI/Computability/BorderVNP	Computability	BorderVNP	5285	0	
 OAI/Computability/DegreeRigidity	Computability	DegreeRigidity	975	1	OAI.TuringRigidity.ManuscriptMain.rigidity
 OAI/Computability/DepthThree	Computability	DepthThree	179	1	OAI.DepthThreeLowerBound.exists_polynomial_time_language_depth_three_lower_bound
 OAI/Computability/DeterministicSum	Computability	DeterministicSum	30	0	
@@ -328,6 +349,7 @@ OAI/Computability/FiniteCompiler	Computability	FiniteCompiler	17	0
 OAI/Computability/FourierCircuit	Computability	FourierCircuit	51	1	OAI.ExactFourier.main_theorem
 OAI/Computability/FourierTransform	Computability	FourierTransform	88	2	OAI.PowerSaving.convolution_main|OAI.PowerSaving.transform_main
 OAI/Computability/GeneralizedCircuits	Computability	GeneralizedCircuits	1	0	
+OAI/Computability/IntegerMultiplication	Computability	IntegerMultiplication	443	1	OAI.Computability.IntegerMultiplication.sub_nlogn_integer_multiplication
 OAI/Computability/Interspersed	Computability	Interspersed	7	0	
 OAI/Computability/Logspace	Computability	Logspace	39	1	OAI.ExactDerandomization.exact_logarithmic_space_derandomization
 OAI/Computability/LoopMatching	Computability	LoopMatching	24	1	OAI.LoopMatching.fullEndpoint
@@ -335,6 +357,8 @@ OAI/Computability/MatchingCount	Computability	MatchingCount	74	1	OAI.BinaryMatch
 OAI/Computability/MaxCut	Computability	MaxCut	372	1	OAI.OptimalMaxCut.main
 OAI/Computability/MeanPayoff	Computability	MeanPayoff	72	0	
 OAI/Computability/MinUncut	Computability	MinUncut	375	0	
+OAI/Computability/MultitapeWeakETH	Computability	MultitapeWeakETH	284	2	OAI.Computability.MultitapeWeakETH.main_of_weakETH|OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH
+OAI/Computability/NearSquareRoot	Computability	NearSquareRoot	1883	1	OAI.Computability.NearSquareRoot.uniformIntegerMultiplication
 OAI/Computability/PerfectCompleteness	Computability	PerfectCompleteness	581	1	OAI.PerfectCompleteness.Theorem11.exists_reduction
 OAI/Computability/QuantumFactoring	Computability	QuantumFactoring	552	0	
 OAI/Computability/RandomMean	Computability	RandomMean	17	1	OAI.randomized_quasipolynomial_mean_payoff
@@ -346,10 +370,12 @@ OAI/Computability/StarHeight	Computability	StarHeight	37	0
 OAI/Computability/Superstring	Computability	Superstring	51	1	OAI.Superstring.main
 OAI/Computability/TypeSystem	Computability	TypeSystem	33	0	
 OAI/Computability/UniqueGames	Computability	UniqueGames	478	1	OAI.UniqueGamesTheorem.theorem11
+OAI/Computability/VPVNP	Computability	VPVNP	3146	1	OAI.Computability.VPVNP.Standalone.vp_ne_vnp
 OAI/Computability/VertexCover	Computability	VertexCover	354	1	OAI.VertexCover.every_fixed_factor_below_two
 OAI/Computability/WLIdentification	Computability	WLIdentification	67	0	
 OAI/Computability/WeisfeilerLeman	Computability	WeisfeilerLeman	43	0	
 OAI/Computability/WitnessedChoice	Computability	WitnessedChoice	27	0	
+OAI/DifferentialTopology/Handles	DifferentialTopology	Handles	300	0	
 OAI/Dynamics/ConditionalShuffle	Dynamics	ConditionalShuffle	63	0	
 OAI/Dynamics/EntropyCounterexample	Dynamics	EntropyCounterexample	184	0	
 OAI/Dynamics/MultipleMixing	Dynamics	MultipleMixing	13	0	
@@ -359,6 +385,36 @@ OAI/Dynamics/ThreeTorus	Dynamics	ThreeTorus	37	0
 OAI/Dynamics/TriangleBilliards	Dynamics	TriangleBilliards	39	0	
 OAI/GameTheory/SnakyConditional	GameTheory	SnakyConditional	209	0	
 OAI/GameTheory/SnakyTwentyOne	GameTheory	SnakyTwentyOne	94	0	
+OAI/GeometricTopology/AmbientIsotopy	GeometricTopology	AmbientIsotopy	2	0	
+OAI/GeometricTopology/AngleCompression	GeometricTopology	AngleCompression	1	0	
+OAI/GeometricTopology/BallFace	GeometricTopology	BallFace	1	0	
+OAI/GeometricTopology/BallPair	GeometricTopology	BallPair	3	0	
+OAI/GeometricTopology/CircleHomeomorphism	GeometricTopology	CircleHomeomorphism	2	0	
+OAI/GeometricTopology/CompactGraph	GeometricTopology	CompactGraph	3	0	
+OAI/GeometricTopology/CoreParametrization	GeometricTopology	CoreParametrization	1	0	
+OAI/GeometricTopology/CoreTwist	GeometricTopology	CoreTwist	1	0	
+OAI/GeometricTopology/CubicalShelling	GeometricTopology	CubicalShelling	2	0	
+OAI/GeometricTopology/EmbeddedArc	GeometricTopology	EmbeddedArc	8	0	
+OAI/GeometricTopology/ExitCollar	GeometricTopology	ExitCollar	1	0	
+OAI/GeometricTopology/FaceAttachment	GeometricTopology	FaceAttachment	1	0	
+OAI/GeometricTopology/InvarianceOfDomain	GeometricTopology	InvarianceOfDomain	9	0	
+OAI/GeometricTopology/MarkedCurve	GeometricTopology	MarkedCurve	1	0	
+OAI/GeometricTopology/MeridianCollar	GeometricTopology	MeridianCollar	1	0	
+OAI/GeometricTopology/ModelTori	GeometricTopology	ModelTori	3	0	
+OAI/GeometricTopology/NestedDecomposition	GeometricTopology	NestedDecomposition	6	0	
+OAI/GeometricTopology/PeriodicCurve	GeometricTopology	PeriodicCurve	1	0	
+OAI/GeometricTopology/RadialCoordinates	GeometricTopology	RadialCoordinates	1	0	
+OAI/GeometricTopology/RelativeProduct	GeometricTopology	RelativeProduct	1	0	
+OAI/GeometricTopology/Schoenflies	GeometricTopology	Schoenflies	7	0	
+OAI/GeometricTopology/Shrinking	GeometricTopology	Shrinking	16	0	
+OAI/GeometricTopology/SmoothEmbedding	GeometricTopology	SmoothEmbedding	5	0	
+OAI/GeometricTopology/SphereRecognition	GeometricTopology	SphereRecognition	2	0	
+OAI/GeometricTopology/SquareCircle	GeometricTopology	SquareCircle	1	0	
+OAI/GeometricTopology/TorusCompression	GeometricTopology	TorusCompression	8	0	
+OAI/GeometricTopology/TorusEmbedding	GeometricTopology	TorusEmbedding	9	0	
+OAI/GeometricTopology/TorusInsertion	GeometricTopology	TorusInsertion	6	0	
+OAI/GeometricTopology/TorusReplacement	GeometricTopology	TorusReplacement	4	0	
+OAI/GeometricTopology/TorusSubdivision	GeometricTopology	TorusSubdivision	16	0	
 OAI/Geometry/Anticanonical	Geometry	Anticanonical	10	0	
 OAI/Geometry/Arnold	Geometry	Arnold	36	1	OAI.ArnoldCounterexample.main
 OAI/Geometry/BallPacking	Geometry	BallPacking	207	0	
@@ -380,6 +436,7 @@ OAI/Geometry/EinsteinFour	Geometry	EinsteinFour	407	0
 OAI/Geometry/Foundations	Geometry	Foundations	1	0	
 OAI/Geometry/HarmonicGrowth	Geometry	HarmonicGrowth	36	1	OAI.HarmonicCounterexample.main
 OAI/Geometry/HeilbronnTriangle	Geometry	HeilbronnTriangle	242	0	
+OAI/Geometry/Hirsch	Geometry	Hirsch	158	6	OAI.Geometry.Hirsch.graph_diameter_beats_polynomials|OAI.Geometry.Hirsch.main|OAI.Geometry.Hirsch.not_polynomialHirsch|OAI.Geometry.Hirsch.superpolynomial_graph_diameter|OAI.Geometry.Hirsch.theorem_1_1|OAI.Geometry.Hirsch.theorem_1_2
 OAI/Geometry/HyperbolicGroups	Geometry	HyperbolicGroups	422	1	OAI.HyperbolicObstruction.main
 OAI/Geometry/HypersurfaceGerms	Geometry	HypersurfaceGerms	16	0	
 OAI/Geometry/Immersion	Geometry	Immersion	97	0	
@@ -463,17 +520,21 @@ OAI/LinearAlgebra/CirculantHadamard	LinearAlgebra	CirculantHadamard	68	1	OAI.Cir
 OAI/LinearAlgebra/CliffordAlgebra	LinearAlgebra	CliffordAlgebra	1	0	
 OAI/LinearAlgebra/Descent	LinearAlgebra	Descent	1	0	
 OAI/LinearAlgebra/Endomorphisms	LinearAlgebra	Endomorphisms	1	0	
+OAI/LinearAlgebra/FiniteFourier	LinearAlgebra	FiniteFourier	521	2	OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity|OAI.LinearAlgebra.FiniteFourier.fourierComplexity
 OAI/LinearAlgebra/Foundations	LinearAlgebra	Foundations	4	0	
 OAI/LinearAlgebra/Hadamard	LinearAlgebra	Hadamard	9	0	
+OAI/LinearAlgebra/MatrixExponent	LinearAlgebra	MatrixExponent	555	0	
 OAI/LinearAlgebra/MatrixFields	LinearAlgebra	MatrixFields	354	0	
-OAI/LinearAlgebra/MatrixMultiplication	LinearAlgebra	MatrixMultiplication	509	3	OAI.MatrixMultiplication.complex_alpha_gt_93_div_200|OAI.MatrixMultiplication.complex_omega_le_nine_quarters|OAI.MatrixMultiplication.complex_rectangular_omega_lt_523_div_250
+OAI/LinearAlgebra/MatrixMultiplication	LinearAlgebra	MatrixMultiplication	509	0	
 OAI/LinearAlgebra/MatrixState	LinearAlgebra	MatrixState	4	0	
 OAI/LinearAlgebra/MixedDiscriminant	LinearAlgebra	MixedDiscriminant	8	0	
 OAI/LinearAlgebra/Moore	LinearAlgebra	Moore	46	0	
 OAI/LinearAlgebra/Quaternion	LinearAlgebra	Quaternion	1	0	
 OAI/LinearAlgebra/RankMatching	LinearAlgebra	RankMatching	1	0	
+OAI/LinearAlgebra/SpectralBooks	LinearAlgebra	SpectralBooks	840	3	OAI.LinearAlgebra.SpectralBooks.dual_exponent|OAI.LinearAlgebra.SpectralBooks.rectangular_exponent|OAI.LinearAlgebra.SpectralBooks.square_exponent
 OAI/LinearAlgebra/Symplectic	LinearAlgebra	Symplectic	1	0	
 OAI/LinearAlgebra/TensorProduct	LinearAlgebra	TensorProduct	1	0	
+OAI/LinearAlgebra/TensorSpectrum	LinearAlgebra	TensorSpectrum	28	0	
 OAI/MathematicalPhysics/AlternatingFlow	MathematicalPhysics	AlternatingFlow	41	0	
 OAI/MathematicalPhysics/Anderson	MathematicalPhysics	Anderson	1	0	
 OAI/MathematicalPhysics/BFSS	MathematicalPhysics	BFSS	74	0	
@@ -544,6 +605,7 @@ OAI/NumberTheory/TotientFibers	NumberTheory	TotientFibers	1	0
 OAI/NumberTheory/TwoPoint	NumberTheory	TwoPoint	1465	0	
 OAI/NumberTheory/TwoPointCorrelations	NumberTheory	TwoPointCorrelations	217	0	
 OAI/NumberTheory/ZetaFive	NumberTheory	ZetaFive	7	0	
+OAI/Optimization/LinearProgramming	Optimization	LinearProgramming	1526	2	OAI.Optimization.LinearProgramming.strongly_polynomial_feasibility|OAI.Optimization.LinearProgramming.strongly_polynomial_optimization
 OAI/Optimization/Tropical	Optimization	Tropical	2	0	
 OAI/Probability/Ballisticity	Probability	Ballisticity	516	1	OAI.DirectionalTransience.directional_transience_implies_ballisticity
 OAI/Probability/BenjaminiSchramm	Probability	BenjaminiSchramm	291	0	
@@ -654,6 +716,12 @@ OAI/RingTheory/Multiplicity	RingTheory	Multiplicity	278	0
 OAI/RingTheory/Tachikawa	RingTheory	Tachikawa	31	1	OAI.Tachikawa.main_theorem
 OAI/SetTheory/PartitionConsistency	SetTheory	PartitionConsistency	75	0	
 OAI/SetTheory/PartitionPrinciple	SetTheory	PartitionPrinciple	943	0	
+OAI/ThreeFlat/BitNetwork	ThreeFlat	BitNetwork	8	0	
+OAI/ThreeFlat/Collapse	ThreeFlat	Collapse	1	0	
+OAI/ThreeFlat/Concentrator	ThreeFlat	Concentrator	15	0	
+OAI/ThreeFlat/Diagonal	ThreeFlat	Diagonal	979	0	
+OAI/ThreeFlat/RAM	ThreeFlat	RAM	526	0	
+OAI/ThreeFlat/Routing	ThreeFlat	Routing	67	0	
 OAI/Topology/Algebra	Topology	Algebra	1	0	
 OAI/Topology/ArtinGroups	Topology	ArtinGroups	881	0	
 OAI/Topology/Category	Topology	Category	1	0	
@@ -667,3 +735,32 @@ OAI/Topology/Homotopy	Topology	Homotopy	10	0
 OAI/Topology/Pontryagin	Topology	Pontryagin	18	0	
 OAI/Topology/Sheaves	Topology	Sheaves	1	0	
 OAI/Topology/TorusCompression	Topology	TorusCompression	1	0	
+OAI/Yamabe/AntiSelfDual	Yamabe	AntiSelfDual	10	0	
+OAI/Yamabe/Boundary	Yamabe	Boundary	30	0	
+OAI/Yamabe/Clutching	Yamabe	Clutching	40	0	
+OAI/Yamabe/Cohomology	Yamabe	Cohomology	45	0	
+OAI/Yamabe/Continuation	Yamabe	Continuation	118	0	
+OAI/Yamabe/CountTransfer	Yamabe	CountTransfer	15	0	
+OAI/Yamabe/Degree	Yamabe	Degree	35	0	
+OAI/Yamabe/Dirac	Yamabe	Dirac	25	0	
+OAI/Yamabe/E4	Yamabe	E4	1	0	
+OAI/Yamabe/Elliptic	Yamabe	Elliptic	20	0	
+OAI/Yamabe/FillingGroup	Yamabe	FillingGroup	4	0	
+OAI/Yamabe/Fredholm	Yamabe	Fredholm	33	0	
+OAI/Yamabe/Gauge	Yamabe	Gauge	66	0	
+OAI/Yamabe/Index	Yamabe	Index	44	0	
+OAI/Yamabe/Localization	Yamabe	Localization	169	0	
+OAI/Yamabe/Manifolds	Yamabe	Manifolds	364	0	
+OAI/Yamabe/MomentMap	Yamabe	MomentMap	9	0	
+OAI/Yamabe/Monopole	Yamabe	Monopole	207	0	
+OAI/Yamabe/NormedInstances	Yamabe	NormedInstances	1	0	
+OAI/Yamabe/PairedFillings	Yamabe	PairedFillings	3	0	
+OAI/Yamabe/Rn	Yamabe	Rn	1	0	
+OAI/Yamabe/Round	Yamabe	Round	1	0	
+OAI/Yamabe/RoundObstruction	Yamabe	RoundObstruction	3	0	
+OAI/Yamabe/RoundSphere	Yamabe	RoundSphere	21	0	
+OAI/Yamabe/Sobolev	Yamabe	Sobolev	44	0	
+OAI/Yamabe/Surgery	Yamabe	Surgery	265	0	
+OAI/Yamabe/TorusCap	Yamabe	TorusCap	298	0	
+OAI/Yamabe/Uhlenbeck	Yamabe	Uhlenbeck	46	0	
+OAI/Yamabe/Winding	Yamabe	Winding	2	0	

@@ -213,8 +213,8 @@ stub has no OAI tree answer.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 206 at [S1:4707] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{206} at [S2:495] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 206 at [S1:4707] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{206} at [S2:495] |
 | S3 | [`preprints/Finite-Congruence-Lattices-Characterization-and-Undecidability-September-24-2026/build/paper.tex`](../../../preprints/Finite-Congruence-Lattices-Characterization-and-Undecidability-September-24-2026/build/paper.tex) | 122 | manuscript 1 of 2 (characterization and undecidability); title [S3:78], date [S3:80], abstract [S3:83–88] |
 | S4 | [`preprints/A-Negative-Solution-to-the-Finite-Lattice-Representation-Problem-September-24-2026/build/main.tex`](../../../preprints/A-Negative-Solution-to-the-Finite-Lattice-Representation-Problem-September-24-2026/build/main.tex) | 29 | manuscript 2 of 2 (negative solution); title [S4:3], date [S4:5], abstract [S4:8–11] |
 | S5 | [`lean/docs/206.md`](../../../lean/docs/206.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:13–15] |

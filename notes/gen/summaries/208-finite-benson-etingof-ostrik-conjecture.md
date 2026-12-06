@@ -153,6 +153,6 @@ family. The proof rests solely on the manuscript
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 208 at [S1:4757] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{208} at [S2:499] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 208 at [S1:4757] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{208} at [S2:499] |
 | S3 | [`preprints/Fiber-functors-for-finite-symmetric-tensor-categories-in-positive-characteristic-September-24-2026/build/main.tex`](../../../preprints/Fiber-functors-for-finite-symmetric-tensor-categories-in-positive-characteristic-September-24-2026/build/main.tex) | 32 | the single manuscript root; title [S3:6], date [S3:8], abstract [S3:12–17] |

@@ -1,6 +1,6 @@
 # Name: kahn
 
-10 families · subject name · 1 carried by a title or a declaration · 10 by prose · 4 by bibliography author
+11 families · subject name · 1 carried by a title or a declaration · 10 by prose · 5 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
@@ -15,7 +15,7 @@ Prose counts: 49 capitalized occurrences, 26 of them mid-sentence, 1 lowercase. 
 | `E` — Theorem title | title | 0 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
 | `b` — Body prose | body | 10 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 4 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `B` — Bib author | body | 5 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -31,6 +31,7 @@ Prose counts: 49 capitalized occurrences, 26 of them mid-sentence, 1 lowercase. 
 | [218](../probability-and-statistical-mechanics/218-conformal-universality-for-weakly-interacting-and-disordered-ising-models.md) | Conformal universality for weakly interacting and disordered Ising models | — | — | — | — | yes | — |
 | [239](../probability-and-statistical-mechanics/239-sharp-singularity-rates-for-symmetric-sign-matrices.md) | Sharp singularity rates for symmetric sign matrices | — | — | — | — | yes | — |
 | [246](../group-theory/246-cannons-conjecture.md) | Cannon's conjecture | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | — | yes |
 
 ## Manuscripts
 

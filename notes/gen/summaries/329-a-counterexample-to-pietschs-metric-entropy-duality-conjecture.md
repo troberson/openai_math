@@ -193,10 +193,10 @@ in the manuscript directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8011] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 329 at [S2:756] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8011] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 329 at [S2:756] |
 | S3 | [`preprints/Counterexamples-to-the-duality-conjecture-for-metric-entropy-September-24-2026/build/paper.tex`](../../../preprints/Counterexamples-to-the-duality-conjecture-for-metric-entropy-September-24-2026/build/paper.tex) | 25 | manuscript; title [S3:4], date [S3:6], abstract [S3:9–14] |
 | S4 | [`lean/docs/329.md`](../../../lean/docs/329.md) | 15 | scope note — Scope at [S4:9] and the comparator link `MetricEntropyDuality.lean` |
 | S5 | [`lean/ComparatorChallenges/MetricEntropyDuality.lean`](../../../lean/ComparatorChallenges/MetricEntropyDuality.lean) | 59 | comparator stub — 59 lines, 1 `sorry` |
 | S6 | [`lean/OAI/Analysis/MetricEntropy/Main.lean`](../../../lean/OAI/Analysis/MetricEntropy/Main.lean) | 109 | proved OAI declaration `OAI.MetricEntropyDuality.exists_entropy_duality_counterexample_with_covers` [S6:48] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=329`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=329`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

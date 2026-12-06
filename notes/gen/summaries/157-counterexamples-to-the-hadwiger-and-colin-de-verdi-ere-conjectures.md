@@ -254,8 +254,8 @@ The preprint states 171 theorem environments; the tree carries 9× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 157 at [S1:3743] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{157} at [S2:397] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 157 at [S1:3743] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{157} at [S2:397] |
 | S3 | [`preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026/build/main.tex`](../../../preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026/build/main.tex) | 41 | manuscript 1 (Hadwiger counterexample): title [S3:3], date [S3:5], abstract [S3:9–13] |
 | S4 | [`preprints/A-counterexample-to-the-Colin-de-Verdiere-chromatic-conjecture-September-23-2026/build/main.tex`](../../../preprints/A-counterexample-to-the-Colin-de-Verdiere-chromatic-conjecture-September-23-2026/build/main.tex) | 38 | manuscript 2 (Colin de Verdière counterexample): title [S4:3], date [S4:5], abstract [S4:9–13] |
 | S5 | [`preprints/A-linear-list-coloring-bound-in-terms-of-the-Hadwiger-number-September-23-2026/build/main.tex`](../../../preprints/A-linear-list-coloring-bound-in-terms-of-the-Hadwiger-number-September-23-2026/build/main.tex) | 48 | manuscript 3 (linear list-coloring bound): title [S5:27], date [S5:29], abstract [S5:33–36] |

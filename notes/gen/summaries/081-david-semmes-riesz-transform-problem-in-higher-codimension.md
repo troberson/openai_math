@@ -223,8 +223,8 @@ and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 081 at [S1:2013] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry for 081 at [S2:236] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 081 at [S1:2013] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry for 081 at [S2:236] |
 | S3 | [`preprints/Riesz-transforms-and-uniform-rectifiability-in-higher-codimension-September-24-2026/build/paper.tex`](../../../preprints/Riesz-transforms-and-uniform-rectifiability-in-higher-codimension-September-24-2026/build/paper.tex) | 59 | manuscript root; title [S3:30], date [S3:32], abstract [S3:35–44] |
 | S4 | [`preprints/Riesz-transforms-and-uniform-rectifiability-in-higher-codimension-September-24-2026/build/sections/00-introduction.tex`](../../../preprints/Riesz-transforms-and-uniform-rectifiability-in-higher-codimension-September-24-2026/build/sections/00-introduction.tex) | 198 | introduction; the Riesz-bound condition [S4:39–46], uniform rectifiability definition [S4:48–59], the main theorem [S4:61–67], the David–Semmes context [S4:69–78] |
 | S5 | [`lean/docs/081.md`](../../../lean/docs/081.md) | 15 | the formalization scope note: the quantitative rectifiability statement and the excluded variation corollary |

@@ -238,12 +238,12 @@ any kind. The shape flags are `bound`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5292] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 223 at [S2:531] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5292] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 223 at [S2:531] |
 | S3 | [`preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/build/main.tex`](../../../preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/build/main.tex) | 73 | manuscript 1 of 6 (FK interfaces and nested loops, $1\le q<4$); title [S3:44], date [S3:46], abstract [S3:49–59] |
 | S4 | [`preprints/Self-dual-random-cluster-interfaces-below-one-September-23-2026/build/main.tex`](../../../preprints/Self-dual-random-cluster-interfaces-below-one-September-23-2026/build/main.tex) | 53 | manuscript 2 of 6 (self-dual interfaces, $q<1$); title [S4:16], date [S4:18], abstract [S4:21–31] |
 | S5 | [`preprints/Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026/build/main.tex`](../../../preprints/Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026/build/main.tex) | 68 | manuscript 3 of 6 (quenched SLE, weak disorder); title [S5:47], date [S5:49], abstract [S5:52–57] |
 | S6 | [`preprints/Thermal-FK-Ising-interfaces-and-massive-SLE-October-5-2026/build/main.tex`](../../../preprints/Thermal-FK-Ising-interfaces-and-massive-SLE-October-5-2026/build/main.tex) | 69 | manuscript 4 of 6 (thermal FK--Ising, massive SLE); title [S6:46], date [S6:48], abstract [S6:51–58] |
 | S7 | [`preprints/Natural-Occupation-Measures-for-Critical-Square-Lattice-FK-Interfaces-October-5-2026/build/sections/01-introduction.tex`](../../../preprints/Natural-Occupation-Measures-for-Critical-Square-Lattice-FK-Interfaces-October-5-2026/build/sections/01-introduction.tex) | 251 | manuscript 5 of 6 (natural occupation measures); abstract [S7:1–9] |
 | S8 | [`preprints/Conformal-Limits-of-Critical-Square-Lattice-Random-Cluster-Interfaces-October-5-2026/build/main.tex`](../../../preprints/Conformal-Limits-of-Critical-Square-Lattice-Random-Cluster-Interfaces-October-5-2026/build/main.tex) | 73 | manuscript 6 of 6 (conformal limits, $1\le q\le4$); title [S8:44], date [S8:46], abstract [S8:49–57] |
-| S9 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=223`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S9 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=223`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

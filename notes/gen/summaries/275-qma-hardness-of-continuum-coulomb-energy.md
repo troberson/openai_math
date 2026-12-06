@@ -172,11 +172,11 @@ ledger flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6931] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 275 at [S2:641] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6931] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 275 at [S2:641] |
 | S3 | [`preprints/Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026/build/paper.tex`](../../../preprints/Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026/build/paper.tex) | 19 | manuscript 1 of 2 (binary nuclear charges); title [S3:3], date [S3:5], abstract [S3:8–10] |
 | S4 | [`preprints/QMA-hardness-of-continuum-Coulomb-energy-with-unit-nuclear-charges-September-24-2026/build/paper.tex`](../../../preprints/QMA-hardness-of-continuum-Coulomb-energy-with-unit-nuclear-charges-September-24-2026/build/paper.tex) | 48 | manuscript 2 of 2 (unit nuclear charges); title [S4:23], date [S4:25], abstract [S4:28–37] |
 | S5 | [`lean/docs/275.md`](../../../lean/docs/275.md) | 21 | scope note — links both manuscripts [S5:5–6], the binary-charge formalized scope at [S5:10], the unit-charge scope at [S5:12], the companion note at [S5:14], and its two comparator links at [S5:20–21] |
 | S6 | [`lean/ComparatorChallenges/ContinuumCoulombHardness.lean`](../../../lean/ComparatorChallenges/ContinuumCoulombHardness.lean) | 556 | comparator stub — `unit_coulomb_qmaHard` at [S6:546] and `binary_coulomb_qmaHard` at [S6:549] with their `sorry` at [S6:547] and [S6:550] (unregistered) |
 | S7 | [`lean/OAI/MathematicalPhysics/ContinuumCoulomb/Main.lean`](../../../lean/OAI/MathematicalPhysics/ContinuumCoulomb/Main.lean) | 9 | a file in the unregistered `lean/OAI/MathematicalPhysics/ContinuumCoulomb/` support tree (1,783 `.lean` files, zero `sorry`) |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=275`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=275`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -1,8 +1,8 @@
 # Topology
 
-18 families · 26 manuscripts · 1 formalized at source level · 3 scope notes · 3 comparator configs · 0 reasoning traces · 0 verification bundles
+19 families · 32 manuscripts · 2 formalized at source level · 4 scope notes · 4 comparator configs · 0 reasoning traces · 0 verification bundles
 
-Tier: T3 1 · T2 2 · T1 0 · T0 15
+Tier: T3 2 · T2 2 · T1 0 · T0 15
 
 | Family | Title | Tier | Mss | Form. | Scope | Configs | Trace |
 |---|---|---|---|---|---|---|---|
@@ -24,4 +24,5 @@ Tier: T3 1 · T2 2 · T1 0 · T0 15
 | [319](../topology/319-counterexamples-to-the-hahn-wilson-conjecture-at-height-two.md) | Counterexamples to the Hahn--Wilson conjecture at height two | T0 | 1 | 0 | — | 0 | — |
 | [320](../topology/320-a-four-dimensional-counterexample-to-borel-rigidity.md) | A four-dimensional counterexample to Borel rigidity | T0 | 1 | 0 | — | 0 | — |
 | [321](../topology/321-a-counterexample-to-walls-finite-d-2-conjecture.md) | A counterexample to Wall's finite D(2) conjecture | T0 | 1 | 0 | — | 0 | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | T3 | 6 | 1 | yes | 1 | — |
 

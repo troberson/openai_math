@@ -10,7 +10,7 @@
 
 > **374. Sharp one-third stability of Brenier maps.** For uniform source measure *ρ* on a compact convex body with interior in dimension at least two, quadratic optimal transport maps satisfy $`\|T_\mu-T_\nu\|_{L^2(\rho)}\le C W_2(\mu,\nu)^{1/3}`$ uniformly over targets in a fixed compact set. The exponent is sharp, even for three-atom targets, disproving Letrouit's conjectured square-root bound. ([Lean](../../../lean/docs/374.md))
 
-[S2:852] carries the `\resultentry` with a single manuscript [S3].
+[S2:854] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The formalization proves one-third Hölder stability of Brenier maps from the uniform measure on a compact convex body with nonempty interior in $`\mathbb R^d`$, for every $`d\ge2`$. For targets supported in one fixed nonempty compact set, the $`L^2`$ distance between the unique quadratic optimal maps is at most a constant times the one-third power of the targets' $`2`$-Wasserstein distance. The constant is uniform over those targets. [S4:9]
@@ -159,9 +159,9 @@ with no proved Lean surface.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:9018] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 374 at [S2:852] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:9018] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 374 at [S2:854] |
 | S3 | [`preprints/Sharp-One-Third-Stability-of-Brenier-Maps-September-25-2026/build/source/main.tex`](../../../preprints/Sharp-One-Third-Stability-of-Brenier-Maps-September-25-2026/build/source/main.tex) | 60 | the `\documentclass` root — 61 lines, title [S3:35], date [S3:37], abstract [S3:39–47], 6 `input` files [S3:51–56] |
 | S4 | [`lean/docs/374.md`](../../../lean/docs/374.md) | 17 | scope note — names the single manuscript [S4:5]; Scope at [S4:9–11], comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/Brenier.lean`](../../../lean/ComparatorChallenges/Brenier.lean) | 108 | comparator stub — 108 lines, `theorem one_third_stability` [S5:73], `sorry` [S5:86], `theorem one_third_exponent_is_sharp` [S5:88], `sorry` [S5:102] |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=374`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=374`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

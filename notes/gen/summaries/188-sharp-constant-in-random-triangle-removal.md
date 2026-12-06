@@ -197,8 +197,8 @@ ledger entry.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 188 at [S1:4352] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{188} at [S2:457] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 188 at [S1:4352] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{188} at [S2:457] |
 | S3 | [`preprints/The-Sharp-Terminal-Leave-in-Random-Triangle-Removal-September-25-2026/build/paper.tex`](../../../preprints/The-Sharp-Terminal-Leave-in-Random-Triangle-Removal-September-25-2026/build/paper.tex) | 27 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:9–14] |
 | S4 | [`lean/docs/188.md`](../../../lean/docs/188.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15] |
 | S5 | [`lean/ComparatorChallenges/TriangleRemoval.lean`](../../../lean/ComparatorChallenges/TriangleRemoval.lean) | 67 | the comparator: the `sharp_terminal_leave` theorem [S5:55–62] and the `sorry` [S5:63] |

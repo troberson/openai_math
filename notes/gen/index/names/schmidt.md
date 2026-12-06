@@ -1,10 +1,10 @@
 # Name: schmidt
 
-71 families · subject name · 1 carried by a title or a declaration · 66 by prose · 16 by bibliography author
+72 families · subject name · 1 carried by a title or a declaration · 67 by prose · 16 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 530 capitalized occurrences, 493 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 534 capitalized occurrences, 497 of them mid-sentence, 5 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 530 capitalized occurrences, 493 of them mid-sentence, 5 lowercase
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 66 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 67 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 16 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -92,6 +92,7 @@ Prose counts: 530 capitalized occurrences, 493 of them mid-sentence, 5 lowercase
 | [315](../topology/315-four-dimensional-singer-conjecture.md) | The four-dimensional Singer conjecture | — | — | — | — | — | yes |
 | [325](../functional-analysis/325-complete-crouzeix-conjecture.md) | The complete Crouzeix conjecture | — | — | — | — | yes | — |
 | [348](../differential-geometry/348-nonnegatively-curved-einstein-four-manifolds-and-a-topological-gap.md) | Nonnegatively curved Einstein four-manifolds and a topological gap | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -157,6 +158,7 @@ Prose counts: 530 capitalized occurrences, 493 of them mid-sentence, 5 lowercase
 | [`Pointwise-Multiple-Ergodic-Averages-for-Mixing-Transformations-October-4-2026`](../../../../preprints/Pointwise-Multiple-Ergodic-Averages-for-Mixing-Transformations-October-4-2026/) | [154](../dynamical-systems-and-ergodic-theory/154-pointwise-multiple-ergodic-averages-for-mixing-transformations.md) | prose | [multiple-ergodic-averages.pdf](../../../../preprints/Pointwise-Multiple-Ergodic-Averages-for-Mixing-Transformations-October-4-2026/multiple-ergodic-averages.pdf) |
 | [`Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026`](../../../../preprints/Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026/) | [154](../dynamical-systems-and-ergodic-theory/154-pointwise-multiple-ergodic-averages-for-mixing-transformations.md) | prose | [fourfold-ergodic-averages.pdf](../../../../preprints/Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026/fourfold-ergodic-averages.pdf) |
 | [`Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026`](../../../../preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/) | [265](../mathematical-physics/265-two-dimensional-gapped-area-law.md) | prose | [paper.pdf](../../../../preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026`](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/) | [270](../mathematical-physics/270-threshold-and-positive-energy-bound-states-of-the-bfss-model.md) | prose | [positive-eigenvalues-relative-su2-bfss.pdf](../../../../preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/positive-eigenvalues-relative-su2-bfss.pdf) |
 | [`Positively-curved-Einstein-four-manifolds-September-23-2026`](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/) | [348](../differential-geometry/348-nonnegatively-curved-einstein-four-manifolds-and-a-topological-gap.md) | prose | [paper.pdf](../../../../preprints/Positively-curved-Einstein-four-manifolds-September-23-2026/paper.pdf) |
 | [`Posterior-replicas-and-conditional-information-in-Gaussian-regression-September-27-2026`](../../../../preprints/Posterior-replicas-and-conditional-information-in-Gaussian-regression-September-27-2026/) | [140](../theoretical-computer-science/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md) | prose | [paper.pdf](../../../../preprints/Posterior-replicas-and-conditional-information-in-Gaussian-regression-September-27-2026/paper.pdf) |
@@ -198,6 +200,7 @@ Prose counts: 530 capitalized occurrences, 493 of them mid-sentence, 5 lowercase
 | [`The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026`](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/) | [211](../probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md) | prose | [main.pdf](../../../../preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/main.pdf) |
 | [`The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026`](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/paper.pdf) |
 | [`The-entropy-photon-number-inequality-September-24-2026`](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/) | [273](../mathematical-physics/273-entropy-photon-number-inequality.md) | prose | [paper.pdf](../../../../preprints/The-entropy-photon-number-inequality-September-24-2026/paper.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026`](../../../../preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/) | [207](../algebra/207-1-bass-and-complex-bass-trace-conjectures.md) | prose | [l1-bass-conjecture.pdf](../../../../preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/l1-bass-conjecture.pdf) |
 | [`The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026`](../../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/) | [091](../convex-and-metric-geometry/091-logarithmic-brunn-minkowski-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/paper.pdf) |
 | [`The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026`](../../../../preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/) | [082](../real-and-complex-analysis/082-maximal-and-variational-bounds-for-the-triangular-hilbert-transform.md) | prose | [paper.pdf](../../../../preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/paper.pdf) |

@@ -1,6 +1,6 @@
 # Topic: harmonic-analysis
 
-17 families · pattern `fourier transform|fourier restriction|fourier coefficien|fourier convergen|fourier-convergence|calder[oö]n|singular integral|restriction for|hardy space|oscillatory integral|kakeya|bochner--riesz|local smoothing|littlewood polynomial|maximal function|hilbert transform|riesz transform|carleson|sogge|decoupling|square function|sparsest|l\+log l|convergence problem` · hits by layer: title 13 · abstract 13 · scope 12 · path 1
+18 families · pattern `fourier transform|fourier restriction|fourier coefficien|fourier convergen|fourier-convergence|calder[oö]n|singular integral|restriction for|hardy space|oscillatory integral|kakeya|bochner--riesz|local smoothing|littlewood polynomial|maximal function|hilbert transform|riesz transform|carleson|sogge|decoupling|square function|sparsest|l\+log l|convergence problem` · hits by layer: title 13 · abstract 14 · scope 13 · path 1
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -23,4 +23,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [130](../theoretical-computer-science/130-fourier-transforms-below-n-n.md) | Fourier transforms below $n\log n$ | yes | yes | yes | — |
 | [192](../combinatorics/192-a-counterexample-to-the-gopalan-servedio-conjecture.md) | A counterexample to the Gopalan--Servedio conjecture | — | yes | yes | — |
 | [238](../probability-and-statistical-mechanics/238-optimal-logarithmic-mixing-of-the-thorp-shuffle.md) | Optimal logarithmic mixing of the Thorp shuffle | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | yes | yes | — |
 

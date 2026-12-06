@@ -241,8 +241,8 @@ The preprint states 23 theorem environments; the tree carries 32× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 160 at [S1:3813] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{160} at [S2:403] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 160 at [S1:3813] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{160} at [S2:403] |
 | S3 | [`preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026/build/paper.tex`](../../../preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026/build/paper.tex) | 27 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:9–13] |
 | S4 | [`lean/docs/160.md`](../../../lean/docs/160.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/QuantitativeVanDerWaerden.lean`](../../../lean/ComparatorChallenges/QuantitativeVanDerWaerden.lean) | 33 | comparator stub: the `uniform_lower_bound` theorem [S5:26–28] and the `sorry` [S5:29] |

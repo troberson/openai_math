@@ -1,10 +1,10 @@
 # Name: gromov
 
-52 families · subject name · 1 carried by a title or a declaration · 52 by prose · 24 by bibliography author
+53 families · subject name · 1 carried by a title or a declaration · 53 by prose · 24 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 282 capitalized occurrences, 193 of them mid-sentence, 11 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 284 capitalized occurrences, 194 of them mid-sentence, 11 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 282 capitalized occurrences, 193 of them mid-sentence, 11 lowercas
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 52 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 53 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 24 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -73,6 +73,7 @@ Prose counts: 282 capitalized occurrences, 193 of them mid-sentence, 11 lowercas
 | [356](../differential-geometry/356-giglis-characterization-of-alexandrov-curvature.md) | Gigli's characterization of Alexandrov curvature | — | — | — | — | yes | — |
 | [357](../differential-geometry/357-bi-lipschitz-coordinates-at-every-regular-rcd-point.md) | Bi-Lipschitz coordinates at every regular RCD point | — | — | — | — | yes | — |
 | [361](../differential-geometry/361-counterexamples-to-yaus-harmonic-dimension-bound.md) | Counterexamples to Yau's harmonic dimension bound | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -124,6 +125,7 @@ Prose counts: 282 capitalized occurrences, 193 of them mid-sentence, 11 lowercas
 | [`Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026`](../../../../preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/) | [320](../topology/320-a-four-dimensional-counterexample-to-borel-rigidity.md) | prose | [paper.pdf](../../../../preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/paper.pdf) |
 | [`Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026`](../../../../preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/) | [327](../functional-analysis/327-markov-type-characterizes-superreflexivity.md) | prose | [paper.pdf](../../../../preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/paper.pdf) |
 | [`Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026`](../../../../preprints/Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026/) | [214](../probability-and-statistical-mechanics/214-benjamini-schramm-nonuniqueness-conjecture.md) | prose | [paper.pdf](../../../../preprints/Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026`](../../../../preprints/Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026/) | [146](../dynamical-systems-and-ergodic-theory/146-sinais-positive-entropy-conjecture-for-the-standard-map.md) | prose | [paper.pdf](../../../../preprints/Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026/paper.pdf) |
 | [`Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026`](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/) | [336](../differential-geometry/336-spectral-scalar-curvature-and-codimension-two-width.md) | prose | [paper.pdf](../../../../preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/paper.pdf) |
 | [`Positive-scalar-curvature-forces-rational-inessentiality-September-23-2026`](../../../../preprints/Positive-scalar-curvature-forces-rational-inessentiality-September-23-2026/) | [335](../differential-geometry/335-gromovs-integral-scalar-curvature-inequality.md) | prose | [paper.pdf](../../../../preprints/Positive-scalar-curvature-forces-rational-inessentiality-September-23-2026/paper.pdf) |

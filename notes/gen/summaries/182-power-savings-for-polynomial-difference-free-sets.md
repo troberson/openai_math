@@ -215,8 +215,8 @@ entry.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 182 at [S1:4220] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{182} at [S2:445] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 182 at [S1:4220] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{182} at [S2:445] |
 | S3 | [`preprints/A-power-saving-for-intersective-polynomial-differences-with-an-exponent-depending-only-on-the-degree-October-5-2026/build/manuscript/main.tex`](../../../preprints/A-power-saving-for-intersective-polynomial-differences-with-an-exponent-depending-only-on-the-degree-October-5-2026/build/manuscript/main.tex) | 75 | manuscript 1 of 3: intersective polynomial differences; title [S3:43], date [S3:46], abstract [S3:51–57] |
 | S4 | [`preprints/A-Power-Saving-for-Polynomial-Differences-at-Prime-Arguments-October-5-2026/build/main.tex`](../../../preprints/A-Power-Saving-for-Polynomial-Differences-at-Prime-Arguments-October-5-2026/build/main.tex) | 78 | manuscript 2 of 3: prime-argument polynomial differences; title [S4:49], date [S4:51], abstract [S4:55–63] |
 | S5 | [`preprints/A-power-saving-for-square-difference-free-sets-September-24-2026/build/main.tex`](../../../preprints/A-power-saving-for-square-difference-free-sets-September-24-2026/build/main.tex) | 60 | manuscript 3 of 3: square-difference-free sets; title [S5:37], date [S5:39], abstract [S5:43–46] |

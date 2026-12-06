@@ -176,7 +176,7 @@ target, not a landed formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 024 at line 618) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 024 at line 618) |
 | S2 | [`preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/build/source/main.tex`](../../../preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/build/source/main.tex) | 51 | Main file: abstract, section inputs |
 | S3 | [`preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/build/source/statements.tex`](../../../preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/build/source/statements.tex) | 210 | Main theorem (totient-count asymptotic) and companion |
 | S4 | [`lean/docs/024.md`](../../../lean/docs/024.md) | 18 | Scope note |
@@ -184,7 +184,7 @@ target, not a landed formalization.
 | S6 | [`lean/ComparatorChallenges/TotientCompanionZero.lean`](../../../lean/ComparatorChallenges/TotientCompanionZero.lean) | 104 | Challenge stub (companion zero case, sorry) |
 | S7 | [`preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/build/source/references.bib`](../../../preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/build/source/references.bib) | 161 | Bibliography |
 | S8 | [`preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/An-asymptotic-formula-for-the-number-of-totients-September-25-2026.pdf`](../../../preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/An-asymptotic-formula-for-the-number-of-totients-September-25-2026.pdf) | 15747 | Compiled manuscript |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 024 at line 124) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 024 at line 124) |
 
 ## Bibliography
 

@@ -202,7 +202,7 @@ bundle, no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 073 at line 1831) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 073 at line 1831) |
 | S2 | [`preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/build/paper.tex`](../../../preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/build/paper.tex) | 31 | Main file: abstract, input chain |
 | S3 | [`preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/build/sections/00_introduction.tex`](../../../preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/build/sections/00_introduction.tex) | 245 | Introduction: main theorem, no-regularity remark, history |
 | S4 | [`lean/docs/073.md`](../../../lean/docs/073.md) | 16 | Scope note |
@@ -210,4 +210,4 @@ bundle, no reasoning trace.
 | S6 | [`lean/ComparatorChallenges/PlanarFalconer.lean`](../../../lean/ComparatorChallenges/PlanarFalconer.lean) | 25 | Planar challenge stub (MainTarget) |
 | S7 | [`lean/OAI/MeasureTheory/Falconer/Main.lean`](../../../lean/OAI/MeasureTheory/Falconer/Main.lean) | 54 | Proved version in the Lean tree |
 | S8 | [`preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/README.md`](../../../preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/README.md) | 18 | Release date |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 073 at line 220) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 073 at line 220) |

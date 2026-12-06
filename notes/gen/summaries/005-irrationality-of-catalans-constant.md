@@ -167,7 +167,7 @@ formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 005 at line 125) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 005 at line 125) |
 | S2 | [`preprints/Catalans-constant-is-irrational-September-24-2026/build/main.tex`](../../../preprints/Catalans-constant-is-irrational-September-24-2026/build/main.tex) | 44 | Main file: preamble, abstract, section inputs |
 | S3 | [`preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/introduction.tex`](../../../preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/introduction.tex) | 208 | Introduction, main theorem, determinant strategy |
 | S4 | [`preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/conclusion.tex`](../../../preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/conclusion.tex) | 51 | Proof of Theorem thm:main, hyperbolic volume remark |
@@ -175,7 +175,7 @@ formalization.
 | S6 | [`lean/ComparatorChallenges/Catalan.lean`](../../../lean/ComparatorChallenges/Catalan.lean) | 13 | Challenge stub (sorry) |
 | S7 | [`preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf`](../../../preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf) | 16409 | Compiled manuscript |
 | S8 | [`preprints/Catalans-constant-is-irrational-September-24-2026/build/references.bib`](../../../preprints/Catalans-constant-is-irrational-September-24-2026/build/references.bib) | 319 | Bibliography |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 005 at line 86) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 005 at line 86) |
 
 ## Bibliography
 

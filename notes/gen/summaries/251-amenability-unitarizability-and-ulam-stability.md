@@ -133,7 +133,7 @@ chosen separable for countable groups; a separable witness with uniform
 bound $`101`$ is recorded separately [S6:11]. The strong Ulam stability
 manuscript is **not** in the formalization's source list.
 
-The `main_results` entry [S10:1203–1205] names
+The `main_results` entry [S10:1204–1205] names
 `OAI.Dixmier.current_main_theorem` in
 `lean/OAI/Analysis/Unitarizability/AllDiscrete.lean`. In the source, the
 theorem `current_main_theorem` is stated and closed at [S9:12]. `grep`
@@ -182,8 +182,8 @@ trace. The shape flags are `resolution|bound|uniform`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6210] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 251 at [S2:591] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6210] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 251 at [S2:591] |
 | S3 | [`preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/main.tex`](../../../preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/main.tex) | 58 | manuscript 1 of 2 (unitarizability); title [S3:40], date [S3:42] |
 | S4 | [`preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/sections/introduction.tex`](../../../preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/build/sections/introduction.tex) | 209 | the M1 abstract, lines 1–6 |
 | S5 | [`preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/build/strong-ulam-stability.tex`](../../../preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/build/strong-ulam-stability.tex) | 1346 | manuscript 2 of 2 (strong Ulam stability); title [S5:37], date [S5:39], abstract [S5:42–49] |
@@ -191,8 +191,8 @@ trace. The shape flags are `resolution|bound|uniform`, and
 | S7 | [`lean/ComparatorChallenges/DixmierAllDiscrete.lean`](../../../lean/ComparatorChallenges/DixmierAllDiscrete.lean) | 49 | comparator stub — the unitarizability target with its `sorry` |
 | S8 | [`lean/ComparatorChallenges/Dixmier.lean`](../../../lean/ComparatorChallenges/Dixmier.lean) | 51 | comparator stub — the separable nonunitarizable witness target with its `sorry` |
 | S9 | [`lean/OAI/Analysis/Unitarizability/AllDiscrete.lean`](../../../lean/OAI/Analysis/Unitarizability/AllDiscrete.lean) | 29 | the formalized file — `current_main_theorem` at [S9:12] |
-| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.Dixmier.current_main_theorem`, at [S10:1203–1205] |
-| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=251`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.Dixmier.current_main_theorem`, at [S10:1204–1205] |
+| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=251`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
 
 ## Bibliography
 

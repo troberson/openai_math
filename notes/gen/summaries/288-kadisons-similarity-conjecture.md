@@ -149,10 +149,10 @@ OAI proof. The shape flags are `bound`, `resolves_named=1`.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7184] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 288 at [S2:670] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7184] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 288 at [S2:670] |
 | S3 | [`preprints/Kadisons-similarity-theorem-through-uniform-derivation-estimates-September-23-2026/build/main.tex`](../../../preprints/Kadisons-similarity-theorem-through-uniform-derivation-estimates-September-23-2026/build/main.tex) | 28 | the manuscript; title [S3:3], date [S3:5], abstract [S3:8–14] |
 | S4 | [`lean/docs/288.md`](../../../lean/docs/288.md) | 18 | scope note — the formalization's Scope at [S4:9] and its comparator links at [S4:17–18] |
 | S5 | [`lean/ComparatorChallenges/KadisonSimilarity.lean`](../../../lean/ComparatorChallenges/KadisonSimilarity.lean) | 122 | comparator stub 1 — the similarity statement; 3 `sorry` |
 | S6 | [`lean/ComparatorChallenges/UniformCommutator.lean`](../../../lean/ComparatorChallenges/UniformCommutator.lean) | 40 | comparator stub 2 — `uniform_commutator` at [S6:26] with its `sorry` at [S6:34] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=288`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=288`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

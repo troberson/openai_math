@@ -150,10 +150,10 @@ resolution.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6119] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 247 at [S2:583] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6119] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 247 at [S2:583] |
 | S3 | [`preprints/An-infinite-finitely-presented-periodic-group-September-23-2026/build/paper.tex`](../../../preprints/An-infinite-finitely-presented-periodic-group-September-23-2026/build/paper.tex) | 312 | manuscript 1 of 2 (infinite finitely presented periodic group); title [S3:43], date [S3:45], abstract [S3:49–59] |
 | S4 | [`preprints/An-infinite-finitely-presented-residually-finite-2-group-October-5-2026/build/main.tex`](../../../preprints/An-infinite-finitely-presented-residually-finite-2-group-October-5-2026/build/main.tex) | 66 | manuscript 2 of 2 (residually finite 2-group); title [S4:38], date [S4:40], abstract [S4:43–53] |
 | S5 | [`lean/docs/247.md`](../../../lean/docs/247.md) | 15 | scope note — the formalization's Scope at [S5:9] and its one comparator link at [S5:15] |
 | S6 | [`lean/ComparatorChallenges/PeriodicGroup.lean`](../../../lean/ComparatorChallenges/PeriodicGroup.lean) | 56 | comparator stub — the infinite periodic group target with its `sorry` |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=247`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=247`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

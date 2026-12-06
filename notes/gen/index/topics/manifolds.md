@@ -1,6 +1,6 @@
 # Topic: manifolds
 
-31 families · pattern `manifold` · hits by layer: title 4 · abstract 31 · scope 8 · path 1
+32 families · pattern `manifold` · hits by layer: title 4 · abstract 31 · scope 9 · path 1
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -37,4 +37,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [360](../differential-geometry/360-villanis-convexity-conjecture-and-regular-optimal-transport.md) | Villani’s convexity conjecture and regular optimal transport | — | yes | yes | — |
 | [361](../differential-geometry/361-counterexamples-to-yaus-harmonic-dimension-bound.md) | Counterexamples to Yau's harmonic dimension bound | — | yes | — | — |
 | [365](../partial-differential-equations/365-joint-metric-and-connection-recovery-from-one-boundary-patch.md) | Joint metric and connection recovery from one boundary patch | — | yes | — | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | yes | — |
 

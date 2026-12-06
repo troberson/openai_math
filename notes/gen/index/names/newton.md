@@ -1,10 +1,10 @@
 # Name: newton
 
-41 families · subject name · 6 carried by a title or a declaration · 41 by prose · 3 by bibliography author
+43 families · subject name · 7 carried by a title or a declaration · 43 by prose · 3 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 207 capitalized occurrences, 154 of them mid-sentence, 65 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 220 capitalized occurrences, 161 of them mid-sentence, 70 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -12,9 +12,9 @@ Prose counts: 207 capitalized occurrences, 154 of them mid-sentence, 65 lowercas
 |---|---|---|---|
 | `F` — Family title | title | 0 | The release named the family after it — the strongest subject evidence there is. |
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
-| `E` — Theorem title | title | 6 | A statement environment carries it in its optional title, so a theorem is named for it. |
+| `E` — Theorem title | title | 7 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 41 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 43 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 3 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -62,6 +62,8 @@ Prose counts: 207 capitalized occurrences, 154 of them mid-sentence, 65 lowercas
 | [364](../partial-differential-equations/364-kinetic-limits-and-fluctuations-over-the-boltzmann-lifespan.md) | Kinetic limits and fluctuations over the Boltzmann lifespan | — | — | — | — | yes | — |
 | [370](../partial-differential-equations/370-subcritical-lane-emden-and-henon-lane-emden-conjectures.md) | The subcritical Lane--Emden and Hénon--Lane--Emden conjectures | — | — | — | — | yes | — |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | yes | — | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -104,6 +106,7 @@ Prose counts: 207 capitalized occurrences, 154 of them mid-sentence, 65 lowercas
 | [`Quaternionic-Division-Points-on-Curves-in-the-Siegel-Threefold-September-24-2026`](../../../../preprints/Quaternionic-Division-Points-on-Curves-in-the-Siegel-Threefold-September-24-2026/) | [016](../number-theory/016-zilber-pink-in-abelian-varieties-and-the-siegel-threefold.md) | prose | [paper.pdf](../../../../preprints/Quaternionic-Division-Points-on-Curves-in-the-Siegel-Threefold-September-24-2026/paper.pdf) |
 | [`Ramanujan-Arthur-Decompositions-of-Cuspidal-Functions-at-Full-Finite-Level-September-24-2026`](../../../../preprints/Ramanujan-Arthur-Decompositions-of-Cuspidal-Functions-at-Full-Finite-Level-September-24-2026/) | [014](../number-theory/014-restricted-geometric-langlands-generic-ramanujan-and-arthur-parameters.md) | prose | [paper.pdf](../../../../preprints/Ramanujan-Arthur-Decompositions-of-Cuspidal-Functions-at-Full-Finite-Level-September-24-2026/paper.pdf) |
 | [`Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026`](../../../../preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026/) | [147](../dynamical-systems-and-ergodic-theory/147-near-boundary-birkhoff-conjecture.md) | prose | [paper.pdf](../../../../preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026/paper.pdf) |
+| [`Strongly-polynomial-linear-programming-November-24-2026`](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/) | [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | prose | [paper.pdf](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) |
 | [`The-Abelian-Zilber-Pink-Conjecture-September-24-2026`](../../../../preprints/The-Abelian-Zilber-Pink-Conjecture-September-24-2026/) | [016](../number-theory/016-zilber-pink-in-abelian-varieties-and-the-siegel-threefold.md) | prose | [paper.pdf](../../../../preprints/The-Abelian-Zilber-Pink-Conjecture-September-24-2026/paper.pdf) |
 | [`The-Boltzmann-Grad-limit-for-stable-radial-potentials-on-regular-kinetic-intervals-September-23-2026`](../../../../preprints/The-Boltzmann-Grad-limit-for-stable-radial-potentials-on-regular-kinetic-intervals-September-23-2026/) | [364](../partial-differential-equations/364-kinetic-limits-and-fluctuations-over-the-boltzmann-lifespan.md) | prose | [paper.pdf](../../../../preprints/The-Boltzmann-Grad-limit-for-stable-radial-potentials-on-regular-kinetic-intervals-September-23-2026/paper.pdf) |
 | [`The-Campana-Peternell-conjecture-in-dimension-six-September-25-2026`](../../../../preprints/The-Campana-Peternell-conjecture-in-dimension-six-September-25-2026/) | [067](../algebraic-and-complex-geometry/067-campana-peternell-conjecture-in-dimension-six.md) | prose | [main.pdf](../../../../preprints/The-Campana-Peternell-conjecture-in-dimension-six-September-25-2026/main.pdf) |
@@ -122,6 +125,8 @@ Prose counts: 207 capitalized occurrences, 154 of them mid-sentence, 65 lowercas
 | [`The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026`](../../../../preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/) | [370](../partial-differential-equations/370-subcritical-lane-emden-and-henon-lane-emden-conjectures.md) | prose | [paper.pdf](../../../../preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/paper.pdf) |
 | [`The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026`](../../../../preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/) | [215](../probability-and-statistical-mechanics/215-massive-continuum-limits-and-exact-mass-asymptotics-for-planar-o-n-models.md) | prose | [massive-continuum-o3.pdf](../../../../preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf) |
 | [`The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026`](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/paper.pdf) |
+| [`The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026`](../../../../preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf) |
+| [`The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026`](../../../../preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf) |
 | [`The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026`](../../../../preprints/The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026/paper.pdf) |
 | [`The-ordinary-double-point-gap-in-every-dimension-September-24-2026`](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/) | [037](../algebraic-and-complex-geometry/037-sharp-ordinary-double-point-volume-gap.md) | prose | [paper.pdf](../../../../preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/paper.pdf) |
 | [`The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026`](../../../../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/) | [032](../algebraic-and-complex-geometry/032-rational-hodge-conjecture-for-cm-abelian-varieties.md) | prose | [paper.pdf](../../../../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf) |
@@ -148,6 +153,7 @@ Up to 8 of the statement-environment titles that carry the name, verbatim with a
 
 | Family | Environment title |
 |---|---|
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Geometric Newton factorization |
 | [130](../theoretical-computer-science/130-fourier-transforms-below-n-n.md) | Newton reduction |
 | [351](../differential-geometry/351-scalar-curvature-detects-four-dimensional-ricci-flow-singularities.md) | Newton estimates used below |
 | [147](../dynamical-systems-and-ergodic-theory/147-near-boundary-birkhoff-conjecture.md) | Uniform Newton step |
@@ -155,7 +161,6 @@ Up to 8 of the statement-environment titles that carry the name, verbatim with a
 | [030](../number-theory/030-modularity-over-imaginary-quadratic-fields.md) | Caraiani--Newton, specialized form |
 | [147](../dynamical-systems-and-ergodic-theory/147-near-boundary-birkhoff-conjecture.md) | A Newton step across all retained resonances |
 | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | Newton flux and freezing its coefficient |
-| [002](../number-theory/002-full-birch-swinnerton-dyer-formula-in-selmer-coranks-zero-and-one.md) | The two Hodge--Newton contacts |
 
 ## Spelling variants
 

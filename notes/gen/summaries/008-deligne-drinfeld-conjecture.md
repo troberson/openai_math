@@ -185,11 +185,11 @@ reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 008 at line 182) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 008 at line 182) |
 | S2 | [`preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/build/paper.tex`](../../../preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/build/paper.tex) | 21 | Main file: abstract, section inputs |
 | S3 | [`preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/build/sections/01-introduction.tex`](../../../preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/build/sections/01-introduction.tex) | 204 | Introduction, main theorem, context, proof strategy |
 | S4 | [`lean/docs/008.md`](../../../lean/docs/008.md) | 17 | Scope note |
 | S5 | [`lean/ComparatorChallenges/DeligneDrinfeld.lean`](../../../lean/ComparatorChallenges/DeligneDrinfeld.lean) | 195 | Challenge stub (MainStatement + sorry) |
 | S6 | [`lean/OAI/Algebra/Drinfeld/Completion.lean`](../../../lean/OAI/Algebra/Drinfeld/Completion.lean) | 565 | Proved version in the Lean tree |
 | S7 | [`preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf`](../../../preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf) | 15031 | Compiled manuscript |
-| S8 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 008 at line 92) |
+| S8 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 008 at line 92) |

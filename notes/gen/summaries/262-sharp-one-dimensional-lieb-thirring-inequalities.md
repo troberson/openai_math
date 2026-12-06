@@ -169,7 +169,7 @@ $`(r+1)\mathrm{sech}^2(rx)`$ with
 $`r = (\gamma - 1/2)^{-1}`$;
 no finite spectral cutoff is imposed [S6:9].
 
-The `main_results` entry [S9:1399–1401] names
+The `main_results` entry [S9:1400–1401] names
 `OAI.SharpLiebThirring.sharp_lieb_thirring` in
 `lean/OAI/Analysis/LiebThirring/Main.lean`. In the source, the theorem
 `sharp_lieb_thirring` is stated and closed at [S8:38]. `grep` finds
@@ -214,13 +214,13 @@ resolve form the ledger flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6552] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 262 at [S2:615] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6552] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 262 at [S2:615] |
 | S3 | [`preprints/Sharp-One-Dimensional-Lieb-Thirring-Constants-September-23-2026/build/main.tex`](../../../preprints/Sharp-One-Dimensional-Lieb-Thirring-Constants-September-23-2026/build/main.tex) | 29 | manuscript 1 of 3 (scalar constants, the one the scope note links); title [S3:6], date [S3:8], abstract [S3:12–16] |
 | S4 | [`preprints/Sharp-one-dimensional-Lieb-Thirring-inequalities-for-matrix-potentials-October-5-2026/build/main.tex`](../../../preprints/Sharp-one-dimensional-Lieb-Thirring-inequalities-for-matrix-potentials-October-5-2026/build/main.tex) | 26 | manuscript 2 of 3 (matrix-potential inequality); title [S4:3], date [S4:5], abstract [S4:9–15] |
 | S5 | [`preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/build/main.tex`](../../../preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/build/main.tex) | 29 | manuscript 3 of 3 (equality cases); title [S5:3], date [S5:5], abstract [S5:9–14] |
 | S6 | [`lean/docs/262.md`](../../../lean/docs/262.md) | 15 | scope note — links only the scalar-constants manuscript [S6:5], states the formalized scope at [S6:9], and its one comparator link at [S6:15] |
 | S7 | [`lean/ComparatorChallenges/LiebThirring.lean`](../../../lean/ComparatorChallenges/LiebThirring.lean) | 100 | comparator stub — `sharp_lieb_thirring` at [S7:94] with its `sorry` at [S7:95] |
 | S8 | [`lean/OAI/Analysis/LiebThirring/Main.lean`](../../../lean/OAI/Analysis/LiebThirring/Main.lean) | 56 | the formalized file — `sharp_lieb_thirring` at [S8:38] |
-| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.SharpLiebThirring.sharp_lieb_thirring`, at [S9:1399–1401] |
-| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=262`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.SharpLiebThirring.sharp_lieb_thirring`, at [S9:1400–1401] |
+| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=262`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -149,9 +149,9 @@ unformalized counterexample pair, the simplest tier in the release.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 046 at line 1233) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 046 at line 1233) |
 | S2 | [`preprints/A-projective-fourfold-with-large-fundamental-group-and-non-Stein-universal-cover-October-5-2026/build/main.tex`](../../../preprints/A-projective-fourfold-with-large-fundamental-group-and-non-Stein-universal-cover-October-5-2026/build/main.tex) | 30 | Manuscript 1: abstract, section inputs |
 | S3 | [`preprints/A-projective-fourfold-with-large-fundamental-group-and-non-Stein-universal-cover-October-5-2026/build/sections/01-introduction.tex`](../../../preprints/A-projective-fourfold-with-large-fundamental-group-and-non-Stein-universal-cover-October-5-2026/build/sections/01-introduction.tex) | 191 | Manuscript 1: main theorem (fourfold, non-Stein universal cover) |
 | S4 | [`preprints/A-surface-counterexample-to-Shafarevich-holomorphic-convexity-September-23-2026/build/main.tex`](../../../preprints/A-surface-counterexample-to-Shafarevich-holomorphic-convexity-September-23-2026/build/main.tex) | 61 | Manuscript 2: abstract, section inputs |
 | S5 | [`preprints/A-surface-counterexample-to-Shafarevich-holomorphic-convexity-September-23-2026/build/sections/01-introduction.tex`](../../../preprints/A-surface-counterexample-to-Shafarevich-holomorphic-convexity-September-23-2026/build/sections/01-introduction.tex) | 170 | Manuscript 2: main theorem (surface, non-convex universal cover) |
-| S6 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 046 at line 168) |
+| S6 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 046 at line 168) |

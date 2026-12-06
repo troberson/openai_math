@@ -259,8 +259,8 @@ ships no verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 092 at [S1:2279] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{092} at [S2:260] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 092 at [S1:2279] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{092} at [S2:260] |
 | S3 | [`preprints/A-single-lattice-covering-bound-of-order-n-log-n-September-23-2026/build/main.tex`](../../../preprints/A-single-lattice-covering-bound-of-order-n-log-n-September-23-2026/build/main.tex) | 85 | single-lattice manuscript root; title [S3:68], date [S3:70], abstract [S3:73–77] |
 | S4 | [`preprints/A-single-lattice-covering-bound-of-order-n-log-n-September-23-2026/build/overview.tex`](../../../preprints/A-single-lattice-covering-bound-of-order-n-log-n-September-23-2026/build/overview.tex) | 126 | single-lattice main theorem [S4:16–24] |
 | S5 | [`preprints/Translative-covering-densities-of-order-n-log-n-September-23-2026/build/paper.tex`](../../../preprints/Translative-covering-densities-of-order-n-log-n-September-23-2026/build/paper.tex) | 53 | translative manuscript root; title [S5:24], date [S5:26], abstract [S5:29–34] |

@@ -149,8 +149,8 @@ and no Lean formalization of any kind.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 093 at [S1:2304] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{093} at [S2:262] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 093 at [S1:2304] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{093} at [S2:262] |
 | S3 | [`preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/main.tex`](../../../preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/main.tex) | 75 | manuscript root; title [S3:48–49], date [S3:51], abstract [S3:55–60] |
 | S4 | [`preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/sections/01-introduction.tex`](../../../preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/sections/01-introduction.tex) | 254 | introduction; the main theorem [S4:26–36], the subgaussian definition [S4:18–22], the Bizeul conjecture citation [S4:94–98], and the prior-work paragraph [S4:72–80] |
 | S5 | [`preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/references.bib`](../../../preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/references.bib) | 227 | 20-entry BibTeX bibliography |

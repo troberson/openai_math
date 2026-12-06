@@ -203,7 +203,7 @@ conclusions, are not the declared `main_results` targets.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 066 at line 1654) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 066 at line 1654) |
 | S2 | [`preprints/Bounded-klt-complements-for-Fano-contractions-September-25-2026/build/main.tex`](../../../preprints/Bounded-klt-complements-for-Fano-contractions-September-25-2026/build/main.tex) | 38 | Manuscript 1: abstract, section inputs (bounded klt complements) |
 | S3 | [`preprints/Bounded-klt-complements-for-Fano-contractions-September-25-2026/build/sections/introduction.tex`](../../../preprints/Bounded-klt-complements-for-Fano-contractions-September-25-2026/build/sections/introduction.tex) | 299 | Manuscript 1: main theorem (bounded klt complements) |
 | S4 | [`preprints/Uniform-Cartier-sections-for-Fano-type-contractions-September-25-2026/build/main.tex`](../../../preprints/Uniform-Cartier-sections-for-Fano-type-contractions-September-25-2026/build/main.tex) | 81 | Manuscript 2: abstract, section inputs (uniform Cartier sections) |
@@ -211,4 +211,4 @@ conclusions, are not the declared `main_results` targets.
 | S6 | [`lean/docs/066.md`](../../../lean/docs/066.md) | 19 | Scope note (the formalization proves a supporting compactness lemma; the headline is outside) |
 | S7 | [`lean/ComparatorChallenges/CartierChartCompactnessSupport.lean`](../../../lean/ComparatorChallenges/CartierChartCompactnessSupport.lean) | 37 | Comparator stub (ends in sorry) |
 | S8 | [`lean/OAI/AlgebraicGeometry/CartierSections/ChartCompactness.lean`](../../../lean/OAI/AlgebraicGeometry/CartierSections/ChartCompactness.lean) | 61 | Lean proof (OAI.CartierSections.isCompact_closedChartFieldRetraction_cone, 0 sorry) |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 066 at line 206) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 066 at line 206) |

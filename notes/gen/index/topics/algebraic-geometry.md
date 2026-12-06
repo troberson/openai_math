@@ -1,6 +1,6 @@
 # Topic: algebraic-geometry
 
-35 families · pattern `algebraic geometr|birational|moduli space|moduli of|anticanonical|gotsman--linial|newton polytope|coherent sheaf|\bklt\b|fano|minimal model|abundance|iitaka|seshadri|line bundle|\bample\b|\bnef\b|severi|ogeri|bridgeland|gromov-witten|virasoro|complete intersection|projective bundle|derived category|p=w\b|hikita|quiver|shafarevich|zariski|lipman|griffiths|kobayashi|pixton|kuznetsov|gepner|mukai|campana|peternell|fujita|nagata|bloch's conjecture|hodge conjecture|zilber-pink|siegel threefold|affine fibration|spherical shell|lebrun|salamon|projective contact` · hits by layer: title 30 · abstract 34 · scope 8 · path 1
+37 families · pattern `algebraic geometr|birational|moduli space|moduli of|anticanonical|gotsman--linial|newton polytope|coherent sheaf|\bklt\b|fano|minimal model|abundance|iitaka|seshadri|line bundle|\bample\b|\bnef\b|severi|ogeri|bridgeland|gromov-witten|virasoro|complete intersection|projective bundle|derived category|p=w\b|hikita|quiver|shafarevich|zariski|lipman|griffiths|kobayashi|pixton|kuznetsov|gepner|mukai|campana|peternell|fujita|nagata|bloch's conjecture|hodge conjecture|zilber-pink|siegel threefold|affine fibration|spherical shell|lebrun|salamon|projective contact` · hits by layer: title 30 · abstract 34 · scope 10 · path 1
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -40,5 +40,7 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [067](../algebraic-and-complex-geometry/067-campana-peternell-conjecture-in-dimension-six.md) | The Campana--Peternell conjecture in dimension six | yes | yes | — | — |
 | [068](../algebraic-and-complex-geometry/068-anticanonical-nonvanishing-under-smooth-semipositivity.md) | Anticanonical nonvanishing under smooth semipositivity | yes | yes | — | — |
 | [127](../theoretical-computer-science/127-asymptotic-gotsman-linial-conjecture.md) | The asymptotic Gotsman--Linial conjecture | yes | yes | — | — |
+| [130](../theoretical-computer-science/130-fourier-transforms-below-n-n.md) | Fourier transforms below $n\log n$ | — | — | yes | — |
 | [198](../algebra/198-a-counterexample-to-the-little-finitistic-dimension-conjecture.md) | A counterexample to the little finitistic-dimension conjecture | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | yes | — |
 

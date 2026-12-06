@@ -154,13 +154,13 @@ formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 023 at line 602) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 023 at line 602) |
 | S2 | [`preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/build/paper.tex`](../../../preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/build/paper.tex) | 394 | Main file: abstract, main theorem, section inputs |
 | S3 | [`preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/build/sections/angular.tex`](../../../preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/build/sections/angular.tex) | 838 | Angular comparison theorem |
 | S4 | [`lean/docs/023.md`](../../../lean/docs/023.md) | 15 | Scope note |
 | S5 | [`lean/ComparatorChallenges/PattersonFirstMoment.lean`](../../../lean/ComparatorChallenges/PattersonFirstMoment.lean) | 99 | Challenge stub (first moment + angular, sorry) |
 | S6 | [`preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/paper.pdf`](../../../preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/paper.pdf) | 18439 | Compiled manuscript |
-| S7 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 023 at line 122) |
+| S7 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 023 at line 122) |
 
 ## Bibliography
 

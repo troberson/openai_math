@@ -138,6 +138,6 @@ The proof rests solely on the manuscript [S3:40–45].
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 193 at [S1:4436] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{193} at [S2:469] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 193 at [S1:4436] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{193} at [S2:469] |
 | S3 | [`preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/build/paper.tex`](../../../preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/build/paper.tex) | 53 | the single manuscript root; title [S3:35], date [S3:37], abstract [S3:40–45] |

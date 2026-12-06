@@ -10,7 +10,7 @@
 
 > **369. The hot spots conjecture for simply connected planar domains.** Proves a strict form of Burdzy's simply connected hot spots conjecture. On every smooth bounded simply connected planar domain, each nonzero eigenfunction for the first positive Neumann eigenvalue has no interior critical point, so all global extrema lie on the boundary. Eigenvalue multiplicity is allowed. ([Lean](../../../lean/docs/369.md))
 
-[S2:841] carries the `\resultentry` with a single manuscript [S3].
+[S2:842] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The strict hot-spots conjecture asks whether extrema of a first nonconstant Neumann eigenfunction occur only on the boundary. The formalization proves the stronger interior statement on every nonempty smooth bounded simply connected planar domain: every nonzero eigenfunction in the first positive Neumann eigenspace has nonvanishing gradient throughout the interior. Consequently all global maxima and minima lie on the boundary. The conclusion applies to every eigenfunction even when the eigenvalue is multiple. [S4:9]
@@ -141,9 +141,9 @@ with no proved Lean surface.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8938] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 369 at [S2:841] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8938] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 369 at [S2:842] |
 | S3 | [`preprints/Strict-hot-spots-and-absence-of-interior-critical-points-on-smooth-simply-connected-planar-domains-September-24-2026/build/main.tex`](../../../preprints/Strict-hot-spots-and-absence-of-interior-critical-points-on-smooth-simply-connected-planar-domains-September-24-2026/build/main.tex) | 70 | the `\documentclass` root — 70 lines, title [S3:50], date [S3:52], abstract [S3:59–61], 6 `input` files [S3:62–67] |
 | S4 | [`lean/docs/369.md`](../../../lean/docs/369.md) | 15 | scope note — Scope at [S4:9], comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/HotSpots.lean`](../../../lean/ComparatorChallenges/HotSpots.lean) | 57 | comparator stub — 57 lines, `def MainConclusion` [S5:45], `theorem main_theorem` [S5:49], `sorry` [S5:52] |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=369`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=369`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

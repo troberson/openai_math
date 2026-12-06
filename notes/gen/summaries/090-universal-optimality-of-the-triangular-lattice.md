@@ -314,8 +314,8 @@ statements, but the release registers the family in `main_results` and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 090 at [S1:2220] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{090} at [S2:256] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 090 at [S1:2220] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{090} at [S2:256] |
 | S3 | [`preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026/build/main.tex`](../../../preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026/build/main.tex) | 2473 | atomic-certificate manuscript root; title [S3:23], date [S3:25], abstract [S3:29–33] |
 | S4 | [`preprints/Universal-optimality-of-the-triangular-lattice-September-23-2026/build/main.tex`](../../../preprints/Universal-optimality-of-the-triangular-lattice-September-23-2026/build/main.tex) | 55 | universal-optimality manuscript root; title [S4:26], date [S4:28], abstract [S4:32–39] |
 | S5 | [`preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026/build/main.tex`](../../../preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026/build/main.tex) | 100 | Fourier-certificate manuscript root; title [S5:64], date [S5:66], abstract [S5:70–75] |

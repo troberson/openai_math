@@ -151,8 +151,8 @@ evidence.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | The release's blurb for family 079 at line 1963. |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | The catalog abstract at line 232. |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | The release's blurb for family 079 at line 1963. |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | The catalog abstract at line 232. |
 | S3 | [`preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/build/main.tex`](../../../preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/build/main.tex) | 59 | Main file: title and section inputs. |
 | S4 | [`preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/build/sections/00-introduction.tex`](../../../preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/build/sections/00-introduction.tex) | 352 | The abstract, the critical L3 theorem, the full range, the history, and the two-stage argument. |
 | S5 | [`preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/build/sections/10-bochner-riesz.tex`](../../../preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/build/sections/10-bochner-riesz.tex) | 193 | The Bochner--Riesz consequences and the spherical restriction and Kakeya maximal estimates. |

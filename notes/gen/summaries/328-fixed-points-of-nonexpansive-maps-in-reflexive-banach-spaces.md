@@ -170,10 +170,10 @@ coverage document in the manuscript directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7995] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 328 at [S2:754] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7995] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 328 at [S2:754] |
 | S3 | [`preprints/Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026/build/paper.tex`](../../../preprints/Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026/build/paper.tex) | 20 | manuscript; title [S3:3], date [S3:5], abstract [S3:8–11] |
 | S4 | [`lean/docs/328.md`](../../../lean/docs/328.md) | 15 | scope note — Scope at [S4:9] and the comparator link `ReflexiveFixedPoints.lean` |
 | S5 | [`lean/ComparatorChallenges/ReflexiveFixedPoints.lean`](../../../lean/ComparatorChallenges/ReflexiveFixedPoints.lean) | 35 | comparator stub — 35 lines, 1 `sorry` |
 | S6 | [`lean/OAI/Analysis/Nonexpansive/Main.lean`](../../../lean/OAI/Analysis/Nonexpansive/Main.lean) | 77 | proved OAI declaration `OAI.ReflexiveFixedPoints.exists_fixedPoint_of_canonicallyReflexive` [S6:40] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=328`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=328`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

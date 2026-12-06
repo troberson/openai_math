@@ -109,7 +109,7 @@ trace. The shape flags are `bound`, and `resolves_named=0`.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5632] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 233 at [S2:551] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5632] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 233 at [S2:551] |
 | S3 | [`preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/build/main.tex`](../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/build/main.tex) | 84 | manuscript 1 of 1; title [S3:52], date [S3:54], abstract [S3:57–66] |
-| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=233`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=233`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

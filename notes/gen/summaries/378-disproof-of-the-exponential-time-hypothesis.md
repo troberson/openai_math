@@ -306,7 +306,7 @@ three appendices), a compiled `paper.pdf` [S6], and a `README.md`
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 378 at line 9163) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 378 at line 9163) |
 | S2 | [`preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex`](../../../preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex) | 4829 | Main file: abstract, theorems, technique overview, related work |
 | S3 | [`preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-circuits.tex`](../../../preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-circuits.tex) | 71 | Circuit lower bound proof |
 | S4 | [`preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-reduction.tex`](../../../preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-reduction.tex) | 369 | Sharper bound via Boolean tensor contraction |
@@ -316,7 +316,7 @@ three appendices), a compiled `paper.pdf` [S6], and a `README.md`
 | S8 | [`lean/ComparatorChallenges/SubexponentialSAT.lean`](../../../lean/ComparatorChallenges/SubexponentialSAT.lean) | 220 | Challenge stub |
 | S9 | [`lean/OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean`](../../../lean/OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean) | 201 | Proved version in the Lean tree |
 | S10 | [`preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/README.md`](../../../preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/README.md) | 17 | Release date |
-| S11 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 378 at line 363) |
+| S11 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 378 at line 363) |
 
 ## Bibliography
 

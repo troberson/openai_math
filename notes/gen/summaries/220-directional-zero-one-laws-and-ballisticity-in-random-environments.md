@@ -145,7 +145,7 @@ states three targets: the strict-ellipticity zero–one law,
 the transience-implies-ballisticity claim, and the
 positive-probability transience / velocity-hemisphere statement.
 
-The `main_results` entry [S11:1195–1197] names
+The `main_results` entry [S11:1196–1197] names
 `OAI.DirectionalTransience.directional_transience_implies_ballisticity`
 in `lean/OAI/Probability/Ballisticity/Main.lean`. In the source,
 the theorem is stated and closed: "theorem
@@ -206,8 +206,8 @@ with a resolve verb.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5195] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's \resultentry list — 220 at [S2:525] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5195] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's \resultentry list — 220 at [S2:525] |
 | S3 | [`preprints/A-directional-zero-one-law-under-strict-ellipticity-September-23-2026/build/main.tex`](../../../preprints/A-directional-zero-one-law-under-strict-ellipticity-September-23-2026/build/main.tex) | 54 | manuscript 1 of 3 (strict-ellipticity zero–one law); title [S3:30], date [S3:32], abstract [S3:35–41] |
 | S4 | [`preprints/Directional-transience-implies-ballisticity-September-23-2026/build/main.tex`](../../../preprints/Directional-transience-implies-ballisticity-September-23-2026/build/main.tex) | 45 | manuscript 2 of 3 (transience implies ballisticity); title [S4:22], date [S4:24], abstract [S4:27–33] |
 | S5 | [`preprints/A-directional-zero-one-law-for-finite-range-dependent-random-environments-October-5-2026/build/manuscript/main.tex`](../../../preprints/A-directional-zero-one-law-for-finite-range-dependent-random-environments-October-5-2026/build/manuscript/main.tex) | 197 | manuscript 3 of 3 (finite-range-dependent zero–one law); title [S5:31], date [S5:33], abstract [S5:36–44] |
@@ -216,5 +216,5 @@ with a resolve verb.
 | S8 | [`lean/ComparatorChallenges/DirectionalBallisticity.lean`](../../../lean/ComparatorChallenges/DirectionalBallisticity.lean) | 100 | comparator stub — `directional_transience_implies_ballisticity` at [S8:95–96] with its `sorry` |
 | S9 | [`lean/ComparatorChallenges/VelocityHemisphere.lean`](../../../lean/ComparatorChallenges/VelocityHemisphere.lean) | 102 | comparator stub — the positive-probability transience and velocity-hemisphere statement at [S9:86–98] with its `sorry` |
 | S10 | [`lean/OAI/Probability/Ballisticity/Main.lean`](../../../lean/OAI/Probability/Ballisticity/Main.lean) | 33 | the formalized file — `directional_transience_implies_ballisticity` proved at [S10:25–27] |
-| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming the declaration, at [S11:1195–1197] |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=220`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming the declaration, at [S11:1196–1197] |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=220`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

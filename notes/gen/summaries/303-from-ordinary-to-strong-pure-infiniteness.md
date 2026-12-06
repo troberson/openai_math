@@ -153,10 +153,10 @@ question, with no proved OAI tree and no verification bundle.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7505] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 303 at [S2:700] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7505] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 303 at [S2:700] |
 | S3 | [`preprints/Weak-pure-infiniteness-and-O-infinity-absorption-September-25-2026/build/manuscript.tex`](../../../preprints/Weak-pure-infiniteness-and-O-infinity-absorption-September-25-2026/build/manuscript.tex) | 134 | manuscript (root); title [S3:103], date [S3:105], abstract [S3:110–119] |
 | S4 | [`lean/docs/303.md`](../../../lean/docs/303.md) | 18 | scope note — Scope at [S4:9, S4:11] and the comparator links |
 | S5 | [`lean/ComparatorChallenges/ExactInfiniteness.lean`](../../../lean/ComparatorChallenges/ExactInfiniteness.lean) | 179 | comparator stub — 179 lines, 2 `sorry` |
 | S6 | [`lean/ComparatorChallenges/IndividualStrongInfiniteness.lean`](../../../lean/ComparatorChallenges/IndividualStrongInfiniteness.lean) | 333 | comparator stub — 333 lines, 1 `sorry` |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=303`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=303`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

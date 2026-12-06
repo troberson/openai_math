@@ -1,10 +1,10 @@
 # Name: banach
 
-71 families · subject name · 5 carried by a title or a declaration · 71 by prose · 0 by bibliography author
+73 families · subject name · 5 carried by a title or a declaration · 73 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 411 capitalized occurrences, 367 of them mid-sentence, 8 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 413 capitalized occurrences, 368 of them mid-sentence, 8 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 411 capitalized occurrences, 367 of them mid-sentence, 8 lowercase
 | `M` — Manuscript title | title | 2 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 71 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 73 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -92,6 +92,8 @@ Prose counts: 411 capitalized occurrences, 367 of them mid-sentence, 8 lowercase
 | [364](../partial-differential-equations/364-kinetic-limits-and-fluctuations-over-the-boltzmann-lifespan.md) | Kinetic limits and fluctuations over the Boltzmann lifespan | — | — | — | — | yes | — |
 | [372](../partial-differential-equations/372-global-uniqueness-in-smooth-isotropic-elasticity.md) | Global uniqueness in smooth isotropic elasticity | — | — | — | — | yes | — |
 | [376](../partial-differential-equations/376-universal-computation-in-forced-navier-stokes-flows.md) | Universal computation in forced Navier--Stokes flows | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -133,6 +135,7 @@ Prose counts: 411 capitalized occurrences, 367 of them mid-sentence, 8 lowercase
 | [`Diamond-distortion-from-midpoint-and-tree-energies-September-27-2026`](../../../../preprints/Diamond-distortion-from-midpoint-and-tree-energies-September-27-2026/) | [331](../functional-analysis/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md) | prose | [manuscript.pdf](../../../../preprints/Diamond-distortion-from-midpoint-and-tree-energies-September-27-2026/manuscript.pdf) |
 | [`Equality-and-rigidity-in-the-spacetime-Penrose-inequality-September-27-2026`](../../../../preprints/Equality-and-rigidity-in-the-spacetime-Penrose-inequality-September-27-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/Equality-and-rigidity-in-the-spacetime-Penrose-inequality-September-27-2026/paper.pdf) |
 | [`Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026`](../../../../preprints/Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026/paper.pdf) |
+| [`Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026`](../../../../preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) |
 | [`Every-complex-K3-surface-is-Oka-September-23-2026`](../../../../preprints/Every-complex-K3-surface-is-Oka-September-23-2026/) | [042](../algebraic-and-complex-geometry/042-oka-classification-for-k3-surfaces-and-other-compact-complex-surfaces.md) | prose | [paper.pdf](../../../../preprints/Every-complex-K3-surface-is-Oka-September-23-2026/paper.pdf) |
 | [`Exact-asymptotic-moduli-in-a-Daugavet-subspace-of-L1-September-27-2026`](../../../../preprints/Exact-asymptotic-moduli-in-a-Daugavet-subspace-of-L1-September-27-2026/) | [331](../functional-analysis/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md) | prose | [manuscript.pdf](../../../../preprints/Exact-asymptotic-moduli-in-a-Daugavet-subspace-of-L1-September-27-2026/manuscript.pdf) |
 | [`Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026`](../../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/) | [330](../functional-analysis/330-a-negative-answer-to-kaltons-lipschitz-free-approximation-question.md) | prose | [main.pdf](../../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/main.pdf) |
@@ -166,6 +169,7 @@ Prose counts: 411 capitalized occurrences, 367 of them mid-sentence, 8 lowercase
 | [`Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026`](../../../../preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/) | [058](../algebraic-and-complex-geometry/058-kollar-pardon-universal-cover-conjecture.md) | prose | [paper.pdf](../../../../preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/paper.pdf) |
 | [`Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026`](../../../../preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/) | [311](../topology/311-chais-invariant-ideal-conjecture.md) | prose | [paper.pdf](../../../../preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/paper.pdf) |
 | [`Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026`](../../../../preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/) | [251](../group-theory/251-amenability-unitarizability-and-ulam-stability.md) | prose | [strong-ulam-stability.pdf](../../../../preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/strong-ulam-stability.pdf) |
+| [`Strongly-polynomial-linear-programming-November-24-2026`](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/) | [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | prose | [paper.pdf](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) |
 | [`Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026`](../../../../preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/) | [280](../mathematical-physics/280-strong-locality-for-strongly-rational-unitary-vertex-operator-algebras.md) | prose | [paper.pdf](../../../../preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/paper.pdf) |
 | [`Subpolynomial-dimension-reduction-in-Lp-September-23-2026`](../../../../preprints/Subpolynomial-dimension-reduction-in-Lp-September-23-2026/) | [094](../convex-and-metric-geometry/094-subpolynomial-dimension-reduction-in-l-p.md) | prose | [paper.pdf](../../../../preprints/Subpolynomial-dimension-reduction-in-Lp-September-23-2026/paper.pdf) |
 | [`Symmetry-of-semialgebraic-bounded-domains-with-compact-quotient-September-24-2026`](../../../../preprints/Symmetry-of-semialgebraic-bounded-domains-with-compact-quotient-September-24-2026/) | [058](../algebraic-and-complex-geometry/058-kollar-pardon-universal-cover-conjecture.md) | prose | [paper.pdf](../../../../preprints/Symmetry-of-semialgebraic-bounded-domains-with-compact-quotient-September-24-2026/paper.pdf) |

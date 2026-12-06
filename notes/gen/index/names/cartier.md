@@ -1,10 +1,10 @@
 # Name: cartier
 
-48 families · subject name · 3 carried by a title or a declaration · 47 by prose · 8 by bibliography author
+49 families · subject name · 3 carried by a title or a declaration · 48 by prose · 9 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 2645 capitalized occurrences, 2452 of them mid-sentence, 107 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 2668 capitalized occurrences, 2471 of them mid-sentence, 125 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,8 +14,8 @@ Prose counts: 2645 capitalized occurrences, 2452 of them mid-sentence, 107 lower
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 47 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 8 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `b` — Body prose | body | 48 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `B` — Bib author | body | 9 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -69,6 +69,7 @@ Prose counts: 2645 capitalized occurrences, 2452 of them mid-sentence, 107 lower
 | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | Chromatic splitting: counterexamples and filtrations | — | — | yes | — | yes | yes |
 | [319](../topology/319-counterexamples-to-the-hahn-wilson-conjecture-at-height-two.md) | Counterexamples to the Hahn--Wilson conjecture at height two | — | — | — | — | yes | — |
 | [341](../differential-geometry/341-donaldsons-hypersymplectic-deformation-conjecture.md) | Donaldson's hypersymplectic deformation conjecture | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | yes |
 
 ## Manuscripts
 
@@ -92,6 +93,7 @@ Prose counts: 2645 capitalized occurrences, 2452 of them mid-sentence, 107 lower
 | [`Bounded-anticanonical-metrics-on-klt-pairs-and-torus-quotients-September-26-2026`](../../../../preprints/Bounded-anticanonical-metrics-on-klt-pairs-and-torus-quotients-September-26-2026/) | [068](../algebraic-and-complex-geometry/068-anticanonical-nonvanishing-under-smooth-semipositivity.md) | prose | [main.pdf](../../../../preprints/Bounded-anticanonical-metrics-on-klt-pairs-and-torus-quotients-September-26-2026/main.pdf) |
 | [`Bounded-klt-complements-for-Fano-contractions-September-25-2026`](../../../../preprints/Bounded-klt-complements-for-Fano-contractions-September-25-2026/) | [066](../algebraic-and-complex-geometry/066-bounded-klt-complements-for-fano-contractions.md) | prose | [Bounded-klt-complements-for-Fano-contractions-September-25-2026.pdf](../../../../preprints/Bounded-klt-complements-for-Fano-contractions-September-25-2026/Bounded-klt-complements-for-Fano-contractions-September-25-2026.pdf) |
 | [`Canonical-ampleness-of-compact-hyperbolic-Kahler-manifolds-September-23-2026`](../../../../preprints/Canonical-ampleness-of-compact-hyperbolic-Kahler-manifolds-September-23-2026/) | [051](../algebraic-and-complex-geometry/051-kobayashis-canonical-ampleness-conjecture.md) | prose | [canonical-ampleness.pdf](../../../../preprints/Canonical-ampleness-of-compact-hyperbolic-Kahler-manifolds-September-23-2026/canonical-ampleness.pdf) |
+| [`Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026`](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf) |
 | [`Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-5-2026`](../../../../preprints/Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-5-2026/) | — | prose | — |
 | [`Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-6-2026`](../../../../preprints/Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-6-2026/) | [034](../algebraic-and-complex-geometry/034-log-abundance-and-effective-iitaka-fibrations.md) | prose | [paper.pdf](../../../../preprints/Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-6-2026/paper.pdf) |
 | [`Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026`](../../../../preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/) | [062](../algebraic-and-complex-geometry/062-lebrun-salamon-conjecture-and-projective-contact-classification.md) | prose | [paper.pdf](../../../../preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf) |
@@ -169,6 +171,7 @@ Prose counts: 2645 capitalized occurrences, 2452 of them mid-sentence, 107 lower
 | [`Uniform-indices-for-semi-log-canonical-log-Calabi-Yau-pairs-October-5-2026`](../../../../preprints/Uniform-indices-for-semi-log-canonical-log-Calabi-Yau-pairs-October-5-2026/) | [034](../algebraic-and-complex-geometry/034-log-abundance-and-effective-iitaka-fibrations.md) | prose | [uniform-slc-index.pdf](../../../../preprints/Uniform-indices-for-semi-log-canonical-log-Calabi-Yau-pairs-October-5-2026/uniform-slc-index.pdf) |
 | [`Uniform-log-Iitaka-fibrations-and-bounded-moduli-denominators-October-4-2026`](../../../../preprints/Uniform-log-Iitaka-fibrations-and-bounded-moduli-denominators-October-4-2026/) | [034](../algebraic-and-complex-geometry/034-log-abundance-and-effective-iitaka-fibrations.md) | prose | [uniform-log-iitaka.pdf](../../../../preprints/Uniform-log-Iitaka-fibrations-and-bounded-moduli-denominators-October-4-2026/uniform-log-iitaka.pdf) |
 | [`Universal-cover-splitting-for-compact-Kahler-manifolds-September-23-2026`](../../../../preprints/Universal-cover-splitting-for-compact-Kahler-manifolds-September-23-2026/) | [052](../algebraic-and-complex-geometry/052-tangent-bundle-splittings-and-universal-covers.md) | prose | [paper.pdf](../../../../preprints/Universal-cover-splitting-for-compact-Kahler-manifolds-September-23-2026/paper.pdf) |
+| [`VP-and-VNP-are-different-November-23-2026`](../../../../preprints/VP-and-VNP-are-different-November-23-2026/) | — | prose | — |
 | [`Virasoro-Constraints-for-Projective-Complete-Intersections-September-24-2026`](../../../../preprints/Virasoro-Constraints-for-Projective-Complete-Intersections-September-24-2026/) | [065](../algebraic-and-complex-geometry/065-virasoro-constraints-for-complete-intersections-and-projective-bundles.md) | prose | [article.pdf](../../../../preprints/Virasoro-Constraints-for-Projective-Complete-Intersections-September-24-2026/article.pdf) |
 | [`Weil-classes-and-Hodge-classes-on-abelian-powers-October-6-2026`](../../../../preprints/Weil-classes-and-Hodge-classes-on-abelian-powers-October-6-2026/) | [032](../algebraic-and-complex-geometry/032-rational-hodge-conjecture-for-cm-abelian-varieties.md) | prose | [paper.pdf](../../../../preprints/Weil-classes-and-Hodge-classes-on-abelian-powers-October-6-2026/paper.pdf) |
 | [`Weil-classes-and-Hodge-classes-on-abelian-powers-September-30-2026`](../../../../preprints/Weil-classes-and-Hodge-classes-on-abelian-powers-September-30-2026/) | — | prose | — |

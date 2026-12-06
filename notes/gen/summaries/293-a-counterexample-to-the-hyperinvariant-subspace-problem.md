@@ -196,8 +196,8 @@ counterexample family resolving the hyperinvariant-subspace problem.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7318] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 293 at [S2:680] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7318] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 293 at [S2:680] |
 | S3 | [`preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/build/paper.tex`](../../../preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/build/paper.tex) | 61 | manuscript 1 (irrational-rotation invariant projections); title [S3:36], date [S3:38], abstract [S3:41–48] |
 | S4 | [`preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026/build/paper.tex`](../../../preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026/build/paper.tex) | 49 | manuscript 2 (transitive commutant, formalized); title [S4:28], date [S4:30], abstract [S4:33–39] |
 | S5 | [`lean/docs/293.md`](../../../lean/docs/293.md) | 26 | scope note — Scope at [S5:10, S5:12, S5:14] and the comparator links at [S5:16] |
@@ -207,4 +207,4 @@ counterexample family resolving the hyperinvariant-subspace problem.
 | S9 | [`lean/ComparatorChallenges/HyperinvariantSubspaces.lean`](../../../lean/ComparatorChallenges/HyperinvariantSubspaces.lean) | 43 | comparator stub — 43 lines, 1 `sorry` |
 | S10 | [`lean/ComparatorChallenges/IrrationalRotation.lean`](../../../lean/ComparatorChallenges/IrrationalRotation.lean) | 849 | comparator stub — 849 lines, 2 `sorry` |
 | S11 | [`lean/ComparatorChallenges/ProductBrown.lean`](../../../lean/ComparatorChallenges/ProductBrown.lean) | 757 | comparator stub — 757 lines, 1 `sorry` |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=293`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=293`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

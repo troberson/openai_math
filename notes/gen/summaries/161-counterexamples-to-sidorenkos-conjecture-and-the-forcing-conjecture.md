@@ -160,8 +160,8 @@ target the release set itself.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 161 at [S1:3829] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{161} at [S2:405] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 161 at [S1:3829] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{161} at [S2:405] |
 | S3 | [`preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/build/main.tex`](../../../preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/build/main.tex) | 29 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:10–14] |
 | S4 | [`lean/docs/161.md`](../../../lean/docs/161.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/SidorenkoCounterexample.lean`](../../../lean/ComparatorChallenges/SidorenkoCounterexample.lean) | 47 | comparator stub: the `main` theorem [S5:41–42] and the `sorry` [S5:43] |

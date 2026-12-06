@@ -243,8 +243,8 @@ The preprint states 8 theorem environments; the tree carries 21× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 195 at [S1:4468] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{195} at [S2:473] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 195 at [S1:4468] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{195} at [S2:473] |
 | S3 | [`preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/build/paper.tex`](../../../preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/build/paper.tex) | 698 | the single manuscript root; title [S3:32], date [S3:34], abstract [S3:38–41] |
 | S4 | [`lean/docs/195.md`](../../../lean/docs/195.md) | 19 | the formalization scope note: the scope paragraph [S4:9], the exclusion paragraph [S4:13], and the comparator table [S4:17] |
 | S5 | [`lean/ComparatorChallenges/SurfaceConeCandidateSupport.lean`](../../../lean/ComparatorChallenges/SurfaceConeCandidateSupport.lean) | 18 | the comparator: the `candidate_ring_properties` theorem [S5:8–13] and the `sorry` [S5:14] |

@@ -1,6 +1,6 @@
 # Topic: algebraic-topology
 
-43 families · pattern `homotopy|homology|cohomology|fundamental group|cobordism|model structure|obstruction|fixed-point problem|smith--toda|quillen|eilenberg--ganea|d\(2\)|wall's|classifying space` · hits by layer: title 10 · abstract 29 · scope 22 · path 0
+44 families · pattern `homotopy|homology|cohomology|fundamental group|cobordism|model structure|obstruction|fixed-point problem|smith--toda|quillen|eilenberg--ganea|d\(2\)|wall's|classifying space` · hits by layer: title 10 · abstract 30 · scope 23 · path 0
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -49,4 +49,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [334](../differential-geometry/334-a-smooth-surface-metric-with-no-local-immersion-in-r-3.md) | A smooth surface metric with no local immersion in $\mathbb R^3$ | — | — | yes | — |
 | [341](../differential-geometry/341-donaldsons-hypersymplectic-deformation-conjecture.md) | Donaldson's hypersymplectic deformation conjecture | — | yes | — | — |
 | [342](../differential-geometry/342-donaldsons-tamed-to-compatible-conjecture.md) | Donaldson's tamed-to-compatible conjecture | — | yes | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | yes | yes | — |
 

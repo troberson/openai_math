@@ -173,10 +173,10 @@ proved Lean surface.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8897] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 367 at [S2:836] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8897] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 367 at [S2:836] |
 | S3 | [`preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/build/paper.tex`](../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/build/paper.tex) | 136 | the `\documentclass` root — 136 lines, title [S3:37], date [S3:39], abstract [S3:43–51], theorem [S3:73–80], corollary [S3:90–99], 8 `input` section files [S3:106–130], 1 appendix [S3:133], references [S3:135] |
 | S4 | [`lean/docs/367.md`](../../../lean/docs/367.md) | 17 | scope note — Scope at [S4:9–11], comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/BernoulliNonflatInSeven.lean`](../../../lean/ComparatorChallenges/BernoulliNonflatInSeven.lean) | 86 | comparator stub — 86 lines, `def Flat` [S5:75], `theorem nonflat_in_seven` [S5:78], `sorry` [S5:80] |
 | S6 | [`preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/verification/checks/reproduce.py`](../../../preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/verification/checks/reproduce.py) | 448 | finite-arithmetic certificate — the shipped reproduction script in the verification bundle |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=367`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=367`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

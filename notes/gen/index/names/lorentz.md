@@ -1,10 +1,10 @@
 # Name: lorentz
 
-11 families · subject name · 2 carried by a title or a declaration · 11 by prose · 0 by bibliography author
+12 families · subject name · 3 carried by a title or a declaration · 12 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 136 capitalized occurrences, 117 of them mid-sentence, 17 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 140 capitalized occurrences, 120 of them mid-sentence, 17 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -12,9 +12,9 @@ Prose counts: 136 capitalized occurrences, 117 of them mid-sentence, 17 lowercas
 |---|---|---|---|
 | `F` — Family title | title | 0 | The release named the family after it — the strongest subject evidence there is. |
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
-| `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
+| `E` — Theorem title | title | 3 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 11 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 12 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -32,6 +32,7 @@ Prose counts: 136 capitalized occurrences, 117 of them mid-sentence, 17 lowercas
 | [341](../differential-geometry/341-donaldsons-hypersymplectic-deformation-conjecture.md) | Donaldson's hypersymplectic deformation conjecture | — | — | — | — | yes | — |
 | [349](../differential-geometry/349-solomon-yau-least-volume-conjecture.md) | The Solomon--Yau least-volume conjecture | — | — | yes | — | yes | — |
 | [362](../partial-differential-equations/362-global-smoothness-for-relativistic-vlasov-maxwell.md) | Global smoothness for relativistic Vlasov--Maxwell | — | — | — | — | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | — | yes | — | yes | — |
 
 ## Manuscripts
 
@@ -57,6 +58,7 @@ Prose counts: 136 capitalized occurrences, 117 of them mid-sentence, 17 lowercas
 | [`Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026`](../../../../preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/) | [264](../mathematical-physics/264-strong-cosmic-censorship-near-two-ended-kerr-data.md) | prose | [paper.pdf](../../../../preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/paper.pdf) |
 | [`Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026`](../../../../preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/) | [282](../mathematical-physics/282-scale-to-conformal-enhancement-in-four-dimensional-qft.md) | prose | [main.pdf](../../../../preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/main.pdf) |
 | [`Spacetime-Penrose-inequalities-enclosing-area-charge-and-rigidity-October-5-2026`](../../../../preprints/Spacetime-Penrose-inequalities-enclosing-area-charge-and-rigidity-October-5-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/Spacetime-Penrose-inequalities-enclosing-area-charge-and-rigidity-October-5-2026/paper.pdf) |
+| [`Strongly-polynomial-linear-programming-November-24-2026`](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/) | [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | prose | [paper.pdf](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) |
 | [`The-Kerr-Newman-Penrose-Inequality-for-Axisymmetric-Electrovacuum-Exteriors-October-5-2026`](../../../../preprints/The-Kerr-Newman-Penrose-Inequality-for-Axisymmetric-Electrovacuum-Exteriors-October-5-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/The-Kerr-Newman-Penrose-Inequality-for-Axisymmetric-Electrovacuum-Exteriors-October-5-2026/paper.pdf) |
 | [`The-Penrose-inequality-for-maximal-asymptotically-hyperbolic-initial-data-October-5-2026`](../../../../preprints/The-Penrose-inequality-for-maximal-asymptotically-hyperbolic-initial-data-October-5-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/The-Penrose-inequality-for-maximal-asymptotically-hyperbolic-initial-data-October-5-2026/paper.pdf) |
 | [`The-Solomon-Yau-least-volume-theorem-September-23-2026`](../../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/) | [349](../differential-geometry/349-solomon-yau-least-volume-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/paper.pdf) |
@@ -76,6 +78,7 @@ Up to 8 of the statement-environment titles that carry the name, verbatim with a
 
 | Family | Environment title |
 |---|---|
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Lorentz constraints with proportional quadratic parts |
 | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | Lorentz balancing |
 | [349](../differential-geometry/349-solomon-yau-least-volume-conjecture.md) | The Lorentz-distance family |
 | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | Asymptotic Lorentz flux |

@@ -207,8 +207,8 @@ trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 091 at [S1:2263] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{091} at [S2:258] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 091 at [S1:2263] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{091} at [S2:258] |
 | S3 | [`preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/build/main.tex`](../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/build/main.tex) | 57 | manuscript root; title [S3:31], date [S3:33], abstract [S3:36–43] |
 | S4 | [`preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/build/introduction.tex`](../../../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/build/introduction.tex) | 226 | introduction; the Wulff-body setup [S4:4–19], the main theorem [S4:21–29], the $L_p$ corollary [S4:55–65], the measure-theoretic transfer [S4:71–82], the BLYZ resolution [S4:85–87], the prior-work survey [S4:88–120], the proof strategy [S4:122–168] |
 | S5 | [`lean/docs/091.md`](../../../lean/docs/091.md) | 15 | the formalization scope note: the origin-symmetric Wulff inequality at [S5:9] and the comparator table at [S5:13–15] |

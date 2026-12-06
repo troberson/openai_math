@@ -158,13 +158,13 @@ and no reasoning trace. The shape flags are `resolution`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5989] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 240 at [S2:567] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5989] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 240 at [S2:567] |
 | S3 | [`preprints/Eventual-Categoricity-for-Abstract-Elementary-Classes-September-24-2026/build/main.tex`](../../../preprints/Eventual-Categoricity-for-Abstract-Elementary-Classes-September-24-2026/build/main.tex) | 89 | manuscript 1 of 2 (eventual categoricity in ZFC); title [S3:59], date [S3:61], abstract [S3:64–70] |
 | S4 | [`preprints/A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026/build/paper.tex`](../../../preprints/A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026/build/paper.tex) | 20 | manuscript 2 of 2 (CH obstruction); title [S4:3], date [S4:5] |
 | S5 | [`preprints/A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026/build/sections/00-introduction.tex`](../../../preprints/A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026/build/sections/00-introduction.tex) | 204 | the M2 abstract, lines 1–7 |
 | S6 | [`lean/docs/240.md`](../../../lean/docs/240.md) | 17 | scope note — the formalization's Scope at [S6:9–11] and its one comparator link at [S6:17] |
 | S7 | [`lean/ComparatorChallenges/CHObstruction.lean`](../../../lean/ComparatorChallenges/CHObstruction.lean) | 107 | comparator stub — the CH obstruction target with its `sorry` |
 | S8 | [`lean/OAI/ModelTheory/Categoricity/Main.lean`](../../../lean/OAI/ModelTheory/Categoricity/Main.lean) | 270 | the formalized file — the CH obstruction construction proved |
-| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.CHObstruction.main`, at [S9:1071–1073] |
-| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=240`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S9 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.CHObstruction.main`, at [S9:1071–1073] |
+| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=240`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

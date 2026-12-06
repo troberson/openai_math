@@ -227,8 +227,8 @@ entry.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 187 at [S1:4336] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{187} at [S2:455] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 187 at [S1:4336] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{187} at [S2:455] |
 | S3 | [`preprints/Snaky-in-21-Maker-moves-September-25-2026/build/paper.tex`](../../../preprints/Snaky-in-21-Maker-moves-September-25-2026/build/paper.tex) | 48 | the single manuscript root; title [S3:24], date [S3:26], abstract [S3:30–33] |
 | S4 | [`lean/docs/187.md`](../../../lean/docs/187.md) | 19 | the formalization scope note: the strategy paragraph [S4:9], the supplements paragraph [S4:11], and the comparator table [S4:15–19] |
 | S5 | [`lean/ComparatorChallenges/SnakyTwentyOne.lean`](../../../lean/ComparatorChallenges/SnakyTwentyOne.lean) | 59 | the main comparator: the `snaky_winning_strategy_21_with_legal_states` theorem [S5:45–54] and the `sorry` [S5:55] |

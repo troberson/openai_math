@@ -98,7 +98,7 @@ finitely presented, simple, and amenable, with amenability expressed by
 the Følner condition. The note excludes the paper's later general claims
 about central kernels and enlargements across families [S4:11].
 
-The `main_results` entry [S7:1639–1641] names `OAI.SimpleAmenable.main`
+The `main_results` entry [S7:1640–1641] names `OAI.SimpleAmenable.main`
 in `lean/OAI/GroupTheory/SimpleAmenable/Main.lean`. In the source, the
 theorem `main` is stated and closed at [S6:102], asserting the existence
 of a group with the four required properties. `grep` finds **zero**
@@ -142,11 +142,11 @@ bundle and no reasoning trace. The shape flags are empty, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6251] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 253 at [S2:595] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6251] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 253 at [S2:595] |
 | S3 | [`preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026/build/main.tex`](../../../preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026/build/main.tex) | 58 | manuscript 1 of 1; title [S3:35], date [S3:37], abstract [S3:41] |
 | S4 | [`lean/docs/253.md`](../../../lean/docs/253.md) | 17 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/SimpleAmenable.lean`](../../../lean/ComparatorChallenges/SimpleAmenable.lean) | 21 | comparator stub — the simple amenable group target with its `sorry` |
 | S6 | [`lean/OAI/GroupTheory/SimpleAmenable/Main.lean`](../../../lean/OAI/GroupTheory/SimpleAmenable/Main.lean) | 116 | the formalized file — `main` at [S6:102] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.SimpleAmenable.main`, at [S7:1639–1641] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=253`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.SimpleAmenable.main`, at [S7:1640–1641] |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=253`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -193,7 +193,7 @@ The preprint states 27 theorem environments; the tree carries 2× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`overview.tex`](../../../overview.tex) | 861 | Family entry, line 252 |
+| S1 | [`overview.tex`](../../../overview.tex) | 867 | Family entry, line 252 |
 | S2 | [`preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/README.md`](../../../preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/README.md) | 18 | Manuscript 1 title, date, citation |
 | S3 | [`preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/build/latex/main.tex`](../../../preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/build/latex/main.tex) | 60 | Abstract, lines 48–50 |
 | S4 | [`preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/build/latex/sections/01_introduction.tex`](../../../preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/build/latex/sections/01_introduction.tex) | 183 | Definition, conjecture, theorem, proof outline |

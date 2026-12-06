@@ -6,10 +6,10 @@
 | Tier | T3 |
 | Manuscripts | 3 (3 formalized at source level) |
 | Scope note | [`lean/docs/107.md`](../../../../lean/docs/107.md) |
-| Comparator configs | 2 (2 with a `main_results` declaration) |
+| Comparator configs | 1 (1 with a `main_results` declaration) |
 | Reasoning trace | — |
 | Verification bundles | 2 |
-| Cited by / cites | 0 in · 0 out |
+| Cited by / cites | 4 in · 0 out |
 | Claim shapes | bound, classification |
 | Topics | [complexity-theory](../topics/complexity-theory.md) |
 | Companion families | — |
@@ -27,10 +27,9 @@
 
 | Config | Declaration | File | Module dir |
 |---|---|---|---|
-| [MatrixFields](../../../../lean/ComparatorChallenges/MatrixFields.json) | `OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant` | [AllFieldsBound.lean](../../../../lean/OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean) | [`OAI/LinearAlgebra/MatrixFields/Conclusions`](../../../../lean/OAI/LinearAlgebra/MatrixFields/Conclusions/) |
-| [MatrixMultiplication](../../../../lean/ComparatorChallenges/MatrixMultiplication.json) | `OAI.MatrixMultiplication.complex_alpha_gt_93_div_200` | [Main.lean](../../../../lean/OAI/LinearAlgebra/MatrixMultiplication/Main.lean) | [`OAI/LinearAlgebra/MatrixMultiplication`](../../../../lean/OAI/LinearAlgebra/MatrixMultiplication/) |
-| [MatrixMultiplication](../../../../lean/ComparatorChallenges/MatrixMultiplication.json) | `OAI.MatrixMultiplication.complex_omega_le_nine_quarters` | [Main.lean](../../../../lean/OAI/LinearAlgebra/MatrixMultiplication/Main.lean) | [`OAI/LinearAlgebra/MatrixMultiplication`](../../../../lean/OAI/LinearAlgebra/MatrixMultiplication/) |
-| [MatrixMultiplication](../../../../lean/ComparatorChallenges/MatrixMultiplication.json) | `OAI.MatrixMultiplication.complex_rectangular_omega_lt_523_div_250` | [Main.lean](../../../../lean/OAI/LinearAlgebra/MatrixMultiplication/Main.lean) | [`OAI/LinearAlgebra/MatrixMultiplication`](../../../../lean/OAI/LinearAlgebra/MatrixMultiplication/) |
+| [MatrixExponent](../../../../lean/ComparatorChallenges/MatrixExponent.json) | `OAI.LinearAlgebra.SpectralBooks.dual_exponent` | [ExactExponent.lean](../../../../lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean) | [`OAI/LinearAlgebra/SpectralBooks`](../../../../lean/OAI/LinearAlgebra/SpectralBooks/) |
+| [MatrixExponent](../../../../lean/ComparatorChallenges/MatrixExponent.json) | `OAI.LinearAlgebra.SpectralBooks.rectangular_exponent` | [ExactExponent.lean](../../../../lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean) | [`OAI/LinearAlgebra/SpectralBooks`](../../../../lean/OAI/LinearAlgebra/SpectralBooks/) |
+| [MatrixExponent](../../../../lean/ComparatorChallenges/MatrixExponent.json) | `OAI.LinearAlgebra.SpectralBooks.square_exponent` | [ExactExponent.lean](../../../../lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean) | [`OAI/LinearAlgebra/SpectralBooks`](../../../../lean/OAI/LinearAlgebra/SpectralBooks/) |
 
 The release ships no manuscript→Lean edge (`notes/development/index-design.md`): `sources:` and `main_results:` are two flat lists that nothing joins, so the table above is a family-level link and the formalized count above is a manuscript-level flag.
 
@@ -38,8 +37,7 @@ The release ships no manuscript→Lean edge (`notes/development/index-design.md`
 
 | Config | Statement | Solution | Theorems | Definitions | nanoda | In `main_results` |
 |---|---|---|---|---|---|---|
-| `MatrixFields` | [.json](../../../../lean/ComparatorChallenges/MatrixFields.json) | [.lean](../../../../lean/ComparatorChallenges/MatrixFields.lean) | 1 | 0 | no | yes |
-| `MatrixMultiplication` | [.json](../../../../lean/ComparatorChallenges/MatrixMultiplication.json) | [.lean](../../../../lean/ComparatorChallenges/MatrixMultiplication.lean) | 3 | 0 | no | yes |
+| `MatrixExponent` | [.json](../../../../lean/ComparatorChallenges/MatrixExponent.json) | [.lean](../../../../lean/ComparatorChallenges/MatrixExponent.lean) | 3 | 0 | no | yes |
 
 ## Verification bundles
 

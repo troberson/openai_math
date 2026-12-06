@@ -3,13 +3,13 @@
 |  |  |
 |---|---|
 | Discipline | [Theoretical computer science](../disciplines/theoretical-computer-science.md) |
-| Tier | T0 |
+| Tier | T3 |
 | Manuscripts | 1 (0 formalized at source level) |
-| Scope note | — |
-| Comparator configs | 0 (0 with a `main_results` declaration) |
+| Scope note | [`lean/docs/109.md`](../../../../lean/docs/109.md) |
+| Comparator configs | 2 (2 with a `main_results` declaration) |
 | Reasoning trace | — |
 | Verification bundles | 0 |
-| Cited by / cites | 1 in · 1 out |
+| Cited by / cites | 3 in · 1 out |
 | Claim shapes | resolution, counterexample |
 | Topics | [algorithms](../topics/algorithms.md) · [computability](../topics/computability.md) |
 | Companion families | — |
@@ -23,11 +23,21 @@
 
 ## Lean
 
-No `main_results` declaration reaches this family, and no scope note links a comparator config.
+| Config | Declaration | File | Module dir |
+|---|---|---|---|
+| [MultitapeWeakETH](../../../../lean/ComparatorChallenges/MultitapeWeakETH.json) | `OAI.Computability.MultitapeWeakETH.main_of_weakETH` | [Main.lean](../../../../lean/OAI/Computability/MultitapeWeakETH/Main.lean) | [`OAI/Computability/MultitapeWeakETH`](../../../../lean/OAI/Computability/MultitapeWeakETH/) |
+| [MultitapeWeakETH](../../../../lean/ComparatorChallenges/MultitapeWeakETH.json) | `OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH` | [NearRoot.lean](../../../../lean/OAI/Computability/MultitapeWeakETH/NearRoot.lean) | [`OAI/Computability/MultitapeWeakETH`](../../../../lean/OAI/Computability/MultitapeWeakETH/) |
+| [NearSquareRootMultiplication](../../../../lean/ComparatorChallenges/NearSquareRootMultiplication.json) | `OAI.Computability.IntegerMultiplication.sub_nlogn_integer_multiplication` | [Main.lean](../../../../lean/OAI/Computability/IntegerMultiplication/Main.lean) | [`OAI/Computability/IntegerMultiplication`](../../../../lean/OAI/Computability/IntegerMultiplication/) |
+| [NearSquareRootMultiplication](../../../../lean/ComparatorChallenges/NearSquareRootMultiplication.json) | `OAI.Computability.NearSquareRoot.uniformIntegerMultiplication` | [Main.lean](../../../../lean/OAI/Computability/NearSquareRoot/Main.lean) | [`OAI/Computability/NearSquareRoot`](../../../../lean/OAI/Computability/NearSquareRoot/) |
+
+The release ships no manuscript→Lean edge (`notes/development/index-design.md`): `sources:` and `main_results:` are two flat lists that nothing joins, so the table above is a family-level link and the formalized count above is a manuscript-level flag.
 
 ## Comparator configs
 
-No scope note links a comparator config for this family.
+| Config | Statement | Solution | Theorems | Definitions | nanoda | In `main_results` |
+|---|---|---|---|---|---|---|
+| `MultitapeWeakETH` | [.json](../../../../lean/ComparatorChallenges/MultitapeWeakETH.json) | [.lean](../../../../lean/ComparatorChallenges/MultitapeWeakETH.lean) | 2 | 0 | no | yes |
+| `NearSquareRootMultiplication` | [.json](../../../../lean/ComparatorChallenges/NearSquareRootMultiplication.json) | [.lean](../../../../lean/ComparatorChallenges/NearSquareRootMultiplication.lean) | 2 | 0 | no | yes |
 
 ## Verification bundles
 

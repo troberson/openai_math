@@ -146,8 +146,8 @@ ships no verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 144 at [S1:3477] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{144} at [S2:369] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 144 at [S1:3477] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{144} at [S2:369] |
 | S3 | [`preprints/A-smooth-three-torus-diffeomorphism-with-simple-Lebesgue-spectrum-September-23-2026/build/main.tex`](../../../preprints/A-smooth-three-torus-diffeomorphism-with-simple-Lebesgue-spectrum-September-23-2026/build/main.tex) | 59 | the single manuscript root; title [S3:39], date [S3:41], abstract [S3:45] |
 | S4 | [`lean/docs/144.md`](../../../lean/docs/144.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/ThreeTorus.lean`](../../../lean/ComparatorChallenges/ThreeTorus.lean) | 89 | comparator stub: the `simple_lebesgue_spectrum` theorem [S5:82] and the `sorry` [S5:83] |

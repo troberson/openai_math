@@ -190,7 +190,7 @@ per the scope note [S4:11].
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 027 at line 666) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 027 at line 666) |
 | S2 | [`preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/build/main.tex`](../../../preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/build/main.tex) | 92 | Main file: abstract, section inputs |
 | S3 | [`preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/build/sections/introduction.tex`](../../../preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/build/sections/introduction.tex) | 194 | Main theorem (potential integral density) |
 | S4 | [`lean/docs/027.md`](../../../lean/docs/027.md) | 17 | Scope note |
@@ -198,7 +198,7 @@ per the scope note [S4:11].
 | S6 | [`lean/OAI/AlgebraicGeometry/CharacterVarieties/Seams/ProducedSolution.lean`](../../../lean/OAI/AlgebraicGeometry/CharacterVarieties/Seams/ProducedSolution.lean) | 158 | Proved supporting result in the Lean tree (0 sorry) |
 | S7 | [`preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/build/references.bib`](../../../preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/build/references.bib) | 242 | Bibliography |
 | S8 | [`preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/paper.pdf`](../../../preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/paper.pdf) | 13064 | Compiled manuscript |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 027 at line 130) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 027 at line 130) |
 
 ## Bibliography
 

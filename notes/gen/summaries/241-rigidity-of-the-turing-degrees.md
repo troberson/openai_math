@@ -131,11 +131,11 @@ problem with "resolving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6014] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 241 at [S2:569] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6014] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 241 at [S2:569] |
 | S3 | [`preprints/Rigidity-of-the-Turing-degrees-September-24-2026/build/main.tex`](../../../preprints/Rigidity-of-the-Turing-degrees-September-24-2026/build/main.tex) | 51 | manuscript 1 of 1; title [S3:35], date [S3:37], abstract [S3:40–44] |
 | S4 | [`lean/docs/241.md`](../../../lean/docs/241.md) | 15 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/DegreeRigidity.lean`](../../../lean/ComparatorChallenges/DegreeRigidity.lean) | 44 | comparator stub — the rigidity target with its `sorry` |
 | S6 | [`lean/OAI/Computability/DegreeRigidity/Main.lean`](../../../lean/OAI/Computability/DegreeRigidity/Main.lean) | 31 | the formalized file — `rigidity` proved at [S6:27] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming the declaration, at [S7:1176–1177] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=241`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming the declaration, at [S7:1176–1177] |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=241`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

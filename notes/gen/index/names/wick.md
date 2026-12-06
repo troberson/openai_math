@@ -1,10 +1,10 @@
 # Name: wick
 
-16 families · subject name · 3 carried by a title or a declaration · 16 by prose · 1 by bibliography author
+17 families · subject name · 3 carried by a title or a declaration · 17 by prose · 2 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 165 capitalized occurrences, 131 of them mid-sentence, 39 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 167 capitalized occurrences, 132 of them mid-sentence, 39 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,8 +14,8 @@ Prose counts: 165 capitalized occurrences, 131 of them mid-sentence, 39 lowercas
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 3 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 16 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 1 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `b` — Body prose | body | 17 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `B` — Bib author | body | 2 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -37,6 +37,7 @@ Prose counts: 165 capitalized occurrences, 131 of them mid-sentence, 39 lowercas
 | [269](../mathematical-physics/269-laughlin-gap-and-stability-under-scalar-disorder.md) | The Laughlin gap and stability under scalar disorder | — | — | — | — | yes | yes |
 | [282](../mathematical-physics/282-scale-to-conformal-enhancement-in-four-dimensional-qft.md) | Scale-to-conformal enhancement in four-dimensional QFT | — | — | — | — | yes | — |
 | [298](../operator-algebras/298-a-counterexample-to-voiculescus-free-entropy-equality-conjecture.md) | A counterexample to Voiculescu’s free-entropy equality conjecture | — | — | yes | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | yes |
 
 ## Manuscripts
 
@@ -51,6 +52,7 @@ Prose counts: 165 capitalized occurrences, 131 of them mid-sentence, 39 lowercas
 | [`Critical-mixing-in-the-Sherrington-Kirkpatrick-model-September-25-2026`](../../../../preprints/Critical-mixing-in-the-Sherrington-Kirkpatrick-model-September-25-2026/) | [227](../probability-and-statistical-mechanics/227-dynamical-phase-transition-in-the-sherrington-kirkpatrick-model.md) | prose | [paper.pdf](../../../../preprints/Critical-mixing-in-the-Sherrington-Kirkpatrick-model-September-25-2026/paper.pdf) |
 | [`Cutoff-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026`](../../../../preprints/Cutoff-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/) | [227](../probability-and-statistical-mechanics/227-dynamical-phase-transition-in-the-sherrington-kirkpatrick-model.md) | prose | [paper.pdf](../../../../preprints/Cutoff-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/paper.pdf) |
 | [`Cylinder-amplitudes-and-logarithmic-bridge-length-windows-on-the-honeycomb-lattice-September-26-2026`](../../../../preprints/Cylinder-amplitudes-and-logarithmic-bridge-length-windows-on-the-honeycomb-lattice-September-26-2026/) | [237](../probability-and-statistical-mechanics/237-three-quarter-diameter-exponent-for-honeycomb-walks.md) | prose | [main.pdf](../../../../preprints/Cylinder-amplitudes-and-logarithmic-bridge-length-windows-on-the-honeycomb-lattice-September-26-2026/main.pdf) |
+| [`Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026`](../../../../preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) |
 | [`Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026`](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/) | [215](../probability-and-statistical-mechanics/215-massive-continuum-limits-and-exact-mass-asymptotics-for-planar-o-n-models.md) | prose | [exact-mass-o4.pdf](../../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf) |
 | [`Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-October-6-2026`](../../../../preprints/Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-October-6-2026/) | [232](../probability-and-statistical-mechanics/232-gaussian-fields-and-sle-interfaces-for-lipschitz-heights.md) | prose | [paper.pdf](../../../../preprints/Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-October-6-2026/paper.pdf) |
 | [`Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-September-25-2026`](../../../../preprints/Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-September-25-2026/) | — | prose | — |
@@ -66,6 +68,7 @@ Prose counts: 165 capitalized occurrences, 131 of them mid-sentence, 39 lowercas
 | [`The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026`](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/) | [216](../probability-and-statistical-mechanics/216-critical-logarithmic-corrections-and-bkt-scaling-for-the-planar-xy-model.md) | prose | [paper.pdf](../../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/paper.pdf) |
 | [`The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026`](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/) | [233](../probability-and-statistical-mechanics/233-joint-critical-ashkin-teller-scaling-limit.md) | prose | [main.pdf](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026/main.pdf) |
 | [`The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-September-25-2026`](../../../../preprints/The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-September-25-2026/) | — | prose | — |
+| [`The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026`](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) |
 | [`Uniform-marked-polygon-estimates-and-sharp-finite-bridge-moments-September-26-2026`](../../../../preprints/Uniform-marked-polygon-estimates-and-sharp-finite-bridge-moments-September-26-2026/) | [237](../probability-and-statistical-mechanics/237-three-quarter-diameter-exponent-for-honeycomb-walks.md) | prose | [main.pdf](../../../../preprints/Uniform-marked-polygon-estimates-and-sharp-finite-bridge-moments-September-26-2026/main.pdf) |
 | [`Virasoro-Constraints-under-Projectivization-October-5-2026`](../../../../preprints/Virasoro-Constraints-under-Projectivization-October-5-2026/) | [065](../algebraic-and-complex-geometry/065-virasoro-constraints-for-complete-intersections-and-projective-bundles.md) | prose | [virasoro-constraints-under-projectivization.pdf](../../../../preprints/Virasoro-Constraints-under-Projectivization-October-5-2026/virasoro-constraints-under-projectivization.pdf) |
 

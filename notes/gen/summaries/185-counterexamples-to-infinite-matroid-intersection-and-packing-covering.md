@@ -278,8 +278,8 @@ The preprint states 21 theorem environments while the tree carries only 5 (0.24�
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 185 at [S1:4295] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{185} at [S2:451] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 185 at [S1:4295] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{185} at [S2:451] |
 | S3 | [`preprints/A-Counterexample-to-the-Infinite-Matroid-Packing-Covering-Conjecture-September-24-2026/build/paper.tex`](../../../preprints/A-Counterexample-to-the-Infinite-Matroid-Packing-Covering-Conjecture-September-24-2026/build/paper.tex) | 99 | the single manuscript root; title [S3:70], date [S3:72], abstract [S3:76–81] |
 | S4 | [`lean/docs/185.md`](../../../lean/docs/185.md) | 18 | the formalization scope note: the construction paragraph [S4:9], the corollary paragraph [S4:11], and the comparator table [S4:15–18] |
 | S5 | [`lean/ComparatorChallenges/InfiniteMatroid.lean`](../../../lean/ComparatorChallenges/InfiniteMatroid.lean) | 34 | registered comparator: the `HasPackingCovering` definition [S5:14–21], the `main` theorem [S5:23–29] and the `sorry` [S5:30] |

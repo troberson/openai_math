@@ -199,8 +199,8 @@ The preprint states 21 theorem environments; the tree carries 38× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 155 at [S1:3711] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{155} at [S2:393] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 155 at [S1:3711] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{155} at [S2:393] |
 | S3 | [`preprints/A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three-September-23-2026/build/paper.tex`](../../../preprints/A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three-September-23-2026/build/paper.tex) | 98 | the single manuscript root; title [S3:61], date [S3:63], abstract [S3:68] |
 | S4 | [`lean/docs/155.md`](../../../lean/docs/155.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/PeriodicTilingThree.lean`](../../../lean/ComparatorChallenges/PeriodicTilingThree.lean) | 66 | comparator stub: the `periodic_tiling_counterexample_and_minimality` theorem [S5:52–59] and the `sorry` [S5:60] |

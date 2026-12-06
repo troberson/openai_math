@@ -137,7 +137,7 @@ so the only evidence for the claim is the manuscript itself [S3:44–49].
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8674] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 357 at [S2:814] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8674] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 357 at [S2:814] |
 | S3 | [`preprints/Bi-Lipschitz-Coordinates-at-Regular-Points-of-Noncollapsed-RCD-Spaces-September-25-2026/build/source/paper.tex`](../../../preprints/Bi-Lipschitz-Coordinates-at-Regular-Points-of-Noncollapsed-RCD-Spaces-September-25-2026/build/source/paper.tex) | 57 | the `\documentclass` root — 57 lines, title [S3:37–38], date [S3:40], abstract [S3:44–49] |
-| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=357`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S4 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=357`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

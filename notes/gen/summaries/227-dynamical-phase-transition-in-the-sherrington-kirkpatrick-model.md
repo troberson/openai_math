@@ -253,10 +253,10 @@ barrier, the subexponential typical-start
 convergence, and the typical-value equality."
 
 The first `main_results` entry
-[S20:1155–1157] names
+[S20:1156–1157] names
 `OAI.CriticalSK.covariance_and_linear_tests` in
 `lean/OAI/MathematicalPhysics/CriticalSK/Rayleigh.lean`.
-The second [S20:1159–1161] names
+The second [S20:1160–1161] names
 `OAI.CriticalSK.critical_mixing_bounds` in
 `lean/OAI/MathematicalPhysics/CriticalMixing/Main.lean`.
 
@@ -313,8 +313,8 @@ The shape flags are `bound`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5419] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 227 at [S2:539] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5419] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 227 at [S2:539] |
 | S3 | [`preprints/Universality-of-critical-quench-autocorrelations-in-the-Sherrington-Kirkpatrick-model-October-5-2026/build/main.tex`](../../../preprints/Universality-of-critical-quench-autocorrelations-in-the-Sherrington-Kirkpatrick-model-October-5-2026/build/main.tex) | 85 | manuscript 1 of 8 (quench autocorrelations); title [S3:50], date [S3:52], abstract [S3:58–67] |
 | S4 | [`preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/build/main.tex`](../../../preprints/Functional-universality-of-critical-SK-autocorrelations-October-5-2026/build/main.tex) | 32 | manuscript 2 of 8 (functional universality); title [S4:4], date [S4:6], abstract [S4:9–15] |
 | S5 | [`preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/main.tex`](../../../preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/main.tex) | 26 | manuscript 3 of 8 (spectral gap); title [S5:3], date [S5:5], abstract [S5:9–14] |
@@ -332,5 +332,5 @@ The shape flags are `bound`, and
 | S17 | [`lean/ComparatorChallenges/SKFullSupport.lean`](../../../lean/ComparatorChallenges/SKFullSupport.lean) | 98 | comparator stub — one `sorry` |
 | S18 | [`lean/OAI/MathematicalPhysics/CriticalSK/Rayleigh.lean`](../../../lean/OAI/MathematicalPhysics/CriticalSK/Rayleigh.lean) | 626 | the formalized file — `covariance_and_linear_tests` at [S18:1] |
 | S19 | [`lean/OAI/MathematicalPhysics/CriticalMixing/Main.lean`](../../../lean/OAI/MathematicalPhysics/CriticalMixing/Main.lean) | 50 | the formalized file — `critical_mixing_bounds` at [S19:1] |
-| S20 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | two `main_results` entries at [S20:1155–1157] (Rayleigh) and [S20:1159–1161] (Mixing) |
-| S21 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=227`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S20 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | two `main_results` entries at [S20:1156–1157] (Rayleigh) and [S20:1160–1161] (Mixing) |
+| S21 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=227`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

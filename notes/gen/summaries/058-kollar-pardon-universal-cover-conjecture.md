@@ -196,7 +196,7 @@ theorem (manuscript 2) affirmatively; the classification theorem
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 058 at line 1515) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 058 at line 1515) |
 | S2 | [`preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/build/main.tex`](../../../preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/build/main.tex) | 376 | Manuscript 1: abstract, section inputs (Kollár–Pardon classification) |
 | S3 | [`preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/build/main.tex`](../../../preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/build/main.tex) | 376 | Manuscript 1: main theorem (classification) |
 | S4 | [`preprints/Symmetry-of-semialgebraic-bounded-domains-with-compact-quotient-September-24-2026/build/paper.tex`](../../../preprints/Symmetry-of-semialgebraic-bounded-domains-with-compact-quotient-September-24-2026/build/paper.tex) | 230 | Manuscript 2: abstract, section inputs (bounded-domain symmetry) |
@@ -204,4 +204,4 @@ theorem (manuscript 2) affirmatively; the classification theorem
 | S6 | [`lean/docs/058.md`](../../../lean/docs/058.md) | 17 | Scope note (the formalized result answers the symmetry question affirmatively) |
 | S7 | [`lean/ComparatorChallenges/SymmetricDomains.lean`](../../../lean/ComparatorChallenges/SymmetricDomains.lean) | 62 | Comparator stub (ends in sorry) |
 | S8 | [`lean/OAI/Analysis/SymmetricDomains/Main.lean`](../../../lean/OAI/Analysis/SymmetricDomains/Main.lean) | 92 | Lean proof (OAI.Release061.main, 0 sorry) |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 058 at line 192) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 058 at line 192) |

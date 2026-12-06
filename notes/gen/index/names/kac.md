@@ -1,6 +1,6 @@
 # Name: kac
 
-20 families · subject name · 2 carried by a title or a declaration · 17 by prose · 5 by bibliography author
+21 families · subject name · 2 carried by a title or a declaration · 17 by prose · 6 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
@@ -15,7 +15,7 @@ Prose counts: 70 capitalized occurrences, 58 of them mid-sentence, 16 lowercase.
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
 | `b` — Body prose | body | 17 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 5 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `B` — Bib author | body | 6 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -41,6 +41,7 @@ Prose counts: 70 capitalized occurrences, 58 of them mid-sentence, 16 lowercase.
 | [270](../mathematical-physics/270-threshold-and-positive-energy-bound-states-of-the-bfss-model.md) | Threshold and positive-energy bound states of the BFSS model | — | — | — | — | — | yes |
 | [339](../differential-geometry/339-katoks-entropy-rigidity-conjecture.md) | Katok's entropy rigidity conjecture | — | — | — | — | — | yes |
 | [363](../partial-differential-equations/363-boltzmann-nonuniqueness-with-exact-local-conservation.md) | Boltzmann nonuniqueness with exact local conservation | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | — | yes |
 
 ## Manuscripts
 

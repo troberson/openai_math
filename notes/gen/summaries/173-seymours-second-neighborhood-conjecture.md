@@ -188,8 +188,8 @@ The preprint states 9 theorem environments; the tree carries 21× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 173 at [S1:4049] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{173} at [S2:427] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 173 at [S1:4049] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{173} at [S2:427] |
 | S3 | [`preprints/A-proof-of-Seymours-second-neighborhood-conjecture-September-23-2026/build/source/main.tex`](../../../preprints/A-proof-of-Seymours-second-neighborhood-conjecture-September-23-2026/build/source/main.tex) | 47 | the single manuscript root; title [S3:29], date [S3:31], abstract [S3:35–37] |
 | S4 | [`lean/docs/173.md`](../../../lean/docs/173.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/SeymourSecondNeighborhood.lean`](../../../lean/ComparatorChallenges/SeymourSecondNeighborhood.lean) | 40 | the comparator: the `exists_goodVertex` theorem [S5:34–35] and the `sorry` [S5:36] |

@@ -3,6 +3,7 @@ AbhyankarSathaye	049	1	1	1	0	0	1	OAI.AbhyankarSathaye.exists_noncoordinate_polyn
 AffineBernstein	353	1	1	1	0	0	0			differential-geometry/353-sharp-dimension-threshold-for-affine-bernstein-rigidity.md
 AlgorithmicThinTrees	174	1	1	1	0	0	0			combinatorics/174-deterministic-construction-of-strong-thin-spanning-trees.md
 AmplitudeDamping	276	1	1	1	0	0	1	OAI.GAD.main	OAI/InformationTheory/AmplitudeDamping/Main.lean	mathematical-physics/276-classical-capacity-of-generalized-amplitude-damping.md
+ArithmeticHierarchy	379	1	1	1	0	0	1	OAI.Hierarchy.Valiant.strict_inclusions	OAI/Hierarchy/Strict.lean	theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md
 ArnoldCounterexample	347	1	1	1	0	0	1	OAI.ArnoldCounterexample.main	OAI/Geometry/Arnold/Main.lean	differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md
 ArtinCAT0	254	1	1	1	0	0	1	OAI.ArtinCAT0.main	OAI/GroupTheory/ArtinCAT0/Main.lean	group-theory/254-classifying-spaces-and-geometric-obstructions-for-artin-groups.md
 ArtinParabolicIntersections	254	1	1	4	0	1	0			group-theory/254-classifying-spaces-and-geometric-obstructions-for-artin-groups.md
@@ -124,7 +125,7 @@ EuclideanRamseyQuadratic	172	1	1	1	0	0	0			combinatorics/172-classification-of-f
 EuclideanRamseySpherical	172	1	1	1	0	0	0			combinatorics/172-classification-of-finite-euclidean-ramsey-configurations.md
 EuclideanRamseyTransitive	172	1	1	1	0	0	0			combinatorics/172-classification-of-finite-euclidean-ramsey-configurations.md
 EvenBarker	179	1	1	1	0	0	0			combinatorics/179-circulant-hadamard-conjecture.md
-ExactFourier	130	1	1	1	0	0	1	OAI.ExactFourier.main_theorem	OAI/Computability/FourierCircuit/Main.lean	theoretical-computer-science/130-fourier-transforms-below-n-n.md
+ExactFourier	130|379	1	1	3	0	0	3	OAI.ExactFourier.main_theorem|OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity|OAI.LinearAlgebra.FiniteFourier.fourierComplexity	OAI/Computability/FourierCircuit/Main.lean|OAI/LinearAlgebra/FiniteFourier/BatchedTheorem.lean|OAI/LinearAlgebra/FiniteFourier/Main.lean	theoretical-computer-science/130-fourier-transforms-below-n-n.md
 ExactInfiniteness	303	1	1	2	0	0	0			operator-algebras/303-from-ordinary-to-strong-pure-infiniteness.md
 ExactQuantumFactoring	279	1	1	1	0	0	0			mathematical-physics/279-exact-quantum-factoring-over-a-fixed-finite-gate-set.md
 FKCRT	211	1	1	1	0	0	0			probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md
@@ -168,6 +169,7 @@ HeilbronnTriangle	191	1	1	2	0	0	0			combinatorics/191-a-power-improvement-in-the
 Heisenberg	271	1	1	1	0	0	0			mathematical-physics/271-blochs-law-and-spontaneous-ferromagnetic-order.md
 HenonEmden	370	1	1	1	0	0	1	OAI.HenonLaneEmden.main_nonexistence	OAI/Analysis/HenonEmden/Main.lean	partial-differential-equations/370-subcritical-lane-emden-and-henon-lane-emden-conjectures.md
 HilbertCrouzeix	325	1	1	4	0	0	0			functional-analysis/325-complete-crouzeix-conjecture.md
+Hirsch	380	1	1	6	0	0	6	OAI.Geometry.Hirsch.graph_diameter_beats_polynomials|OAI.Geometry.Hirsch.main|OAI.Geometry.Hirsch.not_polynomialHirsch|OAI.Geometry.Hirsch.superpolynomial_graph_diameter|OAI.Geometry.Hirsch.theorem_1_1|OAI.Geometry.Hirsch.theorem_1_2	OAI/Geometry/Hirsch/Main.lean|OAI/Geometry/Hirsch/Main.lean|OAI/Geometry/Hirsch/Main.lean|OAI/Geometry/Hirsch/Main.lean|OAI/Geometry/Hirsch/Main.lean|OAI/Geometry/Hirsch/Main.lean	theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md
 HoneycombBridgeFiniteness	237	1	1	1	0	0	0			probability-and-statistical-mechanics/237-three-quarter-diameter-exponent-for-honeycomb-walks.md
 HoneycombBridgeMassSupport	237	1	1	1	0	0	1	OAI.CriticalHoneycomb.finiteBridgeMassEstimate	OAI/Combinatorics/HoneycombChords/BridgeMass.lean	probability-and-statistical-mechanics/237-three-quarter-diameter-exponent-for-honeycomb-walks.md
 HoneycombFreeEnergy	237	1	1	1	0	0	0			probability-and-statistical-mechanics/237-three-quarter-diameter-exponent-for-honeycomb-walks.md
@@ -208,6 +210,7 @@ LaughlinFock	269	1	1	1	0	0	0			mathematical-physics/269-laughlin-gap-and-stabili
 LaughlinGap	269	1	1	1	0	0	0			mathematical-physics/269-laughlin-gap-and-stability-under-scalar-disorder.md
 LaughlinPlanar	269	1	1	1	0	0	0			mathematical-physics/269-laughlin-gap-and-stability-under-scalar-disorder.md
 LiebThirring	262	1	1	1	0	0	1	OAI.SharpLiebThirring.sharp_lieb_thirring	OAI/Analysis/LiebThirring/Main.lean	mathematical-physics/262-sharp-one-dimensional-lieb-thirring-inequalities.md
+LinearProgramming	380	1	1	2	0	0	2	OAI.Optimization.LinearProgramming.strongly_polynomial_feasibility|OAI.Optimization.LinearProgramming.strongly_polynomial_optimization	OAI/Optimization/LinearProgramming/Feasibility.lean|OAI/Optimization/LinearProgramming/Optimization.lean	theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md
 LipschitzEquivalence	324	1	1	1	0	0	1	OAI.LipschitzCounterexample.main	OAI/Analysis/LipschitzEquivalence/Main.lean	functional-analysis/324-lipschitz-equivalence-without-linear-isomorphism.md
 LipschitzHilbert	083	1	1	2	0	0	0			real-and-complex-analysis/083-steins-conjecture-for-hilbert-transforms-along-lipschitz-directions.md
 ListHadwiger	157	1	1	1	0	0	0			combinatorics/157-counterexamples-to-the-hadwiger-and-colin-de-verdi-ere-conjectures.md
@@ -227,8 +230,7 @@ MatchingEntropy	113	1	1	1	0	0	1	OAI.MatchingEntropy.entropy_main	OAI/Combinatori
 MatchingEntropyBounds	113	1	1	1	0	0	0			theoretical-computer-science/113-approximate-counting-and-the-perfect-matching-entropy-conjecture.md
 MatchingFPRAS	113	1	1	1	0	0	0			theoretical-computer-science/113-approximate-counting-and-the-perfect-matching-entropy-conjecture.md
 MatchingPSD	126	1	1	1	0	0	0			theoretical-computer-science/126-exponential-semidefinite-complexity-of-perfect-matching.md
-MatrixFields	107	1	1	1	0	0	1	OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant	OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean	theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md
-MatrixMultiplication	107	1	1	3	0	0	3	OAI.MatrixMultiplication.complex_alpha_gt_93_div_200|OAI.MatrixMultiplication.complex_omega_le_nine_quarters|OAI.MatrixMultiplication.complex_rectangular_omega_lt_523_div_250	OAI/LinearAlgebra/MatrixMultiplication/Main.lean|OAI/LinearAlgebra/MatrixMultiplication/Main.lean|OAI/LinearAlgebra/MatrixMultiplication/Main.lean	theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md
+MatrixExponent	107|379	1	1	3	0	0	3	OAI.LinearAlgebra.SpectralBooks.dual_exponent|OAI.LinearAlgebra.SpectralBooks.rectangular_exponent|OAI.LinearAlgebra.SpectralBooks.square_exponent	OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean|OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean|OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean	theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md
 MatrixRemoval	190	1	1	1	0	0	1	OAI.Problem348.no_polynomial_removal_bound	OAI/Combinatorics/MatrixRemoval/Main.lean	combinatorics/190-polynomial-removal-fails-for-ordered-binary-matrices.md
 MatroidProphet	111	1	1	1	0	0	0			theoretical-computer-science/111-one-sample-matroid-prophet-inequalities-against-an-almighty-adversary.md
 MatroidSecretary	111	1	1	3	0	0	0			theoretical-computer-science/111-one-sample-matroid-prophet-inequalities-against-an-almighty-adversary.md
@@ -238,10 +240,12 @@ MetricEntropyDuality	329	1	1	1	0	0	1	OAI.MetricEntropyDuality.exists_entropy_dua
 MetricKMedian	125	1	1	1	0	0	0			theoretical-computer-science/125-approximation-threshold-for-metric-k-median.md
 MidpointLenses	331	1	1	1	0	0	1	OAI.SegmentLenses.midpoint_lens_main	OAI/Analysis/SegmentLenses/Main.lean	functional-analysis/331-asymptotic-midpoint-uniform-convexity-without-asymptotically-uniformly-convex-renorming.md
 MinUncut	102	1	1	1	0	0	0			theoretical-computer-science/102-unique-games-conjecture-and-optimal-approximation-thresholds.md
+MultitapeWeakETH	109|379	1	1	2	0	0	2	OAI.Computability.MultitapeWeakETH.main_of_weakETH|OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH	OAI/Computability/MultitapeWeakETH/Main.lean|OAI/Computability/MultitapeWeakETH/NearRoot.lean	theoretical-computer-science/109-integer-multiplication-below-n-n.md
 Nagata	039	1	1	3	0	0	1	OAI.Nagata.nagata_conjecture	OAI/AlgebraicGeometry/PlaneCurves/Nagata.lean	algebraic-and-complex-geometry/039-nagatas-conjecture-and-maximal-seshadri-constants.md
 Naimark	297	1	1	1	0	0	0			operator-algebras/297-a-zfc-counterexample-to-naimarks-problem.md
 NavierStokesAlternating	376	1	1	1	0	0	0			partial-differential-equations/376-universal-computation-in-forced-navier-stokes-flows.md
 NavierStokesVelocity	376	1	1	1	0	0	0			partial-differential-equations/376-universal-computation-in-forced-navier-stokes-flows.md
+NearSquareRootMultiplication	109|379	1	1	2	0	0	2	OAI.Computability.IntegerMultiplication.sub_nlogn_integer_multiplication|OAI.Computability.NearSquareRoot.uniformIntegerMultiplication	OAI/Computability/IntegerMultiplication/Main.lean|OAI/Computability/NearSquareRoot/Main.lean	theoretical-computer-science/109-integer-multiplication-below-n-n.md
 NodalLength	350	1	1	1	0	0	0			differential-geometry/350-yaus-nodal-conjecture-surfaces-and-counterexamples.md
 NoiselessRegression	140	1	1	1	0	0	0			theoretical-computer-science/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md
 NuclearUltrapower	292	1	1	1	0	0	0			operator-algebras/292-a-counterexample-to-kirchbergs-norm-ultrapower-embedding-problem.md
@@ -334,6 +338,7 @@ SingleLatticeCovering	092	1	1	1	0	0	1	OAI.SingleLatticeCovering.single_lattice_c
 SingletonLoopMatching	113	1	1	1	0	0	1	OAI.LoopMatching.fullEndpoint	OAI/Computability/LoopMatching/Main.lean	theoretical-computer-science/113-approximate-counting-and-the-perfect-matching-entropy-conjecture.md
 SmoothInitialForm	108	1	1	1	0	0	0			theoretical-computer-science/108-a-cubic-permanent-determinant-lower-bound.md
 SmoothObstruction	152	1	1	1	0	0	0			dynamical-systems-and-ergodic-theory/152-zero-entropy-does-not-guarantee-a-smooth-positive-volume-model.md
+SmoothPoincare	381	1	1	1	0	0	1	OAI.Geometry.SmoothPoincare.smooth_dimension_four_false	OAI/Geometry/SmoothPoincare.lean	topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md
 SmoothYau	350	1	1	2	0	0	2	OAI.YauCounterexamples.sphere_three|OAI.YauCounterexamples.sphere_two_torus_two	OAI/Geometry/SmoothYau/SphereMetric/ThreeSphere.lean|OAI/Geometry/SmoothYau/ProductMetric/SphereProduct.lean	differential-geometry/350-yaus-nodal-conjecture-surfaces-and-counterexamples.md
 SnakyCertificate	187	1	1	1	0	0	0			combinatorics/187-snaky-in-21-maker-moves.md
 SnakyConditional	187	1	1	1	0	0	0			combinatorics/187-snaky-in-21-maker-moves.md
@@ -358,6 +363,7 @@ StructuralCrouzeix	325	1	1	1	0	0	1	OAI.StructuralCrouzeixReference.challenge	OAI
 SubexponentialSAT	378	1	1	1	0	0	1	OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.exact_count_and_sat	OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean	theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md
 SubpolynomialLp	094	1	1	1	0	0	1	OAI.SubpolynomialLp.source_main	OAI/Analysis/LpDimension/Main.lean	convex-and-metric-geometry/094-subpolynomial-dimension-reduction-in-l-p.md
 SubsphereCurrent	140	1	1	1	0	0	1	OAI.SubsphereCurrent.full_current_main_scope	OAI/Probability/Subsphere/Main.lean	theoretical-computer-science/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md
+Sunflower	379	1	1	1	0	0	1	OAI.Combinatorics.Sunflower.erdosRadoSunflower	OAI/Combinatorics/Sunflower/FixedBase.lean	theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md
 Superstring	128	1	1	1	0	0	1	OAI.Superstring.main	OAI/Computability/Superstring/Main.lean	theoretical-computer-science/128-a-factor-two-approximation-for-shortest-common-superstring.md
 SurfaceConeCandidateSupport	195	1	1	1	0	0	1	OAI.SmallCM.candidate_ring_properties	OAI/AlgebraicGeometry/SurfaceCones/CandidateRing.lean	algebra/195-a-counterexample-to-the-small-cohen-macaulay-module-conjecture.md
 SurfaceImmersion	333	1	1	1	0	0	0			differential-geometry/333-smooth-isometric-immersions-of-surfaces-into-r-4.md
@@ -398,13 +404,14 @@ TwoWayComplementation	129	1	1	1	0	0	1	OAI.TwoWayComplementation.complementation_
 TwoWayDeterminization	129	1	1	1	0	0	1	OAI.TwoWayComplementation.explicit_family_main	OAI/Combinatorics/TwoWayAutomata/ExplicitFamily.lean	theoretical-computer-science/129-exponential-state-costs-for-two-way-automata.md
 TypeSystemNormalization	245	1	1	1	0	0	0			mathematical-logic/245-barendregt-geuvers-klop-conjecture.md
 UniformCommutator	288	1	1	1	0	0	0			operator-algebras/288-kadisons-similarity-conjecture.md
-UniformFourier	130	1	1	2	0	0	2	OAI.PowerSaving.convolution_main|OAI.PowerSaving.transform_main	OAI/Computability/FourierTransform/Main.lean|OAI/Computability/FourierTransform/Main.lean	theoretical-computer-science/130-fourier-transforms-below-n-n.md
+UniformFourier	130|379	1	1	2	0	0	2	OAI.PowerSaving.convolution_main|OAI.PowerSaving.transform_main	OAI/Computability/FourierTransform/Main.lean|OAI/Computability/FourierTransform/Main.lean	theoretical-computer-science/130-fourier-transforms-below-n-n.md
 UniformGamma	291	1	1	1	0	0	1	OAI.ComparatorModel.CurrentMain.main	OAI/Analysis/TracialSplitting/Challenge.lean	operator-algebras/291-toms-winter-and-equivariant-jiang-su-stability.md
 UniformKServer	110	1	1	1	0	0	0			theoretical-computer-science/110-optimal-order-randomized-k-server-on-arbitrary-metrics.md
 UniformSparsestCut	117	1	1	1	0	0	1	OAI.UniformSparsestCut.mainGap	OAI/Combinatorics/SparsestCut/Main.lean	theoretical-computer-science/117-uniform-sparsest-cut-hardness-and-semidefinite-gaps.md
 UniqueGamesTheorem	102	1	1	1	0	0	1	OAI.UniqueGamesTheorem.theorem11	OAI/Computability/UniqueGames/Theorem.lean	theoretical-computer-science/102-unique-games-conjecture-and-optimal-approximation-thresholds.md
 UniversalFInfinity	250	1	1	1	0	0	1	OAI.UniversalFInfinity.universal_group_of_type_FInfinity	OAI/GroupTheory/UniversalGroup/Main.lean	group-theory/250-boone-higman-conjecture-and-higher-finiteness.md
 UniversalTensorSquares	205	1	1	1	0	0	0			algebra/205-saxls-conjecture-and-universal-tensor-squares.md
+VPVNP	379	1	1	1	0	0	1	OAI.Computability.VPVNP.Standalone.vp_ne_vnp	OAI/Computability/VPVNP/ClassSeparation.lean	theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md
 VariableWL	133	1	1	1	0	0	0			theoretical-computer-science/133-complexity-of-weisfeiler-leman-refinement.md
 VelocityHemisphere	220	1	1	1	0	0	0			probability-and-statistical-mechanics/220-directional-zero-one-laws-and-ballisticity-in-random-environments.md
 VertexAlgebraNet	280	1	1	1	0	0	0			mathematical-physics/280-strong-locality-for-strongly-rational-unitary-vertex-operator-algebras.md

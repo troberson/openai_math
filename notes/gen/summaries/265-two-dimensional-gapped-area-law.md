@@ -142,8 +142,8 @@ the resolve form the ledger flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6654] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 265 at [S2:621] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6654] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 265 at [S2:621] |
 | S3 | [`preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/build/main.tex`](../../../preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/build/main.tex) | 76 | manuscript 1 of 2 (area law); title [S3:43], date [S3:45], abstract [S3:51–56] |
 | S4 | [`preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/build/main.tex`](../../../preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/build/main.tex) | 73 | manuscript 2 of 2 (PEPS approximation); title [S4:37], date [S4:39], abstract [S4:44–49] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=265`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=265`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

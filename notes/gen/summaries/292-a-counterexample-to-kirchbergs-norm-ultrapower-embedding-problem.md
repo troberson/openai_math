@@ -149,9 +149,9 @@ conjecture.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7302] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 292 at [S2:678] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7302] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 292 at [S2:678] |
 | S3 | [`preprints/An-explicit-obstruction-to-nuclear-norm-ultrapower-embeddings-September-23-2026/build/paper.tex`](../../../preprints/An-explicit-obstruction-to-nuclear-norm-ultrapower-embeddings-September-23-2026/build/paper.tex) | 53 | the manuscript; title [S3:32], date [S3:34], abstract [S3:37–42] |
 | S4 | [`lean/docs/292.md`](../../../lean/docs/292.md) | 15 | scope note — the formalization's Scope at [S4:9] and its comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/NuclearUltrapower.lean`](../../../lean/ComparatorChallenges/NuclearUltrapower.lean) | 213 | comparator stub — `main_no_embedding` at [S5:208] with its `sorry` at [S5:209] |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=292`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=292`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

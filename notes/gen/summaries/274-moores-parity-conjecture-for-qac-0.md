@@ -152,11 +152,11 @@ propagation and pruning are not separate formalized statements** [S5:12]
 parity consequence it proves (S5:12), not as a standalone pruning
 theorem.
 
-The two `main_results` entries are [S10:1555–1557] naming
+The two `main_results` entries are [S10:1556–1557] naming
 `OAI.QAC.parity_lower_bound` in
 `lean/OAI/InformationTheory/QuantumCircuit/Parity.lean` (where the
 theorem `parity_lower_bound` is stated and closed at [S8:45]) and
-[S10:1595–1597] naming `OAI.QAC.parity_lower_bound_polynomial_size` in
+[S10:1596–1597] naming `OAI.QAC.parity_lower_bound_polynomial_size` in
 `lean/OAI/InformationTheory/QuantumCircuit/Main.lean` (where the theorem
 `parity_lower_bound_polynomial_size` is stated and closed at [S9:12]).
 `grep` finds **zero** `sorry` in the whole
@@ -200,8 +200,8 @@ blurb names Moore's parity conjecture with "Resolves".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6906] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 274 at [S2:639] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6906] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 274 at [S2:639] |
 | S3 | [`preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/build/main.tex`](../../../preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/build/main.tex) | 25 | manuscript 1 of 2 (product-projection localization); title [S3:3], date [S3:6], abstract [S3:9–16] |
 | S4 | [`preprints/Regular-trajectories-pruning-and-quantum-parity-September-24-2026/build/paper.tex`](../../../preprints/Regular-trajectories-pruning-and-quantum-parity-September-24-2026/build/paper.tex) | 72 | manuscript 2 of 2 (regular trajectories and pruning); title [S4:43], date [S4:45], abstract [S4:48–56] |
 | S5 | [`lean/docs/274.md`](../../../lean/docs/274.md) | 21 | scope note — links both manuscripts [S5:5–6], the formalized parity lower bound at [S5:10], the polynomial-size consequence and the pruning exclusion at [S5:12], and its four comparator links at [S5:18–21] |
@@ -209,5 +209,5 @@ blurb names Moore's parity conjecture with "Resolves".
 | S7 | [`lean/ComparatorChallenges/RegularParity.lean`](../../../lean/ComparatorChallenges/RegularParity.lean) | 75 | comparator stub — `parity_lower_bound_polynomial_size` at [S7:63] with its `sorry` at [S7:69] (registered) |
 | S8 | [`lean/OAI/InformationTheory/QuantumCircuit/Parity.lean`](../../../lean/OAI/InformationTheory/QuantumCircuit/Parity.lean) | 82 | the formalized file — `parity_lower_bound` at [S8:45] |
 | S9 | [`lean/OAI/InformationTheory/QuantumCircuit/Main.lean`](../../../lean/OAI/InformationTheory/QuantumCircuit/Main.lean) | 45 | the formalized file — `parity_lower_bound_polynomial_size` at [S9:12] |
-| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the two `main_results` entries — `OAI.QAC.parity_lower_bound` at [S10:1555–1557] and `OAI.QAC.parity_lower_bound_polynomial_size` at [S10:1595–1597] |
-| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=274`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the two `main_results` entries — `OAI.QAC.parity_lower_bound` at [S10:1556–1557] and `OAI.QAC.parity_lower_bound_polynomial_size` at [S10:1596–1597] |
+| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=274`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

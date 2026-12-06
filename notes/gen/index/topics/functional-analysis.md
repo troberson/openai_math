@@ -1,6 +1,6 @@
 # Topic: functional-analysis
 
-16 families · pattern `functional analysis|bounded operator|resolvent|compact operator|semigroup|crouzeix|hilbert space|approximation property|fixed points of|sphere-isometry|linear isomorphism` · hits by layer: title 5 · abstract 11 · scope 13 · path 1
+17 families · pattern `functional analysis|bounded operator|resolvent|compact operator|semigroup|crouzeix|hilbert space|approximation property|fixed points of|sphere-isometry|linear isomorphism` · hits by layer: title 5 · abstract 11 · scope 14 · path 1
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -22,4 +22,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [328](../functional-analysis/328-fixed-points-of-nonexpansive-maps-in-reflexive-banach-spaces.md) | Fixed points of nonexpansive maps in reflexive Banach spaces | yes | — | yes | — |
 | [330](../functional-analysis/330-a-negative-answer-to-kaltons-lipschitz-free-approximation-question.md) | A negative answer to Kalton's Lipschitz-free approximation question | — | yes | yes | — |
 | [332](../functional-analysis/332-metric-markov-cotype-two-for-1.md) | Metric Markov cotype two for $\ell_1$ | — | yes | — | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | yes | — |
 

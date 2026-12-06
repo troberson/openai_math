@@ -1,6 +1,6 @@
 # Topic: graph-theory
 
-43 families · pattern `\bgraph|graph coloring|independence number|clique|spanning tree|hamiltonian|matching in|treewidth` · hits by layer: title 14 · abstract 37 · scope 34 · path 3
+45 families · pattern `\bgraph|graph coloring|independence number|clique|spanning tree|hamiltonian|matching in|treewidth` · hits by layer: title 14 · abstract 39 · scope 36 · path 3
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -49,4 +49,6 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [340](../differential-geometry/340-a-counterexample-to-the-nearby-lagrangian-conjecture.md) | A counterexample to the nearby Lagrangian conjecture | — | yes | — | — |
 | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | Counterexamples to strong forms of Arnold's fixed-point conjecture | — | yes | yes | — |
 | [353](../differential-geometry/353-sharp-dimension-threshold-for-affine-bernstein-rigidity.md) | The sharp dimension threshold for affine Bernstein rigidity | — | yes | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | yes | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | yes | yes | — |
 

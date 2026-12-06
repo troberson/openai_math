@@ -177,7 +177,7 @@ family. The proof rests solely on the two manuscripts
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 200 at [S1:4584] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{200} at [S2:483] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 200 at [S1:4584] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{200} at [S2:483] |
 | S3 | [`preprints/The-Artinian-Lex-Plus-Powers-Betti-Theorem-September-23-2026/build/main.tex`](../../../preprints/The-Artinian-Lex-Plus-Powers-Betti-Theorem-September-23-2026/build/main.tex) | 64 | manuscript 1 of 2 (lex-plus-powers Betti theorem); title [S3:40], date [S3:42], abstract [S3:46–51] |
 | S4 | [`preprints/Commuting-Division-Coefficient-Forms-and-the-Artinian-Eisenbud-Green-Harris-Conjecture-September-23-2026/build/paper.tex`](../../../preprints/Commuting-Division-Coefficient-Forms-and-the-Artinian-Eisenbud-Green-Harris-Conjecture-September-23-2026/build/paper.tex) | 84 | manuscript 2 of 2 (commuting division-coefficient forms); title [S4:57], date [S4:59], abstract [S4:63–66] |

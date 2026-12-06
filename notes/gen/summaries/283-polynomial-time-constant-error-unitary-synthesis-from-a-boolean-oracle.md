@@ -10,7 +10,7 @@
 
 > **283. Polynomial-time unitary synthesis from a Boolean oracle.** Solves the constant-error Aaronson–Kuperberg unitary synthesis problem: a uniform polynomial-size quantum oracle circuit approximates every *n*-qubit unitary channel within diamond-norm error 1/2, after a suitable Boolean oracle is chosen. Gates, qubits, oracle calls and query length are polynomially bounded. The target-dependent oracle may have an unrestricted truth table; its efficient classical construction is not asserted.
 
-[S2:658] carries the `\resultentry`, so the release blurb and the overview agree.
+[S2:660] carries the `\resultentry`, so the release blurb and the overview agree.
 The single manuscript [S3:34, S3:36]:
 
 > We give a positive answer to the constant-error formulation of the
@@ -154,8 +154,8 @@ checking workflow. The shape flags are `bound|uniform`, `resolves_named=0`.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7077] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 283 at [S2:658] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7077] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 283 at [S2:660] |
 | S3 | [`preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/build/main.tex`](../../../preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/build/main.tex) | 61 | the manuscript; title [S3:34], date [S3:36], abstract [S3:39–49] |
 | S4 | [`preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/build/sections/01-introduction.tex`](../../../preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/build/sections/01-introduction.tex) | 168 | the introduction; main theorem [S4:46–58] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=283`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=283`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

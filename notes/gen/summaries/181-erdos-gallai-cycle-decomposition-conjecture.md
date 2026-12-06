@@ -214,8 +214,8 @@ The preprint states 16 theorem environments; the tree carries 14× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 181 at [S1:4204] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{181} at [S2:443] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 181 at [S1:4204] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{181} at [S2:443] |
 | S3 | [`preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/build/main.tex`](../../../preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/build/main.tex) | 260 | the single manuscript root; title [S3:40], date [S3:42], abstract [S3:48–51] |
 | S4 | [`lean/docs/181.md`](../../../lean/docs/181.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/CycleDecomposition.lean`](../../../lean/ComparatorChallenges/CycleDecomposition.lean) | 38 | the comparator: the `MainStatement` definition [S5:27–29], the `erdos_gallai` theorem [S5:31] and the `sorry` [S5:32] |

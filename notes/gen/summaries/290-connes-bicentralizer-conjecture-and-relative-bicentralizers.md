@@ -192,13 +192,13 @@ application the scope note explicitly excludes.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7234] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 290 at [S2:674] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7234] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 290 at [S2:674] |
 | S3 | [`preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/build/paper.tex`](../../../preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/build/paper.tex) | 1391 | manuscript 1 (relative bicentralizers); title [S3:55], date [S3:57], abstract [S3:60–66] |
 | S4 | [`preprints/Bounded-recovery-for-modular-spectral-averages-September-23-2026/build/paper.tex`](../../../preprints/Bounded-recovery-for-modular-spectral-averages-September-23-2026/build/paper.tex) | 24 | manuscript 2 (bounded recovery, formalized); title [S4:3], date [S4:5], abstract [S4:8–16] |
 | S5 | [`lean/docs/290.md`](../../../lean/docs/290.md) | 15 | scope note — the formalization's Scope at [S5:9] and its comparator link at [S5:15] |
 | S6 | [`lean/ComparatorChallenges/BoundedRecovery.lean`](../../../lean/ComparatorChallenges/BoundedRecovery.lean) | 102 | comparator stub — `bounded_recovery` at [S6:88] with its `sorry` at [S6:96] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=290`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=290`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
 
 ## Bibliography
 

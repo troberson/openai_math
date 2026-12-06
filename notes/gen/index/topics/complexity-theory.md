@@ -1,6 +1,6 @@
 # Topic: complexity-theory
 
-29 families · pattern `complexity theor|unique games|2-to-1 games|p vs np|hardness of approximation|inapproxurab|\bpcp\b|ppad|circuit|quasipolynomial|matrix multiplication|permanent|subset sum|weisfeiler--leman|star height|state costs|derandomization|mean-payoff|parity games|exponential semidefinite|depth-three|depth-five|space simulation|sensitivit` · hits by layer: title 17 · abstract 22 · scope 20 · path 3
+30 families · pattern `complexity theor|unique games|2-to-1 games|p vs np|hardness of approximation|inapproxurab|\bpcp\b|ppad|circuit|quasipolynomial|matrix multiplication|permanent|subset sum|weisfeiler--leman|star height|state costs|derandomization|mean-payoff|parity games|exponential semidefinite|depth-three|depth-five|space simulation|sensitivit` · hits by layer: title 17 · abstract 23 · scope 21 · path 4
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -35,4 +35,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [281](../mathematical-physics/281-qaoa-optimality-for-the-sk-model.md) | QAOA optimality for the SK model | — | yes | yes | — |
 | [283](../mathematical-physics/283-polynomial-time-constant-error-unitary-synthesis-from-a-boolean-oracle.md) | Polynomial-time, constant-error unitary synthesis from a Boolean oracle | — | yes | — | — |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | — | yes | — | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | yes | yes | yes |
 

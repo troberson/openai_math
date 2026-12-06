@@ -166,10 +166,10 @@ in the manuscript directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7685] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 312 at [S2:720] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7685] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 312 at [S2:720] |
 | S3 | [`preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026/build/paper.tex`](../../../preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026/build/paper.tex) | 22 | manuscript; title [S3:3], date [S3:5], abstract [S3:8–14] |
 | S4 | [`lean/docs/312.md`](../../../lean/docs/312.md) | 17 | scope note — Scope at [S4:9], exclusion at [S4:11], comparator link `GrothendieckElementaryExpansion.lean` |
 | S5 | [`lean/ComparatorChallenges/GrothendieckElementaryExpansion.lean`](../../../lean/ComparatorChallenges/GrothendieckElementaryExpansion.lean) | 476 | comparator stub — 476 lines, 1 `sorry` |
 | S6 | [`lean/OAI/CategoryTheory/Globular/ElementaryExpansion.lean`](../../../lean/OAI/CategoryTheory/Globular/ElementaryExpansion.lean) | 66 | proved OAI declaration `OAI.Grothendieck.elementary_expansion` [S6:34] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=312`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=312`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

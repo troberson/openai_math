@@ -1,10 +1,10 @@
 # Name: gauss
 
-60 families · subject name · 7 carried by a title or a declaration · 60 by prose · 0 by bibliography author
+62 families · subject name · 8 carried by a title or a declaration · 62 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 635 capitalized occurrences, 545 of them mid-sentence, 136 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 643 capitalized occurrences, 551 of them mid-sentence, 147 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -12,9 +12,9 @@ Prose counts: 635 capitalized occurrences, 545 of them mid-sentence, 136 lowerca
 |---|---|---|---|
 | `F` — Family title | title | 1 | The release named the family after it — the strongest subject evidence there is. |
 | `M` — Manuscript title | title | 1 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
-| `E` — Theorem title | title | 6 | A statement environment carries it in its optional title, so a theorem is named for it. |
+| `E` — Theorem title | title | 7 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 60 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 62 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -81,6 +81,8 @@ Prose counts: 635 capitalized occurrences, 545 of them mid-sentence, 136 lowerca
 | [360](../differential-geometry/360-villanis-convexity-conjecture-and-regular-optimal-transport.md) | Villani’s convexity conjecture and regular optimal transport | — | — | — | — | yes | — |
 | [361](../differential-geometry/361-counterexamples-to-yaus-harmonic-dimension-bound.md) | Counterexamples to Yau's harmonic dimension bound | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | yes | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -122,6 +124,7 @@ Prose counts: 635 capitalized occurrences, 545 of them mid-sentence, 136 lowerca
 | [`Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026`](../../../../preprints/Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026/) | [015](../number-theory/015-torus-packet-equidistribution-in-prime-quartic-and-sextic-degrees.md) | prose | [quartic-torus-packets.pdf](../../../../preprints/Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026/quartic-torus-packets.pdf) |
 | [`Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-3-2026`](../../../../preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-3-2026/) | — | prose | — |
 | [`Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026`](../../../../preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/) | [002](../number-theory/002-full-birch-swinnerton-dyer-formula-in-selmer-coranks-zero-and-one.md) | prose | [exact-bsd-low-selmer-corank.pdf](../../../../preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026`](../../../../preprints/Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026/paper.pdf) |
 | [`Filtered-chromatic-splitting-at-generic-primes-September-25-2026`](../../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/paper.pdf) |
 | [`Finite-generation-for-the-Kn-local-sphere-September-24-2026`](../../../../preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/) | [313](../topology/313-finite-generation-for-the-k-n-local-sphere.md) | prose | [Finite-generation-for-the-Kn-local-sphere-September-24-2026.pdf](../../../../preprints/Finite-generation-for-the-Kn-local-sphere-September-24-2026/Finite-generation-for-the-Kn-local-sphere-September-24-2026.pdf) |
@@ -165,6 +168,7 @@ Prose counts: 635 capitalized occurrences, 545 of them mid-sentence, 136 lowerca
 | [`The-Solomon-Yau-least-volume-theorem-September-23-2026`](../../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/) | [349](../differential-geometry/349-solomon-yau-least-volume-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Solomon-Yau-least-volume-theorem-September-23-2026/paper.pdf) |
 | [`The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026`](../../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/) | [353](../differential-geometry/353-sharp-dimension-threshold-for-affine-bernstein-rigidity.md) | prose | [main.pdf](../../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/main.pdf) |
 | [`The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026`](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/) | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | prose | [paper.pdf](../../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/paper.pdf) |
+| [`The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026`](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) |
 | [`The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026`](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026/) | [006](../number-theory/006-goldfelds-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026/paper.pdf) |
 | [`The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026`](../../../../preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026/) | — | prose | — |
 | [`The-metric-Blaschke-theorem-September-23-2026`](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/) | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf) |
@@ -204,12 +208,12 @@ Up to 8 of the statement-environment titles that carry the name, verbatim with a
 |---|---|
 | [003](../number-theory/003-quasi-riemann-hypothesis.md) | Prime Gauss identities |
 | [003](../number-theory/003-quasi-riemann-hypothesis.md) | Sextic reciprocity and the fixed Gauss phase |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Gauss lift |
 | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | Stationary Gauss comparison |
 | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | Gauss comparison at a minimum |
 | [066](../algebraic-and-complex-geometry/066-bounded-klt-complements-for-fano-contractions.md) | Gauss lifts and the quotient boundary |
 | [029](../number-theory/029-artins-primitive-root-conjecture-infinitude-for-every-base.md) | The Gauss correction characters |
 | [006](../number-theory/006-goldfelds-conjecture.md) | Exact Gauss-sum formulas |
-| — | Exact Gauss-sum formulas |
 
 ## Spelling variants
 

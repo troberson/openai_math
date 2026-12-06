@@ -187,11 +187,11 @@ entry), so the per-manuscript formalized flag stays 0 even at tier T2.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8027] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 330 at [S2:758] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8027] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 330 at [S2:758] |
 | S3 | [`preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/common.tex`](../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/common.tex) | 49 | the `\documentclass` root (line start) — preamble-only, ends at `\hypersetup`; no title/abstract |
 | S4 | [`preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/main.tex`](../../../preprints/Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026/build/main.tex) | 21 | the document body — `\input{common}` [S4:1], title [S4:2], date [S4:4], abstract [S4:7–13] |
 | S5 | [`lean/docs/330.md`](../../../lean/docs/330.md) | 18 | scope note — Scope at [S5:9] and the two comparator links |
 | S6 | [`lean/ComparatorChallenges/RealL1Renorming.lean`](../../../lean/ComparatorChallenges/RealL1Renorming.lean) | 55 | comparator stub 1 (real ℓ1 renorming) — 55 lines, 1 `sorry` |
 | S7 | [`lean/ComparatorChallenges/DiscreteLipschitzFree.lean`](../../../lean/ComparatorChallenges/DiscreteLipschitzFree.lean) | 163 | comparator stub 2 (uniformly discrete Lipschitz-free) — 163 lines, 1 `sorry` |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=330`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=330`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

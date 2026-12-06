@@ -120,13 +120,13 @@ The formalization record names the September edition of the manuscript as its so
 
 > - title: “Taming implies compatibility on four-manifolds” authors: [“OpenAI”] [S17:682–683]
 
-The scope note names the same September edition [S16:5]. The `main_results` entry names the declaration, the comparator config, and the file [S17:1677–1679]:
+The scope note names the same September edition [S16:5]. The `main_results` entry names the declaration, the comparator config, and the file [S17:1677–1678]:
 
 > - comparator_config: ComparatorChallenges/TamingCompatibility.json
 >   declaration: OAI.TamingCompatibility.taming_implies_compatibility
 >   file: OAI/Geometry/TamingCompatibility/Main.lean
 
-The status block carries the release-wide scope, not a per-family one [S17:969–970]:
+The status block carries the release-wide scope, not a per-family one [S17:970]:
 
 > status:
 >   scope: "Partial progress."
@@ -166,7 +166,7 @@ The paper has two editions in the release. The October 6, 2026 edition is the on
 
 > This version characterizes the compatible cone by intersection positivity, restricts the cone-sum equality to $`h_J^-=b_2^+-1`$, and adds a four-torus example of strict inclusion [S3:21]
 
-The release's update log gives the reason for re-issuing both papers in this pair: "Taming and hypersymplectic deformation (2 manuscripts): corrected the cone-equality claim in Taming implies compatibility, added a strict-inclusion example, and removed an unnecessary cone-comparison dependency from the hypersymplectic paper. [S21:42]" The October edition's corollary is the one that carries the `h_J^- = b₂⁺ − 1` hypothesis, and the strict-inclusion four-torus example is its addition [S6:60–70] [S13:375–418].
+The release's update log gives the reason for re-issuing both papers in this pair: "Taming and hypersymplectic deformation (2 manuscripts): corrected the cone-equality claim in Taming implies compatibility, added a strict-inclusion example, and removed an unnecessary cone-comparison dependency from the hypersymplectic paper. [S21:42]" [S21:43] The October edition's corollary is the one that carries the `h_J^- = b₂⁺ − 1` hypothesis, and the strict-inclusion four-torus example is its addition [S6:60–70] [S13:375–418].
 
 ## Consequences
 
@@ -201,8 +201,8 @@ The preprint states 20 theorem environments; the tree carries 12× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb, manuscript link, abstract |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | Family entry in the release's entry list |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, manuscript link, abstract |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family entry in the release's entry list |
 | S3 | [`preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/README.md`](../../../preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/README.md) | 21 | Title, date, bibtex key, version note |
 | S4 | [`preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/main.tex`](../../../preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/main.tex) | 28 | Abstract and include list |
 | S5 | [`preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/preamble.tex`](../../../preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/preamble.tex) | 54 | Macro preamble |
@@ -217,12 +217,12 @@ The preprint states 20 theorem environments; the tree carries 12× as many (sour
 | S14 | [`preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/references.bib`](../../../preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/references.bib) | 295 | Bibliography, Donaldson 2006, intra-corpus entry |
 | S15 | [`preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/paper.pdf`](../../../preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/paper.pdf) | 7145 | Shipped manuscript PDF |
 | S16 | [`lean/docs/342.md`](../../../lean/docs/342.md) | 15 | Scope note |
-| S17 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | Source, status, main_results, automation, review |
+| S17 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | Source, status, main_results, automation, review |
 | S18 | [`lean/ComparatorChallenges/TamingCompatibility.json`](../../../lean/ComparatorChallenges/TamingCompatibility.json) | 14 | Challenge record |
 | S19 | [`lean/ComparatorChallenges/TamingCompatibility.lean`](../../../lean/ComparatorChallenges/TamingCompatibility.lean) | 68 | Comparator stub, definitions, target, `sorry` |
 | S20 | [`lean/OAI/Geometry/TamingCompatibility/Main.lean`](../../../lean/OAI/Geometry/TamingCompatibility/Main.lean) | 56 | Formalized declaration |
-| S21 | [`history.md`](../../../history.md) | 56 | Release update log |
-| S22 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | Ledger row for family 342 |
+| S21 | [`history.md`](../../../history.md) | 100 | Release update log |
+| S22 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | Ledger row for family 342 |
 
 ## Bibliography
 

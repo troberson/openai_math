@@ -216,7 +216,7 @@ manuscript	107	1	Exponent at most $9/4$ over $\mathbb C$	preprints/Matrix-Multip
 manuscript	107	2	Earlier complex and rectangular bounds	preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026.pdf	1	T3		
 manuscript	107	3	Staggered extraction over every field	preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026.pdf	1	T3		
 manuscript	108	1	A cubic lower bound for border determinantal complexity of the permanent	preprints/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026.pdf	0	T2		
-manuscript	109	1	Integer multiplication below n log n	preprints/Integer-multiplication-below-n-log-n-September-23-2026/paper.pdf	0	T0		
+manuscript	109	1	Integer multiplication below n log n	preprints/Integer-multiplication-below-n-log-n-September-23-2026/paper.pdf	0	T3		
 manuscript	110	1	Squared-logarithmic randomized k-server	preprints/Squared-logarithmic-randomized-k-server-on-arbitrary-metrics-September-24-2026/Squared-logarithmic-randomized-k-server-on-arbitrary-metrics-September-24-2026.pdf	0	T2		
 manuscript	110	2	Uniform computation	preprints/Uniform-computation-of-the-squared-logarithmic-k-server-bound-September-24-2026/Uniform-computation-of-the-squared-logarithmic-k-server-bound-September-24-2026.pdf	0	T2		
 manuscript	111	1	One Sample Suffices for Matroid Prophet Inequalities against an Almighty Adversary	preprints/One-Sample-Suffices-for-Matroid-Prophet-Inequalities-against-an-Almighty-Adversary-September-23-2026/final.pdf	0	T2		
@@ -720,6 +720,21 @@ manuscript	376	8	Scalar potentials and slow clocks	preprints/Scalar-Potentials-a
 manuscript	376	9	Incompressible box transport	preprints/Incompressible-Box-Transport-and-Finite-Computation-October-6-2026/manuscript.pdf	0	T2		
 manuscript	377	1	Uniform Interior $C^{1,\alpha}$ Estimates for Infinity-Harmonic Functions	preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/interior-c1-infinity-harmonic.pdf	0	T0		
 manuscript	378	1	The Exponential Time Hypothesis is False	preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf	1	T3		
+manuscript	379	1	Euclidean geometry in the asymptotic spectrum of tensors	preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf	1	T3		
+manuscript	379	2	Paths, trees and grids separate Valiant's hierarchy	preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf	1	T3		
+manuscript	379	3	Circuit lower bounds for Hamiltonian cycle and the permanent	preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf	1	T3		
+manuscript	379	4	The logarithmic exponent of finite Fourier transforms	preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf	1	T3		
+manuscript	379	5	The logarithmic exponent of integer multiplication on tapes	preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf	1	T3		
+manuscript	379	6	The matrix multiplication exponent is nine fourths	preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf	1	T3		
+manuscript	379	7	An exponential bound for sunflowers	preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf	1	T3		
+manuscript	380	1	Strongly polynomial linear programming	preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf	1	T3		
+manuscript	380	2	Superpolynomial graph diameter of simple polytopes	preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf	1	T3		
+manuscript	381	1	Khovanov homology	preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf	0	T3		
+manuscript	381	2	Skein width	preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf	0	T3		
+manuscript	381	3	Knotted two-sphere	preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf	0	T3		
+manuscript	381	4	Monopole degrees	preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf	0	T3		
+manuscript	381	5	Exact Yamabe invariant	preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf	1	T3		
+manuscript	381	6	Connected sums	preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf	0	T3		
 comparator-link	003	1					Riemann zeta $7/8$ bound	QuasiRiemannHypothesis.lean
 comparator-link	003	2					Dirichlet $L$-function $7/8$ bound	DirichletSevenEighths.lean
 comparator-link	003	3					Finite-order Hecke $L$-function $7/8$ bound	HeckeSevenEighths.lean
@@ -822,10 +837,15 @@ comparator-link	104	1					Finite counterexample to Truffet's optimization proced
 comparator-link	104	2					Randomized quasipolynomial mean-payoff algorithm	RandomizedMeanPayoff.lean
 comparator-link	105	1					Perfect-completeness reduction for 2-to-1 games	PerfectCompleteness.lean
 comparator-link	106	1					Independent-set hardness in three-colorable graphs	IndependentSets.lean
-comparator-link	107	1					Complex square, dual, and rectangular exponent bounds	MatrixMultiplication.lean
-comparator-link	107	2					Matrix-multiplication exponent over every field	MatrixFields.lean
+comparator-link	107	1					Exact square exponent	MatrixExponent.lean
+comparator-link	107	2					Exact dual exponent	MatrixExponent.lean
+comparator-link	107	3					Exact rectangular exponent	MatrixExponent.lean
 comparator-link	108	1					Cubic lower bounds for permanent determinantal complexity	PermanentCubic.lean
 comparator-link	108	2					Determinantal lower bound from a smooth initial form	SmoothInitialForm.lean
+comparator-link	109	1					Earlier deterministic upper bound	NearSquareRootMultiplication.lean
+comparator-link	109	2					Uniform upper bound with logarithmic exponent $1/2+o(1)$	NearSquareRootMultiplication.lean
+comparator-link	109	3					Multitape lower bound under Weak ETH	MultitapeWeakETH.lean
+comparator-link	109	4					Optimal logarithmic exponent under Weak ETH	MultitapeWeakETH.lean
 comparator-link	110	1					Squared-logarithmic randomized $k$-server on arbitrary metrics	KServer.lean
 comparator-link	110	2					Uniform bit algorithm for the squared-logarithmic $k$-server bound	UniformKServer.lean
 comparator-link	111	1					One-sample matroid prophet inequality against an almighty adversary	MatroidProphet.lean
@@ -860,8 +880,10 @@ comparator-link	128	1					Polynomial-time 2-approximation for shortest common su
 comparator-link	129	1					Two-way nondeterministic complementation lower bound	TwoWayComplementation.lean
 comparator-link	129	2					Same-family determinization lower bound	TwoWayDeterminization.lean
 comparator-link	129	3					Exponential deterministic state lower bound for liveness	OneWayLiveness.lean
-comparator-link	130	1					Subsequential savings for exact Fourier circuits	ExactFourier.lean
-comparator-link	130	2					Uniform exact DFT and convolution with a power saving	UniformFourier.lean
+comparator-link	130	1					Forward and inverse transforms, upper and lower circuit bounds	ExactFourier.lean
+comparator-link	130	2					Batched transforms, upper and lower circuit bounds	ExactFourier.lean
+comparator-link	130	3					Subsequential savings for exact complex DFT circuits	ExactFourier.lean
+comparator-link	130	4					Uniform exact DFT and convolution with a power saving	UniformFourier.lean
 comparator-link	131	1					Polynomial mixing and connectivity for every graphical degree sequence	SwitchChain.lean
 comparator-link	132	1					Superquadratic sensitivity separation	SensitivitySeparation.lean
 comparator-link	133	1					Parity-lift characterization of Weisfeiler–Leman equivalence	ParityLifts.lean
@@ -1154,3 +1176,27 @@ comparator-link	376	4					Incompressible transport of solid boxes	BalancedBoxRou
 comparator-link	376	5					Finite computation in a balanced zero-data fluid flow	BalancedThreeStack.lean
 comparator-link	376	6					Effective finite computation detected by a fixed particle	ForcedNavierStokesComputation.lean
 comparator-link	378	1					Exact counting and SAT on canonical inputs in subexponential time and polynomial space	SubexponentialSAT.lean
+comparator-link	379	1					Strict inclusions among VF, VBP, VP, and VNP over every field	ArithmeticHierarchy.lean
+comparator-link	379	2					Separation of exact VP and VNP over every field	VPVNP.lean
+comparator-link	379	3					Forward and inverse transforms, upper and lower circuit bounds	ExactFourier.lean
+comparator-link	379	4					Batched transforms, upper and lower circuit bounds	ExactFourier.lean
+comparator-link	379	5					Subsequential savings for exact complex DFT circuits	ExactFourier.lean
+comparator-link	379	6					Uniform exact DFT and convolution with a power saving	UniformFourier.lean
+comparator-link	379	7					Earlier deterministic integer multiplication upper bound	NearSquareRootMultiplication.lean
+comparator-link	379	8					Uniform integer multiplication upper bound with logarithmic exponent $1/2+o(1)$	NearSquareRootMultiplication.lean
+comparator-link	379	9					Multitape lower bound under Weak ETH	MultitapeWeakETH.lean
+comparator-link	379	10					Optimal logarithmic exponent under Weak ETH	MultitapeWeakETH.lean
+comparator-link	379	11					Exact square matrix multiplication exponent	MatrixExponent.lean
+comparator-link	379	12					Exact dual matrix multiplication exponent	MatrixExponent.lean
+comparator-link	379	13					Exact rectangular matrix multiplication exponent	MatrixExponent.lean
+comparator-link	379	14					Fixed-base bound for an $r$-petal sunflower	Sunflower.lean
+comparator-link	380	1					Instruction count and rational bit-length bounds	LinearProgramming.lean
+comparator-link	380	2					Strongly polynomial feasibility for rational linear programs	LinearProgramming.lean
+comparator-link	380	3					Strongly polynomial optimization for rational linear programs	LinearProgramming.lean
+comparator-link	380	4					Negation of the polynomial Hirsch conjecture	Hirsch.lean
+comparator-link	380	5					Superpolynomial edge diameter of simple rational polytopes	Hirsch.lean
+comparator-link	380	6					Edge diameter eventually exceeds every polynomial in the facet count	Hirsch.lean
+comparator-link	380	7					Superpolynomial distance between vertices with a prescribed objective gap	Hirsch.lean
+comparator-link	380	8					Superpolynomial diameter allowing moves across low-dimensional faces	Hirsch.lean
+comparator-link	380	9					Distance lower bound for prescribed dimension and facet excess	Hirsch.lean
+comparator-link	381	1					Negation of the smooth Poincaré conjecture in dimension four	SmoothPoincare.lean

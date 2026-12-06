@@ -146,9 +146,9 @@ manuscript pair, the simplest tier in the release.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 035 at line 992) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 035 at line 992) |
 | S2 | [`preprints/Log-abundance-in-numerical-dimension-one-for-threefolds-in-positive-characteristic-October-5-2026/build/main.tex`](../../../preprints/Log-abundance-in-numerical-dimension-one-for-threefolds-in-positive-characteristic-October-5-2026/build/main.tex) | 55 | Manuscript 1: abstract, section inputs |
 | S3 | [`preprints/Log-abundance-in-numerical-dimension-one-for-threefolds-in-positive-characteristic-October-5-2026/build/sections/introduction.tex`](../../../preprints/Log-abundance-in-numerical-dimension-one-for-threefolds-in-positive-characteristic-October-5-2026/build/sections/introduction.tex) | 112 | Manuscript 1: main theorem (log abundance, num dim 1) |
 | S4 | [`preprints/Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026/build/paper.tex`](../../../preprints/Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026/build/paper.tex) | 29 | Manuscript 2: abstract, section inputs |
 | S5 | [`preprints/Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026/build/sections/introduction.tex`](../../../preprints/Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026/build/sections/introduction.tex) | 206 | Manuscript 2: main theorem (abundance, terminal, num dim 1) |
-| S6 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 035 at line 148) |
+| S6 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 035 at line 148) |

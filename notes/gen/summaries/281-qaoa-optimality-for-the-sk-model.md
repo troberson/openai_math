@@ -206,12 +206,12 @@ thermodynamic-first limit.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7036] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 281 at [S2:653] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7036] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 281 at [S2:653] |
 | S3 | [`preprints/QAOA-attains-the-SK-ground-state-energy-in-the-thermodynamic-first-limit-September-25-2026/build/main.tex`](../../../preprints/QAOA-attains-the-SK-ground-state-energy-in-the-thermodynamic-first-limit-September-25-2026/build/main.tex) | 101 | manuscript 1 of 2 (QAOA and the SK ground state); title [S3:51–53], date [S3:54], abstract [S3:75–87] |
 | S4 | [`preprints/Full-support-of-the-zero-temperature-Sherrington-Kirkpatrick-order-parameter-September-27-2026/build/main.tex`](../../../preprints/Full-support-of-the-zero-temperature-Sherrington-Kirkpatrick-order-parameter-September-27-2026/build/main.tex) | 296 | manuscript 2 of 2 (full support of the zero-temperature SK order parameter); title [S4:26–28], date [S4:29], abstract [S4:32–38] |
 | S5 | [`lean/docs/281.md`](../../../lean/docs/281.md) | 23 | scope note — links both manuscripts [S5:5–6], the Parisi value identities at [S5:10], the explicit exclusion of QAOA circuit-energy convergence at [S5:12], the full-support result at [S5:14], the diffusion and moment identities at [S5:16], and its two comparator links at [S5:22–23] |
 | S6 | [`lean/ComparatorChallenges/SKValue.lean`](../../../lean/ComparatorChallenges/SKValue.lean) | 175 | comparator stub — `value_consequences` at [S6:163] with its `sorry` at [S6:171] (unregistered) |
 | S7 | [`lean/ComparatorChallenges/SKFullSupport.lean`](../../../lean/ComparatorChallenges/SKFullSupport.lean) | 98 | comparator stub — `full_support` at [S7:90] with its `sorry` at [S7:92] (unregistered) |
 | S8 | [`lean/OAI/MathematicalPhysics/CriticalSK/Main.lean`](../../../lean/OAI/MathematicalPhysics/CriticalSK/Main.lean) | 34 | a file in the `lean/OAI/MathematicalPhysics/CriticalSK/` support tree (43 `.lean` files, zero `sorry`); registered in the yaml for other configurations, not for this family's two |
-| S9 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=281`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S9 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=281`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

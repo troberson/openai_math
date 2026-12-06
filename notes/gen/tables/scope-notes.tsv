@@ -54,8 +54,9 @@ fam	configs	paps	scope_chars	path	page
 104	2	2	602	lean/docs/104.md	theoretical-computer-science/104-quasipolynomial-algorithms-for-mean-payoff-stochastic-and-parity-games.md
 105	1	1	481	lean/docs/105.md	theoretical-computer-science/105-2-to-1-games-conjecture-with-perfect-completeness.md
 106	1	1	491	lean/docs/106.md	theoretical-computer-science/106-hardness-of-coloring-three-colorable-graphs.md
-107	2	2	1004	lean/docs/107.md	theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md
+107	1	4	509	lean/docs/107.md	theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md
 108	2	1	605	lean/docs/108.md	theoretical-computer-science/108-a-cubic-permanent-determinant-lower-bound.md
+109	2	1	999	lean/docs/109.md	theoretical-computer-science/109-integer-multiplication-below-n-n.md
 110	2	2	1146	lean/docs/110.md	theoretical-computer-science/110-optimal-order-randomized-k-server-on-arbitrary-metrics.md
 111	2	1	741	lean/docs/111.md	theoretical-computer-science/111-one-sample-matroid-prophet-inequalities-against-an-almighty-adversary.md
 112	1	1	493	lean/docs/112.md	theoretical-computer-science/112-beyond-the-square-root-exponent-for-depth-three-circuits.md
@@ -74,7 +75,7 @@ fam	configs	paps	scope_chars	path	page
 127	1	1	359	lean/docs/127.md	theoretical-computer-science/127-asymptotic-gotsman-linial-conjecture.md
 128	1	1	442	lean/docs/128.md	theoretical-computer-science/128-a-factor-two-approximation-for-shortest-common-superstring.md
 129	3	2	1263	lean/docs/129.md	theoretical-computer-science/129-exponential-state-costs-for-two-way-automata.md
-130	2	2	1144	lean/docs/130.md	theoretical-computer-science/130-fourier-transforms-below-n-n.md
+130	2	3	805	lean/docs/130.md	theoretical-computer-science/130-fourier-transforms-below-n-n.md
 131	1	1	587	lean/docs/131.md	theoretical-computer-science/131-polynomial-mixing-of-graph-switches-with-prescribed-degrees.md
 132	1	1	477	lean/docs/132.md	theoretical-computer-science/132-a-counterexample-to-the-quadratic-sensitivity-conjecture.md
 133	4	4	2165	lean/docs/133.md	theoretical-computer-science/133-complexity-of-weisfeiler-leman-refinement.md
@@ -244,3 +245,6 @@ fam	configs	paps	scope_chars	path	page
 374	1	1	657	lean/docs/374.md	partial-differential-equations/374-sharp-one-third-stability-of-optimal-transport-maps.md
 376	6	4	3234	lean/docs/376.md	partial-differential-equations/376-universal-computation-in-forced-navier-stokes-flows.md
 378	1	1	560	lean/docs/378.md	theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md
+379	8	7	6200	lean/docs/379.md	theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md
+380	2	2	1451	lean/docs/380.md	theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md
+381	1	6	460	lean/docs/381.md	topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md

@@ -69,7 +69,7 @@ machinery — `RicciNonnegative` [S7:39], `Complete` [S7:59],
 `EuclideanNearOrigin` [S7:64], `PositiveSubunitAVR` [S7:77], and
 `HarmonicGrowth` [S7:83] — and states
 `theorem main : MainClaim` [S7:98] with the `sorry` at [S7:98]. The
-`main_results` entry [S6:1303–1305] resolves the declaration
+`main_results` entry [S6:1304–1305] resolves the declaration
 `OAI.HarmonicCounterexample.main` to
 `lean/OAI/Geometry/HarmonicGrowth/Main.lean` [S8] (488 lines), entry
 of a 36-file OAI tree carrying 0 `sorry`.
@@ -147,7 +147,7 @@ manuscript 2 ships none.
 
 The release formalizes this family at tier **T3** with a scope note
 [S5:9], one comparator stub [S7], **one** `main_results` entry
-[S6:1303–1305], and one proved OAI tree [S8]. The T3 shape is "scope
+[S6:1304–1305], and one proved OAI tree [S8]. The T3 shape is "scope
 note, comparator stub, `main_results` entry, and proved OAI tree (0
 `sorry`)."
 
@@ -159,7 +159,7 @@ three-dimensional example [S1:8756]. The comparator stub
 `HarmonicGrowth.lean` (104 lines) carries the metric/harmonic-growth
 predicates and states `theorem main : MainClaim` [S7:98] with the
 `sorry` at [S7:98] (1 in this stub). The `main_results` entry
-[S6:1303–1305] resolves `OAI.HarmonicCounterexample.main` to
+[S6:1304–1305] resolves `OAI.HarmonicCounterexample.main` to
 `lean/OAI/Geometry/HarmonicGrowth/Main.lean` [S8] (488 lines), entry
 of a 36-file OAI tree carrying 0 `sorry`. The reading is of source
 text only.
@@ -201,13 +201,13 @@ not — the scope note [S5:5] names only manuscript 1.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8756] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 361 at [S2:822] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8756] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 361 at [S2:822] |
 | S3 | [`preprints/A-counterexample-to-integer-degree-harmonic-dimension-comparison-September-25-2026/build/paper.tex`](../../../preprints/A-counterexample-to-integer-degree-harmonic-dimension-comparison-September-25-2026/build/paper.tex) | 109 | the `\documentclass` root (manuscript 1, the even-dimensional counterexample, the formalized one) — 109 lines, title [S3:83], date [S3:85], abstract [S3:89–97], 9 `input` files [S3:99–108] |
 | S4 | [`preprints/A-Three-Dimensional-Counterexample-to-Integer-Degree-Harmonic-Dimension-Comparison-September-26-2026/build/paper.tex`](../../../preprints/A-Three-Dimensional-Counterexample-to-Integer-Degree-Harmonic-Dimension-Comparison-September-26-2026/build/paper.tex) | 42 | the `\documentclass` root (manuscript 2, the three-dimensional counterexample) — 42 lines, title [S4:18], date [S4:20], abstract [S4:23–33], 8 `input` files [S4:34–41] |
 | S5 | [`lean/docs/361.md`](../../../lean/docs/361.md) | 15 | scope note — names only manuscript 1; Scope at [S5:9], comparator link at [S5:15] |
-| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry — [S6:1303–1305] |
+| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry — [S6:1304–1305] |
 | S7 | [`lean/ComparatorChallenges/HarmonicGrowth.lean`](../../../lean/ComparatorChallenges/HarmonicGrowth.lean) | 104 | comparator stub — 104 lines, `def MainClaim` [S7:92], `theorem main : MainClaim` [S7:98], `sorry` [S7:98] |
 | S8 | [`lean/OAI/Geometry/HarmonicGrowth/Main.lean`](../../../lean/OAI/Geometry/HarmonicGrowth/Main.lean) | 488 | proved OAI declaration — 488 lines, 0 `sorry`; 36 files under the tree |
 | S9 | [`preprints/A-counterexample-to-integer-degree-harmonic-dimension-comparison-September-25-2026/verification/counting-check.py`](../../../preprints/A-counterexample-to-integer-degree-harmonic-dimension-comparison-September-25-2026/verification/counting-check.py) | 84 | finite-arithmetic certificate — the shipped counting check, with its `README.md` and `counting-check-output.txt` |
-| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=361`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S10 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=361`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

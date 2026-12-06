@@ -236,8 +236,8 @@ The preprint states 5 theorem environments; the tree carries 87× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 176 at [S1:4124] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{176} at [S2:433] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 176 at [S1:4124] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{176} at [S2:433] |
 | S3 | [`preprints/The-second-Kahn-Kalai-conjecture-September-24-2026/build/source/main.tex`](../../../preprints/The-second-Kahn-Kalai-conjecture-September-24-2026/build/source/main.tex) | 54 | the single manuscript root; title [S3:34], date [S3:36], abstract [S3:41–46] |
 | S4 | [`lean/docs/176.md`](../../../lean/docs/176.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/SecondKahnKalai.lean`](../../../lean/ComparatorChallenges/SecondKahnKalai.lean) | 74 | the comparator: the `secondKahnKalaiBounds` theorem [S5:65–67] and the `sorry` [S5:68] |

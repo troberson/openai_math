@@ -223,8 +223,8 @@ tree carries without a ledger entry.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 183 at [S1:4254] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{183} at [S2:447] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 183 at [S1:4254] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{183} at [S2:447] |
 | S3 | [`preprints/A-power-saving-for-planar-halving-lines-September-25-2026/build/main.tex`](../../../preprints/A-power-saving-for-planar-halving-lines-September-25-2026/build/main.tex) | 53 | the single manuscript root; title [S3:26], date [S3:28], abstract [S3:32–36] |
 | S4 | [`lean/docs/183.md`](../../../lean/docs/183.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/HalvingLines.lean`](../../../lean/ComparatorChallenges/HalvingLines.lean) | 56 | the comparator: the `power_bounds` theorem [S5:45–51] and the `sorry` [S5:52] |

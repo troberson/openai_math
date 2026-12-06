@@ -170,7 +170,7 @@ PDF. No `verification/` bundle, no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 020 at line 554) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 020 at line 554) |
 | S2 | [`preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/build/main.tex`](../../../preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/build/main.tex) | 63 | Main file: abstract, section inputs |
 | S3 | [`preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/build/sections/01-introduction.tex`](../../../preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/build/sections/01-introduction.tex) | 302 | Main theorem (power-free density) |
 | S4 | [`lean/docs/020.md`](../../../lean/docs/020.md) | 15 | Scope note |
@@ -178,7 +178,7 @@ PDF. No `verification/` bundle, no reasoning trace.
 | S6 | [`lean/OAI/NumberTheory/PowerFree/Main.lean`](../../../lean/OAI/NumberTheory/PowerFree/Main.lean) | 153 | Proved version in the Lean tree (allDegrees, 0 sorry) |
 | S7 | [`preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/build/references.bib`](../../../preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/build/references.bib) | 345 | Bibliography |
 | S8 | [`preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/manuscript.pdf`](../../../preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/manuscript.pdf) | 19116 | Compiled manuscript |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 020 at line 116) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 020 at line 116) |
 
 ## Bibliography
 

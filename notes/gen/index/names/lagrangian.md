@@ -1,10 +1,10 @@
 # Name: lagrangian
 
-23 families · subject name · 3 carried by a title or a declaration · 23 by prose · 0 by bibliography author
+24 families · subject name · 3 carried by a title or a declaration · 24 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 232 capitalized occurrences, 220 of them mid-sentence, 51 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 237 capitalized occurrences, 225 of them mid-sentence, 51 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 232 capitalized occurrences, 220 of them mid-sentence, 51 lowercas
 | `M` — Manuscript title | title | 2 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 2 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 23 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 24 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -44,6 +44,7 @@ Prose counts: 232 capitalized occurrences, 220 of them mid-sentence, 51 lowercas
 | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | The metric Blaschke conjecture | — | — | — | — | yes | — |
 | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | Counterexamples to strong forms of Arnold's fixed-point conjecture | — | — | — | — | yes | — |
 | [356](../differential-geometry/356-giglis-characterization-of-alexandrov-curvature.md) | Gigli's characterization of Alexandrov curvature | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -64,6 +65,7 @@ Prose counts: 232 capitalized occurrences, 220 of them mid-sentence, 51 lowercas
 | [`Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026`](../../../../preprints/Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026/) | [356](../differential-geometry/356-giglis-characterization-of-alexandrov-curvature.md) | prose | [main.pdf](../../../../preprints/Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026/main.pdf) |
 | [`Milnes-rationality-conjecture-for-abelian-varieties-October-7-2026`](../../../../preprints/Milnes-rationality-conjecture-for-abelian-varieties-October-7-2026/) | [001](../number-theory/001-milnes-rationality-conjecture.md) | prose | [paper.pdf](../../../../preprints/Milnes-rationality-conjecture-for-abelian-varieties-October-7-2026/paper.pdf) |
 | [`Milnes-rationality-conjecture-for-abelian-varieties-September-23-2026`](../../../../preprints/Milnes-rationality-conjecture-for-abelian-varieties-September-23-2026/) | — | prose | — |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Projective-Space-Bases-of-Lagrangian-Fibrations-September-23-2026`](../../../../preprints/Projective-Space-Bases-of-Lagrangian-Fibrations-September-23-2026/) | [041](../algebraic-and-complex-geometry/041-hyperkahler-syz-and-projective-space-bases.md) | prose + title | [main.pdf](../../../../preprints/Projective-Space-Bases-of-Lagrangian-Fibrations-September-23-2026/main.pdf) |
 | [`Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026`](../../../../preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/) | [282](../mathematical-physics/282-scale-to-conformal-enhancement-in-four-dimensional-qft.md) | prose | [main.pdf](../../../../preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/main.pdf) |
 | [`Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026`](../../../../preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/) | [058](../algebraic-and-complex-geometry/058-kollar-pardon-universal-cover-conjecture.md) | prose | [paper.pdf](../../../../preprints/Semialgebraic-universal-covers-of-normal-projective-varieties-September-24-2026/paper.pdf) |
@@ -76,6 +78,7 @@ Prose counts: 232 capitalized occurrences, 220 of them mid-sentence, 51 lowercas
 | [`The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026`](../../../../preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/) | [002](../number-theory/002-full-birch-swinnerton-dyer-formula-in-selmer-coranks-zero-and-one.md) | prose | [main.pdf](../../../../preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf) |
 | [`The-Selmer-converse-for-elliptic-curves-at-every-prime-September-24-2026`](../../../../preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-September-24-2026/) | — | prose | — |
 | [`The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026`](../../../../preprints/The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026/) | [041](../algebraic-and-complex-geometry/041-hyperkahler-syz-and-projective-space-bases.md) | prose | [main.pdf](../../../../preprints/The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026/main.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-metric-Blaschke-theorem-September-23-2026`](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/) | [344](../differential-geometry/344-metric-blaschke-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf) |
 | [`The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026`](../../../../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/) | [032](../algebraic-and-complex-geometry/032-rational-hodge-conjecture-for-cm-abelian-varieties.md) | prose | [paper.pdf](../../../../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf) |
 | [`The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026`](../../../../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/) | — | prose | — |

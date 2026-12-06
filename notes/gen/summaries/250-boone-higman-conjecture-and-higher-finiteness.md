@@ -128,7 +128,7 @@ imposed, and the classifying space need not be finite-dimensional or
 have finitely many cells in total. The paper's converse about
 recursively presented subgroups is not included [S6:17].
 
-The `main_results` entry [S11:1799–1801] names
+The `main_results` entry [S11:1800–1801] names
 `OAI.UniversalFInfinity.universal_group_of_type_FInfinity` in
 `lean/OAI/GroupTheory/UniversalGroup/Main.lean`. In the source, the
 theorem `universal_group_of_type_FInfinity` is stated at [S10:20].
@@ -181,8 +181,8 @@ bundle and no reasoning trace. The shape flags are empty, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6176] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 250 at [S2:589] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6176] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 250 at [S2:589] |
 | S3 | [`preprints/Finite-algebraic-envelopes-and-the-Boone-Higman-conjecture-September-23-2026/build/paper.tex`](../../../preprints/Finite-algebraic-envelopes-and-the-Boone-Higman-conjecture-September-23-2026/build/paper.tex) | 60 | manuscript 1 of 3 (Boone-Higman equivalence); title [S3:33], date [S3:35], abstract [S3:39–41] |
 | S4 | [`preprints/Simple-F-infinity-overgroups-of-groups-with-decidable-word-problem-September-23-2026/build/main.tex`](../../../preprints/Simple-F-infinity-overgroups-of-groups-with-decidable-word-problem-September-23-2026/build/main.tex) | 62 | manuscript 2 of 3 (simple F-infinity overgroups); title [S4:39–41], date [S4:42], abstract [S4:46–48] |
 | S5 | [`preprints/A-universal-group-of-type-F-infinity-September-23-2026/build/main.tex`](../../../preprints/A-universal-group-of-type-F-infinity-September-23-2026/build/main.tex) | 66 | manuscript 3 of 3 (universal F-infinity group); title [S5:34], date [S5:36], abstract [S5:51–54] |
@@ -191,5 +191,5 @@ bundle and no reasoning trace. The shape flags are empty, and
 | S8 | [`lean/ComparatorChallenges/SimpleOvergroups.lean`](../../../lean/ComparatorChallenges/SimpleOvergroups.lean) | 36 | comparator stub — the simple F-infinity overgroup target with its `sorry` |
 | S9 | [`lean/ComparatorChallenges/UniversalFInfinity.lean`](../../../lean/ComparatorChallenges/UniversalFInfinity.lean) | 25 | comparator stub — the universal F-infinity group target with its `sorry` |
 | S10 | [`lean/OAI/GroupTheory/UniversalGroup/Main.lean`](../../../lean/OAI/GroupTheory/UniversalGroup/Main.lean) | 52 | the formalized file — `universal_group_of_type_FInfinity` at [S10:20] |
-| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.UniversalFInfinity.universal_group_of_type_FInfinity`, at [S11:1799–1801] |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=250`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.UniversalFInfinity.universal_group_of_type_FInfinity`, at [S11:1800–1801] |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=250`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

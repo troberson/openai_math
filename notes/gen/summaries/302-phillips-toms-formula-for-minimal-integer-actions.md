@@ -160,8 +160,8 @@ no verification bundle attached.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7480] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 302 at [S2:698] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7480] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 302 at [S2:698] |
 | S3 | [`preprints/Radius-of-comparison-equals-half-the-mean-dimension-September-25-2026/build/paper.tex`](../../../preprints/Radius-of-comparison-equals-half-the-mean-dimension-September-25-2026/build/paper.tex) | 85 | manuscript 2 (Phillips–Toms formula); title [S3:57], date [S3:59], abstract [S3:63–71] |
 | S4 | [`preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/build/paper.tex`](../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/build/paper.tex) | 87 | manuscript 1 (boundary-preserving compression); title [S4:56], date [S4:58], abstract [S4:63–74] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=302`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=302`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

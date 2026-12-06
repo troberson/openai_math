@@ -275,8 +275,8 @@ The preprint states 60 theorem environments while the tree carries only 58 (0.97
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 197 at [S1:4500] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{197} at [S2:477] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 197 at [S1:4500] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{197} at [S2:477] |
 | S3 | [`preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/build/paper.tex`](../../../preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/build/paper.tex) | 53 | manuscript 2 of 4 (char two, in the scope note); title [S3:37], date [S3:39], abstract [S3:43] |
 | S4 | [`lean/docs/197.md`](../../../lean/docs/197.md) | 36 | the formalization scope note: the char-two scope [S4:11–13], the determinant scope [S4:21–23], the odd-char scope [S4:25–27], and the comparator table [S4:33–36] |
 | S5 | [`lean/ComparatorChallenges/KaplanskyFinitelyPresented.lean`](../../../lean/ComparatorChallenges/KaplanskyFinitelyPresented.lean) | 14 | the main comparator: the `finitelyPresented_counterexample` theorem [S5:7–11] and the `sorry` [S5:12] |

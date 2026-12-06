@@ -149,7 +149,7 @@ manuscripts in the form the release distributes.
 
 The release formalises this family at tier T3 with one scope note [S11], two
 comparator stubs [S12:118–120] [S13], and four `main_results` entries over two
-configs [S16:1389–1403]. The first scope paragraph: "the formalized results
+configs [S16:1389–1402]. The first scope paragraph: "the formalized results
 bound the complex matrix-multiplication exponent by $`\omega(\mathbb C)\le9/4`$,
 the dual exponent by $`\alpha>0.465`$, and the rectangular exponent at aspect
 ratio $`0.709`$ by $`\omega(\mathbb C;1,0.709,1)<2.092`$" [S11:10], and "the
@@ -159,7 +159,7 @@ $`\omega(F)<2.371054886006746`$ for every field $`F`$, including finite fields
 and fields of positive characteristic" [S11:12], and "no numerical
 inequalities remain as hypotheses" [S11:12].
 
-The `main_results` entries [S16:1389–1403] name:
+The `main_results` entries [S16:1389–1402] name:
 `OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant`
 in `AllFieldsBound.lean`, and `OAI.MatrixMultiplication.{complex_omega_le_nine_quarters,
 complex_alpha_gt_93_div_200, complex_rectangular_omega_lt_523_div_250}` in
@@ -235,8 +235,8 @@ the ledger verb rule has nothing to fire on.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:2654], the three manuscript entries [S1:2661], [S1:2670], [S1:2679], and their abstracts [S1:2663], [S1:2672], [S1:2681]. The release's inline code spans stay as backticked markdown, and the release's italic markup and HTML entities are folded to the plain word |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 107 at [S2:292] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:2654], the three manuscript entries [S1:2661], [S1:2670], [S1:2679], and their abstracts [S1:2663], [S1:2672], [S1:2681]. The release's inline code spans stay as backticked markdown, and the release's italic markup and HTML entities are folded to the plain word |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 107 at [S2:292] |
 | S3 | [`preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/build/paper.tex`](../../../preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/build/paper.tex) | 1022 | root (`\documentclass`); abstract [S3:32–35]; the exponent definition [S3:39–43]; the main theorem [S3:45–49]; the history paragraph [S3:51–57]; the six section headings at [S3:37], [S3:142], [S3:270], [S3:392], [S3:605], [S3:700] |
 | S4 | [`preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/build/main.tex`](../../../preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/build/main.tex) | 90 | root (`\documentclass`); abstract [S4:63–69]; the fifteen-file include order [S4:72–87] |
 | S5 | [`preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/build/introduction.tex`](../../../preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/build/introduction.tex) | 307 | the three-bound main theorem [S5:72–78]; the characteristic-transfer corollary [S5:80–85] |
@@ -245,15 +245,15 @@ the ledger verb rule has nothing to fire on.
 | S8 | [`preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf`](../../../preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf) | 10350 | manuscript 1 as shipped |
 | S9 | [`preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026.pdf`](../../../preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026.pdf) | 16344 | manuscript 2 as shipped |
 | S10 | [`preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026.pdf`](../../../preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026.pdf) | 16361 | manuscript 3 as shipped |
-| S11 | [`lean/docs/107.md`](../../../lean/docs/107.md) | 19 | scope note — the two Scope paragraphs at [S11:10] and [S11:12] |
-| S12 | [`lean/ComparatorChallenges/MatrixMultiplication.lean`](../../../lean/ComparatorChallenges/MatrixMultiplication.lean) | 132 | the comparator stub — the three target theorems at [S12:118–128] |
+| S11 | [`lean/docs/107.md`](../../../lean/docs/107.md) | 26 | scope note — the two Scope paragraphs at [S11:10] and [S11:12] |
+| S12 | [`lean/ComparatorChallenges/MatrixMultiplication.lean`](../../../lean/ComparatorChallenges/MatrixMultiplication.lean) | — | the comparator stub — the three target theorems at [S12:118–128] |
 | S13 | [`lean/ComparatorChallenges/MatrixFields.lean`](../../../lean/ComparatorChallenges/MatrixFields.lean) | 116 | the comparator stub — `omega_lt_source_constant` at [S13:109–112] |
 | S14 | [`lean/OAI/LinearAlgebra/MatrixMultiplication/Main.lean`](../../../lean/OAI/LinearAlgebra/MatrixMultiplication/Main.lean) | 31 | the formalized file — the three proved theorems at [S14:14–16], [S14:19–21], [S14:25–27] |
 | S15 | [`lean/OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean`](../../../lean/OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean) | 34 | the formalized file — `omega_lt_source_constant` proved at [S15:17–25] |
-| S16 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the four `main_results` entries over two configs, at [S16:1389–1403] |
+| S16 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the four `main_results` entries over two configs, at [S16:1389–1402] |
 | S17 | [`preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/verification/README.md`](../../../preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026/verification/README.md) | 23 | the verification bundle — the inventory-check run command at [S17:17–23] |
 | S18 | [`preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/README.md`](../../../preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/README.md) | 29 | the manuscript README — its `## Verification` run command at [S18:19–25] |
-| S19 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=107`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S19 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=107`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
 
 ## Bibliography
 

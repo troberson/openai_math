@@ -170,8 +170,8 @@ bounds that relate these finite calculations to the infinite products
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 153 at [S1:3648] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{153} at [S2:387] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 153 at [S1:3648] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{153} at [S2:387] |
 | S3 | [`preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/main.tex`](../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/main.tex) | 80 | the manuscript root: title [S3:31], date [S3:33], abstract [S3:37] |
 | S4 | [`preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/classification.tex`](../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/classification.tex) | 704 | the arithmetic criterion [S4:48–60] |
 | S5 | [`preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/nonpisot.tex`](../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/nonpisot.tex) | 675 | the degree-31 non-Pisot theorem [S5:25–29] |

@@ -151,9 +151,9 @@ Voiculescu's finite-entropy equality question.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7407] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 298 at [S2:690] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7407] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 298 at [S2:690] |
 | S3 | [`preprints/A-finite-entropy-separation-of-microstates-and-nonmicrostates-free-entropy-September-25-2026/build/paper.tex`](../../../preprints/A-finite-entropy-separation-of-microstates-and-nonmicrostates-free-entropy-September-25-2026/build/paper.tex) | 46 | manuscript (root); title [S3:24], date [S3:26], abstract [S3:29–37] |
 | S4 | [`lean/docs/298.md`](../../../lean/docs/298.md) | 15 | scope note — Scope at [S4:9] and the comparator link `FiniteEntropySeparation.lean` |
 | S5 | [`lean/ComparatorChallenges/FiniteEntropySeparation.lean`](../../../lean/ComparatorChallenges/FiniteEntropySeparation.lean) | 125 | comparator stub — 125 lines, 1 `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=298`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=298`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

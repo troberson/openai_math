@@ -120,6 +120,6 @@ manuscripts are unformalized.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 178 at [S1:4156] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{178} at [S2:437] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 178 at [S1:4156] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{178} at [S2:437] |
 | S3 | [`preprints/Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026/build/main.tex`](../../../preprints/Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026/build/main.tex) | 71 | the single manuscript root; title [S3:35], date [S3:37], abstract [S3:47–52] |

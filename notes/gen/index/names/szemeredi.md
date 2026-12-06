@@ -1,10 +1,10 @@
 # Name: szemeredi
 
-17 families · subject name · 2 carried by a title or a declaration · 17 by prose · 10 by bibliography author
+18 families · subject name · 2 carried by a title or a declaration · 18 by prose · 11 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 70 capitalized occurrences, 52 of them mid-sentence, 2 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 71 capitalized occurrences, 53 of them mid-sentence, 2 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,8 +14,8 @@ Prose counts: 70 capitalized occurrences, 52 of them mid-sentence, 2 lowercase. 
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 17 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 10 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `b` — Body prose | body | 18 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `B` — Bib author | body | 11 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -38,6 +38,7 @@ Prose counts: 70 capitalized occurrences, 52 of them mid-sentence, 2 lowercase. 
 | [184](../combinatorics/184-coloring-and-independence-in-graphs-with-forbidden-subgraphs.md) | Coloring and independence in graphs with forbidden subgraphs | — | — | — | — | yes | yes |
 | [191](../combinatorics/191-a-power-improvement-in-the-heilbronn-triangle-problem.md) | A power improvement in the Heilbronn triangle problem | — | — | — | — | yes | yes |
 | [239](../probability-and-statistical-mechanics/239-sharp-singularity-rates-for-symmetric-sign-matrices.md) | Sharp singularity rates for symmetric sign matrices | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | yes |
 
 ## Manuscripts
 
@@ -50,6 +51,7 @@ Prose counts: 70 capitalized occurrences, 52 of them mid-sentence, 2 lowercase. 
 | [`A-power-saving-for-planar-halving-lines-September-25-2026`](../../../../preprints/A-power-saving-for-planar-halving-lines-September-25-2026/) | [183](../combinatorics/183-power-savings-for-planar-halving-lines-and-k-sets.md) | prose | [main.pdf](../../../../preprints/A-power-saving-for-planar-halving-lines-September-25-2026/main.pdf) |
 | [`A-power-saving-for-planar-unit-distances-September-23-2026`](../../../../preprints/A-power-saving-for-planar-unit-distances-September-23-2026/) | [167](../combinatorics/167-pinned-distances-and-a-power-saving-for-planar-unit-distances.md) | prose | [paper.pdf](../../../../preprints/A-power-saving-for-planar-unit-distances-September-23-2026/paper.pdf) |
 | [`A-power-saving-for-square-difference-free-sets-September-24-2026`](../../../../preprints/A-power-saving-for-square-difference-free-sets-September-24-2026/) | [182](../combinatorics/182-power-savings-for-polynomial-difference-free-sets.md) | prose | [paper.pdf](../../../../preprints/A-power-saving-for-square-difference-free-sets-September-24-2026/paper.pdf) |
+| [`An-exponential-bound-for-sunflowers-November-24-2026`](../../../../preprints/An-exponential-bound-for-sunflowers-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf) |
 | [`Correspondence-Coloring-Graphs-with-a-Forbidden-Clique-October-5-2026`](../../../../preprints/Correspondence-Coloring-Graphs-with-a-Forbidden-Clique-October-5-2026/) | [184](../combinatorics/184-coloring-and-independence-in-graphs-with-forbidden-subgraphs.md) | prose | [correspondence-coloring-forbidden-clique.pdf](../../../../preprints/Correspondence-Coloring-Graphs-with-a-Forbidden-Clique-October-5-2026/correspondence-coloring-forbidden-clique.pdf) |
 | [`Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026`](../../../../preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026/) | [074](../real-and-complex-analysis/074-kakeya-in-three-and-four-dimensions.md) | prose | [paper.pdf](../../../../preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026/paper.pdf) |
 | [`Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026`](../../../../preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/) | [103](../theoretical-computer-science/103-derandomization-of-logarithmic-space-l-rl-bpl.md) | prose | [paper.pdf](../../../../preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf) |

@@ -170,9 +170,9 @@ unproved in the OAI tree.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7897] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 323 at [S2:744] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7897] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 323 at [S2:744] |
 | S3 | [`preprints/Relative-independence-of-the-separable-quotient-problem-September-23-2026/build/main.tex`](../../../preprints/Relative-independence-of-the-separable-quotient-problem-September-23-2026/build/main.tex) | 61 | manuscript; title [S3:33], date [S3:35], abstract [S3:38–45] |
 | S4 | [`lean/docs/323.md`](../../../lean/docs/323.md) | 17 | scope note — Scope at [S4:9] and the comparator link `SeparableQuotientNegative.lean` |
 | S5 | [`lean/ComparatorChallenges/SeparableQuotientNegative.lean`](../../../lean/ComparatorChallenges/SeparableQuotientNegative.lean) | 31 | comparator stub — 31 lines, 1 `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=323`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=323`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

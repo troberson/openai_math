@@ -254,8 +254,8 @@ The preprint states 19 theorem environments; the tree carries 43× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 165 at [S1:3886] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{165} at [S2:411] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 165 at [S1:3886] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{165} at [S2:411] |
 | S3 | [`preprints/The-crossing-number-of-complete-graphs-September-23-2026/build/main.tex`](../../../preprints/The-crossing-number-of-complete-graphs-September-23-2026/build/main.tex) | 942 | manuscript 1 (complete graphs): title [S3:32], date [S3:34], abstract [S3:37–44] |
 | S4 | [`preprints/The-crossing-number-of-complete-bipartite-graphs-September-23-2026/build/paper.tex`](../../../preprints/The-crossing-number-of-complete-bipartite-graphs-September-23-2026/build/paper.tex) | 65 | manuscript 2 (complete bipartite graphs): title [S4:32], date [S4:34], abstract [S4:39–47] |
 | S5 | [`lean/docs/165.md`](../../../lean/docs/165.md) | 19 | the formalization scope note: the complete-graph scope paragraph [S5:10], the bipartite paragraph [S5:12], and the comparator table [S5:16–19] |

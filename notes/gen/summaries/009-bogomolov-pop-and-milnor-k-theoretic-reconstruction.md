@@ -200,7 +200,7 @@ no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 009 at line 198) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 009 at line 198) |
 | S2 | [`preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/build/paper.tex`](../../../preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/build/paper.tex) | 53 | Headline: Bogomolov–Pop reconstruction main file |
 | S3 | [`preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/build/introduction.tex`](../../../preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/build/introduction.tex) | 164 | Bogomolov–Pop main theorem and context |
 | S4 | [`preprints/Reconstruction-of-Function-Fields-from-Mod-ell-Milnor-K-Theory-October-5-2026/build/main.tex`](../../../preprints/Reconstruction-of-Function-Fields-from-Mod-ell-Milnor-K-Theory-October-5-2026/build/main.tex) | 72 | Mod-ℓ Milnor K-theory reconstruction main file |
@@ -209,7 +209,7 @@ no reasoning trace.
 | S7 | [`preprints/Reconstruction-from-Milnor-K-theory-modulo-the-characteristic-October-5-2026/build/build/sections/01-introduction.tex`](../../../preprints/Reconstruction-from-Milnor-K-theory-modulo-the-characteristic-October-5-2026/build/build/sections/01-introduction.tex) | 148 | Mod-char Milnor main theorem |
 | S8 | [`lean/docs/009.md`](../../../lean/docs/009.md) | 17 | Scope note |
 | S9 | [`lean/ComparatorChallenges/BogomolovPopInjectivity.lean`](../../../lean/ComparatorChallenges/BogomolovPopInjectivity.lean) | 131 | Challenge stub (injectivity, sorry) |
-| S10 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 009 at line 94) |
+| S10 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 009 at line 94) |
 | S11 | [`preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/paper.pdf`](../../../preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/paper.pdf) | 12578 | Compiled Bogomolov–Pop manuscript |
 | S12 | [`preprints/Reconstruction-of-Function-Fields-from-Mod-ell-Milnor-K-Theory-October-5-2026/mod-ell-bogomolov-pop.pdf`](../../../preprints/Reconstruction-of-Function-Fields-from-Mod-ell-Milnor-K-Theory-October-5-2026/mod-ell-bogomolov-pop.pdf) | 15802 | Compiled mod-ℓ Milnor manuscript |
 | S13 | [`preprints/Reconstruction-from-Milnor-K-theory-modulo-the-characteristic-October-5-2026/paper.pdf`](../../../preprints/Reconstruction-from-Milnor-K-theory-modulo-the-characteristic-October-5-2026/paper.pdf) | 9636 | Compiled mod-char Milnor manuscript |

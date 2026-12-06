@@ -138,9 +138,9 @@ Naimark's problem.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7391] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 297 at [S2:688] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7391] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 297 at [S2:688] |
 | S3 | [`preprints/A-counterexample-to-Naimarks-problem-in-ZFC-September-24-2026/build/main.tex`](../../../preprints/A-counterexample-to-Naimarks-problem-in-ZFC-September-24-2026/build/main.tex) | 49 | manuscript (root); title [S3:26], date [S3:28], abstract [S3:31–36] |
 | S4 | [`lean/docs/297.md`](../../../lean/docs/297.md) | 15 | scope note — Scope at [S4:9] and the comparator link `Naimark.lean` |
 | S5 | [`lean/ComparatorChallenges/Naimark.lean`](../../../lean/ComparatorChallenges/Naimark.lean) | 57 | comparator stub — 57 lines, 1 `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=297`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=297`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

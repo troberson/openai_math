@@ -1,6 +1,6 @@
 # Name: stothers
 
-2 families · subject name · 1 carried by a title or a declaration · 2 by prose · 1 by bibliography author
+3 families · subject name · 1 carried by a title or a declaration · 2 by prose · 2 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
@@ -15,7 +15,7 @@ Prose counts: 14 capitalized occurrences, 8 of them mid-sentence, 0 lowercase. T
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
 | `b` — Body prose | body | 2 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 1 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `B` — Bib author | body | 2 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -23,6 +23,7 @@ Prose counts: 14 capitalized occurrences, 8 of them mid-sentence, 0 lowercase. T
 |---|---|---|---|---|---|---|---|
 | [047](../algebraic-and-complex-geometry/047-complex-counterexamples-to-cancellation-and-affine-fibrations.md) | Complex counterexamples to cancellation and affine fibrations | — | — | yes | — | yes | — |
 | [107](../theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md) | Matrix multiplication with exponent at most $9/4$ | — | — | — | — | yes | yes |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | — | yes |
 
 ## Manuscripts
 

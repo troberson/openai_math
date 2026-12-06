@@ -212,8 +212,8 @@ stub has no OAI tree answer.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 211 at [S1:4823] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{211} at [S2:507] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 211 at [S1:4823] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{211} at [S2:507] |
 | S3 | [`preprints/Random-Walks-on-Critical-FK-Ising-Maps-and-Liouville-Brownian-Motion-October-5-2026/build/main.tex`](../../../preprints/Random-Walks-on-Critical-FK-Ising-Maps-and-Liouville-Brownian-Motion-October-5-2026/build/main.tex) | 74 | manuscript 1 of 7 (FK-Ising walk limit); title [S3:49], date [S3:51], abstract [S3:55–63] |
 | S4 | [`preprints/Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026/build/main.tex`](../../../preprints/Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026/build/main.tex) | 167 | manuscript 7 of 7 (Brownian CRT limits); title [S4:36], date [S4:38], abstract [S4:44–49] |
 | S5 | [`lean/docs/211.md`](../../../lean/docs/211.md) | 15 | the formalization scope note: the scope paragraph [S5:9] and the comparator table [S5:15] |

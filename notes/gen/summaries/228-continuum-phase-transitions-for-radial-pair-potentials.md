@@ -145,10 +145,10 @@ $`5p/3`$ is also retained.
 
 The `main_results` entries name
 `OAI.ContinuumTemperature.main_theorem`
-[S11:1135–1137], proved in the source at
+[S11:1136–1137], proved in the source at
 [S9:21] (`theorem main_theorem : MainStatement
 := by`), and `OAI.RadialTransition.main`
-[S11:1575–1577], stated at [S10:53].
+[S11:1576–1577], stated at [S10:53].
 `grep` finds **zero** `sorry` in the
 `lean/OAI/Probability/ContinuumTransition/` and
 `lean/OAI/Probability/RadialTransition/`
@@ -204,8 +204,8 @@ without a resolve verb.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5498] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 228 at [S2:541] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5498] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 228 at [S2:541] |
 | S3 | [`preprints/A-continuum-temperature-singularity-for-a-radial-pair-potential-September-24-2026/build/paper.tex`](../../../preprints/A-continuum-temperature-singularity-for-a-radial-pair-potential-September-24-2026/build/paper.tex) | 61 | manuscript 1 of 2 (divergent-core temperature singularity); title [S3:34], date [S3:36], abstract [S3:40–44] |
 | S4 | [`preprints/A-radial-continuum-phase-transition-with-algebraic-decay-September-24-2026/build/paper.tex`](../../../preprints/A-radial-continuum-phase-transition-with-algebraic-decay-September-24-2026/build/paper.tex) | 72 | manuscript 2 of 2 (bounded algebraic-decay transition); title [S4:48], date [S4:50], abstract [S4:54–59] |
 | S5 | [`lean/docs/228.md`](../../../lean/docs/228.md) | 22 | scope note — the formalization's Scope at [S5:10–14] and its three comparator links at [S5:20–22] |
@@ -214,5 +214,5 @@ without a resolve verb.
 | S8 | [`lean/ComparatorChallenges/RadialDensityInterval.lean`](../../../lean/ComparatorChallenges/RadialDensityInterval.lean) | 72 | comparator stub — the common density-interval transition target with its `sorry` |
 | S9 | [`lean/OAI/Probability/ContinuumTransition/Main.lean`](../../../lean/OAI/Probability/ContinuumTransition/Main.lean) | 65 | the formalized file — `main_theorem` stated at [S9:21] |
 | S10 | [`lean/OAI/Probability/RadialTransition/Main.lean`](../../../lean/OAI/Probability/RadialTransition/Main.lean) | 104 | the formalized file — `main` stated at [S10:53] |
-| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | two `main_results` entries at [S11:1135–1137] (ContinuumTransition) and [S11:1575–1577] (RadialTransition) |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=228`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | two `main_results` entries at [S11:1136–1137] (ContinuumTransition) and [S11:1576–1577] (RadialTransition) |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=228`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

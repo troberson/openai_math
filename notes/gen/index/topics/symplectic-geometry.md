@@ -1,6 +1,6 @@
 # Topic: symplectic-geometry
 
-12 families · pattern `symplectic|floer|poisson bracket|moment map|lagrangian|hamiltonian|ball-packing|hypersymplectic|contact|arnold|calabi flow` · hits by layer: title 8 · abstract 10 · scope 6 · path 1
+13 families · pattern `symplectic|floer|poisson bracket|moment map|lagrangian|hamiltonian|ball-packing|hypersymplectic|contact|arnold|calabi flow` · hits by layer: title 8 · abstract 11 · scope 7 · path 1
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -18,4 +18,5 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [343](../differential-geometry/343-sharp-symplectic-ball-packing-criteria-in-higher-dimensions.md) | Sharp symplectic ball-packing criteria in higher dimensions | yes | yes | yes | — |
 | [347](../differential-geometry/347-counterexamples-to-strong-forms-of-arnolds-fixed-point-conjecture.md) | Counterexamples to strong forms of Arnold's fixed-point conjecture | yes | yes | yes | yes |
 | [352](../differential-geometry/352-finite-time-singularity-of-calabi-flow.md) | Finite-time singularity of Calabi flow | yes | yes | — | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | yes | yes | — |
 

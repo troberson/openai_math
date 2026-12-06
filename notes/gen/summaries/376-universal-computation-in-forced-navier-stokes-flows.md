@@ -10,7 +10,7 @@
 
 > **376. Universal computation in forced Navier–Stokes flows.** Constructs viscous incompressible flows starting from rest on a fixed flat three-dimensional domain that perform universal computation under smooth external forcing. A terminating compiler turns a Turing machine and input into a finite program for the force, so a designated particle reaches a fixed region exactly when the machine halts. The viscosity is fixed, positive and computable. ([Lean](../../../lean/docs/376.md))
 
-[S2:857] carries the `\resultentry` with nine manuscripts.
+[S2:858] carries the `\resultentry` with nine manuscripts.
 The scope note states the formalized result:
 
 > The formalization realizes finite families of prescribed positive diagonal maps on coding sheets by smooth incompressible flows on a flat three-torus. At every positive computable viscosity, it supplies a solution starting from rest with zero pressure and a force that is divergence free, has spatial mean zero, and is one-periodic from time zero. Each map acts on every point of its source sheet, and the construction provides effective bounds for all mixed derivatives. [S7:12]
@@ -63,7 +63,7 @@ trace. A designated particle starts at a fixed point and the event is
 a fixed open set: the particle enters it exactly when the machine
 halts [S6:23–38, S7:26].
 
-**The nine manuscripts are a progression of constructions** [S2:857].
+**The nine manuscripts are a progression of constructions** [S2:858].
 Finite instruction maps by shear flows; a fixed-particle test in a
 forced viscous flow; eventually-stationary forcing; geometric programs
 for solenoidal forcing [S3]; prefix instructions and incompressible
@@ -244,8 +244,8 @@ plus the six comparator challenges only, with no proved Lean surface.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:9050] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 376 at [S2:857], nine manuscripts |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:9050] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 376 at [S2:858], nine manuscripts |
 | S3 | [`preprints/Geometric-Programs-for-Solenoidal-Forcing-September-27-2026/build/main.tex`](../../../preprints/Geometric-Programs-for-Solenoidal-Forcing-September-27-2026/build/main.tex) | 35 | `\documentclass` root — 35 lines, title [S3:14], date [S3:16], abstract [S3:19–28], 5 `input` files [S3:29–34] |
 | S4 | [`preprints/Computation-under-Rapidly-Vanishing-Navier-Stokes-Forcing-September-27-2026/build/main.tex`](../../../preprints/Computation-under-Rapidly-Vanishing-Navier-Stokes-Forcing-September-27-2026/build/main.tex) | 312 | `\documentclass` root — 312 lines, title [S4:24], date [S4:26], abstract [S4:29–39], 3 `input` files [S4:265–267], `references` [S4:311] |
 | S5 | [`preprints/Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026/build/main.tex`](../../../preprints/Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026/build/main.tex) | 288 | `\documentclass` root — 288 lines, title [S5:29], date [S5:31], abstract [S5:34–45], `compact` [S5:256], `bounded` [S5:257] |
@@ -257,4 +257,4 @@ plus the six comparator challenges only, with no proved Lean surface.
 | S11 | [`lean/ComparatorChallenges/BalancedBoxRouting.lean`](../../../lean/ComparatorChallenges/BalancedBoxRouting.lean) | 96 | comparator stub — 96 lines, `theorem balanced_box_routing` [S11:84], `sorry` [S11:92] |
 | S12 | [`lean/ComparatorChallenges/BalancedThreeStack.lean`](../../../lean/ComparatorChallenges/BalancedThreeStack.lean) | 239 | comparator stub — 239 lines, `theorem balanced_three_stack_realization` [S12:211], `sorry` [S12:235] |
 | S13 | [`lean/ComparatorChallenges/ForcedNavierStokesComputation.lean`](../../../lean/ComparatorChallenges/ForcedNavierStokesComputation.lean) | 232 | comparator stub — 232 lines, `theorem balanced_three_stack_realization` [S13:206], `sorry` [S13:230] |
-| S14 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=376`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S14 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=376`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

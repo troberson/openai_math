@@ -171,10 +171,10 @@ document in the manuscript directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7963] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 326 at [S2:750] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7963] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 326 at [S2:750] |
 | S3 | [`preprints/The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026/build/main.tex`](../../../preprints/The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026/build/main.tex) | 117 | manuscript; title [S3:92], date [S3:94], abstract [S3:103–108] |
 | S4 | [`lean/docs/326.md`](../../../lean/docs/326.md) | 15 | scope note — Scope at [S4:9] and the comparator link `Cotype.lean` |
 | S5 | [`lean/ComparatorChallenges/Cotype.lean`](../../../lean/ComparatorChallenges/Cotype.lean) | 60 | comparator stub — 60 lines, 1 `sorry` |
 | S6 | [`lean/OAI/Analysis/Cotype/Main.lean`](../../../lean/OAI/Analysis/Cotype/Main.lean) | 34 | proved OAI declaration `OAI.Cotype.mainTarget_proved` [S6:26] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=326`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=326`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

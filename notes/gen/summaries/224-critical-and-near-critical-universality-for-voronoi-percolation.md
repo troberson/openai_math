@@ -156,9 +156,9 @@ any kind. The shape flags are `bound`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5353] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 224 at [S2:533] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5353] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 224 at [S2:533] |
 | S3 | [`preprints/From-critical-crossings-to-quenched-near-critical-universality-in-Voronoi-percolation-October-5-2026/build/paper.tex`](../../../preprints/From-critical-crossings-to-quenched-near-critical-universality-in-Voronoi-percolation-October-5-2026/build/paper.tex) | 53 | manuscript 1 of 3 (quenched near-critical universality); title [S3:31], date [S3:33], abstract [S3:36–43] |
 | S4 | [`preprints/A-Pivotal-Amplitude-for-Voronoi-Percolation-from-Cardys-Formula-October-5-2026/build/paper.tex`](../../../preprints/A-Pivotal-Amplitude-for-Voronoi-Percolation-from-Cardys-Formula-October-5-2026/build/paper.tex) | 62 | manuscript 2 of 3 (pivotal amplitude); title [S4:38], date [S4:40], abstract [S4:43–49] |
 | S5 | [`preprints/Cardys-formula-for-critical-Poisson-Voronoi-percolation-September-23-2026/build/paper.tex`](../../../preprints/Cardys-formula-for-critical-Poisson-Voronoi-percolation-September-23-2026/build/paper.tex) | 73 | manuscript 3 of 3 (Cardy's formula); title [S5:50], date [S5:52], abstract [S5:55–58] |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=224`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=224`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

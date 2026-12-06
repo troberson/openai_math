@@ -162,8 +162,8 @@ target the release set itself.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 168 at [S1:3956] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{168} at [S2:417] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 168 at [S1:3956] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{168} at [S2:417] |
 | S3 | [`preprints/Combinatorial-Invariance-of-Kazhdan-Lusztig-Polynomials-September-24-2026/build/paper.tex`](../../../preprints/Combinatorial-Invariance-of-Kazhdan-Lusztig-Polynomials-September-24-2026/build/paper.tex) | 62 | the single manuscript root; title [S3:45], date [S3:47], abstract [S3:51–53] |
 | S4 | [`lean/docs/168.md`](../../../lean/docs/168.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/KLInvariance.lean`](../../../lean/ComparatorChallenges/KLInvariance.lean) | 99 | comparator stub: the `combinatorial_invariance` theorem [S5:88–94] and the `sorry` [S5:95] |

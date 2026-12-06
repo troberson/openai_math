@@ -185,8 +185,8 @@ no verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 095 at [S1:2336] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{095} at [S2:266] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 095 at [S1:2336] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{095} at [S2:266] |
 | S3 | [`preprints/Hyperbolicity-Cones-Without-Semidefinite-Lifts-October-5-2026/build/source/main.tex`](../../../preprints/Hyperbolicity-Cones-Without-Semidefinite-Lifts-October-5-2026/build/source/main.tex) | 55 | headline manuscript root; title [S3:34], date [S3:36], abstract [S3:40–44] |
 | S4 | [`preprints/A-Nonspectrahedral-Hyperbolicity-Cone-September-24-2026/build/main.tex`](../../../preprints/A-Nonspectrahedral-Hyperbolicity-Cone-September-24-2026/build/main.tex) | 52 | companion manuscript root; title [S4:29], date [S4:31], abstract [S4:35–38] |
 | S5 | [`preprints/An-Exact-Semidefinite-Lift-of-a-Nonspectrahedral-Hyperbolicity-Cone-October-5-2026/build/main.tex`](../../../preprints/An-Exact-Semidefinite-Lift-of-a-Nonspectrahedral-Hyperbolicity-Cone-October-5-2026/build/main.tex) | 43 | companion manuscript root; title [S5:22], date [S5:24], abstract [S5:28–35] |

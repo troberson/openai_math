@@ -170,11 +170,11 @@ Kaplansky's quasitrace conjecture.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7343] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 294 at [S2:682] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7343] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 294 at [S2:682] |
 | S3 | [`preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/paper.tex`](../../../preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/paper.tex) | 53 | manuscript (root); title [S3:40], date [S3:42] |
 | S4 | [`preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/01-introduction.tex`](../../../preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/build/01-introduction.tex) | 222 | abstract [S4:1–8] |
 | S5 | [`lean/docs/294.md`](../../../lean/docs/294.md) | 18 | scope note — Scope at [S5:9, S5:11] and comparator links at [S5:17–18] |
 | S6 | [`lean/ComparatorChallenges/KaplanskyQuasitrace.lean`](../../../lean/ComparatorChallenges/KaplanskyQuasitrace.lean) | 55 | comparator stub (formalized target) — 55 lines, 1 `sorry` |
 | S7 | [`lean/ComparatorChallenges/KaplanskyStableFiniteness.lean`](../../../lean/ComparatorChallenges/KaplanskyStableFiniteness.lean) | 247 | comparator stub — 247 lines, 1 `sorry` |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=294`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=294`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -155,7 +155,7 @@ note exist for this family.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 069 at line 1765) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 069 at line 1765) |
 | S2 | [`preprints/Global-quantum-geometric-Langlands-at-irrational-level-October-4-2026/build/main.tex`](../../../preprints/Global-quantum-geometric-Langlands-at-irrational-level-October-4-2026/build/main.tex) | 35 | Manuscript: abstract, section inputs |
 | S3 | [`preprints/Global-quantum-geometric-Langlands-at-irrational-level-October-4-2026/build/sections/01-introduction.tex`](../../../preprints/Global-quantum-geometric-Langlands-at-irrational-level-October-4-2026/build/sections/01-introduction.tex) | 189 | Manuscript: headline theorem (unramified quantum geometric Langlands equivalence) |
-| S4 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 069 at line 212) |
+| S4 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 069 at line 212) |

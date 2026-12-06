@@ -165,7 +165,7 @@ PDF. No `.bib` file, no `verification/` bundle, no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 028 at line 682) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 028 at line 682) |
 | S2 | [`preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/build/main.tex`](../../../preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/build/main.tex) | 187 | Main file: abstract, main theorem, section inputs |
 | S3 | [`preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/build/coverage-transfer.tex`](../../../preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/build/coverage-transfer.tex) | 273 | One-step coverage transfer theorem |
 | S4 | [`lean/docs/028.md`](../../../lean/docs/028.md) | 15 | Scope note |
@@ -173,7 +173,7 @@ PDF. No `.bib` file, no `verification/` bundle, no reasoning trace.
 | S6 | [`lean/OAI/NumberTheory/GaussianMoat/Main.lean`](../../../lean/OAI/NumberTheory/GaussianMoat/Main.lean) | 107 | Proved version in the Lean tree (fullMain, 0 sorry) |
 | S7 | [`preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/build/references.tex`](../../../preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/build/references.tex) | 89 | Bibliography (inline thebibliography, no .bib) |
 | S8 | [`preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/paper.pdf`](../../../preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/paper.pdf) | 14061 | Compiled manuscript |
-| S9 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 028 at line 132) |
+| S9 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 028 at line 132) |
 
 ## Bibliography
 

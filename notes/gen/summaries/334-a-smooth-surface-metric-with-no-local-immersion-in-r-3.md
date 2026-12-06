@@ -155,7 +155,7 @@ The formalization is one declaration. The scope note states what it covers
 
 > The local isometric-immersion problem asks whether every smooth surface metric can be realized locally in Euclidean three-space. The formalized counterexample is a smooth positive-definite metric on $`(-1,1)^2`$ for which no neighborhood of the origin admits a smooth isometric immersion into $`\mathbb R^3`$. The obstruction applies to every smooth candidate map on every such neighborhood. [S11:9]
 
-The release's index names the paper and the one result [S12:172–175] [S12:1325–1327]:
+The release's index names the paper and the one result [S12:172–175] [S12:1325–1326]:
 
 > - comparator_config: ComparatorChallenges/IsometricImmersion.json
 >   declaration: OAI.SmoothLocal.Geometry.exists_local_metric_without_local_immersion
@@ -244,7 +244,7 @@ The second consequence is about what smooth data determine. The constructed metr
 
 The third is what the result does not settle. The construction uses both signs of curvature, so the sign-restricted problems ($`K\ge0`$ and $`K\le0`$) remain open, as the manuscript states [S5:115–118]. The manuscript also declines to use the 2002 preprint's stronger assertion, so the $`K\le0`$ smooth case is not resolved by this paper [S5:130–131].
 
-Inside the release, the formalization is one declaration, `OAI.SmoothLocal.Geometry.exists_local_metric_without_local_immersion`, over one file [S12:1325–1327] [S15:49–61]. The comparator challenge for the family is a stub with one `sorry` [S14:46–56], and the release's review status for the formalization is `unchecked`. The scope note describes the formalized counterexample as the metric and the obstruction over every neighborhood of the origin [S11:9]; the Darboux lemma, the cap estimate, the Baire argument, the boundary-saddle lemma, and the accumulation construction are not formalized, and the scope note names no exclusion. The manuscript ships no verification bundle, no reasoning trace, and no second manuscript [S16:330].
+Inside the release, the formalization is one declaration, `OAI.SmoothLocal.Geometry.exists_local_metric_without_local_immersion`, over one file [S12:1325–1326] [S15:49–61]. The comparator challenge for the family is a stub with one `sorry` [S14:46–56], and the release's review status for the formalization is `unchecked`. The scope note describes the formalized counterexample as the metric and the obstruction over every neighborhood of the origin [S11:9]; the Darboux lemma, the cap estimate, the Baire argument, the boundary-saddle lemma, and the accumulation construction are not formalized, and the scope note names no exclusion. The manuscript ships no verification bundle, no reasoning trace, and no second manuscript [S16:330].
 
 What has not been checked: no Lean or comparator run was performed, so nothing here proves the formalized declaration elaborates, and the carrier under `lean/OAI/Geometry/IsometricImmersion/` was not read beyond `Main.lean`; the manuscript's four section files were read at the statement level, not line by line across all 1,284 lines, so a proof step inside `caps.tex`, `pulse.tex`, or `assembly.tex` can be mis-stated here; the manuscript's own NY2002 discrepancy is recorded as unresolved by the manuscript and is not adjudicated; the prior paragraph is a training-data recollection, not a literature check; the page covers one family, and 19 differential-geometry families in bead `math-ckd.4`'s group have no page.
 
@@ -266,8 +266,8 @@ The preprint states 11 theorem environments; the tree carries 254× as many (sou
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb, manuscript link, manuscript abstract |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | Family 334's `\resultentry`, at line 766 |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb, manuscript link, manuscript abstract |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | Family 334's `\resultentry`, at line 766 |
 | S3 | [`preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/README.md`](../../../preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/README.md) | 17 | Manuscript README and bibtex key |
 | S4 | [`preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/paper.pdf`](../../../preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/paper.pdf) | 12181 | Manuscript PDF |
 | S5 | [`preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/build/main.tex`](../../../preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/build/main.tex) | 228 | Abstract, Theorem A, introduction, conventions, include list |
@@ -277,11 +277,11 @@ The preprint states 11 theorem environments; the tree carries 254× as many (sou
 | S9 | [`preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/build/sections/assembly.tex`](../../../preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/build/sections/assembly.tex) | 289 | Disk accumulation, boundary-saddle lemma, Taylor-jet corollary |
 | S10 | [`preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/build/references.bib`](../../../preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/build/references.bib) | 195 | Bibliography |
 | S11 | [`lean/docs/334.md`](../../../lean/docs/334.md) | 15 | Scope note |
-| S12 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | Release index of papers and results |
+| S12 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | Release index of papers and results |
 | S13 | [`lean/ComparatorChallenges/IsometricImmersion.json`](../../../lean/ComparatorChallenges/IsometricImmersion.json) | 14 | Comparator configuration |
 | S14 | [`lean/ComparatorChallenges/IsometricImmersion.lean`](../../../lean/ComparatorChallenges/IsometricImmersion.lean) | 62 | Comparator challenge stub |
 | S15 | [`lean/OAI/Geometry/IsometricImmersion/Main.lean`](../../../lean/OAI/Geometry/IsometricImmersion/Main.lean) | 67 | Formalized declaration |
-| S16 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | Reading ledger row for family 334 |
+| S16 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | Reading ledger row for family 334 |
 
 ## Bibliography
 

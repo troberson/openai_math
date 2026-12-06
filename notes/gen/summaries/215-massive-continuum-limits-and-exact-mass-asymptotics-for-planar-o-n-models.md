@@ -253,8 +253,8 @@ The preprint states 185 theorem environments; the tree carries 4× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 215 at [S1:4959] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{215} at [S2:515] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 215 at [S1:4959] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{215} at [S2:515] |
 | S3 | [`preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/build/main.tex`](../../../preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/build/main.tex) | 81 | manuscript 1 of 5; title [S3:43], date [S3:45], abstract [S3:49–57] |
 | S4 | [`preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026/build/main.tex`](../../../preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026/build/main.tex) | 28 | manuscript 2 of 5; title [S4:4], date [S4:6], abstract [S4:10–14] |
 | S5 | [`preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/build/main.tex`](../../../preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/build/main.tex) | 81 | manuscript 3 of 5; title [S5:54], date [S5:56], abstract [S5:60–67] |

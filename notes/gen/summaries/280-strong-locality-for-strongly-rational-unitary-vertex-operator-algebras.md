@@ -156,9 +156,9 @@ states it is proved in the strongly rational case.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7020] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 280 at [S2:651] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7020] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 280 at [S2:651] |
 | S3 | [`preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/build/main.tex`](../../../preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/build/main.tex) | 150 | manuscript (single); title [S3:40–41], date [S3:42], abstract [S3:45–47] |
 | S4 | [`lean/docs/280.md`](../../../lean/docs/280.md) | 17 | scope note — links the manuscript [S4:5], the formalized first construction step at [S4:9], the explicit exclusion of complete rationality, unitarizability, the braided equivalence and the local-extension classification at [S4:11], and its comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/VertexAlgebraNet.lean`](../../../lean/ComparatorChallenges/VertexAlgebraNet.lean) | 830 | comparator stub — `theorem main` at [S5:822] with its `sorry` at [S5:826] (unregistered) |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=280`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=280`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

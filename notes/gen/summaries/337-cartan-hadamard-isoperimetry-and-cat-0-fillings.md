@@ -180,11 +180,11 @@ even at tier T2.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8224] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 337 at [S2:774] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8224] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 337 at [S2:774] |
 | S3 | [`preprints/Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026/build/main.tex`](../../../preprints/Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026/build/main.tex) | 98 | the `\documentclass` root (manuscript 1, isoperimetry) — title [S3:68–69], date [S3:71], abstract [S3:75–84] |
 | S4 | [`preprints/Sharp-integral-fillings-in-CAT(0)-spaces-September-23-2026/build/main.tex`](<../../../preprints/Sharp-integral-fillings-in-CAT(0)-spaces-September-23-2026/build/main.tex>) | 33 | the `\documentclass` root (manuscript 2, fillings) — title [S4:4], date [S4:6], abstract [S4:10–17] |
 | S5 | [`lean/docs/337.md`](../../../lean/docs/337.md) | 18 | scope note — Scope at [S5:9] and [S5:11], comparator links at [S5:15–18] |
 | S6 | [`lean/ComparatorChallenges/FillingCoefficient.lean`](../../../lean/ComparatorChallenges/FillingCoefficient.lean) | 130 | comparator stub 1 (optimal coefficient) — 130 lines, 1 `sorry` |
 | S7 | [`lean/ComparatorChallenges/SharpCAT0Filling.lean`](../../../lean/ComparatorChallenges/SharpCAT0Filling.lean) | 146 | comparator stub 2 (sharp filling in CAT(0)) — 146 lines, 1 `sorry` |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=337`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=337`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

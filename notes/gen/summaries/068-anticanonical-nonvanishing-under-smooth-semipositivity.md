@@ -221,7 +221,7 @@ this family.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 068 at line 1695) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 068 at line 1695) |
 | S2 | [`preprints/Anticanonical-nonvanishing-from-smooth-semipositivity-September-26-2026/build/source/main.tex`](../../../preprints/Anticanonical-nonvanishing-from-smooth-semipositivity-September-26-2026/build/source/main.tex) | 42 | Manuscript 1: abstract, section inputs (headline nonvanishing) |
 | S3 | [`preprints/Invariant-anticanonical-indices-and-conversion-of-twisted-differentials-September-26-2026/build/source/main.tex`](../../../preprints/Invariant-anticanonical-indices-and-conversion-of-twisted-differentials-September-26-2026/build/source/main.tex) | 72 | Manuscript 2: abstract, section inputs (invariant anticanonical indices) |
 | S4 | [`preprints/Bounded-anticanonical-metrics-on-klt-pairs-and-torus-quotients-September-26-2026/build/source/main.tex`](../../../preprints/Bounded-anticanonical-metrics-on-klt-pairs-and-torus-quotients-September-26-2026/build/source/main.tex) | 49 | Manuscript 3: abstract, section inputs (bounded anticanonical metrics on klt pairs) |
@@ -230,4 +230,4 @@ this family.
 | S7 | [`preprints/Integrable-metrics-and-effectivity-with-controlled-boundary-September-26-2026/build/source/main.tex`](../../../preprints/Integrable-metrics-and-effectivity-with-controlled-boundary-September-26-2026/build/source/main.tex) | 58 | Manuscript 6: abstract, section inputs (integrable metrics and effectivity) |
 | S8 | [`preprints/Exact-orders-and-invariant-anticanonical-linear-systems-September-26-2026/build/source/main.tex`](../../../preprints/Exact-orders-and-invariant-anticanonical-linear-systems-September-26-2026/build/source/main.tex) | 58 | Manuscript 7: abstract, section inputs (exact orders and invariant anticanonical systems) |
 | S9 | [`preprints/Anticanonical-nonvanishing-from-smooth-semipositivity-September-26-2026/build/source/sections/introduction.tex`](../../../preprints/Anticanonical-nonvanishing-from-smooth-semipositivity-September-26-2026/build/source/sections/introduction.tex) | 225 | Manuscript 1: headline theorem (anticanonical nonvanishing) |
-| S10 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 068 at line 210) |
+| S10 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 068 at line 210) |

@@ -165,8 +165,8 @@ reasoning trace. The shape flags are empty, and `resolves_named=0`.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5847] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 238 at [S2:561] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5847] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 238 at [S2:561] |
 | S3 | [`preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/build/main.tex`](../../../preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/build/main.tex) | 601 | manuscript 1 of 12 (optimal-order mixing; the main paper); title [S3:22], date [S3:24], abstract [S3:27–29] |
 | S4 | [`lean/docs/238.md`](../../../lean/docs/238.md) | 64 | scope note — the formalization's Scope at [S4:18–61] and its thirteen comparator links at [S4:62–64] |
 | S5 | [`lean/ComparatorChallenges/ThorpRouting.lean`](../../../lean/ComparatorChallenges/ThorpRouting.lean) | 2579 | comparator stub — the nine routing estimates target with its `sorry` |
@@ -177,5 +177,5 @@ reasoning trace. The shape flags are empty, and `resolves_named=0`.
 | S10 | [`lean/OAI/Probability/ThorpCompatibility/Main.lean`](../../../lean/OAI/Probability/ThorpCompatibility/Main.lean) | 132 | the formalized file — `weightedCompatibility_main` proved |
 | S11 | [`lean/OAI/Probability/BinarySweep/Main.lean`](../../../lean/OAI/Probability/BinarySweep/Main.lean) | 17 | the formalized file — `binary_sweep_contraction_and_mixing` proved |
 | S12 | [`lean/OAI/Probability/CoordinateSweeps/Main.lean`](../../../lean/OAI/Probability/CoordinateSweeps/Main.lean) | 464 | the formalized file — `conditional_main` proved |
-| S13 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the four `main_results` entries, at [S13:1735–1741] and the BinarySweep / CoordinateSweeps blocks |
-| S14 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=238`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S13 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the four `main_results` entries, at [S13:1736–1741] and the BinarySweep / CoordinateSweeps blocks |
+| S14 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=238`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

@@ -186,8 +186,8 @@ The preprint states 45 theorem environments; the tree carries 1× as many (sourc
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 158 at [S1:3777] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{158} at [S2:399] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 158 at [S1:3777] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{158} at [S2:399] |
 | S3 | [`preprints/The-Euclidean-plane-is-not-five-colorable-September-23-2026/build/main.tex`](../../../preprints/The-Euclidean-plane-is-not-five-colorable-September-23-2026/build/main.tex) | 27 | the single manuscript root; title [S3:3], date [S3:5], abstract [S3:9–11] |
 | S4 | [`lean/docs/158.md`](../../../lean/docs/158.md) | 16 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15–16] |
 | S5 | [`lean/ComparatorChallenges/EuclideanFiveColor.lean`](../../../lean/ComparatorChallenges/EuclideanFiveColor.lean) | 15 | comparator stub (five): the `no_proper_five_coloring` theorem [S5:10] and the `sorry` [S5:11] |

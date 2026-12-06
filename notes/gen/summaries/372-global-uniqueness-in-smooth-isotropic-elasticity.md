@@ -10,7 +10,7 @@
 
 > **372. Global uniqueness in smooth isotropic elasticity.** Proves that full static boundary displacement-to-traction data determine both smooth real Lamé moduli on every bounded connected smooth domain in ℝ3, provided *μ* > 0 and $`3\lambda+2\mu\gt 0`$ on the closure. Neither analyticity, proximity to constant coefficients nor prior knowledge near the boundary is required. ([Lean](../../../lean/docs/372.md))
 
-[S2:848] carries the `\resultentry` with a single manuscript [S3].
+[S2:849] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The formalization proves global uniqueness in the three-dimensional static isotropic elasticity inverse problem. On a bounded connected smooth domain, let two pairs of smooth real Lamé moduli satisfy $`\mu>0`$ and $`3\lambda+2\mu>0`$ on the closure. If their full displacement-to-traction maps agree, then both Lamé moduli agree throughout the domain. The selected statement is uniqueness; it does not supply a reconstruction algorithm. [S4:9]
@@ -156,9 +156,9 @@ Lean surface.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8986] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 372 at [S2:848] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8986] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 372 at [S2:849] |
 | S3 | [`preprints/Global-Uniqueness-for-the-Smooth-Isotropic-Elasticity-Inverse-Problem-September-24-2026/build/main.tex`](../../../preprints/Global-Uniqueness-for-the-Smooth-Isotropic-Elasticity-Inverse-Problem-September-24-2026/build/main.tex) | 63 | the `\documentclass` root — 63 lines, title [S3:38], date [S3:40], abstract [S3:45–47], 6 `input` files [S3:51–56] |
 | S4 | [`lean/docs/372.md`](../../../lean/docs/372.md) | 15 | scope note — names the single manuscript [S4:5]; Scope at [S4:9], comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/ElasticityUniqueness.lean`](../../../lean/ComparatorChallenges/ElasticityUniqueness.lean) | 110 | comparator stub — 110 lines, `def MainClaim` [S5:96], `theorem global_uniqueness` [S5:103], `sorry` [S5:104] |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=372`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=372`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

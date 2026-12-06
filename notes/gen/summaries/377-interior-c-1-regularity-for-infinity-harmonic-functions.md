@@ -6,7 +6,7 @@
 
 ## Original CONTENTS.md summary
 
-The release's blurb [S1:9138] and the catalog abstract [S2:859] state
+The release's blurb [S1:9138] and the catalog abstract [S2:860] state
 the family's claim: a **uniform interior** estimate for bounded
 infinity-harmonic functions in every dimension at least three. For some
 positive exponent depending only on the dimension, the gradient's
@@ -168,7 +168,7 @@ files [S3:61–68] plus a bibliography [S3:69]: `01-introduction`,
 `02-flatness`, `03-reduction`, `04-limiting-tools`,
 `05-envelope-contact`, `06-discrete-propagation`,
 `07-contact-localization`, `08-rigidity`. The manuscript's abstract is
-in the root, so the PDF link at the directory root [S2:859] is the
+in the root, so the PDF link at the directory root [S2:860] is the
 typeset document. **No verification bundles** (T0) [S1, S2].
 
 ## Coverage
@@ -190,7 +190,7 @@ section files, and a thebibliography — and no non-LaTeX evidence.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:9138] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 377 at [S2:859], single manuscript |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:9138] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 377 at [S2:860], single manuscript |
 | S3 | [`preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/build/manuscript/main.tex`](../../../preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/build/manuscript/main.tex) | 71 | `\documentclass` root — 71 lines, title [S3:40], date [S3:43], abstract [S3:48–57], 8 `input` section files [S3:61–68], bibliography [S3:69] |
 | S4 | [`preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/build/manuscript/sections/01-introduction.tex`](../../../preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/build/manuscript/sections/01-introduction.tex) | 240 | introduction — the infinity Laplacian, the main theorem [S4:29–39], the interior $C^1$ corollary [S4:44–48], context and methods [S4:71–115], proof strategy [S4:117–232] |

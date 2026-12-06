@@ -10,7 +10,7 @@
 
 > **370. The Lane–Emden and Hénon–Lane–Emden conjectures.** Resolves the subcritical Lane–Emden conjecture and its weighted Hénon extension. For *n* ≥ 2, $`p,q\gt 0`$ and real *A*, *B*, the system $`-\Delta u=|x|^A v^p`$, $`-\Delta v=|x|^B u^q`$ has no positive entire solution when $`(n+A)/(p+1)+(n+B)/(q+1)\gt n-2`$, with solutions continuous at the origin and classical elsewhere. No symmetry or growth assumption is needed. Known radial existence gives the exact existence criterion for *n* ≥ 3 and $`A,B\gt -2`$. ([Lean](../../../lean/docs/370.md))
 
-[S2:843] carries the `\resultentry` with a single manuscript [S3].
+[S2:845] carries the `\resultentry` with a single manuscript [S3].
 The scope note states the formalized result:
 
 > The formalized result proves nonexistence of positive entire solutions to the subcritical Hénon–Lane–Emden system. For $`n\ge2`$, $`p,q>0`$, and real $`A,B`$ with $`(n+A)/(p+1)+(n+B)/(q+1)>n-2`$, there are no positive functions, continuous everywhere and $`C^2`$ off the origin, satisfying $`-\Delta u=|x|^A v^p`$ and $`-\Delta v=|x|^B u^q`$ away from the origin. It includes the globally $`C^2`$ unweighted case for $`n\ge3`$. The critical equality case is not included. [S4:9]
@@ -67,7 +67,7 @@ statement as the abstract [S3:71–81]. The comparator stub
 `HenonEmden.lean` (31 lines) carries the solution/subcritical
 machinery (`IsSolution`, `Subcritical` [S6:21]) and states
 `theorem main_nonexistence` [S6:24] with the `sorry` at [S6:27]
-(1 in this stub). The `main_results` entry [S5:1311–1313] resolves
+(1 in this stub). The `main_results` entry [S5:1312–1313] resolves
 the declaration `OAI.HenonLaneEmden.main_nonexistence` to
 `lean/OAI/Analysis/HenonEmden/Main.lean` [S7] (45 lines), entry of a
 96-file OAI tree carrying 0 `sorry`. The proved theorem
@@ -157,7 +157,7 @@ Hénon–Lane–Emden conjectures, with `resolves_named=1` for the named
 "conjectures" in the title. No counterexample. The family has no
 verification bundle and no trace. Note `paps_form=1`: the single
 manuscript appears in `formalization.yaml`'s `sources:` list, and the
-`main_results` entry [S5:1311–1313] resolves the declaration to the
+`main_results` entry [S5:1312–1313] resolves the declaration to the
 proved OAI tree [S7] — the full T3 surface is present and the
 formalized statement is the manuscript's own theorem.
 
@@ -165,11 +165,11 @@ formalized statement is the manuscript's own theorem.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8954] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 370 at [S2:843] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8954] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 370 at [S2:845] |
 | S3 | [`preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/build/main.tex`](../../../preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/build/main.tex) | 91 | the `\documentclass` root — 91 lines, theorem envs + macros [S3:40–50], title [S3:66], date [S3:68], abstract [S3:71–81], 6 `input` files [S3:83–88] |
 | S4 | [`lean/docs/370.md`](../../../lean/docs/370.md) | 15 | scope note — names the single manuscript [S4:5]; Scope at [S4:9], comparator link at [S4:15] |
-| S5 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry — [S5:1311–1313] |
+| S5 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry — [S5:1312–1313] |
 | S6 | [`lean/ComparatorChallenges/HenonEmden.lean`](../../../lean/ComparatorChallenges/HenonEmden.lean) | 31 | comparator stub — 31 lines, `def Subcritical` [S6:21], `theorem main_nonexistence` [S6:24], `sorry` [S6:27] |
 | S7 | [`lean/OAI/Analysis/HenonEmden/Main.lean`](../../../lean/OAI/Analysis/HenonEmden/Main.lean) | 45 | proved OAI declaration — 45 lines, 0 `sorry`; `theorem main_nonexistence` [S7:9–17], `theorem lane_emden_nonexistence` [S7:19–39]; 96 files under the tree |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=370`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=370`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

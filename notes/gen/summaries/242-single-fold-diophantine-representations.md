@@ -93,7 +93,7 @@ note [S4:9–11] states the target: every recursively enumerable set has a
 polynomial with exactly one witness for members and none for nonmembers.
 The undecidability consequence is **not** formalized [S4:11].
 
-The `main_results` entry [S7:1643–1645] names `OAI.SingleFold.main` in
+The `main_results` entry [S7:1644–1645] names `OAI.SingleFold.main` in
 `lean/OAI/NumberTheory/SingleFold/Main.lean`. In the source, the theorem
 `recursively_enumerable_sf` [S6:8] is stated and the `main` declaration
 [S6:21] closes with it. `grep` finds **zero** `sorry` in the whole
@@ -136,11 +136,11 @@ the single-fold conjecture with "proves".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6030] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 242 at [S2:571] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6030] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 242 at [S2:571] |
 | S3 | [`preprints/Single-fold-Diophantine-representations-September-24-2026/build/main.tex`](../../../preprints/Single-fold-Diophantine-representations-September-24-2026/build/main.tex) | 293 | manuscript 1 of 1; title [S3:28], date [S3:30], abstract [S3:33–38] |
 | S4 | [`lean/docs/242.md`](../../../lean/docs/242.md) | 17 | scope note — the formalization's Scope at [S4:9–11] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/SingleFold.lean`](../../../lean/ComparatorChallenges/SingleFold.lean) | 29 | comparator stub — the single-fold target with its `sorry` |
 | S6 | [`lean/OAI/NumberTheory/SingleFold/Main.lean`](../../../lean/OAI/NumberTheory/SingleFold/Main.lean) | 28 | the formalized file — `recursively_enumerable_sf` at [S6:8], `main` at [S6:21] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.SingleFold.main`, at [S7:1643–1645] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=242`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.SingleFold.main`, at [S7:1644–1645] |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=242`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

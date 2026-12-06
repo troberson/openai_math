@@ -263,8 +263,8 @@ verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 085 at [S1:2104] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry for 085 at [S2:244] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 085 at [S1:2104] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry for 085 at [S2:244] |
 | S3 | [`preprints/An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator-September-26-2026/build/main.tex`](../../../preprints/An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator-September-26-2026/build/main.tex) | 66 | manuscript root; title [S3:41], date [S3:43], abstract [S3:47–53] |
 | S4 | [`preprints/An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator-September-26-2026/build/sections/introduction.tex`](../../../preprints/An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator-September-26-2026/build/sections/introduction.tex) | 307 | introduction; the operator definition [S4:3–7], the Kinnunen and Hajlłasz–Onninen context [S4:8–17], the main theorem [S4:19–29], the Sobolev-setting note [S4:31–38], the signed finite-band proposition [S4:52–61], the earlier endpoint results [S4:75–95] |
 | S5 | [`lean/docs/085.md`](../../../lean/docs/085.md) | 18 | the formalization scope note: the endpoint gradient bound and the excluded BV extension |

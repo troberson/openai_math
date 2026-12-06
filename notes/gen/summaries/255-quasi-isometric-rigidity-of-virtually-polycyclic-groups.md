@@ -131,11 +131,11 @@ Eskin–Fisher–Whyte lattice-recognition conjecture with "resolving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6301] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 255 at [S2:599] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6301] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 255 at [S2:599] |
 | S3 | [`preprints/quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026/build/main.tex`](../../../preprints/quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026/build/main.tex) | 73 | manuscript 1 of 1; title [S3:45], date [S3:47], abstract [S3:51–55] |
 | S4 | [`lean/docs/255.md`](../../../lean/docs/255.md) | 17 | scope note — the formalization's Scope at [S4:9–11] and its one comparator link at [S4:17] |
 | S5 | [`lean/ComparatorChallenges/PolycyclicRecognition.lean`](../../../lean/ComparatorChallenges/PolycyclicRecognition.lean) | 249 | comparator stub — the recognition target with its three `sorry` (group recognition at [S5:209], the height uniform bound at [S5:219], lattice recognition at [S5:236]) |
 | S6 | [`lean/OAI/GroupTheory/PolycyclicRecognition/Recognition.lean`](../../../lean/OAI/GroupTheory/PolycyclicRecognition/Recognition.lean) | 100 | a file in the unregistered `lean/OAI/GroupTheory/PolycyclicRecognition/` tree — 3,090 `.lean` files, all free of `sorry`, no `Main.lean` |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | no `main_results` entry names this family — the yaml carries no `PolycyclicRecognition` reference |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=255`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | no `main_results` entry names this family — the yaml carries no `PolycyclicRecognition` reference |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=255`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

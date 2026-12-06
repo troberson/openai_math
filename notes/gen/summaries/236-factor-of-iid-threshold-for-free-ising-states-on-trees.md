@@ -130,7 +130,7 @@ coding and
 coding-radius
 bounds are excluded.
 
-The `main_results` entry [S7:1259–1260] names
+The `main_results` entry [S7:1260] names
 `OAI.Problem367.free_ising_factor_iff_threshold` in
 `lean/OAI/Probability/FreeIsing/Main.lean`. In the
 source, the theorem is stated and
@@ -230,11 +230,11 @@ with "resolving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5707] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 236 at [S2:557] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5707] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 236 at [S2:557] |
 | S3 | [`preprints/The-sharp-factor-of-IID-threshold-for-the-free-Ising-model-on-regular-trees-September-26-2026/build/main.tex`](../../../preprints/The-sharp-factor-of-IID-threshold-for-the-free-Ising-model-on-regular-trees-September-26-2026/build/main.tex) | 58 | manuscript 1 of 1; title [S3:34], date [S3:36], abstract [S3:39–46] |
 | S4 | [`lean/docs/236.md`](../../../lean/docs/236.md) | 15 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/FreeIsing.lean`](../../../lean/ComparatorChallenges/FreeIsing.lean) | 95 | comparator stub — the factor-of-IID threshold target with its `sorry` at [S5:89] |
 | S6 | [`lean/OAI/Probability/FreeIsing/Main.lean`](../../../lean/OAI/Probability/FreeIsing/Main.lean) | 31 | the formalized file — `free_ising_factor_iff_threshold` proved at [S6:21–25] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming the declaration, at [S7:1259–1260] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=236`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming the declaration, at [S7:1260] |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=236`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

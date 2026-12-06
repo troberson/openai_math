@@ -1,8 +1,8 @@
 # Theoretical computer science
 
-41 families · 74 manuscripts · 33 formalized at source level · 35 scope notes · 68 comparator configs · 1 reasoning traces · 3 verification bundles
+43 families · 83 manuscripts · 42 formalized at source level · 38 scope notes · 79 comparator configs · 1 reasoning traces · 3 verification bundles
 
-Tier: T3 23 · T2 12 · T1 0 · T0 6
+Tier: T3 26 · T2 12 · T1 0 · T0 5
 
 | Family | Title | Tier | Mss | Form. | Scope | Configs | Trace |
 |---|---|---|---|---|---|---|---|
@@ -11,9 +11,9 @@ Tier: T3 23 · T2 12 · T1 0 · T0 6
 | [104](../theoretical-computer-science/104-quasipolynomial-algorithms-for-mean-payoff-stochastic-and-parity-games.md) | Quasipolynomial algorithms for mean-payoff, stochastic and parity games | T3 | 4 | 1 | yes | 2 | — |
 | [105](../theoretical-computer-science/105-2-to-1-games-conjecture-with-perfect-completeness.md) | The 2-to-1 Games Conjecture with perfect completeness | T3 | 1 | 1 | yes | 1 | — |
 | [106](../theoretical-computer-science/106-hardness-of-coloring-three-colorable-graphs.md) | Hardness of coloring three-colorable graphs | T3 | 1 | 1 | yes | 1 | — |
-| [107](../theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md) | Matrix multiplication with exponent at most $9/4$ | T3 | 3 | 3 | yes | 2 | — |
+| [107](../theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md) | Matrix multiplication with exponent at most $9/4$ | T3 | 3 | 3 | yes | 1 | — |
 | [108](../theoretical-computer-science/108-a-cubic-permanent-determinant-lower-bound.md) | A cubic permanent--determinant lower bound | T2 | 1 | 0 | yes | 2 | — |
-| [109](../theoretical-computer-science/109-integer-multiplication-below-n-n.md) | Integer multiplication below $n\log n$ | T0 | 1 | 0 | — | 0 | — |
+| [109](../theoretical-computer-science/109-integer-multiplication-below-n-n.md) | Integer multiplication below $n\log n$ | T3 | 1 | 0 | yes | 2 | — |
 | [110](../theoretical-computer-science/110-optimal-order-randomized-k-server-on-arbitrary-metrics.md) | Optimal-order randomized $k$-server on arbitrary metrics | T2 | 2 | 0 | yes | 2 | — |
 | [111](../theoretical-computer-science/111-one-sample-matroid-prophet-inequalities-against-an-almighty-adversary.md) | One-sample matroid prophet inequalities against an almighty adversary | T2 | 1 | 0 | yes | 2 | — |
 | [112](../theoretical-computer-science/112-beyond-the-square-root-exponent-for-depth-three-circuits.md) | Beyond the square-root exponent for depth-three circuits | T3 | 1 | 1 | yes | 1 | — |
@@ -47,4 +47,6 @@ Tier: T3 23 · T2 12 · T1 0 · T0 6
 | [141](../theoretical-computer-science/141-existential-theory-of-the-reals-and-existential-universal-sentences-in-the-counting-hierarchy.md) | The existential theory of the reals and existential--universal sentences in the counting hierarchy | T0 | 1 | 0 | — | 0 | — |
 | [142](../theoretical-computer-science/142-deterministic-polynomial-factorization-over-prime-fields.md) | Deterministic polynomial factorization over prime fields | T0 | 1 | 0 | — | 0 | — |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | T3 | 1 | 1 | yes | 1 | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | T3 | 7 | 7 | yes | 8 | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | T3 | 2 | 2 | yes | 2 | — |
 

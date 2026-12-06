@@ -183,8 +183,8 @@ family ships no verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 096 at [S1:2370] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{096} at [S2:268] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 096 at [S1:2370] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{096} at [S2:268] |
 | S3 | [`preprints/The-Gaussian-Propeller-Bound-in-Every-Dimension-September-24-2026/build/main.tex`](../../../preprints/The-Gaussian-Propeller-Bound-in-Every-Dimension-September-24-2026/build/main.tex) | 300 | the single manuscript; title [S3:31], date [S3:33], abstract [S3:37–42], the conjecture's origin in Khot–Naor [S3:62–70], the Heilman–Jagannath–Naor input [S3:72–79], and the main theorem [S3:81–92] |
 | S4 | [`lean/docs/096.md`](../../../lean/docs/096.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/GaussianPropeller.lean`](../../../lean/ComparatorChallenges/GaussianPropeller.lean) | 43 | comparator stub: the `AllPartitions` def [S5:32–36], the `all_partitions` theorem [S5:38], and the `sorry` [S5:39] |

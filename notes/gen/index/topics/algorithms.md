@@ -1,6 +1,6 @@
 # Topic: algorithms
 
-25 families · pattern `algorithm\b|polynomial-time algorithm|almost-linear-time|near-linear-time|randomized algorithm|integer multiplication|exact matching in` · hits by layer: title 2 · abstract 11 · scope 16 · path 0
+27 families · pattern `algorithm\b|polynomial-time algorithm|almost-linear-time|near-linear-time|randomized algorithm|integer multiplication|exact matching in` · hits by layer: title 2 · abstract 13 · scope 18 · path 0
 
 A family is listed when the pattern hits its title, its abstract, its scope note, or the Lean file paths reached from its comparator configs. The match is a keyword floor, not a judgement: read the family page before treating a listing as a claim about what the result is about.
 
@@ -11,7 +11,7 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [097](../convex-and-metric-geometry/097-euclidean-steinitz-bergstrom-conjecture.md) | The Euclidean Steinitz--Bergström conjecture | — | — | yes | — |
 | [102](../theoretical-computer-science/102-unique-games-conjecture-and-optimal-approximation-thresholds.md) | The Unique Games Conjecture and optimal approximation thresholds | — | — | yes | — |
 | [104](../theoretical-computer-science/104-quasipolynomial-algorithms-for-mean-payoff-stochastic-and-parity-games.md) | Quasipolynomial algorithms for mean-payoff, stochastic and parity games | — | — | yes | — |
-| [109](../theoretical-computer-science/109-integer-multiplication-below-n-n.md) | Integer multiplication below $n\log n$ | yes | — | — | — |
+| [109](../theoretical-computer-science/109-integer-multiplication-below-n-n.md) | Integer multiplication below $n\log n$ | yes | — | yes | — |
 | [110](../theoretical-computer-science/110-optimal-order-randomized-k-server-on-arbitrary-metrics.md) | Optimal-order randomized $k$-server on arbitrary metrics | — | — | yes | — |
 | [112](../theoretical-computer-science/112-beyond-the-square-root-exponent-for-depth-three-circuits.md) | Beyond the square-root exponent for depth-three circuits | — | — | yes | — |
 | [113](../theoretical-computer-science/113-approximate-counting-and-the-perfect-matching-entropy-conjecture.md) | Approximate counting and the perfect-matching entropy conjecture | — | — | yes | — |
@@ -31,4 +31,6 @@ A family is listed when the pattern hits its title, its abstract, its scope note
 | [206](../algebra/206-finite-lattice-representation-counterexamples-and-undecidability.md) | Finite lattice representation: counterexamples and undecidability | — | yes | — | — |
 | [372](../partial-differential-equations/372-global-uniqueness-in-smooth-isotropic-elasticity.md) | Global uniqueness in smooth isotropic elasticity | — | — | yes | — |
 | [378](../theoretical-computer-science/378-disproof-of-the-exponential-time-hypothesis.md) | Disproof of the Exponential Time Hypothesis | — | yes | — | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | yes | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | yes | — | — |
 

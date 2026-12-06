@@ -202,11 +202,11 @@ coverage document in the manuscript directories.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7781] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 318 at [S2:732] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7781] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 318 at [S2:732] |
 | S3 | [`preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/build/paper.tex`](../../../preprints/Filtered-chromatic-splitting-at-generic-primes-September-25-2026/build/paper.tex) | 30 | manuscript 1 (filtered splitting); title [S3:3], date [S3:5], abstract [S3:8–13] |
 | S4 | [`preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/build/paper.tex`](../../../preprints/The-height-three-chromatic-overlap-an-explicit-filtration-and-its-attachments-September-27-2026/build/paper.tex) | 35 | manuscript 2 (height-three filtration); title [S4:3], date [S4:5], abstract [S4:9–17] |
 | S5 | [`preprints/A-rational-obstruction-to-strong-chromatic-splitting-at-height-three-September-25-2026/build/main.tex`](../../../preprints/A-rational-obstruction-to-strong-chromatic-splitting-at-height-three-September-25-2026/build/main.tex) | 33 | manuscript 3 (rational obstruction); title [S5:3], date [S5:5], abstract [S5:8–14] |
 | S6 | [`preprints/Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026/build/paper.tex`](../../../preprints/Failure-of-finite-assembly-for-a-chromatic-overlap-at-the-prime-three-September-25-2026/build/paper.tex) | 83 | manuscript 4 (finite-assembly failure); title [S6:47], date [S6:50], abstract [S6:54–61] |
 | S7 | [`preprints/Counterexamples-to-weak-chromatic-splitting-sphere-kernels-and-descent-exponents-September-27-2026/build/main.tex`](../../../preprints/Counterexamples-to-weak-chromatic-splitting-sphere-kernels-and-descent-exponents-September-27-2026/build/main.tex) | 35 | manuscript 5 (weak-splitting counterexamples); title [S7:3], date [S7:5], abstract [S7:9–15] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=318`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=318`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

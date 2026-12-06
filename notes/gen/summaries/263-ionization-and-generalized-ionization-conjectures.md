@@ -199,7 +199,7 @@ $`Z
 first; ground states are inputs to the statement, their existence not
 asserted separately.
 
-The single `main_results` entry [S10:1147–1149] names
+The single `main_results` entry [S10:1148–1149] names
 `OAI.CoulombAtom.generalized_ionization` in
 `lean/OAI/Analysis/CoulombIonization/Main.lean`. In the source, the
 theorem `generalized_ionization` is stated and closed at [S9:46]. `grep`
@@ -250,8 +250,8 @@ generalized ionization conjecture with "proves".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6586] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 263 at [S2:617] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6586] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 263 at [S2:617] |
 | S3 | [`preprints/Generalized-ionization-energies-for-full-Coulomb-atoms-September-24-2026/build/paper.tex`](../../../preprints/Generalized-ionization-energies-for-full-Coulomb-atoms-September-24-2026/build/paper.tex) | 76 | manuscript 1 of 3 (ionization energies, the formalization source); title [S3:46], date [S3:48], abstract [S3:52–56] |
 | S4 | [`preprints/Generalized-outer-electron-radii-of-neutral-Coulomb-atoms-September-24-2026/build/paper.tex`](../../../preprints/Generalized-outer-electron-radii-of-neutral-Coulomb-atoms-September-24-2026/build/paper.tex) | 67 | manuscript 2 of 3 (outer radii); title [S4:45], date [S4:47], abstract [S4:51–55] |
 | S5 | [`preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/build/main.tex`](../../../preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/build/main.tex) | 85 | manuscript 3 of 3 (uniform excess charge, outside the formalization); title [S5:51], date [S5:53], abstract [S5:57–64] |
@@ -259,5 +259,5 @@ generalized ionization conjecture with "proves".
 | S7 | [`lean/ComparatorChallenges/CoulombIonization.lean`](../../../lean/ComparatorChallenges/CoulombIonization.lean) | 99 | comparator stub — `generalized_ionization` at [S7:92] with its `sorry` (registered) |
 | S8 | [`lean/ComparatorChallenges/CoulombRadii.lean`](../../../lean/ComparatorChallenges/CoulombRadii.lean) | 89 | comparator stub — `generalized_outer_radii` at [S8:77] with its `sorry` (unregistered) |
 | S9 | [`lean/OAI/Analysis/CoulombIonization/Main.lean`](../../../lean/OAI/Analysis/CoulombIonization/Main.lean) | 54 | the formalized file — `generalized_ionization` at [S9:46] |
-| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry naming `OAI.CoulombAtom.generalized_ionization`, at [S10:1147–1149] |
-| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=263`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry naming `OAI.CoulombAtom.generalized_ionization`, at [S10:1148–1149] |
+| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=263`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

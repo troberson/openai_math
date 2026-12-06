@@ -156,8 +156,8 @@ blurb names the spin-one Haldane gap conjecture with "Proves".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6756] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 268 at [S2:627] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6756] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 268 at [S2:627] |
 | S3 | [`preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/build/main.tex`](../../../preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/build/main.tex) | 114 | manuscript 1 of 2 (periodic Haldane gap); title [S3:85], date [S3:87], abstract [S3:90–94] |
 | S4 | [`preprints/A-boundary-field-gap-for-the-spin-one-Heisenberg-chain-September-24-2026/build/main.tex`](../../../preprints/A-boundary-field-gap-for-the-spin-one-Heisenberg-chain-September-24-2026/build/main.tex) | 135 | manuscript 2 of 2 (boundary-field gap); title [S4:32], date [S4:34], abstract [S4:41–47] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=268`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=268`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

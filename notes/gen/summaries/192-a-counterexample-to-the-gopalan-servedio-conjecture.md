@@ -173,8 +173,8 @@ Lean proof of `main` exists in the library.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 192 at [S1:4416] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{192} at [S2:465] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 192 at [S1:4416] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{192} at [S2:465] |
 | S3 | [`preprints/Unbounded-Violations-of-the-Square-Root-Degree-Bound-September-26-2026/build/main.tex`](../../../preprints/Unbounded-Violations-of-the-Square-Root-Degree-Bound-September-26-2026/build/main.tex) | 47 | the single manuscript root; title [S3:18], date [S3:20], abstract [S3:26–36] |
 | S4 | [`lean/docs/192.md`](../../../lean/docs/192.md) | 17 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:15] |
 | S5 | [`lean/ComparatorChallenges/SquareRootDegree.lean`](../../../lean/ComparatorChallenges/SquareRootDegree.lean) | 64 | the comparator: the `SignedViolations` definition [S5:46–48], the `AbsoluteRatios` definition [S5:50–53], the `main` theorem [S5:57–58] and the `sorry` [S5:58] |

@@ -192,10 +192,10 @@ the manuscript directory.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7979] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 327 at [S2:752] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7979] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 327 at [S2:752] |
 | S3 | [`preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/build/main.tex`](../../../preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/build/main.tex) | 1020 | manuscript; title [S3:51], date [S3:54], abstract [S3:58–64] |
 | S4 | [`lean/docs/327.md`](../../../lean/docs/327.md) | 15 | scope note — Scope at [S4:9] and the comparator link `MarkovType.lean` |
 | S5 | [`lean/ComparatorChallenges/MarkovType.lean`](../../../lean/ComparatorChallenges/MarkovType.lean) | 79 | comparator stub — 79 lines, 1 `sorry` |
 | S6 | [`lean/OAI/Analysis/MarkovType/Main.lean`](../../../lean/OAI/Analysis/MarkovType/Main.lean) | 43 | proved OAI declaration `OAI.MarkovSuperreflexivity.hasNontrivialMarkovType_iff_hasEquivalentUCNorm` [S6:36] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=327`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=327`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

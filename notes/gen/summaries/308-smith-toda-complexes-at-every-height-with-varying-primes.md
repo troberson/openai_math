@@ -146,8 +146,8 @@ record in the release.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:7612] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 308 at [S2:712] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:7612] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 308 at [S2:712] |
 | S3 | [`preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/build/main.tex`](../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/build/main.tex) | 28 | manuscript 1 (varying primes); title [S3:3], date [S3:5], abstract [S3:8–15] |
 | S4 | [`preprints/A-finite-Smith-Toda-complex-V4-at-the-prime-1009-September-23-2026/build/main.tex`](../../../preprints/A-finite-Smith-Toda-complex-V4-at-the-prime-1009-September-23-2026/build/main.tex) | 27 | manuscript 2 ($V(4)$ at $1009$); title [S4:3], date [S4:5], abstract [S4:8–13] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=308`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=308`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

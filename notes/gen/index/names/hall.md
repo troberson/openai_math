@@ -1,10 +1,10 @@
 # Name: hall
 
-22 families · subject name · 1 carried by a title or a declaration · 20 by prose · 10 by bibliography author
+23 families · subject name · 1 carried by a title or a declaration · 21 by prose · 10 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 119 capitalized occurrences, 82 of them mid-sentence, 19 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 120 capitalized occurrences, 82 of them mid-sentence, 19 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 119 capitalized occurrences, 82 of them mid-sentence, 19 lowercase
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 20 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 21 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 10 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -43,6 +43,7 @@ Prose counts: 119 capitalized occurrences, 82 of them mid-sentence, 19 lowercase
 | [251](../group-theory/251-amenability-unitarizability-and-ulam-stability.md) | Amenability, unitarizability, and Ulam stability | — | — | — | — | yes | yes |
 | [266](../mathematical-physics/266-exactly-three-mutually-unbiased-bases-in-dimension-six.md) | Exactly three mutually unbiased bases in dimension six | — | — | — | — | yes | yes |
 | [269](../mathematical-physics/269-laughlin-gap-and-stability-under-scalar-disorder.md) | The Laughlin gap and stability under scalar disorder | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -66,6 +67,7 @@ Prose counts: 119 capitalized occurrences, 82 of them mid-sentence, 19 lowercase
 | [`The-Deligne-Drinfeld-conjecture-September-23-2026`](../../../../preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/) | [008](../number-theory/008-deligne-drinfeld-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf) |
 | [`The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026`](../../../../preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/) | [044](../algebraic-and-complex-geometry/044-equivariant-cohomological-hikita-conjecture-for-quivers.md) | prose | [main.pdf](../../../../preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/main.pdf) |
 | [`The-hypercube-Ramsey-number-has-linear-order-September-23-2026`](../../../../preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/) | [171](../combinatorics/171-hypercube-ramsey-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/paper.pdf) |
+| [`The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026`](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) |
 | [`The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026`](../../../../preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/) | [266](../mathematical-physics/266-exactly-three-mutually-unbiased-bases-in-dimension-six.md) | prose | [The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026.pdf](../../../../preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026.pdf) |
 | [`Tree-Constructions-for-the-l1-Distortion-of-Binary-Edit-Distance-September-27-2026`](../../../../preprints/Tree-Constructions-for-the-l1-Distortion-of-Binary-Edit-Distance-September-27-2026/) | [099](../convex-and-metric-geometry/099-sharp-distortion-of-edit-distance-into-1.md) | prose | [paper.pdf](../../../../preprints/Tree-Constructions-for-the-l1-Distortion-of-Binary-Edit-Distance-September-27-2026/paper.pdf) |
 | [`Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026`](../../../../preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/) | [269](../mathematical-physics/269-laughlin-gap-and-stability-under-scalar-disorder.md) | prose | [uniform-stability-spherical-laughlin-gap.pdf](../../../../preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/uniform-stability-spherical-laughlin-gap.pdf) |

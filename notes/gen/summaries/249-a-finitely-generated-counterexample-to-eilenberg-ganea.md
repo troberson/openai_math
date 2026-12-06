@@ -112,9 +112,9 @@ Eilenberg–Ganea conjecture with "disproving".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6160] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 249 at [S2:587] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6160] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 249 at [S2:587] |
 | S3 | [`preprints/A-finitely-generated-counterexample-to-the-Eilenberg-Ganea-conjecture-September-23-2026/build/main.tex`](../../../preprints/A-finitely-generated-counterexample-to-the-Eilenberg-Ganea-conjecture-September-23-2026/build/main.tex) | 51 | manuscript 1 of 1; title [S3:35], date [S3:37], abstract [S3:41] |
 | S4 | [`lean/docs/249.md`](../../../lean/docs/249.md) | 15 | scope note — the formalization's Scope at [S4:9] and its one comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/EilenbergGanea.lean`](../../../lean/ComparatorChallenges/EilenbergGanea.lean) | 124 | comparator stub — the counterexample target with its `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=249`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=249`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

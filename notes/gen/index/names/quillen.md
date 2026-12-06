@@ -1,10 +1,10 @@
 # Name: quillen
 
-13 families · subject name · 2 carried by a title or a declaration · 12 by prose · 9 by bibliography author
+14 families · subject name · 2 carried by a title or a declaration · 13 by prose · 9 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 85 capitalized occurrences, 60 of them mid-sentence, 1 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 88 capitalized occurrences, 62 of them mid-sentence, 1 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 85 capitalized occurrences, 60 of them mid-sentence, 1 lowercase. 
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 12 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 13 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 9 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -34,6 +34,7 @@ Prose counts: 85 capitalized occurrences, 60 of them mid-sentence, 1 lowercase. 
 | [318](../topology/318-chromatic-splitting-counterexamples-and-filtrations.md) | Chromatic splitting: counterexamples and filtrations | — | — | — | — | yes | yes |
 | [319](../topology/319-counterexamples-to-the-hahn-wilson-conjecture-at-height-two.md) | Counterexamples to the Hahn--Wilson conjecture at height two | — | — | — | — | yes | — |
 | [321](../topology/321-a-counterexample-to-walls-finite-d-2-conjecture.md) | A counterexample to Wall's finite D(2) conjecture | — | — | — | — | yes | yes |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -49,6 +50,7 @@ Prose counts: 85 capitalized occurrences, 60 of them mid-sentence, 1 lowercase. 
 | [`Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026`](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/) | [302](../operator-algebras/302-phillips-toms-formula-for-minimal-integer-actions.md) | prose | [paper.pdf](../../../../preprints/Filtered-products-and-boundary-preserving-compression-in-complex-cobordism-September-25-2026/paper.pdf) |
 | [`Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026`](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/) | [308](../topology/308-smith-toda-complexes-at-every-height-with-varying-primes.md) | prose | [paper.pdf](../../../../preprints/Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026/paper.pdf) |
 | [`Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026`](../../../../preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/) | [254](../group-theory/254-classifying-spaces-and-geometric-obstructions-for-artin-groups.md) | prose | [paper.pdf](../../../../preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/paper.pdf) |
+| [`Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026`](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf) |
 | [`Rational-homology-and-Quillens-conjecture-September-24-2026`](../../../../preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/) | [310](../topology/310-quillens-conjecture-in-rational-homology.md) | prose | [paper.pdf](../../../../preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/paper.pdf) |
 | [`The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026`](../../../../preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026/) | [312](../topology/312-grothendieck-homotopy-hypothesis.md) | prose | [paper.pdf](../../../../preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026/paper.pdf) |
 | [`The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026`](../../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/) | [309](../topology/309-kervaire-invariant-problem-at-the-prime-three.md) | prose | [paper.pdf](../../../../preprints/The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026/paper.pdf) |

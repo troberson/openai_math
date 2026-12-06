@@ -11,12 +11,12 @@ nothing. The numbers are the ledger's, quoted with the rule that yields each:
 
 | Layer | Count | What the count is |
 | --- | --- | --- |
-| Formalized manuscripts | **175** of **721** listed manuscript directories | The per-manuscript formalized flag, counting only listed manuscripts. |
-| Scope notes | **245** of **373** families | `lean/docs/NNN.md`, each with a `## Scope` section. |
-| Comparator challenges | **418** distinct configs | `lean/ComparatorChallenges/*.lean` files, each a challenge **stub** with a `sorry` body. |
-| `main_results` entries | **191** entries over reaching **138** of 373 families | `lean/formalization.yaml`'s `main_results:` list. |
+| Formalized manuscripts | **185** of **736** listed manuscript directories | The per-manuscript formalized flag, counting only listed manuscripts. |
+| Scope notes | **249** of **376** families | `lean/docs/NNN.md`, each with a `## Scope` section. |
+| Comparator challenges | **430** distinct configs | `lean/ComparatorChallenges/*.lean` files, each a challenge **stub** with a `sorry` body. |
+| `main_results` entries | **203** entries over reaching **142** of 376 families | `lean/formalization.yaml`'s `main_results:` list. |
 
-The summaries are a fifth layer: **373** of **373** families have a page.
+The summaries are a fifth layer: **373** of **376** families have a page.
 
 ## The pages
 
@@ -416,7 +416,7 @@ checker's manuscript-directory pass and its family-citation pass skip it. Its li
 
 ## Not checked
 
-- **0 families have no summary page.** The 373 pages cover 373 of 373 families; the rest are recorded
+- **3 families have no summary page.** The 373 pages cover 373 of 376 families; the rest are recorded
   in the ledger and the index, not summarized.
 - **The coverage counts are the release's own.** The yaml's `scope`, `automation` and `review` fields
   state partial progress, the agent method, and an unchecked review — those are the release's claims, not

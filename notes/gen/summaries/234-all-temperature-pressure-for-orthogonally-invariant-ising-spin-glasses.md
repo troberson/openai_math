@@ -142,9 +142,9 @@ reasoning trace. The shape flags are `bound`, and
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:5648] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 234 at [S2:553] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:5648] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 234 at [S2:553] |
 | S3 | [`preprints/All-temperature-pressure-for-orthogonally-invariant-Ising-spin-glasses-September-25-2026/build/invariant-sk.tex`](../../../preprints/All-temperature-pressure-for-orthogonally-invariant-Ising-spin-glasses-September-25-2026/build/invariant-sk.tex) | 349 | manuscript 1 of 1; title [S3:51], date [S3:53], abstract [S3:64–70] |
 | S4 | [`lean/docs/234.md`](../../../lean/docs/234.md) | 17 | scope note — the formalization's Scope at [S4:9–13] and its one comparator link at [S4:16] |
 | S5 | [`lean/ComparatorChallenges/InvariantIsing.lean`](../../../lean/ComparatorChallenges/InvariantIsing.lean) | 495 | comparator stub — the pressure/overlap/magnetization targets with eleven `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=234`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=234`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

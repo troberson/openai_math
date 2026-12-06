@@ -1,10 +1,10 @@
 # Name: catalan
 
-9 families · subject name · 2 carried by a title or a declaration · 9 by prose · 0 by bibliography author
+10 families · subject name · 2 carried by a title or a declaration · 10 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 36 capitalized occurrences, 33 of them mid-sentence, 7 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 38 capitalized occurrences, 35 of them mid-sentence, 7 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 36 capitalized occurrences, 33 of them mid-sentence, 7 lowercase. 
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 9 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 10 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -30,6 +30,7 @@ Prose counts: 36 capitalized occurrences, 33 of them mid-sentence, 7 lowercase. 
 | [287](../operator-algebras/287-all-nonabelian-free-group-factors-are-isomorphic.md) | All nonabelian free group factors are isomorphic | — | — | — | — | yes | — |
 | [295](../operator-algebras/295-kadison-ringrose-cohomology-conjecture.md) | The Kadison--Ringrose cohomology conjecture | — | — | — | — | yes | — |
 | [298](../operator-algebras/298-a-counterexample-to-voiculescus-free-entropy-equality-conjecture.md) | A counterexample to Voiculescu’s free-entropy equality conjecture | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -43,7 +44,9 @@ Prose counts: 36 capitalized occurrences, 33 of them mid-sentence, 7 lowercase. 
 | [`Catalans-constant-is-irrational-September-24-2026`](../../../../preprints/Catalans-constant-is-irrational-September-24-2026/) | [005](../number-theory/005-irrationality-of-catalans-constant.md) | prose | [paper.pdf](../../../../preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf) |
 | [`Compatibility-entropy-and-the-spectrum-of-a-Thorp-sweep-September-26-2026`](../../../../preprints/Compatibility-entropy-and-the-spectrum-of-a-Thorp-sweep-September-26-2026/) | [238](../probability-and-statistical-mechanics/238-optimal-logarithmic-mixing-of-the-thorp-shuffle.md) | prose | [paper.pdf](../../../../preprints/Compatibility-entropy-and-the-spectrum-of-a-Thorp-sweep-September-26-2026/paper.pdf) |
 | [`Conformal-universality-of-bulk-Ising-correlations-under-weak-interactions-September-23-2026`](../../../../preprints/Conformal-universality-of-bulk-Ising-correlations-under-weak-interactions-September-23-2026/) | [218](../probability-and-statistical-mechanics/218-conformal-universality-for-weakly-interacting-and-disordered-ising-models.md) | prose | [paper.pdf](../../../../preprints/Conformal-universality-of-bulk-Ising-correlations-under-weak-interactions-September-23-2026/paper.pdf) |
+| [`Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026`](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) |
 | [`From-partial-permutation-information-to-Fourier-bounds-September-26-2026`](../../../../preprints/From-partial-permutation-information-to-Fourier-bounds-September-26-2026/) | [238](../probability-and-statistical-mechanics/238-optimal-logarithmic-mixing-of-the-thorp-shuffle.md) | prose | [main.pdf](../../../../preprints/From-partial-permutation-information-to-Fourier-bounds-September-26-2026/main.pdf) |
+| [`Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026`](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf) |
 | [`Metric-measure-limits-of-subcritical-FK-and-spanning-tree-planar-maps-September-24-2026`](../../../../preprints/Metric-measure-limits-of-subcritical-FK-and-spanning-tree-planar-maps-September-24-2026/) | [211](../probability-and-statistical-mechanics/211-geometry-diffusion-and-spectra-of-random-planar-maps.md) | prose | [main.pdf](../../../../preprints/Metric-measure-limits-of-subcritical-FK-and-spanning-tree-planar-maps-September-24-2026/main.pdf) |
 | [`Routing-densities-and-representation-contraction-for-Thorp-sweeps-September-26-2026`](../../../../preprints/Routing-densities-and-representation-contraction-for-Thorp-sweeps-September-26-2026/) | [238](../probability-and-statistical-mechanics/238-optimal-logarithmic-mixing-of-the-thorp-shuffle.md) | prose | [paper.pdf](../../../../preprints/Routing-densities-and-representation-contraction-for-Thorp-sweeps-September-26-2026/paper.pdf) |
 | [`Signed-tensor-densities-and-diagram-budgets-for-coordinate-sweeps-September-26-2026`](../../../../preprints/Signed-tensor-densities-and-diagram-budgets-for-coordinate-sweeps-September-26-2026/) | [238](../probability-and-statistical-mechanics/238-optimal-logarithmic-mixing-of-the-thorp-shuffle.md) | prose | [paper.pdf](../../../../preprints/Signed-tensor-densities-and-diagram-budgets-for-coordinate-sweeps-September-26-2026/paper.pdf) |

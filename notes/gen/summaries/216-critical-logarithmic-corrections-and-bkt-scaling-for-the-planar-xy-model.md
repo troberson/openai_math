@@ -241,8 +241,8 @@ S6:47–58, S7:45–52, S8:49].
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 216 at [S1:5015] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{216} at [S2:517] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 216 at [S1:5015] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{216} at [S2:517] |
 | S3 | [`preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/build/paper.tex`](../../../preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/build/paper.tex) | 73 | manuscript 1 of 6; title [S3:46], date [S3:48], abstract [S3:52–63] |
 | S4 | [`preprints/Critical-Center-Magnetization-in-the-Planar-XY-Model-October-5-2026/build/main.tex`](../../../preprints/Critical-Center-Magnetization-in-the-Planar-XY-Model-October-5-2026/build/main.tex) | 52 | manuscript 2 of 6; title [S4:29], date [S4:31], abstract [S4:34–41] |
 | S5 | [`preprints/The-Critical-Spin-Field-of-the-Planar-XY-Model-October-5-2026/build/main.tex`](../../../preprints/The-Critical-Spin-Field-of-the-Planar-XY-Model-October-5-2026/build/main.tex) | 73 | manuscript 3 of 6; title [S5:47], date [S5:49], abstract [S5:52–63] |

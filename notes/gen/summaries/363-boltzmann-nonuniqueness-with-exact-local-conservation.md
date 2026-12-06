@@ -173,10 +173,10 @@ comparator's challenge only, with no proved Lean surface.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8797] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 363 at [S2:828] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8797] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 363 at [S2:828] |
 | S3 | [`preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/build/main.tex`](../../../preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/build/main.tex) | 34 | the `\documentclass` root (manuscript 1, the local-conservation headline, NOT the formalized one) — 34 lines, title [S3:3–4], date [S3:6], abstract [S3:9–18], 12 `input` files [S3:20–31] |
 | S4 | [`preprints/Nonuniqueness-for-the-periodic-hard-sphere-Boltzmann-equation-September-23-2026/build/paper.tex`](../../../preprints/Nonuniqueness-for-the-periodic-hard-sphere-Boltzmann-equation-September-23-2026/build/paper.tex) | 33 | the `\documentclass` root (manuscript 2, the periodic result, the formalized one) — 33 lines, title [S4:3], date [S4:5], abstract [S4:8–17], 10 `input` files [S4:20–29] |
 | S5 | [`lean/docs/363.md`](../../../lean/docs/363.md) | 17 | scope note — names only manuscript 2; Scope at [S5:9–11], comparator link at [S5:17] |
 | S6 | [`lean/ComparatorChallenges/BoltzmannNonuniqueness.lean`](../../../lean/ComparatorChallenges/BoltzmannNonuniqueness.lean) | 215 | comparator stub — 215 lines, `theorem nonuniqueness` [S6:204], `sorry` [S6:209] |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=363`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=363`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

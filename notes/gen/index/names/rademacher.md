@@ -1,10 +1,10 @@
 # Name: rademacher
 
-18 families · subject name · 1 carried by a title or a declaration · 18 by prose · 4 by bibliography author
+19 families · subject name · 1 carried by a title or a declaration · 19 by prose · 4 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 64 capitalized occurrences, 48 of them mid-sentence, 0 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 66 capitalized occurrences, 49 of them mid-sentence, 0 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 64 capitalized occurrences, 48 of them mid-sentence, 0 lowercase. 
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 18 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 19 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 4 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -39,6 +39,7 @@ Prose counts: 64 capitalized occurrences, 48 of them mid-sentence, 0 lowercase. 
 | [345](../differential-geometry/345-infinitely-many-closed-geodesics-on-spheres-and-three-manifolds.md) | Infinitely many closed geodesics on spheres and three-manifolds | — | — | — | — | yes | yes |
 | [360](../differential-geometry/360-villanis-convexity-conjecture-and-regular-optimal-transport.md) | Villani’s convexity conjecture and regular optimal transport | — | — | — | — | yes | — |
 | [368](../partial-differential-equations/368-three-dimensional-ball-evans-approximation-problem.md) | The three-dimensional Ball--Evans approximation problem | — | — | — | — | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -58,6 +59,7 @@ Prose counts: 64 capitalized occurrences, 48 of them mid-sentence, 0 lowercase. 
 | [`Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026`](../../../../preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/) | [327](../functional-analysis/327-markov-type-characterizes-superreflexivity.md) | prose | [paper.pdf](../../../../preprints/Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026/paper.pdf) |
 | [`Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026`](../../../../preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/) | [283](../mathematical-physics/283-polynomial-time-constant-error-unitary-synthesis-from-a-boolean-oracle.md) | prose | [paper.pdf](../../../../preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/paper.pdf) |
 | [`Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026`](../../../../preprints/Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026/) | [368](../partial-differential-equations/368-three-dimensional-ball-evans-approximation-problem.md) | prose | [main.pdf](../../../../preprints/Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026/main.pdf) |
+| [`Strongly-polynomial-linear-programming-November-24-2026`](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/) | [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | prose | [paper.pdf](../../../../preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) |
 | [`The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026`](../../../../preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/) | [087](../convex-and-metric-geometry/087-mahler-conjectures-and-symplectic-width.md) | prose | [paper.pdf](../../../../preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/paper.pdf) |
 | [`The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026`](../../../../preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/) | [221](../probability-and-statistical-mechanics/221-mezard-parisi-formula-for-diluted-spin-glasses.md) | prose | [paper.pdf](../../../../preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf) |
 | [`The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026`](../../../../preprints/The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026/) | [326](../functional-analysis/326-cotype-cotype-conjecture-under-the-approximation-property.md) | prose | [paper.pdf](../../../../preprints/The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026/paper.pdf) |

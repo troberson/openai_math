@@ -1,10 +1,10 @@
 # Name: riesz
 
-43 families · subject name · 5 carried by a title or a declaration · 43 by prose · 2 by bibliography author
+44 families · subject name · 5 carried by a title or a declaration · 44 by prose · 2 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 187 capitalized occurrences, 162 of them mid-sentence, 131 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 188 capitalized occurrences, 163 of them mid-sentence, 131 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 187 capitalized occurrences, 162 of them mid-sentence, 131 lowerca
 | `M` — Manuscript title | title | 3 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 4 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 43 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 44 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 2 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -64,6 +64,7 @@ Prose counts: 187 capitalized occurrences, 162 of them mid-sentence, 131 lowerca
 | [361](../differential-geometry/361-counterexamples-to-yaus-harmonic-dimension-bound.md) | Counterexamples to Yau's harmonic dimension bound | — | — | — | — | yes | — |
 | [373](../partial-differential-equations/373-nonattainment-in-three-marginal-coulomb-transport.md) | Nonattainment in three-marginal Coulomb transport | — | — | — | — | yes | — |
 | [375](../partial-differential-equations/375-de-giorgis-conjecture-in-dimension-eight.md) | De Giorgi's conjecture in dimension eight | — | — | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -91,6 +92,7 @@ Prose counts: 187 capitalized occurrences, 162 of them mid-sentence, 131 lowerca
 | [`Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026`](../../../../preprints/Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026/) | [077](../real-and-complex-analysis/077-fourier-restriction-for-positively-curved-surfaces.md) | prose | [Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026.pdf](../../../../preprints/Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026/Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026.pdf) |
 | [`Equality-and-rigidity-in-the-spacetime-Penrose-inequality-September-27-2026`](../../../../preprints/Equality-and-rigidity-in-the-spacetime-Penrose-inequality-September-27-2026/) | [260](../mathematical-physics/260-spacetime-penrose-inequalities-and-rigidity.md) | prose | [paper.pdf](../../../../preprints/Equality-and-rigidity-in-the-spacetime-Penrose-inequality-September-27-2026/paper.pdf) |
 | [`Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026`](../../../../preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/) | [262](../mathematical-physics/262-sharp-one-dimensional-lieb-thirring-inequalities.md) | prose | [sharp-one-dimensional-lieb-thirring-inequalities-matrix-potentials.pdf](../../../../preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/sharp-one-dimensional-lieb-thirring-inequalities-matrix-potentials.pdf) |
+| [`Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026`](../../../../preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) |
 | [`Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026`](../../../../preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/) | [103](../theoretical-computer-science/103-derandomization-of-logarithmic-space-l-rl-bpl.md) | prose | [paper.pdf](../../../../preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf) |
 | [`Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026`](../../../../preprints/Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026/) | [356](../differential-geometry/356-giglis-characterization-of-alexandrov-curvature.md) | prose | [main.pdf](../../../../preprints/Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026/main.pdf) |
 | [`Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026`](../../../../preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/) | [293](../operator-algebras/293-a-counterexample-to-the-hyperinvariant-subspace-problem.md) | prose | [paper.pdf](../../../../preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/paper.pdf) |

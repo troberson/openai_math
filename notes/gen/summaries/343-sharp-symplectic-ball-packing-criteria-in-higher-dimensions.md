@@ -159,10 +159,10 @@ entry), so the per-manuscript formalized flag stays 0 even at tier T2.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8329] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 343 at [S2:786] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8329] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 343 at [S2:786] |
 | S3 | [`preprints/Symplectic-Ball-Packings-in-Higher-Dimensions-September-23-2026/build/main.tex`](../../../preprints/Symplectic-Ball-Packings-in-Higher-Dimensions-September-23-2026/build/main.tex) | 50 | the `\documentclass` root — title [S3:21], date [S3:23], abstract [S3:26–36] |
 | S4 | [`lean/docs/343.md`](../../../lean/docs/343.md) | 18 | scope note — Scope at [S4:9], comparator links at [S4:15–17] |
 | S5 | [`lean/ComparatorChallenges/BallPacking.lean`](../../../lean/ComparatorChallenges/BallPacking.lean) | 43 | comparator stub 1 (exact criterion) — 43 lines, 1 `sorry` |
 | S6 | [`lean/ComparatorChallenges/BallPackingNecessity.lean`](../../../lean/ComparatorChallenges/BallPackingNecessity.lean) | 45 | comparator stub 2 (necessity direction) — 45 lines, 1 `sorry` |
-| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=343`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=343`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

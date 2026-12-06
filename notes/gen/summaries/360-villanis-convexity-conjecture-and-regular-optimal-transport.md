@@ -78,7 +78,7 @@ Both manuscripts are formalized (paps_form=2). Comparator 1
 `WeakMTWGlobalSupport.lean` (79 lines) states
 `theorem current_main_convexity` [S7:63] with `sorry` [S7:75],
 resolved to `OAI/Geometry/WeakMTW/Convexity.lean` [S10] (82 lines,
-210-file OAI tree, 0 `sorry`) via [S6:1815–1817]. Comparator 2
+210-file OAI tree, 0 `sorry`) via [S6:1816–1817]. Comparator 2
 `BiholderTransport.lean` (127 lines) states
 `theorem uniform_biHolder_transport` [S8:100] with `sorry` [S8:121],
 resolved to `OAI/Analysis/BiholderTransport/Main.lean` [S9] (58
@@ -204,14 +204,14 @@ the symmetric formalization.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8731] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 360 at [S2:820] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8731] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 360 at [S2:820] |
 | S3 | [`preprints/Global-Support-and-Convex-Injectivity-Domains-under-Weak-MTW-September-25-2026/build/main.tex`](../../../preprints/Global-Support-and-Convex-Injectivity-Domains-under-Weak-MTW-September-25-2026/build/main.tex) | 66 | the `\documentclass` root (manuscript 1, convexity) — 66 lines, title [S3:43], date [S3:45], abstract [S3:48–55], 5 `input` files [S3:57–62] |
 | S4 | [`preprints/Uniform-Bi-Holder-Transport-from-Weak-MTW-September-25-2026/build/main.tex`](../../../preprints/Uniform-Bi-Holder-Transport-from-Weak-MTW-September-25-2026/build/main.tex) | 60 | the `\documentclass` root (manuscript 2, bi-Hölder transport) — 60 lines, title [S4:38], date [S4:40], abstract [S4:43–50], 6 `input` files [S4:52–57] |
 | S5 | [`lean/docs/360.md`](../../../lean/docs/360.md) | 19 | scope note — names both manuscripts; Scope at [S5:10] (convexity) and [S5:12] (transport), comparator links at [S5:18–19] |
-| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the two `main_results` entries — [S6:1023–1025] (transport) and [S6:1815–1817] (convexity) |
+| S6 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the two `main_results` entries — [S6:1023–1025] (transport) and [S6:1816–1817] (convexity) |
 | S7 | [`lean/ComparatorChallenges/WeakMTWGlobalSupport.lean`](../../../lean/ComparatorChallenges/WeakMTWGlobalSupport.lean) | 79 | comparator stub 1 — 79 lines, `theorem current_main_convexity` [S7:63], `sorry` [S7:75] |
 | S8 | [`lean/ComparatorChallenges/BiholderTransport.lean`](../../../lean/ComparatorChallenges/BiholderTransport.lean) | 127 | comparator stub 2 — 127 lines, `theorem uniform_biHolder_transport` [S8:100], `sorry` [S8:121] |
 | S9 | [`lean/OAI/Analysis/BiholderTransport/Main.lean`](../../../lean/OAI/Analysis/BiholderTransport/Main.lean) | 58 | proved OAI declaration (transport) — 58 lines, 0 `sorry`; 645 files under the tree |
 | S10 | [`lean/OAI/Geometry/WeakMTW/Convexity.lean`](../../../lean/OAI/Geometry/WeakMTW/Convexity.lean) | 82 | proved OAI declaration (convexity) — 82 lines, 0 `sorry`; 210 files under the tree |
-| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=360`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S11 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=360`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

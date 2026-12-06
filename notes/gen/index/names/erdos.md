@@ -1,10 +1,10 @@
 # Name: erdos
 
-46 families · subject name · 6 carried by a title or a declaration · 44 by prose · 24 by bibliography author
+47 families · subject name · 6 carried by a title or a declaration · 45 by prose · 25 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 223 capitalized occurrences, 129 of them mid-sentence, 11 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 229 capitalized occurrences, 132 of them mid-sentence, 11 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,8 +14,8 @@ Prose counts: 223 capitalized occurrences, 129 of them mid-sentence, 11 lowercas
 | `M` — Manuscript title | title | 2 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 1 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 44 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
-| `B` — Bib author | body | 24 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
+| `b` — Body prose | body | 45 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `B` — Bib author | body | 25 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
 
@@ -67,6 +67,7 @@ Prose counts: 223 capitalized occurrences, 129 of them mid-sentence, 11 lowercas
 | [261](../mathematical-physics/261-localization-and-delocalization-in-the-anderson-model.md) | Localization and delocalization in the Anderson model | — | — | — | — | yes | yes |
 | [285](../operator-algebras/285-counterexamples-to-baum-connes-and-kadison-kaplansky.md) | Counterexamples to Baum--Connes and Kadison--Kaplansky | — | — | — | — | yes | yes |
 | [368](../partial-differential-equations/368-three-dimensional-ball-evans-approximation-problem.md) | The three-dimensional Ball--Evans approximation problem | — | — | — | — | yes | yes |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | yes |
 
 ## Manuscripts
 
@@ -85,6 +86,7 @@ Prose counts: 223 capitalized occurrences, 129 of them mid-sentence, 11 lowercas
 | [`A-quadratic-bound-for-Jacobsthals-function-September-25-2026`](../../../../preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/) | [021](../number-theory/021-a-quadratic-bound-for-jacobsthals-function.md) | prose | [paper.pdf](../../../../preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf) |
 | [`Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026`](../../../../preprints/Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026/) | [261](../mathematical-physics/261-localization-and-delocalization-in-the-anderson-model.md) | prose | [paper.pdf](../../../../preprints/Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026/paper.pdf) |
 | [`An-asymptotic-formula-for-the-number-of-totients-September-25-2026`](../../../../preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/) | [024](../number-theory/024-an-asymptotic-formula-for-the-number-of-totients.md) | prose | [An-asymptotic-formula-for-the-number-of-totients-September-25-2026.pdf](../../../../preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/An-asymptotic-formula-for-the-number-of-totients-September-25-2026.pdf) |
+| [`An-exponential-bound-for-sunflowers-November-24-2026`](../../../../preprints/An-exponential-bound-for-sunflowers-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf) |
 | [`Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026`](../../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/) | [153](../dynamical-systems-and-ergodic-theory/153-arithmetic-classification-of-bernoulli-convolutions.md) | prose | [paper.pdf](../../../../preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/paper.pdf) |
 | [`Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026`](../../../../preprints/Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026/) | [076](../real-and-complex-analysis/076-ultraflat-real-littlewood-polynomials.md) | prose | [paper.pdf](../../../../preprints/Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026/paper.pdf) |
 | [`Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026`](../../../../preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/) | [162](../combinatorics/162-counterexamples-to-rysers-covering-and-gyarfass-tree-cover-conjectures.md) | prose | [paper.pdf](../../../../preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/paper.pdf) |

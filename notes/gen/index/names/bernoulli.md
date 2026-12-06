@@ -1,10 +1,10 @@
 # Name: bernoulli
 
-72 families · subject name · 3 carried by a title or a declaration · 72 by prose · 0 by bibliography author
+74 families · subject name · 3 carried by a title or a declaration · 74 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 294 capitalized occurrences, 271 of them mid-sentence, 9 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 296 capitalized occurrences, 273 of them mid-sentence, 9 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 294 capitalized occurrences, 271 of them mid-sentence, 9 lowercase
 | `M` — Manuscript title | title | 3 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 0 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 72 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 74 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -93,6 +93,8 @@ Prose counts: 294 capitalized occurrences, 271 of them mid-sentence, 9 lowercase
 | [286](../operator-algebras/286-arithmetic-rigidity-of-lattice-von-neumann-algebras.md) | Arithmetic rigidity of lattice von Neumann algebras | — | — | — | — | yes | — |
 | [359](../differential-geometry/359-negative-kahler-curvature-without-bounded-holomorphic-coordinates.md) | Negative Kähler curvature without bounded holomorphic coordinates | — | — | — | — | yes | — |
 | [367](../partial-differential-equations/367-critical-dimension-for-the-one-phase-bernoulli-problem.md) | The critical dimension for the one-phase Bernoulli problem | yes | yes | — | — | yes | — |
+| [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | Euclidean tensor geometry and its applications to complexity and combinatorics | — | — | — | — | yes | — |
+| [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | Strongly polynomial-time linear programming | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -120,6 +122,7 @@ Prose counts: 294 capitalized occurrences, 271 of them mid-sentence, 9 lowercase
 | [`Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026`](../../../../preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/) | [162](../combinatorics/162-counterexamples-to-rysers-covering-and-gyarfass-tree-cover-conjectures.md) | prose | [paper.pdf](../../../../preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/paper.pdf) |
 | [`Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026`](../../../../preprints/Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026/) | [271](../mathematical-physics/271-blochs-law-and-spontaneous-ferromagnetic-order.md) | prose | [bloch-law-heisenberg.pdf](../../../../preprints/Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026/bloch-law-heisenberg.pdf) |
 | [`Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026`](../../../../preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/) | [028](../number-theory/028-gaussian-moat-conjecture.md) | prose | [paper.pdf](../../../../preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/paper.pdf) |
+| [`Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026`](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/) | [379](../theoretical-computer-science/379-euclidean-tensor-geometry-and-its-applications-to-complexity-and-combinatorics.md) | prose | [paper.pdf](../../../../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf) |
 | [`Compatibility-entropy-and-the-spectrum-of-a-Thorp-sweep-September-26-2026`](../../../../preprints/Compatibility-entropy-and-the-spectrum-of-a-Thorp-sweep-September-26-2026/) | [238](../probability-and-statistical-mechanics/238-optimal-logarithmic-mixing-of-the-thorp-shuffle.md) | prose | [paper.pdf](../../../../preprints/Compatibility-entropy-and-the-spectrum-of-a-Thorp-sweep-September-26-2026/paper.pdf) |
 | [`Computing-the-Random-3-SAT-Threshold-September-27-2026`](../../../../preprints/Computing-the-Random-3-SAT-Threshold-September-27-2026/) | [235](../probability-and-statistical-mechanics/235-random-sat-thresholds-sharp-variance-and-computability.md) | prose | [article.pdf](../../../../preprints/Computing-the-Random-3-SAT-Threshold-September-27-2026/article.pdf) |
 | [`Conditional-information-under-deterministic-coordinate-sweeps-September-26-2026`](../../../../preprints/Conditional-information-under-deterministic-coordinate-sweeps-September-26-2026/) | [238](../probability-and-statistical-mechanics/238-optimal-logarithmic-mixing-of-the-thorp-shuffle.md) | prose | [main.pdf](../../../../preprints/Conditional-information-under-deterministic-coordinate-sweeps-September-26-2026/main.pdf) |
@@ -170,6 +173,7 @@ Prose counts: 294 capitalized occurrences, 271 of them mid-sentence, 9 lowercase
 | [`Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026`](../../../../preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/) | [107](../theoretical-computer-science/107-matrix-multiplication-with-exponent-at-most-9-4.md) | prose | [Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026.pdf](../../../../preprints/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026/Staggered-extraction-for-exact-matrix-multiplication-over-every-field-September-24-2026.pdf) |
 | [`Subset-Sum-in-Time-2-power-0-49n-October-4-2026`](../../../../preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/) | [138](../theoretical-computer-science/138-subset-sum-in-o-2-0-49n-time.md) | prose | [subset-sum.pdf](../../../../preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/subset-sum.pdf) |
 | [`Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026`](../../../../preprints/Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026/) | [140](../theoretical-computer-science/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md) | prose | [paper.pdf](../../../../preprints/Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026/paper.pdf) |
+| [`Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026`](../../../../preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/) | [380](../theoretical-computer-science/380-strongly-polynomial-time-linear-programming.md) | prose | [paper.pdf](../../../../preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf) |
 | [`Talagrands-discrete-convexity-conjecture-September-23-2026`](../../../../preprints/Talagrands-discrete-convexity-conjecture-September-23-2026/) | [175](../combinatorics/175-talagrands-conjectures-and-graph-decompositions-at-expectation-thresholds.md) | prose | [paper.pdf](../../../../preprints/Talagrands-discrete-convexity-conjecture-September-23-2026/paper.pdf) |
 | [`The-Approximation-Threshold-for-Metric-k-Median-September-24-2026`](../../../../preprints/The-Approximation-Threshold-for-Metric-k-Median-September-24-2026/) | [125](../theoretical-computer-science/125-approximation-threshold-for-metric-k-median.md) | prose | [main.pdf](../../../../preprints/The-Approximation-Threshold-for-Metric-k-Median-September-24-2026/main.pdf) |
 | [`The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026`](../../../../preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026/) | [074](../real-and-complex-analysis/074-kakeya-in-three-and-four-dimensions.md) | prose | [paper.pdf](../../../../preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026/paper.pdf) |

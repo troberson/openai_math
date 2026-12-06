@@ -222,8 +222,8 @@ family ships no verification bundle and no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 094 at [S1:2320] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{094} at [S2:264] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 094 at [S1:2320] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{094} at [S2:264] |
 | S3 | [`preprints/Subpolynomial-dimension-reduction-in-Lp-September-23-2026/build/paper.tex`](../../../preprints/Subpolynomial-dimension-reduction-in-Lp-September-23-2026/build/paper.tex) | 1467 | the single manuscript; title [S3:33], date [S3:35], abstract [S3:40–43], the $d_p(n,D)$ definition [S3:62–69], the main theorem [S3:75–101], the constants remark [S3:103–108], and the exact-distortion contrast [S3:112–119] |
 | S4 | [`lean/docs/094.md`](../../../lean/docs/094.md) | 15 | the formalization scope note: the scope paragraph [S4:9] and the comparator table [S4:13–15] |
 | S5 | [`lean/ComparatorChallenges/SubpolynomialLp.lean`](../../../lean/ComparatorChallenges/SubpolynomialLp.lean) | 50 | comparator stub: the `source_main` theorem [S5:32–43] and the `sorry` [S5:44] |

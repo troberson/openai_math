@@ -232,8 +232,8 @@ three.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8508] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 350 at [S2:800] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8508] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 350 at [S2:800] |
 | S3 | [`preprints/Sharp-nodal-length-on-smooth-surfaces-September-23-2026/build/paper.tex`](../../../preprints/Sharp-nodal-length-on-smooth-surfaces-September-23-2026/build/paper.tex) | 21 | the `\documentclass` root (manuscript 1, surface bound) — title [S3:3], date [S3:5], abstract [S3:9–14] |
 | S4 | [`preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/build/paper.tex`](../../../preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/build/paper.tex) | 67 | the `\documentclass` root (manuscript 2, dimensions 3–4) — title [S4:45–46], date [S4:48], abstract [S4:51–54] |
 | S5 | [`preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/build/main.tex`](../../../preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/build/main.tex) | 89 | the `\documentclass` root (manuscript 3, dimension 5) — title [S5:69–70], date [S5:72], abstract [S5:74–80] |
@@ -241,6 +241,6 @@ three.
 | S7 | [`lean/ComparatorChallenges/NodalLength.lean`](../../../lean/ComparatorChallenges/NodalLength.lean) | 62 | comparator stub (surface bound) — 62 lines, 1 `sorry`; **no** `main_results` entry |
 | S8 | [`lean/ComparatorChallenges/SmoothYau.lean`](../../../lean/ComparatorChallenges/SmoothYau.lean) | 149 | comparator stub (dimensions 3–4) — 149 lines, 2 `sorry`; **two** proved declarations |
 | S9 | [`lean/ComparatorChallenges/YauCounterexample.lean`](../../../lean/ComparatorChallenges/YauCounterexample.lean) | 72 | comparator stub (dimension 5) — 72 lines, 1 `sorry`; **one** proved declaration |
-| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entries — SmoothYau at [S10:1655–1661], YauCounterexample at [S10:1819–1821] |
+| S10 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entries — SmoothYau at [S10:1656–1661], YauCounterexample at [S10:1820–1821] |
 | S11 | [`lean/OAI/Geometry/NodalSets/Main.lean`](../../../lean/OAI/Geometry/NodalSets/Main.lean) | 14 | proved OAI tree entry (dimension 5) — 14 lines, 0 `sorry` |
-| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=350`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=350`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

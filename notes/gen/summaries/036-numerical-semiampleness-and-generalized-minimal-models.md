@@ -230,7 +230,7 @@ set, the simplest tier in the release.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 036 at line 1017) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 036 at line 1017) |
 | S2 | [`preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/build/main.tex`](../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/build/main.tex) | 30 | Manuscript 1: abstract, section inputs |
 | S3 | [`preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/build/sections/01-introduction.tex`](../../../preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/build/sections/01-introduction.tex) | 160 | Manuscript 1: main theorem (Kähler numerical semiampleness) |
 | S4 | [`preprints/Numerical-Semiampleness-of-Nef-Adjoint-Divisors-October-3-2026/build/main.tex`](../../../preprints/Numerical-Semiampleness-of-Nef-Adjoint-Divisors-October-3-2026/build/main.tex) | 60 | Manuscript 2: abstract, section inputs |
@@ -239,4 +239,4 @@ set, the simplest tier in the release.
 | S7 | [`preprints/Minimal-models-and-Mori-fibre-spaces-for-generalized-log-canonical-Q-pairs-September-24-2026/build/sections/01-introduction.tex`](../../../preprints/Minimal-models-and-Mori-fibre-spaces-for-generalized-log-canonical-Q-pairs-September-24-2026/build/sections/01-introduction.tex) | 262 | Manuscript 3: main theorem (generalized minimal models) |
 | S8 | [`preprints/Minimal-models-in-numerical-dimension-one-September-24-2026/build/paper.tex`](../../../preprints/Minimal-models-in-numerical-dimension-one-September-24-2026/build/paper.tex) | 46 | Manuscript 4: abstract, section inputs |
 | S9 | [`preprints/Minimal-models-in-numerical-dimension-one-September-24-2026/build/sections/introduction.tex`](../../../preprints/Minimal-models-in-numerical-dimension-one-September-24-2026/build/sections/introduction.tex) | 234 | Manuscript 4: main theorem (num-dim-one minimal models) |
-| S10 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 036 at line 150) |
+| S10 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 036 at line 150) |

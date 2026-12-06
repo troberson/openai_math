@@ -215,14 +215,14 @@ bundle, no reasoning trace.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 003 at line 66) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 003 at line 66) |
 | S2 | [`preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex`](../../../preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex) | 16677 | Headline manuscript: 7/8 zero-free half-plane |
 | S3 | [`preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex`](../../../preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex) | 3988 | Companion manuscript: 11/12 zero-free half-plane |
 | S4 | [`preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/build/paper.tex`](../../../preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/build/paper.tex) | 773 | Landau–Siegel uniform exclusion |
 | S5 | [`lean/docs/003.md`](../../../lean/docs/003.md) | 25 | Scope note |
 | S6 | [`lean/ComparatorChallenges/QuasiRiemannHypothesis.lean`](../../../lean/ComparatorChallenges/QuasiRiemannHypothesis.lean) | 9 | Challenge stub: zeta 7/8 bound |
 | S7 | [`lean/ComparatorChallenges/SiegelZeros.lean`](../../../lean/ComparatorChallenges/SiegelZeros.lean) | 30 | Challenge stub: uniform real-zero gap |
-| S8 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 003 at line 82) |
+| S8 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 003 at line 82) |
 | S9 | [`preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf`](../../../preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf) | 45960 | Compiled headline manuscript |
 | S10 | [`preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf`](../../../preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf) | 22322 | Compiled companion manuscript |
 | S11 | [`preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf`](../../../preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf) | 11299 | Compiled Landau–Siegel manuscript |

@@ -168,7 +168,7 @@ family. The proof rests solely on the two manuscripts
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 209 at [S1:4773] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{209} at [S2:501] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 209 at [S1:4773] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{209} at [S2:501] |
 | S3 | [`preprints/An-Integral-Counterexample-to-Gerstens-Conjecture-September-25-2026/build/source/main.tex`](../../../preprints/An-Integral-Counterexample-to-Gerstens-Conjecture-September-25-2026/build/source/main.tex) | 63 | manuscript 1 of 2 (degree-five counterexample); title [S3:37], date [S3:39], abstract [S3:45–48] |
 | S4 | [`preprints/An-Integral-Degree-Three-Gersten-Counterexample-September-26-2026/build/main.tex`](../../../preprints/An-Integral-Degree-Three-Gersten-Counterexample-September-26-2026/build/main.tex) | 43 | manuscript 2 of 2 (degree-three counterexample); title [S4:25], date [S4:27], abstract [S4:31–34] |

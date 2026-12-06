@@ -150,11 +150,11 @@ the target, but neither has a proved version. The catalog entry
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 071 at line 1781) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 071 at line 1781) |
 | S2 | [`preprints/Removable-Boundaries-and-Rigidity-of-Circle-Domains-September-23-2026/build/main.tex`](../../../preprints/Removable-Boundaries-and-Rigidity-of-Circle-Domains-September-23-2026/build/main.tex) | 68 | Manuscript 1: abstract, section inputs (circle-domain rigidity) |
 | S3 | [`preprints/Removable-Boundaries-and-Rigidity-of-Circle-Domains-September-23-2026/build/sections/introduction.tex`](../../../preprints/Removable-Boundaries-and-Rigidity-of-Circle-Domains-September-23-2026/build/sections/introduction.tex) | 145 | Manuscript 1: main theorem (removable-boundary rigidity) |
 | S4 | [`preprints/Koebes-Circle-Domain-Conjecture-September-23-2026/build/main.tex`](../../../preprints/Koebes-Circle-Domain-Conjecture-September-23-2026/build/main.tex) | 71 | Manuscript 2: abstract, section inputs (circle-domain uniformization) |
 | S5 | [`preprints/Koebes-Circle-Domain-Conjecture-September-23-2026/build/sections/00-introduction.tex`](../../../preprints/Koebes-Circle-Domain-Conjecture-September-23-2026/build/sections/00-introduction.tex) | 189 | Manuscript 2: main theorem (circle-domain uniformization) |
 | S6 | [`lean/docs/071.md`](../../../lean/docs/071.md) | 21 | Scope note (the intended formalization target: removability-to-rigidity plus the circle-domain theorem) |
 | S7 | [`lean/ComparatorChallenges/KoebeCircleDomains.lean`](../../../lean/ComparatorChallenges/KoebeCircleDomains.lean) | 79 | Comparator stub (both theorems end in sorry) |
-| S8 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 071 at line 216) |
+| S8 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 071 at line 216) |

@@ -320,7 +320,7 @@ five-manuscript set, the simplest tier in the release.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | Release blurb (family 056 at line 1429) |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | Release blurb (family 056 at line 1429) |
 | S2 | [`preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/build/main.tex`](../../../preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/build/main.tex) | 68 | Manuscript 1: section inputs |
 | S3 | [`preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/build/sections/00-abstract.tex`](../../../preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/build/sections/00-abstract.tex) | 1 | Manuscript 1: abstract (input into main.tex) |
 | S4 | [`preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/build/sections/01-introduction.tex`](../../../preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/build/sections/01-introduction.tex) | 62 | Manuscript 1: main theorem (generalized lc flip termination) |
@@ -332,4 +332,4 @@ five-manuscript set, the simplest tier in the release.
 | S10 | [`preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-6-2026/build/sections/01-introduction.tex`](../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-6-2026/build/sections/01-introduction.tex) | 191 | Manuscript 4: main theorem (ordinary program termination, maximal) |
 | S11 | [`preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026/build/main.tex`](../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026/build/main.tex) | 106 | Manuscript 5: abstract, section inputs |
 | S12 | [`preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026/build/sections/01-introduction.tex`](../../../preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026/build/sections/01-introduction.tex) | 245 | Manuscript 5: main theorem (ordinary program termination, finite) |
-| S13 | [`overview.tex`](../../../overview.tex) | 861 | Catalog entry (family 056 at line 188) |
+| S13 | [`overview.tex`](../../../overview.tex) | 867 | Catalog entry (family 056 at line 188) |

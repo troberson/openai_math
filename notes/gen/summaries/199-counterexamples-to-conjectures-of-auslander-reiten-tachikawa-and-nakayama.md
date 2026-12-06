@@ -281,8 +281,8 @@ The preprint states 51 theorem environments; the tree carries 40× as many (sour
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's blurb for family 199 at [S1:4559] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the catalog's \resultentry{199} at [S2:481] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's blurb for family 199 at [S1:4559] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the catalog's \resultentry{199} at [S2:481] |
 | S3 | [`preprints/An-explicit-counterexample-to-the-Auslander-Reiten-conjecture-September-23-2026/build/main.tex`](../../../preprints/An-explicit-counterexample-to-the-Auslander-Reiten-conjecture-September-23-2026/build/main.tex) | 72 | manuscript 1 of 2 (Auslander--Reiten); title [S3:42], date [S3:44], abstract [S3:48–54] |
 | S4 | [`preprints/A-counterexample-to-Tachikawas-second-conjecture-September-23-2026/build/paper.tex`](../../../preprints/A-counterexample-to-Tachikawas-second-conjecture-September-23-2026/build/paper.tex) | 74 | manuscript 2 of 2 (Tachikawa); title [S4:48], date [S4:50], abstract [S4:54–61] |
 | S5 | [`lean/docs/199.md`](../../../lean/docs/199.md) | 23 | the formalization scope note: the AR scope [S5:10–12], the Tachikawa scope [S5:14–16], and the comparator table [S5:22–23] |

@@ -9,9 +9,9 @@
 | Comparator configs | 2 (2 with a `main_results` declaration) |
 | Reasoning trace | — |
 | Verification bundles | 0 |
-| Cited by / cites | 3 in · 3 out |
+| Cited by / cites | 7 in · 3 out |
 | Claim shapes | uniform |
-| Topics | [complexity-theory](../topics/complexity-theory.md) · [algorithms](../topics/algorithms.md) · [computability](../topics/computability.md) · [complex-geometry](../topics/complex-geometry.md) · [harmonic-analysis](../topics/harmonic-analysis.md) |
+| Topics | [algebraic-geometry](../topics/algebraic-geometry.md) · [complexity-theory](../topics/complexity-theory.md) · [algorithms](../topics/algorithms.md) · [computability](../topics/computability.md) · [harmonic-analysis](../topics/harmonic-analysis.md) · [primes](../topics/primes.md) |
 | Companion families | — |
 | Summary page | [130-fourier-transforms-below-n-n.md](../../../../notes/gen/summaries/130-fourier-transforms-below-n-n.md) |
 
@@ -27,6 +27,8 @@
 | Config | Declaration | File | Module dir |
 |---|---|---|---|
 | [ExactFourier](../../../../lean/ComparatorChallenges/ExactFourier.json) | `OAI.ExactFourier.main_theorem` | [Main.lean](../../../../lean/OAI/Computability/FourierCircuit/Main.lean) | [`OAI/Computability/FourierCircuit`](../../../../lean/OAI/Computability/FourierCircuit/) |
+| [ExactFourier](../../../../lean/ComparatorChallenges/ExactFourier.json) | `OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity` | [BatchedTheorem.lean](../../../../lean/OAI/LinearAlgebra/FiniteFourier/BatchedTheorem.lean) | [`OAI/LinearAlgebra/FiniteFourier`](../../../../lean/OAI/LinearAlgebra/FiniteFourier/) |
+| [ExactFourier](../../../../lean/ComparatorChallenges/ExactFourier.json) | `OAI.LinearAlgebra.FiniteFourier.fourierComplexity` | [Main.lean](../../../../lean/OAI/LinearAlgebra/FiniteFourier/Main.lean) | [`OAI/LinearAlgebra/FiniteFourier`](../../../../lean/OAI/LinearAlgebra/FiniteFourier/) |
 | [UniformFourier](../../../../lean/ComparatorChallenges/UniformFourier.json) | `OAI.PowerSaving.convolution_main` | [Main.lean](../../../../lean/OAI/Computability/FourierTransform/Main.lean) | [`OAI/Computability/FourierTransform`](../../../../lean/OAI/Computability/FourierTransform/) |
 | [UniformFourier](../../../../lean/ComparatorChallenges/UniformFourier.json) | `OAI.PowerSaving.transform_main` | [Main.lean](../../../../lean/OAI/Computability/FourierTransform/Main.lean) | [`OAI/Computability/FourierTransform`](../../../../lean/OAI/Computability/FourierTransform/) |
 
@@ -36,7 +38,7 @@ The release ships no manuscript→Lean edge (`notes/development/index-design.md`
 
 | Config | Statement | Solution | Theorems | Definitions | nanoda | In `main_results` |
 |---|---|---|---|---|---|---|
-| `ExactFourier` | [.json](../../../../lean/ComparatorChallenges/ExactFourier.json) | [.lean](../../../../lean/ComparatorChallenges/ExactFourier.lean) | 1 | 0 | no | yes |
+| `ExactFourier` | [.json](../../../../lean/ComparatorChallenges/ExactFourier.json) | [.lean](../../../../lean/ComparatorChallenges/ExactFourier.lean) | 3 | 0 | no | yes |
 | `UniformFourier` | [.json](../../../../lean/ComparatorChallenges/UniformFourier.json) | [.lean](../../../../lean/ComparatorChallenges/UniformFourier.lean) | 2 | 0 | no | yes |
 
 ## Verification bundles

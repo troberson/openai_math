@@ -1,10 +1,10 @@
 # Name: ampere
 
-11 families · subject name · 1 carried by a title or a declaration · 11 by prose · 0 by bibliography author
+12 families · subject name · 1 carried by a title or a declaration · 12 by prose · 0 by bibliography author
 
 A name page exists because a **title** layer (a family title in `overview.tex`, a manuscript directory name, the optional title of a statement environment) or a `main_results` **declaration** name carries this name. Those hits make it a subject. The prose and bibliography columns are listed as citation evidence: a body paragraph that mentions a name says the manuscript cites it, not that the result is about it. A name that never reaches a title layer has no page — it is a row in [`../names.tsv`](../../tables/names.tsv) with `role = citation`.
 
-Prose counts: 34 capitalized occurrences, 31 of them mid-sentence, 0 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
+Prose counts: 39 capitalized occurrences, 36 of them mid-sentence, 0 lowercase. The mid-sentence count is what separates a surname from an English word; the rule and its measurements live in [`notes/reports/names.md`](../../reports/names.md).
 
 ## Provenance by source
 
@@ -14,7 +14,7 @@ Prose counts: 34 capitalized occurrences, 31 of them mid-sentence, 0 lowercase. 
 | `M` — Manuscript title | title | 0 | A manuscript directory is named after it, so a manuscript takes it as its subject. |
 | `E` — Theorem title | title | 1 | A statement environment carries it in its optional title, so a theorem is named for it. |
 | `D` — Declaration | declaration | 0 | A `main_results` declaration name contains it, so a formalized statement is named for it. |
-| `b` — Body prose | body | 11 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
+| `b` — Body prose | body | 12 | A capitalized occurrence in manuscript prose — a citation, not a statement of subject. |
 | `B` — Bib author | body | 0 | An author surname in a shipped `.bib` — a citation, not a statement of subject. |
 
 ## Families
@@ -32,6 +32,7 @@ Prose counts: 34 capitalized occurrences, 31 of them mid-sentence, 0 lowercase. 
 | [341](../differential-geometry/341-donaldsons-hypersymplectic-deformation-conjecture.md) | Donaldson's hypersymplectic deformation conjecture | — | — | — | — | yes | — |
 | [342](../differential-geometry/342-donaldsons-tamed-to-compatible-conjecture.md) | Donaldson's tamed-to-compatible conjecture | — | — | — | — | yes | — |
 | [353](../differential-geometry/353-sharp-dimension-threshold-for-affine-bernstein-rigidity.md) | The sharp dimension threshold for affine Bernstein rigidity | — | — | — | — | yes | — |
+| [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | Exotic four-spheres and the smooth Poincaré conjecture | — | — | — | — | yes | — |
 
 ## Manuscripts
 
@@ -50,6 +51,7 @@ Prose counts: 34 capitalized occurrences, 31 of them mid-sentence, 0 lowercase. 
 | [`Taming-implies-compatibility-on-four-manifolds-September-23-2026`](../../../../preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/) | — | prose | — |
 | [`The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026`](../../../../preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/) | [057](../algebraic-and-complex-geometry/057-campanas-abelianity-conjecture-and-special-varieties.md) | prose | [paper.pdf](../../../../preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/paper.pdf) |
 | [`The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026`](../../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/) | [353](../differential-geometry/353-sharp-dimension-threshold-for-affine-bernstein-rigidity.md) | prose | [main.pdf](../../../../preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/main.pdf) |
+| [`The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026`](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/) | [381](../topology/381-exotic-four-spheres-and-the-smooth-poincare-conjecture.md) | prose | [paper.pdf](../../../../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf) |
 | [`The-reverse-logarithmic-Kodaira-inequality-and-additivity-September-26-2026`](../../../../preprints/The-reverse-logarithmic-Kodaira-inequality-and-additivity-September-26-2026/) | [033](../algebraic-and-complex-geometry/033-campanas-orbifold-iitaka-conjecture-and-logarithmic-subadditivity.md) | prose | [paper.pdf](../../../../preprints/The-reverse-logarithmic-Kodaira-inequality-and-additivity-September-26-2026/paper.pdf) |
 | [`Uniformization-of-complete-Kahler-manifolds-with-positive-bisectional-curvature-September-23-2026`](../../../../preprints/Uniformization-of-complete-Kahler-manifolds-with-positive-bisectional-curvature-September-23-2026/) | [338](../differential-geometry/338-yaus-uniformization-conjecture.md) | prose | [paper.pdf](../../../../preprints/Uniformization-of-complete-Kahler-manifolds-with-positive-bisectional-curvature-September-23-2026/paper.pdf) |
 

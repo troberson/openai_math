@@ -137,8 +137,8 @@ conjecture with "Proves".
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6358] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 258 at [S2:605] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6358] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 258 at [S2:605] |
 | S3 | [`preprints/Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026/build/source/paper.tex`](../../../preprints/Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026/build/source/paper.tex) | 46 | manuscript 1 of 2 (Gersten's conjecture); title [S3:24], date [S3:26], abstract [S3:30–32] |
 | S4 | [`preprints/Virtual-compact-specialness-of-hyperbolic-one-relator-groups-September-25-2026/build/source/main.tex`](../../../preprints/Virtual-compact-specialness-of-hyperbolic-one-relator-groups-September-25-2026/build/source/main.tex) | 79 | manuscript 2 of 2 (virtual compact specialness); title [S4:52], date [S4:54], abstract [S4:58–62] |
-| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=258`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S5 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=258`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

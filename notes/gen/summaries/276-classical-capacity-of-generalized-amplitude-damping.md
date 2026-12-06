@@ -159,11 +159,11 @@ ledger flags.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:6956] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 276 at [S2:643] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:6956] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 276 at [S2:643] |
 | S3 | [`preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/build/paper.tex`](../../../preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/build/paper.tex) | 346 | manuscript (single); title [S3:33], date [S3:36], abstract [S3:39–48] |
 | S4 | [`lean/docs/276.md`](../../../lean/docs/276.md) | 15 | scope note — links the manuscript [S4:5], the formalized scope at [S4:9], and its comparator link at [S4:15] |
 | S5 | [`lean/ComparatorChallenges/AmplitudeDamping.lean`](../../../lean/ComparatorChallenges/AmplitudeDamping.lean) | 127 | comparator stub — `theorem main` at [S5:113] with its `sorry` at [S5:122] (registered) |
 | S6 | [`lean/OAI/InformationTheory/AmplitudeDamping/Main.lean`](../../../lean/OAI/InformationTheory/AmplitudeDamping/Main.lean) | 55 | the formalized file — `theorem main` at [S6:38] |
-| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1833 | the `main_results` entry — `OAI.GAD.main` at [S7:995–997] |
-| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=276`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S7 | [`lean/formalization.yaml`](../../../lean/formalization.yaml) | 1994 | the `main_results` entry — `OAI.GAD.main` at [S7:995–997] |
+| S8 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=276`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

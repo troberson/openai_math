@@ -163,9 +163,9 @@ entry), so the per-manuscript formalized flag stays 0 even at tier T2.
 
 | # | File | Lines | Role |
 | --- | --- | --- | --- |
-| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9167 | the release's catalog — family entry [S1:8129] |
-| S2 | [`overview.tex`](../../../overview.tex) | 861 | the release's `\resultentry` list — 333 at [S2:766] |
+| S1 | [`CONTENTS.md`](../../../CONTENTS.md) | 9323 | the release's catalog — family entry [S1:8129] |
+| S2 | [`overview.tex`](../../../overview.tex) | 867 | the release's `\resultentry` list — 333 at [S2:766] |
 | S3 | [`preprints/Smooth-isometric-immersions-of-closed-surfaces-into-Euclidean-four-space-September-23-2026/build/main.tex`](../../../preprints/Smooth-isometric-immersions-of-closed-surfaces-into-Euclidean-four-space-September-23-2026/build/main.tex) | 54 | the `\documentclass` root — title [S3:32], date [S3:34], abstract [S3:36–40] |
 | S4 | [`lean/docs/333.md`](../../../lean/docs/333.md) | 15 | scope note — Scope at [S4:9] and the comparator link |
 | S5 | [`lean/ComparatorChallenges/SurfaceImmersion.lean`](../../../lean/ComparatorChallenges/SurfaceImmersion.lean) | 49 | comparator stub — 49 lines, 1 `sorry` |
-| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 374 | the ledger row `fam=333`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
+| S6 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=333`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
