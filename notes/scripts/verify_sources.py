@@ -221,8 +221,12 @@ def check(text):
     header, body = rows()
     if header != S.COLUMNS:
         problems.append(f"tsv header {header} != shipped COLUMNS {S.COLUMNS}")
-    if len(body) != 721:
-        problems.append(f"tsv has {len(body)} rows, expected 721")
+    # The row count is a join over the ledger, not a carried literal: a transcription goes stale on
+    # the next merge and reports the TSV wrong when the ledger is right. measure() is cached, so the
+    # corpus walk this costs is paid once for the whole run.
+    listed = measure()["listed"]
+    if len(body) != listed:
+        problems.append(f"tsv has {len(body)} rows, the ledger lists {listed}")
 
     for m in ANCHOR_SHAPE.finditer(text):
         rel, at = m.group(1), int(m.group(2))
