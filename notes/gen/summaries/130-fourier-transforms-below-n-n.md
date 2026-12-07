@@ -33,7 +33,7 @@ circuit cost is $`o(n\log n)`$.
 
 The catch is the **model**: exact complex arithmetic, unrestricted
 coefficients, a supplied root of unity, and logarithmic-word indexing
-[S6:11]. The result is an asymptotic existence statement — the constants
+[S4:65–67]. The result is an asymptotic existence statement — the constants
 are enormous — not a practical speedup over the FFT.
 
 ## Graduate summary
@@ -58,7 +58,7 @@ $`c>0`$ and all sufficiently large $`n`$ [S8:58–59].
 **The two results are related but distinct.** MS1 is *uniform* — one
 algorithm for every length — with an explicit (tiny) power saving. MS2 is
 *subsequential* — along an unbounded sequence of lengths — with an
-arbitrarily small normalized cost [S6:10,12].
+arbitrarily small normalized cost [S8:60–62].
 
 ## History of the conjecture
 
@@ -92,10 +92,11 @@ proofs.
   $`O(n(\log n)^{1-10^{-13}})`$ operations [S4:85–99].
 - **The model is exact and unrestricted.** Exact complex arithmetic,
   unrestricted coefficients, a supplied root of unity, logarithmic-word
-  indexing; scalar preparation and indexing work are counted [S6:11].
-- **Convolution is covered too.** The uniform formalization also gives a
+  indexing; scalar preparation and indexing work are counted [S4:65–67].
+- **Convolution is covered too.** MS1 states the exact convolution as a
+  corollary [S4:103–112], and the uniform formalization also gives a
   bilinear program for the full length-$`n`$ convolution at the same
-  asymptotic bound [S6:13].
+  asymptotic bound [S11:330–331].
 - **No practical crossover.** The constants are enormous; the results are
   asymptotic existence and explicitness, not a floating-point speedup or
   a bit-complexity claim [S4:101].
@@ -124,22 +125,35 @@ The release formalizes this family at tier T3 with one scope note [S6],
 **two** comparator stubs, and **two** `main_results` configs — the
 formalization is **complete at the declaration level**.
 
-The scope note [S6] describes two layers of formalized content:
-[S6:11] the subsequential result — for every $`c>0`$ and cutoff $`N_0\ge2`$,
-some $`n\ge N_0`$ has a circuit computing the unnormalized DFT with fewer
-than $`cn\log_2 n`$ gates, with addition, subtraction, and scalar
-multiplication each costing one gate; and [S6:13] the uniform
-formalization — fixed deterministic programs for every positive length $`n`$
-computing the canonical DFT and the full convolution exactly, at
-$`O(n(\log n)^{1-10^{-13}})=o(n\log n)`$ work.
+The scope note's Scope section [S6] states two circuit facts, both about
+a finite abelian group of order $`n\ge2`$ over a field containing a
+primitive root of unity of order equal to the group exponent: [S6:11] the
+forward and normalized inverse Fourier transforms each require
+$`\Omega(n\sqrt{\log n})`$ binary linear gates and admit circuits of size
+$`O_\varepsilon(n(\log n)^{1/2+\varepsilon})`$; and [S6:13] for $`J\ge1`$
+transforms of the same order over a common admissible field both bounds
+scale by $`J`$, with the lower bound also holding for feedback states under
+Zariski limits.
 
-The scope note links **two** comparator configs [S6:18–19]:
+The two result layers this family is read for — the subsequential savings
+and the uniform power saving — are **not** described by the Scope section.
+The note names them in its Comparator links table [S6:21–22], and their
+statements live in the two comparator stubs.
 
-- `ExactFourier.lean` [S10] (62 lines) — `MainStatement` [S10:52–55]
-  encodes the subsequential claim: for every $`c>0`$ and $`N_0\ge2`$, some
-  $`n\ge N_0`$ has a circuit computing the Fourier matrix with size
-  $`< c n\log_2 n`$; `main_theorem` [S10:57–58], `sorry` at [S10:58].
-  Declaration `OAI.ExactFourier.main_theorem`.
+The scope note links **four** statements across **two** comparator configs
+[S6:19–22]:
+
+- `ExactFourier.lean` [S10] (315 lines, two namespaces) — in
+  `OAI.ExactFourier`, `MainStatement` [S10:52–55] encodes the
+  subsequential claim: for every $`c>0`$ and $`N_0\ge2`$, some $`n\ge N_0`$ has
+  a circuit computing the Fourier matrix with size $`< c n\log_2 n`$;
+  `main_theorem` [S10:57–58], `sorry` at [S10:58]. In
+  `OAI.LinearAlgebra.FiniteFourier`, `fourierComplexity` [S10:245–246]
+  states the single-transform bounds and `batchedFourierComplexity`
+  [S10:310–311] the batched ones; `sorry` at [S10:246] and [S10:311].
+  Declarations `OAI.ExactFourier.main_theorem`,
+  `OAI.LinearAlgebra.FiniteFourier.fourierComplexity` and
+  `OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity`.
 - `UniformFourier.lean` [S11:326–331] (336 lines) —
   `transform_main : DFTGoal` [S11:326–327] (one fixed program computes
   every positive-length canonical DFT, including preparation, with a
@@ -148,8 +162,8 @@ The scope note links **two** comparator configs [S6:18–19]:
   the same bound); `sorry` at [S11:327] and [S11:331]. Declarations
   `OAI.PowerSaving.transform_main` and `OAI.PowerSaving.convolution_main`.
 
-Both comparators carry `sorry`, but both configs have `main_results`
-entries (the `UniformFourier` config carries two declarations), so the
+All five statements carry `sorry`, and both configs have `main_results`
+entries (three over `ExactFourier`, two over `UniformFourier`), so the
 challenges are registered as targets the release set itself with named
 entry points. The reading is of source text only — no `lake` or `lean`
 run elaborates the library, so the claim here is that the statements and
@@ -157,9 +171,9 @@ their `sorry` exist in the source, not that the declarations are proved.
 
 **Tree measurement (source-level).**
 
-The family registers 2 `main_results` declarations (`OAI.ExactFourier.main_theorem`; `OAI.PowerSaving.convolution_main`); the primary file `OAI/Computability/FourierCircuit/Main.lean` carries 340 lines with top-level theorem `theorem count_fourth (M`.
+The family's two comparator configs carry 5 `main_results` declarations (`OAI.ExactFourier.main_theorem`; `OAI.LinearAlgebra.FiniteFourier.fourierComplexity`; `OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity`; `OAI.PowerSaving.transform_main`; `OAI.PowerSaving.convolution_main`); the primary file `OAI/Computability/FourierCircuit/Main.lean` carries 340 lines with top-level theorem `theorem count_fourth (M`.
 
-No carrier `def … : Prop` is present; the theorem states its claim directly.
+Each carrier is a `def … : Prop` reached from its theorem through the import closure: `MainStatement` at `OAI/Computability/FourierCircuit/Core.lean:47`, `FourierComplexityTheorem` at `OAI/LinearAlgebra/FiniteFourier/FourierTheorem.lean:23`, `BatchedFourierComplexityTheorem` at `OAI/LinearAlgebra/FiniteFourier/BatchedTheorem.lean:37`.
 
 The surrounding directory is large: 51 files, 1013 theorems, 426 defs.
 
@@ -174,7 +188,7 @@ The preprint states 47 theorem environments; the tree carries 22× as many (sour
 The ledger row `fam=130` [S12] records: `tier=T3`, `paps=2`,
 `paps_form=2`, `chal=2`, `mainres=2`, `scope_note=1`, `verification=0`,
 `trace=`. The formalization chain is **complete at the declaration level**
-for both comparator configs (three declarations over the two configs).
+for both comparator configs (five declarations over the two configs).
 Both manuscripts are formalized (`paps_form=2`). The shape flags are
 `uniform`; `resolves_named=0` — the result is a superlinear saving, not a
 resolution of a named conjecture; `counterex_broad=0`.
@@ -188,10 +202,10 @@ resolution of a named conjecture; `counterex_broad=0`.
 | S3 | [`preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/main.tex`](../../../preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/main.tex) | 57 | MS1 document root; abstract [S3:41–43]; five section `\input` directives plus a synthesis appendix [S3:44–50]; 57 lines |
 | S4 | [`preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/sections/introduction.tex`](../../../preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/build/sections/introduction.tex) | 160 | MS1 `thm:main` [S4:85–91], `cor:decimal` [S4:93–99]; 160 lines |
 | S5 | [`preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/main.pdf`](../../../preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/main.pdf) | 12925 | MS1 as shipped |
-| S6 | [`lean/docs/130.md`](../../../lean/docs/130.md) | 22 | scope note — Scope at [S6:11] (subsequential) and [S6:13] (uniform), comparator links at [S6:18–19] |
+| S6 | [`lean/docs/130.md`](../../../lean/docs/130.md) | 22 | scope note — Scope at [S6:11] (circuit bounds) and [S6:13] (batched), comparator links at [S6:19–22] |
 | S7 | [`preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/main.tex`](../../../preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/main.tex) | 71 | MS2 document root; abstract [S7:51–59]; eight section `\input` directives [S7:61–68]; 71 lines |
 | S8 | [`preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/sections/01-introduction.tex`](../../../preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/build/sections/01-introduction.tex) | 263 | MS2 `thm:main` [S8:46–54]; 263 lines |
 | S9 | [`preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/main.pdf`](../../../preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/main.pdf) | 17794 | MS2 as shipped |
-| S10 | [`lean/ComparatorChallenges/ExactFourier.lean`](../../../lean/ComparatorChallenges/ExactFourier.lean) | 315 | comparator — `MainStatement` [S10:52–55], `main_theorem` [S10:57–58], `sorry` at [S10:58]; 62 lines |
+| S10 | [`lean/ComparatorChallenges/ExactFourier.lean`](../../../lean/ComparatorChallenges/ExactFourier.lean) | 315 | comparator — `MainStatement` [S10:52–55], `main_theorem` [S10:57–58], `sorry` at [S10:58]; `fourierComplexity` [S10:245–246], `batchedFourierComplexity` [S10:310–311], `sorry` at [S10:246] and [S10:311]; 315 lines |
 | S11 | [`lean/ComparatorChallenges/UniformFourier.lean`](../../../lean/ComparatorChallenges/UniformFourier.lean) | 336 | comparator — `transform_main` [S11:326–327], `convolution_main` [S11:330–331], `sorry` at [S11:327] and [S11:331]; 336 lines |
 | S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=130`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |
