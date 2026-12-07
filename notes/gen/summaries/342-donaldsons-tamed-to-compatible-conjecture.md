@@ -118,20 +118,20 @@ The stub is 68 lines and the `sorry` is at line 63, so the comparator states the
 
 The formalization record names the September edition of the manuscript as its source, not the October edition the catalog lists 
 
-> - title: “Taming implies compatibility on four-manifolds” authors: [“OpenAI”] [S17:682–683]
+> - title: “Taming implies compatibility on four-manifolds” authors: [“OpenAI”] [S17:717–718]
 
-The scope note names the same September edition [S16:5]. The `main_results` entry names the declaration, the comparator config, and the file [S17:1677–1678]:
+The scope note names the same September edition [S16:5]. The `main_results` entry names the declaration, the comparator config, and the file [S17:1884–1886]:
 
 > - comparator_config: ComparatorChallenges/TamingCompatibility.json
 >   declaration: OAI.TamingCompatibility.taming_implies_compatibility
 >   file: OAI/Geometry/TamingCompatibility/Main.lean
 
-The status block carries the release-wide scope, not a per-family one [S17:970]:
+The status block carries the release-wide scope, not a per-family one [S17:1076–1077]:
 
 > status:
 >   scope: "Partial progress."
 
-The automation and review blocks are the release-wide ones, with the review status unchecked [S17:1773–1777]:
+The automation and review blocks are the release-wide ones, with the review status unchecked [S17:1984–1989]:
 
 > automation:
 >   methods:
@@ -166,7 +166,7 @@ The paper has two editions in the release. The October 6, 2026 edition is the on
 
 > This version characterizes the compatible cone by intersection positivity, restricts the cone-sum equality to $`h_J^-=b_2^+-1`$, and adds a four-torus example of strict inclusion [S3:21]
 
-The release's update log gives the reason for re-issuing both papers in this pair: "Taming and hypersymplectic deformation (2 manuscripts): corrected the cone-equality claim in Taming implies compatibility, added a strict-inclusion example, and removed an unnecessary cone-comparison dependency from the hypersymplectic paper. [S21:42]" [S21:43] The October edition's corollary is the one that carries the `h_J^- = b₂⁺ − 1` hypothesis, and the strict-inclusion four-torus example is its addition [S6:60–70] [S13:375–418].
+The release's update log gives the reason for re-issuing both papers in this pair: "Taming and hypersymplectic deformation (2 manuscripts): corrected the cone-equality claim in Taming implies compatibility, added a strict-inclusion example, and removed an unnecessary cone-comparison dependency from the hypersymplectic paper. [S21:92]" The October edition's corollary is the one that carries the `h_J^- = b₂⁺ − 1` hypothesis, and the strict-inclusion four-torus example is its addition [S6:60–70] [S13:375–418].
 
 ## Consequences
 
@@ -181,7 +181,7 @@ The companion is family 341, Donaldson's hypersymplectic deformation conjecture,
 
 The cone characterization is the part of the result with content beyond the theorem statement. It gives a criterion for compatibility that is checkable inside cohomology — strict positivity against the closure of the invariant part of the taming cone — and the four-torus example shows the cone-sum equality cannot be stated without the `h_J^- = b₂⁺ − 1` hypothesis [S13:364–366] [S13:415–417]. The corollary for `b₂⁺ = 1` is the case where taming and compatibility cones coincide, so in that case the class does not move [S6:67–69].
 
-The formalization consequence is a gap, not a coverage. The declaration proves the single-class form, which is the shape the scope note describes; the cone theorem, the corollary, the density-splitting theorem, the quadratic mass bound, and the strict-inclusion example are not formalized. The comparator challenge for this family is a stub with one `sorry`, and the release's review status for the whole formalization is unchecked [S19:58–63] [S17:1773–1777]. The manuscript states no open directions: its conclusion section is the proof of the main theorem, and the introduction's closing paragraph points to the companion paper, not to a question [S12:1–70] [S6:207–215].
+The formalization consequence is a gap, not a coverage. The declaration proves the single-class form, which is the shape the scope note describes; the cone theorem, the corollary, the density-splitting theorem, the quadratic mass bound, and the strict-inclusion example are not formalized. The comparator challenge for this family is a stub with one `sorry`, and the release's review status for the whole formalization is unchecked [S19:58–63] [S17:1984–1989]. The manuscript states no open directions: its conclusion section is the proof of the main theorem, and the introduction's closing paragraph points to the companion paper, not to a question [S12:1–70] [S6:207–215].
 
 **Tree measurement (source-level).**
 

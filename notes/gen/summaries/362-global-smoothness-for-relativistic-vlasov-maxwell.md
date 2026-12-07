@@ -322,7 +322,7 @@ The 102 lines of scaffolding above that placeholder are a verbatim copy of the f
 
 > The formalized result gives global existence and uniqueness for the three-dimensional one-species relativistic Vlasov–Maxwell system. The initial particle density is nonnegative, smooth, and compactly supported; the initial fields have bounded derivatives of all orders, finite energy, and satisfy both Gauss constraints. The solution is smooth on every finite time interval, has compact particle phase support there, and is unique among classical solutions. No smallness, symmetry, or neutrality assumption is imposed. [S15:9]
 
-The second consequence is ledger-visible and is the contrast case for the evidence columns. Family 362 is one of the families the release's own index does record: it appears as a bibliography entry [S20:392–395] and as a `main_results` entry [S20:1757–1758]:
+The second consequence is ledger-visible and is the contrast case for the evidence columns. Family 362 is one of the families the release's own index does record: it appears as a bibliography entry [S20:442–445] and as a `main_results` entry [S20:1969–1970]:
 
 >     - comparator_config: ComparatorChallenges/VlasovMaxwell.json
 >       declaration: OAI.RVM.global_classical_solution

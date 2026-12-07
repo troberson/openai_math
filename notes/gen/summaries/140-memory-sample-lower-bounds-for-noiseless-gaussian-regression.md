@@ -122,11 +122,11 @@ result, and the release ships the six manuscripts as proof.
   the bound [S4:93–102].
 - **Computation is unrestricted.** The lower bound holds even when the
   learner has unlimited computation between observations; the
-  constraint is purely on persistent memory [S4:12–16][S10:9].
+  constraint is purely on persistent memory [S4:12–16][S10:14].
 - **The proof uses a six-manuscript machinery.** Inverse Gram-matrix
   moments, posterior replicas, localization costs, projection moments
   and Riesz estimates, Gaussian observation replacement, and subsphere
-  methods together establish the bound [S10:9][S10:42–49].
+  methods together establish the bound [S10:14][S10:42–49].
 
 ## Section skeleton
 
@@ -145,17 +145,17 @@ each ship their own `paper.pdf` under their `build/` directory.
 ## Comparison with the formalized statement
 
 The release formalizes this family at tier T3 with one scope note
-[S10:9], **eight** comparator stubs, and **six** `main_results`
+[S10:14], **eight** comparator stubs, and **six** `main_results`
 declarations over **five** configs — the formalization is **complete
 at the declaration level**.
 
-The scope note [S10:9] states (in summary): "The formalization proves
+The scope note [S10:14] states (in summary): "The formalization proves
 that, for every fixed $`A>0`$, there is $`c_A>0`$ such that, in
 sufficiently large dimension, a learner retaining at most $`Ad^2`$ bits
 between observations needs at least $`c_A d\log(1/\varepsilon)`$
 observations to attain angular error at most $`\varepsilon`$ with
 probability at least $`2/3`$ for a uniformly random unit signal, for
-$`0<\varepsilon\le1/10`$" [S10:9]. It also covers posterior-replica
+$`0<\varepsilon\le1/10`$" [S10:14]. It also covers posterior-replica
 identities, localization/regularization bounds, projection moments
 and Riesz estimates, Gaussian replacement comparisons, and subsphere
 lower bounds.
@@ -230,6 +230,6 @@ formalized (`paps_form=5`). The shape flags are `partial|uniform`;
 | S7 | [`preprints/Projection-moments-positive-cap-domination-and-Riesz-estimates-on-the-sphere-September-27-2026/paper.pdf`](../../../preprints/Projection-moments-positive-cap-domination-and-Riesz-estimates-on-the-sphere-September-27-2026/paper.pdf) | 14140 | the fourth manuscript as shipped |
 | S8 | [`preprints/Replacing-Gaussian-observations-in-memory-constrained-inference-September-27-2026/paper.pdf`](../../../preprints/Replacing-Gaussian-observations-in-memory-constrained-inference-September-27-2026/paper.pdf) | 17889 | the fifth manuscript as shipped |
 | S9 | [`preprints/Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026/paper.pdf`](../../../preprints/Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026/paper.pdf) | 13645 | the sixth manuscript as shipped |
-| S10 | [`lean/docs/140.md`](../../../lean/docs/140.md) | 49 | scope note — Scope at [S10:9], comparator links at [S10:42–49] |
+| S10 | [`lean/docs/140.md`](../../../lean/docs/140.md) | 49 | scope note — Scope at [S10:14], comparator links at [S10:42–49] |
 | S11 | [`lean/ComparatorChallenges/MemoryPrecision.lean`](../../../lean/ComparatorChallenges/MemoryPrecision.lean) | 812 | comparator — 812 lines |
 | S12 | [`notes/gen/tables/catalog.tsv`](../../../notes/gen/tables/catalog.tsv) | 377 | the ledger row `fam=140`; regenerate with `python3 notes/scripts/build_catalog.py`. Ours, not in the release |

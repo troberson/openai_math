@@ -11,9 +11,9 @@
 > **343. Symplectic ball packing in higher dimensions.** Resolves the Siegel–Yao conjecture for arbitrary capacities in every dimension $`2n\ge6`$. Finitely many closed symplectic balls of capacities $`R_1,\ldots,R_k`$ embed disjointly into an open ball of capacity $`R`$ exactly when $`\sum_i R_i^n<R^n`$ and $`R_i+R_j<R`$ for every distinct pair $`i, j`$.
 
 [S2:792] carries the `\resultentry` with the single manuscript.
-The scope note states the formalized criterion:
+The scope note [S4:9] states the formalized criterion:
 
-> The formalization proves Siegel and Yao's ball-packing criterion in every symplectic dimension $`2n`$ with $`n\ge3`$. For $`k\ge1`$ closed standard balls of positive capacities $`R_1,\ldots,R_k`$, disjoint symplectic embeddings into the interior of a ball of capacity $`R`$ exist exactly when $`\sum_i R_i^n<R^n`$ and $`R_i+R_j<R`$ for all $`i\ne j`$. Capacity is $`\pi`$ times squared Euclidean radius, and each embedding is defined on a neighborhood of its closed source ball. The linked statements include both the full equivalence and the necessity direction. [S4:9]
+> The formalization proves Siegel and Yao's ball-packing criterion in every symplectic dimension $`2n`$ with $`n\ge3`$. For $`k\ge1`$ closed standard balls of positive capacities $`R_1,\ldots,R_k`$, disjoint symplectic embeddings into the interior of a ball of capacity $`R`$ exist exactly when $`\sum_i R_i^n<R^n`$ and $`R_i+R_j<R`$ for all $`i\ne j`$. Capacity is $`\pi`$ times squared Euclidean radius, and each embedding is defined on a neighborhood of its closed source ball. The linked statements include both the full equivalence and the necessity direction. [S4:9–11]
 
 ## Undergraduate summary
 
@@ -118,7 +118,7 @@ input. **No verification bundle.**
 ## Comparison with the formalized statement
 
 The release formalizes this family at tier **T2** with a scope note
-[S4:9], two comparator stubs [S5, S6], and **no** `main_results` entry
+[S4:9–11], two comparator stubs [S5, S6], and **no** `main_results` entry
 and **no** OAI tree. The T2 shape is "scope note and comparator stubs
 present, no proved OAI tree and no `main_results` entry."
 

@@ -16,7 +16,7 @@ Manuscript 1 [S3] (the sharp surface bound), manuscript 2 [S4]
 dimension-5 power-law violation). The scope note [S6:9] states the
 formalized surface result:
 
-> Yau's nodal-set conjecture predicts nodal size of order $`\sqrt\lambda`$ for Laplace eigenfunctions of eigenvalue $`\lambda`$. The formalization proves the upper bound on every fixed smooth closed connected Riemannian surface: there is a surface-dependent constant $`C`$ such that the one-dimensional Hausdorff measure of the zero set of every nonzero real eigenfunction with $`\lambda>0`$ is at most $`C\sqrt\lambda`$. The known lower bound is not part of this selected statement. [S6:9]
+> Yau's nodal-set conjecture predicts nodal size of order $`\sqrt\lambda`$ for Laplace eigenfunctions of eigenvalue $`\lambda`$. The formalization proves the upper bound on every fixed smooth closed connected Riemannian surface: there is a surface-dependent constant $`C`$ such that the one-dimensional Hausdorff measure of the zero set of every nonzero real eigenfunction with $`\lambda>0`$ is at most $`C\sqrt\lambda`$. The known lower bound is not part of this selected statement. [S6:11]
 
 ## Undergraduate summary
 
@@ -160,7 +160,7 @@ Manuscript 3 [S5] (dimension 5, `build/main.tex`, 90 lines): 5
 ## Comparison with the formalized statement
 
 The release formalizes this family at tier **T3** with a scope note
-[S6:9], three comparator stubs [S7, S8, S9], **two** `main_results`
+[S6:11], three comparator stubs [S7, S8, S9], **two** `main_results`
 configs [S10:1655–1661, S10:1819–1821], and **two** proved OAI trees
 [S11]. The T3 shape is "scope note, comparator stubs, `main_results`
 entries, and proved OAI tree (0 `sorry`)."
