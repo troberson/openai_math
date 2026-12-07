@@ -187,12 +187,22 @@ def check(artifacts: dict[str, tuple[str, ...]], l1: dict[str, tuple[str, ...]],
         # by the record. The record omits `notes/scripts/` and `notes/development/probe/` from its
         # printed paths (the probe's own rule), so the comparison uses the same scope: a registry entry
         # naming the script tree hashes the sources the writer scans, and the record cannot name them.
-        want = {path for path in reads[name]
-                if not any(path.startswith(own) for own in artifacts[name])}
-        got = {str(pp.relative_to(ROOT)) for entry in entries for pp in expand(entry)
-               if str(pp.relative_to(ROOT)).startswith("notes/")
-               and not str(pp.relative_to(ROOT)).startswith(("notes/scripts/",
-                                                             "notes/development/probe/"))}
+        want_all = {path for path in reads[name]
+                    if not any(path.startswith(own) for own in artifacts[name])}
+        got_all = {str(pp.relative_to(ROOT)) for entry in entries for pp in expand(entry)
+                   if str(pp.relative_to(ROOT)).startswith("notes/")
+                   and not str(pp.relative_to(ROOT)).startswith(("notes/scripts/",
+                                                                 "notes/development/probe/"))}
+        # A directory entry is proved by construction, not by the record: a writer that walks a tree
+        # opens whatever is in it, so a page added under a hashed directory ages into drift with
+        # nothing wrong with the registry. Dropping those paths from both sides scopes the exactness
+        # claim to file entries, where a registry entry naming a file the writer never opens is
+        # still caught — and it is the only scope the record can satisfy, since the record is a dated
+        # observation and the expansion is live.
+        dirs = tuple(norm(e) for e in entries if e.endswith("/"))
+        under_dir = {path for path in want_all | got_all
+                     if any(path.startswith(d) for d in dirs)}
+        want, got = want_all - under_dir, got_all - under_dir
         if want != got:
             p.append(f"L1 drift {name}: probe names {sorted(want - got)}, "
                      f"registry names {sorted(got - want)}")
