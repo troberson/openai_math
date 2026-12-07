@@ -31,7 +31,7 @@ notes/gen/reports/subfinding-pairs.md	011	1	clause	overview.tex	98	98	It also pr
 notes/gen/reports/subfinding-pairs.md	011	1	title	overview.tex	98	98	Weighted dilation graphs,	and totient fibers
 notes/gen/reports/subfinding-pairs.md	014	5	main	overview.tex	104	104	Proves the restricted	Lie-theoretic characteristic hypotheses.
 notes/gen/reports/subfinding-pairs.md	014	5	title	overview.tex	104	104	Restricted geometric Langlands	
-notes/gen/reports/subfinding-pairs.md	014		clause	overview.tex	104	104	Over arbitrary algebraically	and $p\nmid |W_G|$.
+notes/gen/reports/subfinding-pairs.md	014	u0	clause	overview.tex	104	104	Over arbitrary algebraically	and $p\nmid |W_G|$.
 notes/gen/reports/subfinding-pairs.md	014	4	clause	overview.tex	104	104	Over global function	or ramification-depth restrictions
 notes/gen/reports/subfinding-pairs.md	014	4	title	overview.tex	104	104	Temperedness at ramified	generic exceptional groups
 notes/gen/reports/subfinding-pairs.md	014	2	clause	overview.tex	104	104	and at every	generic unramified component.
@@ -46,19 +46,19 @@ notes/gen/reports/subfinding-pairs.md	015	3	clause	overview.tex	106	106	maximal-
 notes/gen/reports/subfinding-pairs.md	015	3	title	overview.tex	106	106	Equidistribution of Primitive Sextic Torus Packets	
 notes/gen/reports/subfinding-pairs.md	016	1	main	overview.tex	108	108	Proves the abelian	containing torsion coset.
 notes/gen/reports/subfinding-pairs.md	016	1	title	overview.tex	108	108	Abelian Zilber–Pink	
-notes/gen/reports/subfinding-pairs.md	016		clause	overview.tex	108	108	It also proves	or reduction assumptions.
+notes/gen/reports/subfinding-pairs.md	016	u0	clause	overview.tex	108	108	It also proves	or reduction assumptions.
 notes/gen/reports/subfinding-pairs.md	018	2	main	overview.tex	112	112	Proves the Margulis--Platonov	every global field
 notes/gen/reports/subfinding-pairs.md	018	2	title	overview.tex	112	112	The Margulis–Platonov conjecture over number fields	
 notes/gen/reports/subfinding-pairs.md	018	1	clause	overview.tex	112	112	including function fields of characteristic two.	
 notes/gen/reports/subfinding-pairs.md	018	1	title	overview.tex	112	112	The Margulis--Platonov conjecture	global function fields
 notes/gen/reports/subfinding-pairs.md	019	2	main	overview.tex	114	114	Proves that rational	\'etale fundamental group.
 notes/gen/reports/subfinding-pairs.md	019	2	title	overview.tex	114	114	p-adic section conjecture	
-notes/gen/reports/subfinding-pairs.md	019		clause	overview.tex	114	114	It also proves	at least two.
+notes/gen/reports/subfinding-pairs.md	019	u0	clause	overview.tex	114	114	It also proves	at least two.
 notes/gen/reports/subfinding-pairs.md	029	1	main	overview.tex	134	134	Proves the infinitude	nor a square.
 notes/gen/reports/subfinding-pairs.md	029	1	title	overview.tex	134	134	Primitive roots for	admissible integer base
 notes/gen/reports/subfinding-pairs.md	032	1	main	overview.tex	142	142	Proves the rational	dimension and codimension.
 notes/gen/reports/subfinding-pairs.md	032	1	title	overview.tex	142	142	The rational Hodge	CM abelian varieties
-notes/gen/reports/subfinding-pairs.md	032		clause	overview.tex	142	142	Through Milne's theorems,	in every characteristic.
+notes/gen/reports/subfinding-pairs.md	032	u0	clause	overview.tex	142	142	Through Milne's theorems,	in every characteristic.
 notes/gen/reports/subfinding-pairs.md	033	1	main	overview.tex	144	144	Proves Campana's orbifold	rational simple-normal-crossing boundaries.
 notes/gen/reports/subfinding-pairs.md	033	1	title	overview.tex	144	144	Orbifold and logarithmic subadditivity	
 notes/gen/reports/subfinding-pairs.md	033	2	clause	overview.tex	144	144	proves Popa's inequality	geometric generic fiber
@@ -139,7 +139,7 @@ notes/gen/reports/subfinding-pairs.md	066	2	clause	overview.tex	206	206	For $\ep
 notes/gen/reports/subfinding-pairs.md	066	2	title	overview.tex	206	206	Uniform Cartier sections	
 notes/gen/reports/subfinding-pairs.md	068	1	main	overview.tex	210	210	If $X$ is	for some $m>0$.
 notes/gen/reports/subfinding-pairs.md	068	1	title	overview.tex	210	210	Smooth semipositivity	
-notes/gen/reports/subfinding-pairs.md	068		clause	overview.tex	210	210	Thus smooth semipositivity	in every dimension.
+notes/gen/reports/subfinding-pairs.md	068	u0	clause	overview.tex	210	210	Thus smooth semipositivity	in every dimension.
 notes/gen/reports/subfinding-pairs.md	071	2	main	overview.tex	216	216	Resolves the existence	disks or points.
 notes/gen/reports/subfinding-pairs.md	071	2	title	overview.tex	216	216	Koebe’s circle-domain conjecture	
 notes/gen/reports/subfinding-pairs.md	071	1	clause	overview.tex	216	216	It also proves	the He--Schramm conjecture.
@@ -186,7 +186,7 @@ notes/gen/reports/subfinding-pairs.md	088	1	main	overview.tex	252	252	Proves Pet
 notes/gen/reports/subfinding-pairs.md	088	1	title	overview.tex	252	252	Petty’s projection-volume conjecture	
 notes/gen/reports/subfinding-pairs.md	088	2	clause	overview.tex	252	252	In contrast, products	sufficiently large dimension.
 notes/gen/reports/subfinding-pairs.md	088	2	title	overview.tex	252	252	Product counterexample to simplex maximum	
-notes/gen/reports/subfinding-pairs.md	088		clause	overview.tex	252	252	Also establishes the	Lutwak--Petty projection inequalities.
+notes/gen/reports/subfinding-pairs.md	088	u0	clause	overview.tex	252	252	Also establishes the	Lutwak--Petty projection inequalities.
 notes/gen/reports/subfinding-pairs.md	089	1	main	overview.tex	254	254	Resolves the planar	the Gupta--Newman--Rabinovich--Sinclair conjecture.
 notes/gen/reports/subfinding-pairs.md	089	1	title	overview.tex	254	254	Planar graph embeddings	
 notes/gen/reports/subfinding-pairs.md	089	2	clause	overview.tex	254	254	distortion depending only	for bounded-treewidth graphs
@@ -257,7 +257,7 @@ notes/gen/reports/subfinding-pairs.md	119	1	main	overview.tex	316	316	Proves the
 notes/gen/reports/subfinding-pairs.md	119	1	title	overview.tex	316	316	Sharp binary-information contraction	
 notes/gen/reports/subfinding-pairs.md	119	2	clause	overview.tex	316	316	The Hellinger conjecture	and noise correlation.
 notes/gen/reports/subfinding-pairs.md	119	2	title	overview.tex	316	316	Arbitrary-bias Hellinger contraction	
-notes/gen/reports/subfinding-pairs.md	119		clause	overview.tex	316	316	A stronger theorem	fixed initial information.
+notes/gen/reports/subfinding-pairs.md	119	u0	clause	overview.tex	316	316	A stronger theorem	fixed initial information.
 notes/gen/reports/subfinding-pairs.md	122	3	main	overview.tex	322	322	At every fixed	out polynomial-sample reconstruction.
 notes/gen/reports/subfinding-pairs.md	122	3	title	overview.tex	322	322	Quantitative lower bounds for trace reconstruction	
 notes/gen/reports/subfinding-pairs.md	122	1	clause	overview.tex	322	322	A uniform decoder	rational retention probabilities.
@@ -272,7 +272,7 @@ notes/gen/reports/subfinding-pairs.md	129	1	main	overview.tex	335	335	Proves exp
 notes/gen/reports/subfinding-pairs.md	129	1	title	overview.tex	335	335	Nondeterministic complementation lower bound	
 notes/gen/reports/subfinding-pairs.md	129	2	clause	overview.tex	335	335	and for simulating	two-way deterministic ones.
 notes/gen/reports/subfinding-pairs.md	129	2	title	overview.tex	335	335	Two-way deterministic state lower bound	
-notes/gen/reports/subfinding-pairs.md	129		clause	overview.tex	335	335	The latter resolves	growing finite alphabets
+notes/gen/reports/subfinding-pairs.md	129	u0	clause	overview.tex	335	335	The latter resolves	growing finite alphabets
 notes/gen/reports/subfinding-pairs.md	130	1	main	overview.tex	337	337	Gives a deterministic	with explicit $\delta=10^{-13}$.
 notes/gen/reports/subfinding-pairs.md	130	1	title	overview.tex	337	337	Explicit DFT power saving	
 notes/gen/reports/subfinding-pairs.md	130	2	clause	overview.tex	337	337	The model uses	and logarithmic-word indexing.
@@ -285,7 +285,7 @@ notes/gen/reports/subfinding-pairs.md	133	2	clause	overview.tex	343	343	deciding
 notes/gen/reports/subfinding-pairs.md	133	2	title	overview.tex	343	343	Graph-identification complexity	
 notes/gen/reports/subfinding-pairs.md	134	3	main	overview.tex	345	345	Every regular language	the same alphabet.
 notes/gen/reports/subfinding-pairs.md	134	3	title	overview.tex	345	345	Star height at most three	
-notes/gen/reports/subfinding-pairs.md	134		clause	overview.tex	345	345	This establishes an	generalized star-height problem.
+notes/gen/reports/subfinding-pairs.md	134	u0	clause	overview.tex	345	345	This establishes an	generalized star-height problem.
 notes/gen/reports/subfinding-pairs.md	138	1	main	overview.tex	353	353	Gives a uniform	counts the integers.
 notes/gen/reports/subfinding-pairs.md	138	1	title	overview.tex	353	353	Subset Sum in Time $O(2^{0.49n})$	
 notes/gen/reports/subfinding-pairs.md	138	2	clause	overview.tex	353	353	The time bound	on every input.
@@ -496,18 +496,18 @@ notes/gen/reports/subfinding-pairs.md	235	3	clause	overview.tex	559	559	and hitt
 notes/gen/reports/subfinding-pairs.md	235	3	title	overview.tex	559	559	Random k-SAT hitting-time variance	
 notes/gen/reports/subfinding-pairs.md	235	4	clause	overview.tex	559	559	and computability of the 3-SAT threshold.	
 notes/gen/reports/subfinding-pairs.md	235	4	title	overview.tex	559	559	Computing the random 3-SAT threshold	
-notes/gen/reports/subfinding-pairs.md	237		main	overview.tex	563	563	Proves the diameter	has diameter $n^{3/4+o(1)}$.
+notes/gen/reports/subfinding-pairs.md	237	u0	main	overview.tex	563	563	Proves the diameter	has diameter $n^{3/4+o(1)}$.
 notes/gen/reports/subfinding-pairs.md	237	4	clause	overview.tex	563	563	Its local mass	have exponent $4/3$.
 notes/gen/reports/subfinding-pairs.md	237	4	title	overview.tex	563	563	Mass and covering	for fixed-length walks
-notes/gen/reports/subfinding-pairs.md	237		clause	overview.tex	563	563	These estimates hold	high polynomial probability.
+notes/gen/reports/subfinding-pairs.md	237	u1	clause	overview.tex	563	563	These estimates hold	high polynomial probability.
 notes/gen/reports/subfinding-pairs.md	238	1	main	overview.tex	565	565	Proves that the	power-of-two deck sizes.
 notes/gen/reports/subfinding-pairs.md	238	1	title	overview.tex	565	565	Optimal-order mixing of the Thorp shuffle	
-notes/gen/reports/subfinding-pairs.md	238		clause	overview.tex	565	565	Convergence is in	individual card positions.
+notes/gen/reports/subfinding-pairs.md	238	u0	clause	overview.tex	565	565	Convergence is in	individual card positions.
 notes/gen/reports/subfinding-pairs.md	239	1	main	overview.tex	567	567	Determines the sharp	above the diagonal.
 notes/gen/reports/subfinding-pairs.md	239	1	title	overview.tex	567	567	The sharp exponential	symmetric Bernoulli matrices
 notes/gen/reports/subfinding-pairs.md	239	2	clause	overview.tex	567	567	for fixed bias	rate is $(p^2+(1-p)^2+o(1))^n$.
 notes/gen/reports/subfinding-pairs.md	239	2	title	overview.tex	567	567	The sharp singularity	symmetric sign matrices
-notes/gen/reports/subfinding-pairs.md	239		clause	overview.tex	567	567	In the biased	attain this rate.
+notes/gen/reports/subfinding-pairs.md	239	u0	clause	overview.tex	567	567	In the biased	attain this rate.
 notes/gen/reports/subfinding-pairs.md	240	2	main	overview.tex	571	571	Proves Shelah's eventual	conjecture in ZFC
 notes/gen/reports/subfinding-pairs.md	240	2	title	overview.tex	571	571	Eventual categoricity	
 notes/gen/reports/subfinding-pairs.md	240	1	clause	overview.tex	571	571	Under the continuum	need not suffice.
@@ -554,7 +554,7 @@ notes/gen/reports/subfinding-pairs.md	261	2	main	overview.tex	617	617	In dimensi
 notes/gen/reports/subfinding-pairs.md	261	2	title	overview.tex	617	617	Pure-point spectrum	
 notes/gen/reports/subfinding-pairs.md	261	1	clause	overview.tex	617	617	In every fixed	nonzero spectral weight.
 notes/gen/reports/subfinding-pairs.md	261	1	title	overview.tex	617	617	Absolutely continuous spectrum	
-notes/gen/reports/subfinding-pairs.md	261		clause	overview.tex	617	617	Resolves the predicted	uniform site potentials.
+notes/gen/reports/subfinding-pairs.md	261	u0	clause	overview.tex	617	617	Resolves the predicted	uniform site potentials.
 notes/gen/reports/subfinding-pairs.md	262	2	main	overview.tex	619	619	Proves the sharp	$W\ge0$ with $\int\operatorname{tr}(W^{\gamma+1/2})<\infty$
 notes/gen/reports/subfinding-pairs.md	262	2	title	overview.tex	619	619	Sharp one-dimensional Lieb--Thirring	for matrix potentials
 notes/gen/reports/subfinding-pairs.md	262	3	clause	overview.tex	619	619	the optimal constant	of matrix size.
@@ -611,7 +611,7 @@ notes/gen/reports/subfinding-pairs.md	275	2	clause	overview.tex	645	645	Determin
 notes/gen/reports/subfinding-pairs.md	275	2	title	overview.tex	645	645	Unit nuclear charges	
 notes/gen/reports/subfinding-pairs.md	281	1	main	overview.tex	657	657	Proves that QAOA	before circuit depth.
 notes/gen/reports/subfinding-pairs.md	281	1	title	overview.tex	657	657	QAOA attains the	the thermodynamic-first limit
-notes/gen/reports/subfinding-pairs.md	281		clause	overview.tex	657	657	This also yields	infinity before degree.
+notes/gen/reports/subfinding-pairs.md	281	u0	clause	overview.tex	657	657	This also yields	infinity before degree.
 notes/gen/reports/subfinding-pairs.md	285	1	main	overview.tex	668	668	Disproves the coefficient-free	surjectivity of assembly.
 notes/gen/reports/subfinding-pairs.md	285	1	title	overview.tex	668	668	Baum–Connes injectivity	
 notes/gen/reports/subfinding-pairs.md	285	2	clause	overview.tex	668	668	Separately, a torsion-free	the Kadison--Kaplansky conjecture.
@@ -674,7 +674,7 @@ notes/gen/reports/subfinding-pairs.md	324	2	clause	overview.tex	752	752	Thus eve
 notes/gen/reports/subfinding-pairs.md	324	2	title	overview.tex	752	752	Bi-Lipschitz $c_0$ absorption	
 notes/gen/reports/subfinding-pairs.md	325	2	main	overview.tex	754	754	Resolves the complete	the numerical range.
 notes/gen/reports/subfinding-pairs.md	325	2	title	overview.tex	754	754	Structural proof	
-notes/gen/reports/subfinding-pairs.md	325		clause	overview.tex	754	754	The constant $2$	in infinite dimensions.
+notes/gen/reports/subfinding-pairs.md	325	u0	clause	overview.tex	754	754	The constant $2$	in infinite dimensions.
 notes/gen/reports/subfinding-pairs.md	331	1	main	overview.tex	766	766	Constructs a real	to reflexive spaces.
 notes/gen/reports/subfinding-pairs.md	331	1	title	overview.tex	766	766	Reflexive tree-space example	
 notes/gen/reports/subfinding-pairs.md	331	3	clause	overview.tex	766	766	In the same	even under reflexivity.
@@ -689,7 +689,7 @@ notes/gen/reports/subfinding-pairs.md	336	3	clause	overview.tex	778	778	Universa
 notes/gen/reports/subfinding-pairs.md	336	3	title	overview.tex	778	778	Positive scalar curvature	uniform codimension-two width
 notes/gen/reports/subfinding-pairs.md	337	1	main	overview.tex	780	780	Proves generalized Cartan--Hadamard	equal-volume model ball.
 notes/gen/reports/subfinding-pairs.md	337	1	title	overview.tex	780	780	Cartan–Hadamard isoperimetry and rigidity	
-notes/gen/reports/subfinding-pairs.md	337		clause	overview.tex	780	780	Bounded positive-volume equality	are Euclidean balls.
+notes/gen/reports/subfinding-pairs.md	337	u0	clause	overview.tex	780	780	Bounded positive-volume equality	are Euclidean balls.
 notes/gen/reports/subfinding-pairs.md	337	2	clause	overview.tex	780	780	Also proves sharp	proper CAT$(0)$ spaces.
 notes/gen/reports/subfinding-pairs.md	337	2	title	overview.tex	780	780	Sharp integral fillings in CAT(0) spaces	
 notes/gen/reports/subfinding-pairs.md	346	1	main	overview.tex	798	798	Proves that every	dimension and codimension.
@@ -732,7 +732,7 @@ notes/gen/reports/subfinding-pairs.md	360	1	main	overview.tex	826	826	On every c
 notes/gen/reports/subfinding-pairs.md	360	1	title	overview.tex	826	826	Support and convex injectivity domains	
 notes/gen/reports/subfinding-pairs.md	360	2	clause	overview.tex	826	826	For squared-distance transport	"are H\""older continuous."
 notes/gen/reports/subfinding-pairs.md	360	2	title	overview.tex	826	826	Uniform bi-Hölder transport	
-notes/gen/reports/subfinding-pairs.md	361		main	overview.tex	828	828	Disproves Yau's proposed	nonnegative Ricci curvature.
+notes/gen/reports/subfinding-pairs.md	361	u0	main	overview.tex	828	828	Disproves Yau's proposed	nonnegative Ricci curvature.
 notes/gen/reports/subfinding-pairs.md	361	2	clause	overview.tex	828	828	For every sufficiently	Euclidean count $(k+1)^2$.
 notes/gen/reports/subfinding-pairs.md	361	2	title	overview.tex	828	828	Three-dimensional counterexample	
 notes/gen/reports/subfinding-pairs.md	363	2	main	overview.tex	834	834	Constructs two distinct	and absolute entropy.
@@ -755,7 +755,7 @@ notes/gen/reports/subfinding-pairs.md	376	1	main	overview.tex	863	863	Constructs
 notes/gen/reports/subfinding-pairs.md	376	1	title	overview.tex	863	863	Finite instructions and shear flows	
 notes/gen/reports/subfinding-pairs.md	376	2	clause	overview.tex	863	863	A terminating compiler	the machine halts.
 notes/gen/reports/subfinding-pairs.md	376	2	title	overview.tex	863	863	Fixed particle test	
-notes/gen/reports/subfinding-pairs.md	379		main	overview.tex	365	365	Euclidean tensor prices	number of petals.
+notes/gen/reports/subfinding-pairs.md	379	u0	main	overview.tex	365	365	Euclidean tensor prices	number of petals.
 notes/gen/reports/subfinding-pairs.md	379	2	clause	overview.tex	365	365	Euclidean tensor prices	the arithmetic hierarchy
 notes/gen/reports/subfinding-pairs.md	379	2	title	overview.tex	365	365	Paths, trees and	separate Valiant's hierarchy
 notes/gen/reports/subfinding-pairs.md	379	3	clause	overview.tex	365	365	circuit lower bounds	outside characteristic two
@@ -768,13 +768,13 @@ notes/gen/reports/subfinding-pairs.md	379	4	clause	overview.tex	365	365	The loga
 notes/gen/reports/subfinding-pairs.md	379	4	title	overview.tex	365	365	The logarithmic exponent	finite Fourier transforms
 notes/gen/reports/subfinding-pairs.md	379	5	clause	overview.tex	365	365	Integer multiplication on	one fixed machine
 notes/gen/reports/subfinding-pairs.md	379	5	title	overview.tex	365	365	The logarithmic exponent	multiplication on tapes
-notes/gen/reports/subfinding-pairs.md	379		clause	overview.tex	365	365	variable-count Weak ETH	matching logarithmic exponent
+notes/gen/reports/subfinding-pairs.md	379	u1	clause	overview.tex	365	365	variable-count Weak ETH	matching logarithmic exponent
 notes/gen/reports/subfinding-pairs.md	380	1	main	overview.tex	367	367	A deterministic algorithm	Smale's ninth problem.
 notes/gen/reports/subfinding-pairs.md	380	1	title	overview.tex	367	367	Strongly polynomial linear programming	
 notes/gen/reports/subfinding-pairs.md	380	2	clause	overview.tex	367	367	Bounded simple rational	polynomial Hirsch conjecture.
 notes/gen/reports/subfinding-pairs.md	380	2	title	overview.tex	367	367	Superpolynomial graph diameter of simple polytopes	
-notes/gen/reports/subfinding-pairs.md	380		clause	overview.tex	367	367	For any prescribed	superpolynomially many steps.
-notes/gen/reports/subfinding-pairs.md	381		main	overview.tex	744	744	The smooth four-dimensional	conjecture is false.
+notes/gen/reports/subfinding-pairs.md	380	u0	clause	overview.tex	367	367	For any prescribed	superpolynomially many steps.
+notes/gen/reports/subfinding-pairs.md	381	u0	main	overview.tex	744	744	The smooth four-dimensional	conjecture is false.
 notes/gen/reports/subfinding-pairs.md	381	1	clause	overview.tex	744	744	Khovanov homology detects	every handle decomposition.
 notes/gen/reports/subfinding-pairs.md	381	1	title	overview.tex	744	744	Khovanov homology	
 notes/gen/reports/subfinding-pairs.md	381	3	clause	overview.tex	744	744	It also detects	cyclic knot group.
@@ -785,8 +785,8 @@ notes/gen/reports/subfinding-pairs.md	381	5	clause	overview.tex	744	744	One has 
 notes/gen/reports/subfinding-pairs.md	381	5	title	overview.tex	744	744	Exact Yamabe invariant	
 notes/gen/reports/subfinding-pairs.md	381	6	clause	overview.tex	744	744	This sphere generates	smooth homotopy four-spheres.
 notes/gen/reports/subfinding-pairs.md	381	6	title	overview.tex	744	744	Connected sums	
-notes/gen/reports/subfinding-pairs.md	381		clause	overview.tex	744	744	The full monoid	not finitely generated.
-notes/gen/reports/subfinding-pairs.md	381		clause	overview.tex	744	744	In one infinite	orientations are forgotten.
+notes/gen/reports/subfinding-pairs.md	381	u1	clause	overview.tex	744	744	The full monoid	not finitely generated.
+notes/gen/reports/subfinding-pairs.md	381	u2	clause	overview.tex	744	744	In one infinite	orientations are forgotten.
 notes/gen/summaries/001-milnes-rationality-conjecture.md	001	1	block		0	0		
 notes/gen/summaries/001-milnes-rationality-conjecture.md	001	2	block	CONTENTS.md	23	23	Milne's rationality conjecture for abelian varieties	
 notes/gen/summaries/001-milnes-rationality-conjecture.md	001	3	block		0	0		

@@ -4114,10 +4114,12 @@ def sp_pair_lines() -> list[tuple[str, str]]:
     by `page` — a writer that read the whole table would build 1,161 lines for a 127-line page. The table
     carries a locator (head/tail in a line window), not the span: the writer re-resolves it against the
     source it names, and the resolver returns raw source bytes, which is what this page quotes verbatim,
-    so the line the writer builds is the page's line byte for byte. A clause with no `seq` is a clause the
-    page records as unmatched — it has no title row after it, and the page writes `-> unmatched` where the
-    target would be. A spec whose locator does not resolve raises: a page whose quote moved must fail the
-    writer, not render a quote the source does not carry.
+    so the line the writer builds is the page's line byte for byte. A manuscript `seq` is digits; the
+    seeder keys an unmatched clause on its own `u<k>` index instead, so that two unmatched clauses in one
+    family do not collide on the row key. A `u<k>` row is a clause the page records as unmatched — it has
+    no title row after it, and the page writes `-> unmatched` where the target would be. A spec whose
+    locator does not resolve raises: a page whose quote moved must fail the writer, not render a quote the
+    source does not carry.
     """
     out: list[tuple[str, str]] = []
     # A clause row is always followed by its title row, so the pending clause is never missing when a
@@ -4149,7 +4151,10 @@ def sp_pair_lines() -> list[tuple[str, str]]:
                         (f'- {cwhich}: "{head}" (`overview.tex:{cstart}`) '
                          f'-> "{span}" (`overview.tex:{start}`) [{fam}:{seq}]')))
             pending = ("", 0, "")
-        elif seq:
+        elif seq and not seq.startswith("u"):
+            # A manuscript seq is digits. An unmatched row carries the `u<k>` index the seeder gives it
+            # so the row is identifiable, and that index is not a manuscript — reading it here would
+            # park it as a pending clause and swallow the title row that follows.
             pending = (span, start, which)
         else:
             k = unmatched.get(fam, 0)

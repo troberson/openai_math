@@ -69,6 +69,12 @@ def rows(lines: list[str]) -> list[tuple[dict[str, str], str]]:
     """Every pair-line quote in the page, seeded to a spec with its resolved span."""
     out: list[tuple[dict[str, str], str]] = []
     fam = ""
+    # An unmatched line names no manuscript, so every such row in a family would carry an empty `seq`
+    # and two of them would collide on the (page, fam, seq, which) key a row is identified by. The
+    # index is the one `render_reports.sp_pair_lines` numbers the `sp_line_<fam>_u<k>` slots by, so
+    # the table and the page agree on which unmatched clause a row is. Family 381 is the first family
+    # in the population with two unmatched clauses, and it is what exposed the collision.
+    unmatched: dict[str, int] = {}
     for ln in PAGE.read_text(encoding="utf-8").splitlines():
         h = HEADER.match(ln)
         if h:
@@ -82,7 +88,10 @@ def rows(lines: list[str]) -> list[tuple[dict[str, str], str]]:
         items = [(m.group("kind"), m.group("q"), t.group("seq") if t else "")]
         if t:
             items.append(("title", t.group("t"), t.group("seq")))
-        for which, q, seq in items:
+        for which, q, named in items:
+            seq = named or f"u{unmatched.get(fam, 0)}"
+            if not named:
+                unmatched[fam] = unmatched.get(fam, 0) + 1
             got = seed(lines, q, start, end + MAXW - 1)
             if got is None:
                 out.append(({"page": PAGES, "fam": fam, "seq": seq, "which": which, "path": path,
