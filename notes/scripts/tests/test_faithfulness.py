@@ -339,12 +339,16 @@ def test_clean_page(mod, text):
         f"{v['carriers_ok']} resolved carriers against {v['typed']} carrier-typed statements"
     assert v["entries"] > v["unique"] > 0, \
         f"{v['entries']} entries over {v['unique']} configs"
+    # The two corpus literals below, re-measured 2026-12-07 over the committed page and the tree it
+    # describes. The merge that added families 379-381 moved `subset` 31 -> 33 and the theorem
+    # environment total 2298 -> 2399. `verify_faithfulness.py` recomputes both and reports 0 problems,
+    # so these are this test's pins and nothing else; AGENTS.md still carries 2,288 envs and 48 hits.
     pr = v["pair"]
     assert (pr["exact"], pr["subset"], pr["overlap"], pr["disjoint"],
             pr["carrier_no_literal"], pr["no_headline_literal"], pr["no_family"]) == \
-        (1, 31, 15, 2, 10, 2, 0), f"pairing classes {dict(pr)}"
+        (1, 33, 15, 2, 10, 2, 0), f"pairing classes {dict(pr)}"
     assert (v["env_total"], v["ae_envs"], len(v["ae_fams"]), len(v["inter"]),
-            len(v["cfgs"]), v["ae_with"], v["ae_without"]) == (2298, 49, 32, 20, 55, 20, 35), \
+            len(v["cfgs"]), v["ae_with"], v["ae_without"]) == (2399, 49, 32, 20, 55, 20, 35), \
         f"a.e. census {v['env_total']} envs, {v['ae_envs']} hits, {len(v['ae_fams'])} families"
     assert len(v["ae_table"]) == 32 and len(v["disjoint"]) == 2 and len(v["overlap"]) == 15, \
         f"tables: a.e. {len(v['ae_table'])}, disjoint {len(v['disjoint'])}, overlap {len(v['overlap'])}"
