@@ -28,6 +28,7 @@ so it is a measurement of a run, not a function of a digest, and a cache would s
 from __future__ import annotations
 
 import contextlib
+import json
 import os
 import shutil
 import subprocess
@@ -2289,21 +2290,59 @@ def key_for(name: str, args: tuple[str, ...] = ()) -> str:
     return digest_key(script.read_text(encoding="utf-8"), texts, tuple(args) + extra)
 
 
-def checker_key(name: str, args: tuple[str, ...] = ()) -> str:
-    """The checker row's cache key: tree digests, the checker's source, its CHECKER_L1 inputs, its args.
+CHECKER_READS = ROOT / "notes" / "development" / "probe" / "checker_reads.json"
 
-    Mirrors `measure_checker_reads.py`'s `RC.key(src, l1_texts, args)` formula so the gate and
-    the probe compute the same key for the same row. Tree entries are expanded via `expand()`
-    so a directory entry names the tracked files it contains.
+
+def observed_surface(name: str) -> tuple[str, ...] | None:
+    """The checker's probe-observed read surface, or None when the record does not name it.
+
+    `CHECKER_L1` is a hand-maintained declaration and it under-names: measured 2026-12-07, 12 of the
+    18 keyable checkers declare a strict subset of what the probe observed, and `declared - observed`
+    is **0** for all 18 — the declaration is never an over-naming, so it is a fossil of what someone
+    believed the checker read rather than what it reads. A row keyed on the declaration is a row
+    whose key does not move when a file it reads changes, and `gate.py`'s row cache then replays a
+    stale report and exit code without running the row at all.
+
+    The record is the ground truth about what the row reads, it is tracked, and
+    `measure_checker_reads.py` is documented deterministic (a re-run lands the same bytes and the
+    tree stays clean), so unlike a cache record it does not move mid-run.
+    """
+    try:
+        entry = json.loads(CHECKER_READS.read_text(encoding="utf-8"))[name]
+    except (OSError, ValueError, KeyError):
+        return None
+    l1 = entry.get("l1")
+    return tuple(sorted(l1)) if isinstance(l1, list) and l1 else None
+
+
+def key_surface(name: str) -> list[str]:
+    """The surface a checker row's key covers: the declaration widened by the observation.
+
+    A union, not a replacement. The observed surface is a superset in all 18 measured cases, so the
+    union equals the observation today and can only ever widen a key tomorrow — and a wider key costs
+    a cache miss (the row re-runs) where a narrower one produces a stale replay, which is the one
+    failure mode a cache cannot recover from on its own.
+    """
+    declared = list(CHECKER_L1[name])
+    observed = observed_surface(name)
+    return declared if observed is None else sorted(set(declared) | set(observed))
+
+
+def checker_key(name: str, args: tuple[str, ...] = ()) -> str:
+    """The checker row's cache key: tree digests, the checker's source, its read surface, its args.
+
+    Tree entries are expanded via `expand()` so a directory entry names the tracked files it
+    contains. The surface is `key_surface`, not the bare declaration — see its docstring for why the
+    declaration alone leaves the row's key able to miss a file the row reads.
     """
     src = (SCRIPTS / name).read_text(encoding="utf-8")
-    paths = [pp for e in CHECKER_L1[name] for pp in expand(e)]
+    paths = [pp for e in key_surface(name) for pp in expand(e)]
     texts = tuple(pp.read_text(encoding="utf-8", errors="replace") for pp in paths)
     return digest_key(src, texts, args)
 
 
 def test_row_key(test_path: str, checker: str, args: tuple[str, ...] = ()) -> str:
-    """The test row's cache key: test file + checker source + conftest.py + checker's L1.
+    """The test row's cache key: test file + checker source + conftest.py + the checker's surface.
 
     A test row's mutants target page content, so a page change can flip a test
     result. The key must name all four inputs that determine the test's outcome.
@@ -2311,7 +2350,7 @@ def test_row_key(test_path: str, checker: str, args: tuple[str, ...] = ()) -> st
     test_src = (ROOT / test_path).read_text(encoding="utf-8")
     checker_src = (SCRIPTS / checker).read_text(encoding="utf-8")
     conftest_src = (SCRIPTS / "tests" / "conftest.py").read_text(encoding="utf-8")
-    paths = [pp for e in CHECKER_L1[checker] for pp in expand(e)]
+    paths = [pp for e in key_surface(checker) for pp in expand(e)]
     l1_texts = tuple(pp.read_text(encoding="utf-8", errors="replace") for pp in paths)
     return digest_key(test_src + "\n" + checker_src + "\n" + conftest_src, l1_texts, args)
 
@@ -2349,15 +2388,15 @@ def test_row_keys() -> list[str]:
 def row_key(spec: str) -> tuple[str, list[str]] | None:
     """The keyable gate row's (cache_key, surface), or None for a non-keyable row.
 
-    A checker row keys on its CHECKER_L1 surface. A test row keys on the test file,
-    the checker source, conftest.py, and the checker's L1. The gate and the TSV
-    writer (`measure_gate_rows.py`) both use this, so the two producers agree on
+    A checker row keys on `key_surface(name)` — the declaration widened by the probe's observation —
+    and a test row keys on the test file, the checker source, `conftest.py`, and that same surface.
+    The gate and the TSV writer (`measure_gate_rows.py`) both use this, so the two producers agree on
     which rows are keyable and on the surface each carries.
     """
     a = spec.split()
     name = a[0]
     if name in CHECKER_L1:
-        return checker_key(name), list(CHECKER_L1[name])
+        return checker_key(name), key_surface(name)
     if name == "run_tests.py" and len(a) >= 2:
         test_path = a[1]
         base = test_path.rsplit("/", 1)[-1]
@@ -2367,7 +2406,7 @@ def row_key(spec: str) -> tuple[str, list[str]] | None:
                 args = tuple(a[2:])
                 surface = sorted({
                     test_path, f"notes/scripts/{checker}", "notes/scripts/tests/conftest.py",
-                    *CHECKER_L1[checker]
+                    *key_surface(checker)
                 })
                 return test_row_key(test_path, checker, args), surface
     return None
