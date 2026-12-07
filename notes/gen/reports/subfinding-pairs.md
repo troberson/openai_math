@@ -1536,40 +1536,85 @@ manuscript of family NNN in `notes/gen/tables/subfindings.tsv`, whose `title` co
   flows, rapidly vanishing forcing, velocity-field detection, scalar potentials and slow clocks,
   incompressible box transport — carry no clause.
 
+## 379 · `overview.tex:365` · n=7 · T3
+
+- main: "Euclidean tensor prices yield strict separations of the arithmetic hierarchy, circuit lower bounds for Hamiltonian cycle over every field and for the permanent outside characteristic two, and an exponential bound for sunflower-free families with a fixed number of petals." (`overview.tex:365`) -> unmatched
+- clause: "Euclidean tensor prices yield strict separations of the arithmetic hierarchy" (`overview.tex:365`) -> "Paths, trees and grids separate Valiant's hierarchy" (`overview.tex:365`) [379:2]
+- clause: "circuit lower bounds for Hamiltonian cycle over every field and for the permanent outside characteristic two" (`overview.tex:365`) -> "Circuit lower bounds for Hamiltonian cycle and the permanent" (`overview.tex:365`) [379:3]
+- clause: "an exponential bound for sunflower-free families with a fixed number of petals" (`overview.tex:365`) -> "An exponential bound for sunflowers" (`overview.tex:365`) [379:7]
+- clause: "The square matrix multiplication exponent is $9/4$ over every field." (`overview.tex:365`) -> "The matrix multiplication exponent is nine fourths" (`overview.tex:365`) [379:6]
+- clause: "The logarithmic exponent of finite abelian Fourier transforms is $1/2$." (`overview.tex:365`) -> "The logarithmic exponent of finite Fourier transforms" (`overview.tex:365`) [379:4]
+- clause: "Integer multiplication on tapes takes $n(1+\log n)^{1/2+o(1)}$ time on one fixed machine" (`overview.tex:365`) -> "The logarithmic exponent of integer multiplication on tapes" (`overview.tex:365`) [379:5]
+- clause: "variable-count Weak ETH gives the matching logarithmic exponent" (`overview.tex:365`) -> unmatched
+- claimed: 379:2 379:3 379:4 379:5 379:6 379:7
+- unclaimed: 379:1
+- note: The headline is a compound listing three results, so no single display title names it and it is
+  recorded unmatched; its three parts are quoted as fragments and paired separately. The first manuscript
+  is the cost-assignment foundation — its own contribution is the noun phrase the headline's subject names,
+  "Euclidean tensor prices", which no clause states as a result — so it is unclaimed. The trailing Weak ETH
+  clause restates the logarithmic exponent the integer-multiplication title already carries.
+
+## 380 · `overview.tex:367` · n=2 · T3
+
+- main: "A deterministic algorithm solves linear programs with arbitrary real coefficients in a number of steps polynomial in the numbers of variables and constraints, answering Smale's ninth problem." (`overview.tex:367`) -> "Strongly polynomial linear programming" (`overview.tex:367`) [380:1]
+- clause: "Bounded simple rational polytopes can have graph diameter superpolynomial in their facet count, refuting the polynomial Hirsch conjecture." (`overview.tex:367`) -> "Superpolynomial graph diameter of simple polytopes" (`overview.tex:367`) [380:2]
+- clause: "For any prescribed subpolynomial bound on face dimension, the examples can be chosen so that even moves across such faces require superpolynomially many steps." (`overview.tex:367`) -> unmatched
+- claimed: 380:1 380:2
+- unclaimed:
+- note: Both titles are claimed, by the abstract's two result sentences. The third sentence strengthens the
+  diameter refutation to a prescribed face-dimension bound on the same examples and names no further title.
+
+## 381 · `overview.tex:744` · n=6 · T3
+
+- main: "The smooth four-dimensional Poincaré conjecture is false." (`overview.tex:744`) -> unmatched
+- clause: "Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition." (`overview.tex:744`) -> "Khovanov homology" (`overview.tex:744`) [381:1]
+- clause: "It also detects a smoothly knotted two-sphere in standard $S^4$ with infinite cyclic knot group." (`overview.tex:744`) -> "Knotted two-sphere" (`overview.tex:744`) [381:3]
+- clause: "Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $S^4$ with Yamabe invariant at most $-8\sqrt{2}\,\pi$." (`overview.tex:744`) -> "Monopole degrees" (`overview.tex:744`) [381:4]
+- clause: "One has invariant exactly $-8\sqrt{2}\,\pi$, attained by no conformal class." (`overview.tex:744`) -> "Exact Yamabe invariant" (`overview.tex:744`) [381:5]
+- clause: "This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homotopy four-spheres." (`overview.tex:744`) -> "Connected sums" (`overview.tex:744`) [381:6]
+- clause: "The full monoid is not finitely generated." (`overview.tex:744`) -> unmatched
+- clause: "In one infinite family, sums with no index in common are nondiffeomorphic unless both are empty, even when repetitions are allowed and orientations are forgotten." (`overview.tex:744`) -> unmatched
+- claimed: 381:1 381:3 381:4 381:5 381:6
+- unclaimed: 381:2
+- note: "Skein width" — gluing sweep operators in dimension four — is named by no clause: the abstract
+  never mentions skein width or sweep operators, so the title is unclaimed. The headline states the
+  refutation without naming the method that proves it, and the last two clauses extend the connected-sum
+  monoid result without naming a further title.
+
 
 ## Summary
 
 | measure | value |
 |---|---|
-| families read | 168 |
+| families read | 171 |
 | manuscripts in the population | 531 |
-| sub-finding clause pairs accepted | 203 |
-| headline clause pairs accepted | 166 |
-| clauses recorded unmatched | 18 |
-| titles claimed by a clause | 369 |
-| titles claimed by no clause | 147 |
-| families with >=1 accepted sub-finding pair | 153 |
-| families with >=1 clause recorded unmatched | 17 |
-| families with an accepted sub-finding pair and no probe hit | 119 |
+| sub-finding clause pairs accepted | 215 |
+| headline clause pairs accepted | 167 |
+| clauses recorded unmatched | 24 |
+| titles claimed by a clause | 382 |
+| titles claimed by no clause | 149 |
+| families with >=1 accepted sub-finding pair | 156 |
+| families with >=1 clause recorded unmatched | 20 |
+| families with an accepted sub-finding pair and no probe hit | 122 |
 
 ## What the pairing shows
 
-- **Most families pair cleanly.** 153 of 168 families have at least one accepted sub-finding pair, and
-  369 of the 531 titles are claimed by a clause. The catalog's own link text is a usable index of what
+- **Most families pair cleanly.** 156 of 171 families have at least one accepted sub-finding pair, and
+  382 of the 531 titles are claimed by a clause. The catalog's own link text is a usable index of what
   each family proves, for the families where the abstract was written as a list.
 - **The densest families are the worst paired.** 034 states 4 results over 14 manuscripts; 238 states 1
   over 12; 237 states 2 over 13 and its headline is named by no title; 260 states 4 over 13 and nine of
   its titles name settings the abstract never mentions; 376 states 2 over 9. Density and description do
   not track each other — a family ships manuscripts for the proof's machinery, and the abstract states
   only the theorems.
-- **Unmatched clauses are a real category, not a failure.** 18 clauses in 17 families state a result no
+- **Unmatched clauses are a real category, not a failure.** 24 clauses in 20 families state a result no
   display title names: the arbitrary-characteristic case of 014's headline; the umbrella clauses in 016
   (three titles for one $\mathcal A_2$ case), 068, 237, 261, 361; the Milne-mediated consequences in
   032; the $\mathbb Q$ case in 019; the Lutwak--Petty inequalities in 088; the strengthening clauses in
   119, 238, 239; the Sakoda--Sipser attribution in 129; the star-height uniformity in 134; the MaxCut
   consequence in 281; the Crouzeix sharpness in 325; and the CAT$(0)$ rigidity in 337. Recording them is
   the point of the "do not force a pairing" instruction.
-- **The probe vocabulary is a floor, not a reading.** 119 families pair sub-findings with no probe hit at
+- **The probe vocabulary is a floor, not a reading.** 122 families pair sub-findings with no probe hit at
   all — 71 of them are band 1, 34 are band 2, 8 are band 3 outside the named densest targets, which the
   rule defines by the absence of a probe word, and 6 (014, 211, 227, 237, 260, 376) are bead densest
   targets outside the probe — because

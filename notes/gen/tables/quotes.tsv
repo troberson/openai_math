@@ -755,6 +755,38 @@ notes/gen/reports/subfinding-pairs.md	376	1	main	overview.tex	863	863	Constructs
 notes/gen/reports/subfinding-pairs.md	376	1	title	overview.tex	863	863	Finite instructions and shear flows	
 notes/gen/reports/subfinding-pairs.md	376	2	clause	overview.tex	863	863	A terminating compiler	the machine halts.
 notes/gen/reports/subfinding-pairs.md	376	2	title	overview.tex	863	863	Fixed particle test	
+notes/gen/reports/subfinding-pairs.md	379		main	overview.tex	365	365	Euclidean tensor prices	number of petals.
+notes/gen/reports/subfinding-pairs.md	379	2	clause	overview.tex	365	365	Euclidean tensor prices	the arithmetic hierarchy
+notes/gen/reports/subfinding-pairs.md	379	2	title	overview.tex	365	365	Paths, trees and	separate Valiant's hierarchy
+notes/gen/reports/subfinding-pairs.md	379	3	clause	overview.tex	365	365	circuit lower bounds	outside characteristic two
+notes/gen/reports/subfinding-pairs.md	379	3	title	overview.tex	365	365	Circuit lower bounds	and the permanent
+notes/gen/reports/subfinding-pairs.md	379	7	clause	overview.tex	365	365	an exponential bound	number of petals
+notes/gen/reports/subfinding-pairs.md	379	7	title	overview.tex	365	365	An exponential bound for sunflowers	
+notes/gen/reports/subfinding-pairs.md	379	6	clause	overview.tex	365	365	The square matrix	over every field.
+notes/gen/reports/subfinding-pairs.md	379	6	title	overview.tex	365	365	The matrix multiplication	is nine fourths
+notes/gen/reports/subfinding-pairs.md	379	4	clause	overview.tex	365	365	The logarithmic exponent	transforms is $1/2$.
+notes/gen/reports/subfinding-pairs.md	379	4	title	overview.tex	365	365	The logarithmic exponent	finite Fourier transforms
+notes/gen/reports/subfinding-pairs.md	379	5	clause	overview.tex	365	365	Integer multiplication on	one fixed machine
+notes/gen/reports/subfinding-pairs.md	379	5	title	overview.tex	365	365	The logarithmic exponent	multiplication on tapes
+notes/gen/reports/subfinding-pairs.md	379		clause	overview.tex	365	365	variable-count Weak ETH	matching logarithmic exponent
+notes/gen/reports/subfinding-pairs.md	380	1	main	overview.tex	367	367	A deterministic algorithm	Smale's ninth problem.
+notes/gen/reports/subfinding-pairs.md	380	1	title	overview.tex	367	367	Strongly polynomial linear programming	
+notes/gen/reports/subfinding-pairs.md	380	2	clause	overview.tex	367	367	Bounded simple rational	polynomial Hirsch conjecture.
+notes/gen/reports/subfinding-pairs.md	380	2	title	overview.tex	367	367	Superpolynomial graph diameter of simple polytopes	
+notes/gen/reports/subfinding-pairs.md	380		clause	overview.tex	367	367	For any prescribed	superpolynomially many steps.
+notes/gen/reports/subfinding-pairs.md	381		main	overview.tex	744	744	The smooth four-dimensional	conjecture is false.
+notes/gen/reports/subfinding-pairs.md	381	1	clause	overview.tex	744	744	Khovanov homology detects	every handle decomposition.
+notes/gen/reports/subfinding-pairs.md	381	1	title	overview.tex	744	744	Khovanov homology	
+notes/gen/reports/subfinding-pairs.md	381	3	clause	overview.tex	744	744	It also detects	cyclic knot group.
+notes/gen/reports/subfinding-pairs.md	381	3	title	overview.tex	744	744	Knotted two-sphere	
+notes/gen/reports/subfinding-pairs.md	381	4	clause	overview.tex	744	744	Nonabelian monopole degrees	at most $-8\sqrt{2}\,\pi$.
+notes/gen/reports/subfinding-pairs.md	381	4	title	overview.tex	744	744	Monopole degrees	
+notes/gen/reports/subfinding-pairs.md	381	5	clause	overview.tex	744	744	One has invariant	no conformal class.
+notes/gen/reports/subfinding-pairs.md	381	5	title	overview.tex	744	744	Exact Yamabe invariant	
+notes/gen/reports/subfinding-pairs.md	381	6	clause	overview.tex	744	744	This sphere generates	smooth homotopy four-spheres.
+notes/gen/reports/subfinding-pairs.md	381	6	title	overview.tex	744	744	Connected sums	
+notes/gen/reports/subfinding-pairs.md	381		clause	overview.tex	744	744	The full monoid	not finitely generated.
+notes/gen/reports/subfinding-pairs.md	381		clause	overview.tex	744	744	In one infinite	orientations are forgotten.
 notes/gen/summaries/001-milnes-rationality-conjecture.md	001	1	block		0	0		
 notes/gen/summaries/001-milnes-rationality-conjecture.md	001	2	block	CONTENTS.md	23	23	Milne's rationality conjecture for abelian varieties	
 notes/gen/summaries/001-milnes-rationality-conjecture.md	001	3	block		0	0		

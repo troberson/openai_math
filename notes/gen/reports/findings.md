@@ -234,7 +234,7 @@ not survive a re-run.
 | S22 | [`notes/scripts/extract_citations.py`](../../scripts/extract_citations.py) | 306 | The citation extractor and its coverage report |
 | S23 | [`notes/gen/reports/names.md`](names.md) | 269 | The six-layer name measurement and the subject/citation split |
 | S24 | [`notes/gen/reports/topics.md`](topics.md) | 327 | The curated topic vocabulary and its per-layer counts |
-| S25 | [`notes/gen/reports/subfinding-pairs.md`](subfinding-pairs.md) | 1626 | The abstract-clause to display-title pairing, 167 families |
+| S25 | [`notes/gen/reports/subfinding-pairs.md`](subfinding-pairs.md) | 1671 | The abstract-clause to display-title pairing, 167 families |
 | S26 | [`notes/gen/reports/sources.md`](sources.md) | 139 | The per-manuscript LaTeX surface: roots, main files, environments |
 | S27 | [`notes/development/index-links.md`](../../development/index-links.md) | 234 | The rendered index link check |
 | S28 | [`notes/gen/reports/dependency-drift.md`](dependency-drift.md) | 231 | Pinned commits, patches, toolchain normalisation |
