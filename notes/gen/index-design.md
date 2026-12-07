@@ -72,11 +72,11 @@ Those five named files are the ledger set the **238,827** B figure covers. The 2
 `notes/gen/tables/family-name.tsv` (**140753** B over **10114** rows), `notes/gen/tables/family-topic.tsv` (**24350** B over **1007** rows),
 `notes/gen/tables/family-trace.tsv` (**855** B over **10** rows), `notes/gen/tables/gate-rows.tsv` (**3673** B over **85** rows),
 `notes/gen/tables/lean-dirs.tsv` (**55257** B over **765** rows), `notes/gen/tables/manuscripts.tsv` (**283964** B over **736** rows),
-`notes/gen/tables/names.tsv` (**311457** B over **5961** rows), `notes/gen/tables/quotes.tsv` (**656539** B over **4035** rows),
+`notes/gen/tables/names.tsv` (**311457** B over **5961** rows), `notes/gen/tables/quotes.tsv` (**657222** B over **4035** rows),
 `notes/gen/tables/scope-notes.tsv` (**27486** B over **249** rows), `notes/gen/tables/sources.tsv` (**226169** B over **736** rows), `notes/gen/tables/topics-rendered.tsv` (**19130** B over **92** rows) and
 `notes/gen/tables/traces.tsv` (**1647** B over **10** rows) — are tracked TSVs too: 5 written by the ledger
 scripts and 16 rendered by `build_index.py` into `notes/gen/tables/` on `math-faz.6`, and every
-`notes/gen/tables/*.tsv` together totals **2533725** B — quote the set with the figure, since the two
+`notes/gen/tables/*.tsv` together totals **2534408** B — quote the set with the figure, since the two
 sums answer different questions.
 
 ## 2. Location — `notes/gen/index/`

@@ -2704,7 +2704,7 @@ notes/gen/summaries/140-memory-sample-lower-bounds-for-noiseless-gaussian-regres
 notes/gen/summaries/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md	140	7	inline	overview.tex	357	357	Subsphere methods	
 notes/gen/summaries/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md	140	8	inline	preprints/Memory-and-precision-in-noiseless-Gaussian-regression-September-27-2026/build/sections/introduction.tex	0	0		
 notes/gen/summaries/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md	140	9	inline	preprints/Memory-and-precision-in-noiseless-Gaussian-regression-September-27-2026/build/sections/introduction.tex	0	0		
-notes/gen/summaries/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md	140	10	inline	lean/docs/140.md	0	0		
+notes/gen/summaries/140-memory-sample-lower-bounds-for-noiseless-gaussian-regression.md	140	10	inline	lean/docs/140.md	14	14	The formalization proves that, for every fixed $`A>0`$, there is $`c_A>0`$ such that, in sufficiently large dimension, a learner retaining at most $`Ad^2`$ bits between observations needs at least $`c_A d\log(1/\varepsilon)`$ observations to attain angular error at most $`\varepsilon`$ with probability at least $`2/3`$ for a uniformly random unit signal, for $`0<\varepsilon\le1/10`$	
 notes/gen/summaries/141-existential-theory-of-the-reals-and-existential-universal-sentences-in-the-counting-hierarchy.md	141	1	block	CONTENTS.md	3420	3420	**141. Existential–universal real sentences in the counting hierarchy.** Proves that the existential theory of the reals lies in the counting hierarchy. More generally, truth of existential–universal real sentences can be decided at one fixed level of that hierarchy, even when their integer polynomials are specified by arithmetic circuits.	
 notes/gen/summaries/141-existential-theory-of-the-reals-and-existential-universal-sentences-in-the-counting-hierarchy.md	141	2	inline		0	0		
 notes/gen/summaries/141-existential-theory-of-the-reals-and-existential-universal-sentences-in-the-counting-hierarchy.md	141	3	inline		0	0		
@@ -3653,15 +3653,15 @@ notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	20	inli
 notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	21	block	lean/ComparatorChallenges/TamingCompatibility.lean	0	0		
 notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	22	block	lean/ComparatorChallenges/TamingCompatibility.json	1	14	"{ ""challenge_module"": ""ComparatorChallenges.TamingCompatibility"","	"""enable_nanoda"": false }"
 notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	23	block		0	0		
-notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	24	block	lean/docs/342.md	0	0		
-notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	25	block	lean/formalization.yaml	0	0		
-notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	26	block	lean/formalization.yaml	0	0		
+notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	24	block	lean/formalization.yaml	1884	1886	- comparator_config: ComparatorChallenges/TamingCompatibility.json	OAI.TamingCompatibility.taming_implies_compatibility file: OAI/Geometry/TamingCompatibility/Main.lean
+notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	25	block	lean/formalization.yaml	1076	1077	"status: scope: ""Partial progress."""	
+notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	26	block	lean/formalization.yaml	1984	1989	automation: methods: - method: agent review: status: unchecked	
 notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	27	block	preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/references.bib	1	13	@incollection{Donaldson2006, author = {Donaldson, S. K.}, title = {Two-forms on four-manifolds and elliptic equations}, booktitle = {Inspired by S. S. Chern}, series = {Nankai Tracts in Mathematics}, volume = {11}, pages = {153--172}, publisher = {World Scientific}, address = {Hackensack, NJ}, year = {2006}, doi = {10.1142/9789812772688_0007}, url = {https://arxiv.org/abs/math/0607083} }	
 notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	28	block	lean/docs/342.md	0	0		
 notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	29	inline	history.md	0	0		
 notes/gen/summaries/342-donaldsons-tamed-to-compatible-conjecture.md	342	30	block	preprints/Taming-implies-compatibility-on-four-manifolds-October-6-2026/build/references.bib	289	292	@misc{OpenAIHypersymplectic2026, author =	Math Release preprint
 notes/gen/summaries/343-sharp-symplectic-ball-packing-criteria-in-higher-dimensions.md	343	1	block	CONTENTS.md	0	0		
-notes/gen/summaries/343-sharp-symplectic-ball-packing-criteria-in-higher-dimensions.md	343	2	block	overview.tex	0	0		
+notes/gen/summaries/343-sharp-symplectic-ball-packing-criteria-in-higher-dimensions.md	343	2	block	lean/docs/343.md	0	0		
 notes/gen/summaries/343-sharp-symplectic-ball-packing-criteria-in-higher-dimensions.md	343	3	inline		0	0		
 notes/gen/summaries/343-sharp-symplectic-ball-packing-criteria-in-higher-dimensions.md	343	4	inline		0	0		
 notes/gen/summaries/343-sharp-symplectic-ball-packing-criteria-in-higher-dimensions.md	343	5	inline	lean/docs/343.md	0	0		
