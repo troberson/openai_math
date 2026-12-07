@@ -32,11 +32,16 @@ delta makes each needle the line the pass prints for its own fault and for no ot
 needle names the delta `1, 1`, which is only true when the renamed family has exactly one source row, so
 the mutation targets `one_row_index` — a layout-dependent needle needs a layout-independent target.
 
-The clean test asserts the gates are silent and pins the population they report: 719 sources rows over
-719 distinct dirs, 372 families on both sides, 20,341 proofs, 21,288 statements, tiers
-136/106/0/130, the ledger `paps` sum at 719, and the statistic self-test at 5/5 — the five
-hand-computed AUCs, including the tie case `([1,2,3],[0,1,2])` at 7/9, which is 7/9 only when the
-ranks are assigned over the jointly sorted pooled sample.
+The clean test asserts the gates are silent and pins the population as relations, not recorded numbers:
+distinct dirs equal rows, the ledger `paps` sum equals the row count, the sources and ledger family sets
+are equal with every ledger family appearing exactly once, the tier counts sum to the family count, and
+each family's formalized row count equals `paps_form`. The population those relations hold over is 736
+sources rows over 736 distinct dirs, 376 families on both sides, 20,801 proofs, 21,775 statements and
+tiers 142-106-1-127, measured 2026-12-07. The recorded pins are not here -- they live in
+`measure_proof_density.EXPECTED_*`, which is where a corpus merge has to land, and a stale pin fires on
+every run and breaks the needles below, which are derived from the committed tables. The statistic
+self-test is 5/5 — the five hand-computed AUCs, including the tie case `([1,2,3],[0,1,2])` at 7/9, which
+is 7/9 only when the ranks are assigned over the jointly sorted pooled sample.
 
 The script reads no argv, so `--mutant` and `--quiet` are inert, and the tests mutate rows in memory:
 the script writes nothing and the tests write nothing.
