@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Derive each gate row's read surface and price its key.
+"""Derive each checker's read surface and price its key.
 
 **The rule:** a row is keyable iff every path it reads is named by its L1 or sits inside one of the
 five hashed trees, and it performs no read that is not an `open()` event.
@@ -351,8 +351,21 @@ def price(target: str, spec: str, args: tuple[str, ...], t: set[str], opens: dic
             "reads": hits, "keyable": not uncovered and not untracked and not hits}
 
 
+def checker_names() -> set[str]:
+    """The checker population: every `verify_*.py` on the tree, gate rows and not."""
+    return {p.name for p in SCRIPTS.glob("verify_*.py")}
+
+
 def measure(t: set[str], pool: int, pk: dict[str, str]) -> list[dict[str, Any]]:
-    """Run the read surfaces in parallel, then price the keys serially.
+    """Run the checkers' read surfaces in parallel, then price the keys serially.
+
+    The population is the checker set, not the whole gate list. Both records this row lands are built
+    from `checkers()` -- `record_text()` iterates it and the JSON surface iterates it -- and
+    `checker_reads.txt` has no programmatic consumer: `catlib.promote.PROBES` names only the dated
+    `measure_open_probe.py` records, so the writer L1 pass `verify_cache_promotion.py` runs never
+    reads this row's output. Pricing the other 60 gate rows bought two printed integers. Measured
+    2026-12-07 over the same pool: the full population walls at 116.1 s and the checker population at
+    51.5 s, a 64.6 s saving on a row that was 47% of the gate's critical path.
 
     The read-surface pass is the expensive half and it is embarrassingly parallel: every row is
     already a fresh process, so there is no shared state and no dependency graph to respect -- the
@@ -365,7 +378,9 @@ def measure(t: set[str], pool: int, pk: dict[str, str]) -> list[dict[str, Any]]:
     environment variable that sets it; `N` is the value the module reads, so `GATE_POOL=1` here runs
     the same serial baseline the gate driver runs for its diff.
     """
-    targets = [(spec, bool(writes)) for spec, _, writes in G.ROWS if row_script(spec) != SELF]
+    names = checker_names()
+    targets = [(spec, bool(writes)) for spec, _, writes in G.ROWS
+               if row_script(spec) != SELF and row_script(spec) in names]
     with ThreadPoolExecutor(max_workers=pool) as ex:
         futures = [ex.submit(run_row, row_script(spec),
                              list(spec.split()[1:]) + (["--check-only"] if writes else []))
@@ -383,7 +398,8 @@ def checkers(rows: list[dict[str, Any]], t: set[str], pk: dict[str, str]) -> lis
     """
     by_name = {r["name"]: r for r in rows}
     out = []
-    for p in sorted(SCRIPTS.glob("verify_*.py")):
+    for name in sorted(checker_names()):
+        p = SCRIPTS / name
         if p.name in by_name:
             out.append(by_name[p.name])
             continue
@@ -392,10 +408,14 @@ def checkers(rows: list[dict[str, Any]], t: set[str], pk: dict[str, str]) -> lis
     return out
 
 
-def record_text(rows: list[dict[str, Any]], t: set[str], pk: dict[str, str]) -> str:
-    """The record in the format probe_reads() parses: one target block per checker, no wall time."""
+def record_text(cs: list[dict[str, Any]]) -> str:
+    """The record in the format probe_reads() parses: one target block per checker, no wall time.
+
+    Takes the rows `main()` already priced. Calling `checkers()` here too re-ran every `verify_*.py`
+    that is not a gate row a second time -- `verify_script_ownership.py`, the one on this tree.
+    """
     out = []
-    for row in checkers(rows, t, pk):
+    for row in cs:
         out.append(f"[probe2] target notes/scripts/{row['name']}")
         out.append("[probe2] notes/ paths (count  modes  path):")
         for p in bucket(row["l1"]):
@@ -409,10 +429,10 @@ def record_text(rows: list[dict[str, Any]], t: set[str], pk: dict[str, str]) -> 
 def main() -> int:
     t = tracked()
     pk = producer_keys()
-    rows = measure(t, G.N, producer_keys())
+    rows = measure(t, G.N, pk)
     cs = checkers(rows, t, pk)
     keyable = [r for r in cs if r["keyable"]]
-    print(f"rows priced {len(rows)}  checker rows {len(cs)}  pool {G.N}")
+    print(f"gate-row checkers priced {len(rows)}  checker rows {len(cs)}  pool {G.N}")
     print(f"keyable {len(keyable)}  unkeyed {len(cs) - len(keyable)}")
     print(f"key cost over the rows {sum(float(r['cost']) for r in rows):.3f} s")
     print()
@@ -432,7 +452,7 @@ def main() -> int:
     for r in sorted(keyable, key=lambda r: -len(r["l1"])):
         print(f"  {r['name']:34} {len(r['l1']):5} L1 files  {float(r['cost']):6.3f} s")
 
-    text = record_text(rows, t, pk)
+    text = record_text(cs)
     atomic.write_atomic(PROBE_DIR / RECORD, text)
     # The machine-readable surface: each checker's full derived_l1 and keyability, the value
     # CHECKER_L1 records and the checker pass compares. The text record above is a human view
