@@ -2133,9 +2133,38 @@ def expand(entry: str) -> list[Path]:
     return [ROOT / entry]
 
 
+def own_outputs(name: str) -> set[Path]:
+    """The resolved paths this writer writes — the bytes its own key must not depend on."""
+    return {(ROOT / own).resolve() for own in ARTIFACTS.get(name, ())}
+
+
+def l1_surface(name: str, entries: tuple[str, ...]) -> list[Path]:
+    """The paths a writer's key hashes: `entries` expanded, minus the writer's own outputs.
+
+    The subtraction is what keeps a record findable. A writer computes its key before it writes, so an
+    L1 entry whose bytes the write changes moves the key the record was landed under, and the next
+    reader computes a different one and finds nothing — measured as `verify_cache_promotion.py`
+    reporting 1066 missing entries after one `render_reports.py` run that changed bytes.
+
+    Resolution matters because the pages are reached two ways. `render_reports.py` writes
+    `notes/gen/fleet-design.md` and its `L1` names `notes/development/fleet-design.md`, a symlink to
+    it — the same file under a second name. A string comparison of the two never matches, which is why
+    the registry could carry six such entries while the self-read pass reported none: five by name, plus
+    the `notes/scripts/` tree entry, which reaches `notes/gen/scripts-README.md` through the symlink at
+    `notes/scripts/README.md`.
+    """
+    own = own_outputs(name)
+    return [p for entry in entries for p in expand(entry) if p.resolve() not in own]
+
+
 def l1_paths(name: str) -> list[Path]:
-    """The writer's declared L1 inputs, expanded, in registry order."""
-    return [p for entry in L1[name] for p in expand(entry)]
+    """The writer's declared L1 inputs, expanded, in registry order, minus its own outputs.
+
+    An entry stays in `L1` when it is subtracted here: the audit-hook exactness pass compares the
+    registry against what the probe observed the writer *open*, and dropping an entry the writer
+    really opens makes the registry under-report. Only the key's surface narrows.
+    """
+    return l1_surface(name, L1[name])
 
 
 PROBES = (

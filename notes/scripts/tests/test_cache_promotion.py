@@ -2,10 +2,11 @@
 
 The checker proves the promotion protocol in four passes: the registry shape (the writer set against
 the writers table, `L1` against `ARTIFACTS`, `REPORT_PAGES` against the templates registry, no L1
-self-read, every L1 file on disk), the L1 exactness against the audit-hook records, cache-equals-
-disk for every artifact under the key the registry recomputes, and the checker registry (each
-keyable checker's derived surface against its `CHECKER_L1` entry). This file injects twelve faults:
-five in the writer registry, three in the cache, and four in the checker registry.
+self-read over names and over resolved paths, every L1 file on disk), the L1 exactness against the
+audit-hook records, cache-equals-disk for every artifact under the key the registry recomputes, and
+the checker registry (each keyable checker's derived surface against its `CHECKER_L1` entry). This
+file injects thirteen faults: five in the writer registry, three in the cache, four in the checker
+registry, and one in the subtraction the resolved self-read pass guards.
 
 Five faults are injected in the registry structures the passes take as arguments: an L1 entry the
 probe names removed, an L1 entry added that is a self-output, a writer dropped from `ARTIFACTS`, a
@@ -14,7 +15,10 @@ probe names removed, an L1 entry added that is a self-output, a writer dropped f
 cached page corrupted on a different writer's artifact. Each is undone by writing the disk bytes back,
 so the run leaves the cache as it found it. Four are injected in the `CHECKER_L1` registry the
 checker pass reads: a key removed, a key added, a path drifted in one entry, and the surface record
-pointed at a missing file. No fault touches a tracked file.
+pointed at a missing file. The thirteenth empties `catlib.promote.own_outputs`, which is the only
+input to `l1_surface`'s subtraction, so the six entries that reach a render output through a symlink
+report and the pass is shown to be load-bearing rather than always-silent. No fault touches a tracked
+file.
 
 The clean test asserts the four passes are silent on the registry as committed and the surface record
 on disk. Each fault asserts the needle is the problem string the pass that owns it prints.
@@ -137,6 +141,26 @@ def test_injected_checker_faults(mod, monkeypatch, label, needle, mut):
         assert cand != mod.CHECKER_L1, f"{label}: mutation changed nothing"
         found = mod.checker_pass(cand)
     assert any(needle in x for x in found), f"{label}: NOT caught by {needle!r} ({found[:2]})"
+
+
+def test_key_self_read_pass_fires_when_the_subtraction_is_removed(mod, reg, monkeypatch):
+    """The `key self-read` pass is the only witness that `l1_surface` subtracts a writer's own
+    outputs, so its fault is the subtraction itself rather than a registry edit: empty
+    `own_outputs`, the subtraction's only input, and every aliased entry reports.
+
+    The alias is why the name comparison in the pass above cannot see this. `render_reports.py`
+    writes `notes/gen/fleet-design.md` and names `notes/development/fleet-design.md`, a symlink to
+    it; the two strings never match, so the registry could carry six such entries while that pass
+    stayed silent and the key hashed bytes the writer produces. A byte change to one of the six
+    moves the unexcluded key and leaves the excluded one alone, which is the orphan the pass guards.
+    """
+    from catlib import promote as PR
+
+    assert not clean(mod, reg), "the clean registry must be silent before the fault is injected"
+    monkeypatch.setattr(PR, "own_outputs", lambda _name: set())
+    found = clean(mod, reg)
+    aliased = [x for x in found if "key self-read: render_reports.py" in x]
+    assert len(aliased) == 6, f"expected the six aliased outputs to report, got {len(aliased)}: {found[:3]}"
 
 
 def pad_cells(t):

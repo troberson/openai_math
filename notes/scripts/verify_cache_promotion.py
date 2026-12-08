@@ -6,8 +6,16 @@ Four passes, all read-only, writing nothing to the tracked tree:
 **A. Registry shape.** The writer set in `catlib/promote.py`'s `ARTIFACTS`, plus the writer the
 protocol deliberately excludes, equals the writers table in `notes/scripts/README.md`; `L1` and
 `ARTIFACTS` cover the same writer set; `REPORT_PAGES` equals the registry keys in
-`catlib/templates.py`; no writer's L1 names a file it writes (a self-read would make the key depend on
-its own output, so a write would invalidate the record it just landed); and every L1 file is on disk.
+`catlib/templates.py`; a writer's key hashes none of its own output, checked twice over — by name, and
+by resolved path, because an L1 entry may reach an output through a symlink the name comparison cannot
+see; and every L1 file is on disk.
+
+The second check is the one the protocol rests on. A writer computes its key before it writes, so a key
+that depends on a byte the write changes moves out from under the record it just landed, and the next
+reader finds nothing. `catlib/promote.l1_surface` subtracts the writer's own outputs from the hashed
+surface instead of forbidding the registry entry, so the entry can stay in `L1` — the exactness pass in
+B compares the registry against what the probe observed the writer *open*, and a dropped entry makes
+the registry under-report. This pass is what catches that subtraction being removed.
 
 **B. L1 exactness.** The audit-hook open-mode records at
 `notes/development/probe/2026-10-12_rr_fleet.txt`,
@@ -24,11 +32,16 @@ gate args, and every artifact (a file, or every file under a tree) is compared b
 cache entry under that key. A missing entry is a problem, and so is a cache that disagrees with the
 tracked tree.
 
-The self-tests live in `notes/scripts/tests/test_cache_promotion.py`: eight injected faults, one per
-pass, run through pytest. `main()` reads no argv, so `--mutant` is inert. Six faults are injected in
-the registry structures the passes take as arguments; two corrupt a cache entry under `.qwen/cache/`,
-which is untracked, and are undone by re-writing the disk bytes back. No fault touches a tracked file.
-The checker measures; the test file injects.
+**D. Checker registry.** Each keyable checker's derived surface, read from `measure_checker_reads.py`'s
+`checker_reads.json` record, equals its `CHECKER_L1` entry. A missing record is a problem: the probe row
+is unkeyable and always runs, so a missing record means the probe has not run in this tree state.
+
+The self-tests live in `notes/scripts/tests/test_cache_promotion.py`: thirteen injected faults run
+through pytest. `main()` reads no argv, so `--mutant` is inert. Five are injected in the writer-registry
+structures the passes take as arguments, three corrupt a cache entry under `.qwen/cache/` — untracked,
+and undone by re-writing the disk bytes back — four are injected in `CHECKER_L1`, and the thirteenth
+empties `catlib.promote.own_outputs`, which is the subtraction A's resolved check guards. No fault
+touches a tracked file. The checker measures; the test file injects.
 
 Usage: python3 notes/scripts/verify_cache_promotion.py
 """
@@ -54,6 +67,7 @@ from catlib.promote import (
     REPORT_PAGES,
     expand,
     key_for,
+    l1_surface,
 )
 
 # Newest first: a target is taken from the first record that names it, so the record a re-probe lands
@@ -175,6 +189,18 @@ def check(artifacts: dict[str, tuple[str, ...]], l1: dict[str, tuple[str, ...]],
                     p.append(f"L1 self-read: {name} names its own output {entry}")
             if not entry.endswith("/") and not (ROOT / entry).is_file():
                 p.append(f"L1 entry not on disk: {name} {entry}")
+
+    # The rule above is stated over names and so is blind to an alias: `render_reports.py` writes
+    # `notes/gen/fleet-design.md` and names `notes/development/fleet-design.md`, a symlink to it, and
+    # the two strings never match. The rule that actually matters is over the key's hashed surface, so
+    # this pass resolves both sides. It is the regression guard for `l1_surface`'s subtraction —
+    # remove that and every aliased entry reports here, which is the only witness that the key stopped
+    # depending on bytes the writer produces.
+    for name, entries in l1.items():
+        hashed = {p.resolve() for p in l1_surface(name, entries)}
+        for own in artifacts.get(name, ()):
+            if (ROOT / own).resolve() in hashed:
+                p.append(f"key self-read: {name} hashes its own output {own}")
 
     for name, entries in l1.items():
         if name in PROBE_EXEMPT:
