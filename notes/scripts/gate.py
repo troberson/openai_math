@@ -151,6 +151,9 @@ ROWS = [
     ("verify_faithfulness.py", ("pages",), ()),
     ("run_tests.py notes/scripts/tests/test_faithfulness.py -q", ("pages",), ()),
     ("run_tests.py notes/scripts/tests/test_prune_stale.py -q", (), ()),
+    # No needs: the probe attribution test runs the probe over a tracked fixture and builds the two
+    # parsers' inputs as synthetic records under tmp_path, so it reads no generated artifact.
+    ("run_tests.py notes/scripts/tests/test_open_probe.py -q", (), ()),
     ("verify_page_sync.py --both", ("pages", "check_calls"), ()),
     # The checker compares the cache bytes with the disk bytes for every writer, so it must start
     # after every writer that lands a tracked artifact — `quotes` and `summaries` included. A row
