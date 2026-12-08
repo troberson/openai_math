@@ -314,29 +314,29 @@ self-tests rows are report-only rows, not checker invocations:
 | Checker | Checks | Gate | Read (files) | Cold (s) | Wall (s) |
 |---|---|---|---|---|---|
 | `verify_abstracts.py` | `notes/gen/reports/abstracts.md` | plain; the self-tests are in `notes/scripts/tests/test_abstracts.py`, run by the `run_tests.py` row | 11 | 1.0 | 1.0 |
-| `verify_cache_promotion.py` | `catlib/promote.py` — the registry shape against the writers table, the L1 lists against the audit-hook records, and the cached bytes against every tracked artifact under its key | plain; the self-tests are in `notes/scripts/tests/test_cache_promotion.py`, run by the `run_tests.py` row | — | 2.3 | 2.3 |
+| `verify_cache_promotion.py` | `catlib/promote.py` — the registry shape against the writers table, the L1 lists against the audit-hook records, and the cached bytes against every tracked artifact under its key | plain; the self-tests are in `notes/scripts/tests/test_cache_promotion.py`, run by the `run_tests.py` row | — | 2.5 | 2.5 |
 | `verify_citations.py` | `notes/gen/reports/citations.md` | plain; the self-tests are in `notes/scripts/tests/test_citations.py`, run by the `run_tests.py` row | 4 | 1.6 | 0 |
 | `verify_conditional.py` | `notes/gen/reports/conditional.md` | plain; the self-tests are in `notes/scripts/tests/test_conditional.py`, run by the `run_tests.py` row | 2 | 0 | 0 |
 | `verify_conjecture_standing.py` | `notes/data/conjecture-standing.tsv` | plain; the self-tests are in `notes/scripts/tests/test_conjecture_standing.py`, run by the `run_tests.py` row | 3 | 0 | 0 |
 | `verify_counterexample_crosscheck.py` | `notes/gen/reports/counterexample-crosscheck.md` | plain; the self-tests are in `notes/scripts/tests/test_counterexample_crosscheck.py`, run by the `run_tests.py` row | 11 | 0.6 | 0.6 |
 | `verify_dependency_drift.py` | `notes/gen/reports/dependency-drift.md`, `notes/gen/reports/formalization-deps.md` | plain; the self-tests are in `notes/scripts/tests/test_dependency_drift.py`, run by the `run_tests.py` row | 13 | 0.8 | 0.8 |
 | `verify_faithfulness.py` | `notes/gen/reports/formalization-faithfulness.md` — anchors, the count phrases re-derived by its own `main_results`/declaration/carrier/closure walk (not the writer's), the disjoint and overlap pairing tables, the `a.e.` table, and the render diff | plain; the self-tests are in `notes/scripts/tests/test_faithfulness.py`, run by the `run_tests.py` row | 11 | 2.0 | 2.0 |
-| `verify_findings.py` | `notes/gen/reports/findings.md` | plain; the self-tests are in `notes/scripts/tests/test_findings.py`, run by the `run_tests.py` row | — | 40.7 | 40.7 |
-| `verify_fleet_design.py` | `notes/development/fleet-design.md` — anchors, the count phrases re-derived from `git`/`du`/the probe records, each of the three site paragraphs (atomicity, env, set iteration) and the checker-section anchor list compared with the measured `name:line` set, the purity and amplification tables, and the page against `render_reports.py`'s render of it | plain; the self-tests are in `notes/scripts/tests/test_fleet_design.py`, run by the `run_tests.py` row | — | 1.3 | 1.3 |
-| `verify_index_design.py` | `notes/development/index-design.md` | plain; the self-tests are in `notes/scripts/tests/test_index_design.py`, run by the `run_tests.py` row | 1065 | 3.9 | 3.9 |
+| `verify_findings.py` | `notes/gen/reports/findings.md` | plain; the self-tests are in `notes/scripts/tests/test_findings.py`, run by the `run_tests.py` row | — | 40.3 | 40.3 |
+| `verify_fleet_design.py` | `notes/development/fleet-design.md` — anchors, the count phrases re-derived from `git`/`du`/the probe records, each of the three site paragraphs (atomicity, env, set iteration) and the checker-section anchor list compared with the measured `name:line` set, the purity and amplification tables, and the page against `render_reports.py`'s render of it | plain; the self-tests are in `notes/scripts/tests/test_fleet_design.py`, run by the `run_tests.py` row | — | 1.1 | 1.1 |
+| `verify_index_design.py` | `notes/development/index-design.md` | plain; the self-tests are in `notes/scripts/tests/test_index_design.py`, run by the `run_tests.py` row | 1065 | 3.8 | 3.8 |
 | `verify_named_conjectures.py` | `notes/gen/reports/named-conjectures.md` | plain; the self-tests are in `notes/scripts/tests/test_named_conjectures.py`, run by the `run_tests.py` row | 3 | 0 | 0 |
-| `verify_named_results.py` | `notes/gen/reports/named-results.md` | plain; the self-tests are in `notes/scripts/tests/test_named_results.py`, run by the `run_tests.py` row | — | 6.3 | 6.3 |
+| `verify_named_results.py` | `notes/gen/reports/named-results.md` | plain; the self-tests are in `notes/scripts/tests/test_named_results.py`, run by the `run_tests.py` row | — | 5.7 | 5.7 |
 | `verify_page_sync.py` | `notes/gen/reports/links.md`, `notes/gen/reports/names.md`, `notes/gen/reports/topics.md`, `notes/gen/reports/proof-density.md`, `notes/development/index-links.md` — the render diff for the five pages whose sync pass used to live in a writer; the mutants mutate page prose in memory, so no page is written | `--both` — plain and mutant in one process | — | 53.2 | 53.2 |
 | `verify_scope_exclusions.py` | `notes/gen/reports/scope-exclusions.md` | plain; the self-tests are in `notes/scripts/tests/test_scope_exclusions.py`, run by the `run_tests.py` row | 11 | 0.3 | 0.3 |
-| `verify_sources.py` | `notes/gen/reports/sources.md` | plain; the self-tests are in `notes/scripts/tests/test_sources.py`, run by the `run_tests.py` row | 13 | 4.8 | 4.8 |
-| `verify_subfinding_pairs.py` | `notes/gen/reports/subfinding-pairs.md` | plain; the self-tests are in `notes/scripts/tests/test_subfinding_pairs.py`, run by the `run_tests.py` row | 13 | 1.5 | 1.5 |
+| `verify_sources.py` | `notes/gen/reports/sources.md` | plain; the self-tests are in `notes/scripts/tests/test_sources.py`, run by the `run_tests.py` row | 13 | 4.7 | 4.7 |
+| `verify_subfinding_pairs.py` | `notes/gen/reports/subfinding-pairs.md` | plain; the self-tests are in `notes/scripts/tests/test_subfinding_pairs.py`, run by the `run_tests.py` row | 13 | 1.6 | 1.6 |
 | `verify_subfindings.py` | `notes/gen/tables/subfindings.tsv` | plain; the self-tests are in `notes/scripts/tests/test_subfindings.py`, run by the `run_tests.py` row | 6 | 0.1 | 0 |
 | `verify_summaries.py` | `notes/gen/summaries/` | plain; the self-tests are in `notes/scripts/tests/test_summaries.py`, run by the `run_tests.py` row | 337 | 64.2 | 0 |
 | `verify_proofs.py` | `notes/gen/proofs/` | plain; the self-tests are in `notes/scripts/tests/test_proofs.py`, run by the `run_tests.py` row | 9 | 11.9 | 0 |
-| `verify_t0_chains.py` | `notes/gen/reports/t0-chains.md` | plain; the self-tests are in `notes/scripts/tests/test_t0_chains.py`, run by the `run_tests.py` row | 13 | 1.7 | 1.7 |
+| `verify_t0_chains.py` | `notes/gen/reports/t0-chains.md` | plain; the self-tests are in `notes/scripts/tests/test_t0_chains.py`, run by the `run_tests.py` row | 13 | 1.8 | 1.8 |
 | `verify_tsv_quoting.py` | `notes/gen/tables/*.tsv` — the RFC 4180 rule: a field that does not start with a quote carries no quote at all, and a field that opens a quoted field must close inside the field with every interior quote doubled | plain; the self-tests are in `notes/scripts/tests/test_tsv_quoting.py`, run by the `run_tests.py` row | 25 | 0 | 0 |
 | `verify_upstream_history.py` | `notes/development/upstream_history/` — the three pages | plain; the self-tests are in `notes/scripts/tests/test_upstream_history.py`, run by the `run_tests.py` row | — | 0.7 | 0.7 |
-| `verify_verification_dirs.py` | `notes/gen/reports/verification-dirs.md` | plain; the self-tests are in `notes/scripts/tests/test_verification_dirs.py`, run by the `run_tests.py` row | 11 | 0.4 | 0.4 |
+| `verify_verification_dirs.py` | `notes/gen/reports/verification-dirs.md` | plain; the self-tests are in `notes/scripts/tests/test_verification_dirs.py`, run by the `run_tests.py` row | 11 | 0.3 | 0.3 |
 
 Cold is the wall the row's subprocess last paid (from the gate record for keyable rows, this
 run's wall for non-keyable rows that always run); Wall is this run's wall as printed by the gate.
@@ -402,15 +402,15 @@ runs the plain pass and the mutant loop in one process, so `catlib.render.render
 (123.4 s plain + 122.9 s mutant as two rows, against 125.2 s in one, measured 2026-10-10; the same
 single walk measured **25.1 s** in the 2026-10-12 run, because the render-diff reads the cached
 records the writers promote rather than re-walking the corpus). The 24 checker invocations sum
-to **121.5 s**, measured 2026-10-16 as the sum of the wall times the gate printed for its rows in one
+to **120.4 s**, measured 2026-10-16 as the sum of the wall times the gate printed for its rows in one
 pooled run, each Wall cell re-checked cell-by-cell against that run (0
 mismatches over the 23 Cost-table rows; `verify_script_ownership.py` is not a row
 above, so it has no cell to check); the full 84-row gate ran in **232.97 s** wall
-(05:47:37–05:51:30 local) and its 85 row times sum to **725.8 s**, so the 12-row pool brings the wall
+(05:47:37–05:51:30 local) and its 85 row times sum to **732.0 s**, so the 12-row pool brings the wall
 to 39.2% of the sum. The writers are the tail: `render_reports.py` 56.4 s, the plain render as
-the gate row, `extract_links.py` 17.9 s,
-`extract_formalization_deps.py` 8.6 s (the 122,458-file walk under
-`lean/OAI/` is paid once per cache key, so a warm run reads records), `build_index.py` 9.5 s.
+the gate row, `extract_links.py` 18.4 s,
+`extract_formalization_deps.py` 9.0 s (the 122,458-file walk under
+`lean/OAI/` is paid once per cache key, so a warm run reads records), `build_index.py` 9.6 s.
 
 `verify_conjecture_standing.py` is the one checker the list kept outside its loop: it ran plain only,
 so its six mutants were never run by the gate. Measured 2026-10-09 by hand — `mutants 6  uncaught
