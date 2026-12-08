@@ -18,13 +18,18 @@ from __future__ import annotations
 
 # `conftest.py` in this directory puts the script tree on sys.path before collection, so the module
 # under test imports at the top like every other test here — no insert, no E402 exemption.
+import collections
+import contextlib
 import re
 import subprocess
 import sys
+from collections.abc import Iterator
 from pathlib import Path
 
 import measure_open_probe as MPR
 import pytest
+import verify_cache_promotion as VCP
+import verify_fleet_design as VFD
 
 SCRIPTS = Path(__file__).resolve().parents[1]
 ROOT = SCRIPTS.parent.parent
@@ -33,6 +38,32 @@ TARGET = SCRIPTS / "tests" / "probes" / "_origin_target.py"
 
 ORIGIN_HEADER = "[probe2] read origin of notes/ reads (origin  opens  distinct  paths):"
 DIR_HEADER = "[probe2] read origin by directory (origin  opens  distinct  directory):"
+
+ACCUMULATORS = ("opens", "modes", "origin_opens", "origin_paths",
+                "dir_origin_opens", "dir_origin_paths", "target_label")
+
+
+@contextlib.contextmanager
+def clean_state() -> Iterator[None]:
+    """Fresh accumulators for one test, restored on the way out.
+
+    The probe records into module-level containers, so a test that populates them would otherwise
+    leak into the next: the fixture target's two reads would mix with a synthetic writer's, and a
+    test asserting "no row is marked" would be asserting about somebody else's state.
+    """
+    saved = {name: getattr(MPR, name) for name in ACCUMULATORS}
+    MPR.opens = collections.Counter()
+    MPR.modes = collections.defaultdict(set)
+    MPR.origin_opens = collections.Counter()
+    MPR.origin_paths = collections.defaultdict(set)
+    MPR.dir_origin_opens = collections.Counter()
+    MPR.dir_origin_paths = collections.defaultdict(set)
+    MPR.target_label = ""
+    try:
+        yield
+    finally:
+        for name, value in saved.items():
+            setattr(MPR, name, value)
 
 
 def run_probe() -> list[str]:
@@ -108,15 +139,7 @@ def test_a_new_section_neither_parser_can_read_as_data(pattern):
         assert not re.search(pattern, header), f"{header!r} matches {pattern!r}"
     # And the rows block() emits for a populated probe must not match either, which is why they
     # carry the label first and the counts last.
-    saved = (MPR.opens, MPR.modes, MPR.origin_opens, MPR.origin_paths,
-             MPR.dir_origin_opens, MPR.dir_origin_paths, MPR.target_label)
-    try:
-        MPR.opens.clear()
-        MPR.modes.clear()
-        MPR.origin_opens.clear()
-        MPR.origin_paths.clear()
-        MPR.dir_origin_opens.clear()
-        MPR.dir_origin_paths.clear()
+    with clean_state():
         MPR.target_label = "build_index.py:"
         MPR.origin_opens["build_index.py:90:<module>"] = 1078
         MPR.origin_paths["build_index.py:90:<module>"] = {"notes/README.md"}
@@ -126,9 +149,6 @@ def test_a_new_section_neither_parser_can_read_as_data(pattern):
         MPR.dir_origin_paths[("measure_names.py:82:<module>", "notes/gen/summaries")] = {
             "notes/gen/summaries/x.md"}
         lines = MPR.block("notes/scripts/build_index.py", [], 1.0, {}, {})
-    finally:
-        (MPR.opens, MPR.modes, MPR.origin_opens, MPR.origin_paths,
-         MPR.dir_origin_opens, MPR.dir_origin_paths, MPR.target_label) = saved
 
     emitted = [ln for ln in lines if ln.strip().startswith(("*", " "))
                and ("build_index.py:" in ln or "measure_names.py:" in ln)]
@@ -146,3 +166,131 @@ def test_the_origin_sections_come_after_the_marker_that_closes_the_notes_block()
     origin_at = lines.index(ORIGIN_HEADER)
     assert origin_at > write_at > notes_at, \
         f"origin sections at {origin_at} are not after the closing marker at {write_at}"
+
+
+# ---------------------------------------------------------------------------------------------
+# Injected faults. Each one disables a guard and asserts the measurement it protects degrades, so
+# a test above cannot be passing vacuously. Injection is `monkeypatch.setattr` on the guard, the
+# idiom the other test files here use — never a rewrite of the tracked source.
+# ---------------------------------------------------------------------------------------------
+
+
+def test_the_self_frame_skip_is_what_names_the_caller(monkeypatch):
+    """Disable the skip: every read attributes to the probe's own helper instead of the caller."""
+    with clean_state():
+        MPR.note_origin("notes/README.md")
+        guarded = next(iter(MPR.origin_opens))
+    assert guarded.startswith("tests/test_open_probe.py:"), guarded
+
+    with clean_state():
+        monkeypatch.setattr(MPR, "SELF_FILE", "/nonexistent-sentinel")
+        MPR.note_origin("notes/README.md")
+        collapsed = next(iter(MPR.origin_opens))
+    assert collapsed.startswith("measure_open_probe.py:"), collapsed
+    assert collapsed.endswith(":note_origin"), collapsed
+
+
+def test_the_filename_normalization_is_what_survives_a_relative_target(monkeypatch):
+    """Hand `origin()` a relative `co_filename`, which is what `runpy.run_path` stamps."""
+    code = compile("import measure_open_probe as MPR\n"
+                   "MPR.note_origin('notes/README.md')\n",
+                   "notes/scripts/fake_target.py", "exec")
+
+    with clean_state():
+        exec(code, {})  # pylint: disable=exec-used
+        normalized = next(iter(MPR.origin_opens))
+    assert normalized.startswith("fake_target.py:"), normalized
+
+    with clean_state():
+        monkeypatch.setattr(MPR, "_abs", lambda fname: fname)
+        exec(code, {})  # pylint: disable=exec-used
+        raw = next(iter(MPR.origin_opens))
+    assert not raw.startswith("fake_target.py:"), raw
+
+
+def test_the_marker_follows_the_target_label():
+    """Point the marker at another writer: the starred row must move with it."""
+    def emit(label: str) -> list[str]:
+        with clean_state():
+            MPR.target_label = label
+            MPR.origin_opens["build_index.py:90:<module>"] = 1078
+            MPR.origin_paths["build_index.py:90:<module>"] = {"notes/README.md"}
+            MPR.origin_opens["measure_names.py:82:<module>"] = 2122
+            MPR.origin_paths["measure_names.py:82:<module>"] = {"notes/gen/summaries/x.md"}
+            return MPR.block("notes/scripts/build_index.py", [], 1.0, {}, {})
+
+    for label in ("build_index.py:", "measure_names.py:"):
+        marked = [ln for ln in emit(label) if ln.strip().startswith("*")]
+        assert marked, f"target {label} produced no marked row"
+        assert all(label in ln for ln in marked), \
+            f"rows marked for {label} name another writer: {marked}"
+
+
+# ---------------------------------------------------------------------------------------------
+# The same property measured through the two parsers that read a record, on synthetic records.
+# ---------------------------------------------------------------------------------------------
+
+NOTES_ROW = "            2  r   notes/README.md"
+SHIPPED_ROWS = [ORIGIN_HEADER,
+                "          * build_index.py:90:<module>  1078  1078",
+                DIR_HEADER,
+                "          * build_index.py:90:<module>  1078  1078  notes"]
+COUNTS_FIRST_ROWS = [ORIGIN_HEADER, "            7  r   notes/gen/summaries/x.md", DIR_HEADER]
+
+
+def record(rows: list[str], *, before_closing: bool = False) -> str:
+    """A minimal record: a target, one notes/ read, the closing marker, then the origin sections."""
+    head = ["[probe2] target notes/scripts/build_index.py",
+            "[probe2] wall 1.0  opens 1  distinct 1  repeats 0  rchar 0.0  disk 0.0",
+            "[probe2] notes/ paths (count  modes  path):",
+            NOTES_ROW]
+    tail = ["[probe2] write-mode paths outside notes/:", *rows]
+    body = head + rows + tail if before_closing else head + tail
+    return "\n".join(body) + "\n"
+
+
+def blocks_of(path: Path, monkeypatch) -> dict[str, dict[str, str]]:
+    """`probe_blocks()` reads the module's own record list, so the list is what gets swapped."""
+    monkeypatch.setattr(VFD, "PROBE", [path])
+    return VFD.probe_blocks()
+
+
+def test_both_parsers_read_the_shipped_sections_as_nothing(tmp_path, monkeypatch):
+    """The property the placement protects, measured through `probe_blocks` and `probe_reads`."""
+    shipped = tmp_path / "shipped.txt"
+    shipped.write_text(record(SHIPPED_ROWS), encoding="utf-8")
+    bare = tmp_path / "bare.txt"
+    bare.write_text(record([]), encoding="utf-8")
+
+    assert blocks_of(shipped, monkeypatch) == blocks_of(bare, monkeypatch), \
+        "the shipped sections changed what verify_fleet_design extracts"
+
+    monkeypatch.setattr(VCP, "PROBES", [shipped])
+    with_sections = VCP.probe_reads()
+    monkeypatch.setattr(VCP, "PROBES", [bare])
+    without = VCP.probe_reads()
+    assert with_sections == without, "the shipped sections changed what probe_reads extracts"
+    assert with_sections, "the fixture record yielded no notes/ reads, so the equality is vacuous"
+
+
+def test_the_row_format_is_the_load_bearing_guard_not_the_placement(tmp_path, monkeypatch):
+    """Misplace the shipped sections and both parsers still read them as nothing.
+
+    Their rows start with the label rather than a count, so neither `^\\s+(\\d+)` row pattern can
+    match them wherever they sit. Move them into the notes/ block in the *counts-first* shape the
+    guard forbids and the same parser picks the row up as data — which is what makes the row shape
+    the guard that matters, and the placement defence in depth rather than the only wall.
+    """
+    bare = tmp_path / "bare.txt"
+    bare.write_text(record([]), encoding="utf-8")
+    base = blocks_of(bare, monkeypatch)
+
+    misplaced = tmp_path / "misplaced.txt"
+    misplaced.write_text(record(SHIPPED_ROWS, before_closing=True), encoding="utf-8")
+    assert blocks_of(misplaced, monkeypatch) == base, \
+        "the shipped row shape leaked into the notes/ block when misplaced"
+
+    corrupt = tmp_path / "corrupt.txt"
+    corrupt.write_text(record(COUNTS_FIRST_ROWS, before_closing=True), encoding="utf-8")
+    assert blocks_of(corrupt, monkeypatch) != base, \
+        "a counts-first row inside the notes/ block was not read as data, so the guard is inert"
