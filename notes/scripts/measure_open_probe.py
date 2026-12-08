@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The open-event probe: every open() a script performs, with its mode, recorded to a tracked file.
+r"""The open-event probe: every open() a script performs, with its mode, recorded to a tracked file.
 
 Usage:
   python3 notes/scripts/measure_open_probe.py --record <name> <target.py> [args...]   # writes notes/development/probe/<name>.txt
@@ -19,21 +19,61 @@ The records are what `notes/development/fleet-design.md`'s purity table and ampl
 measured from, and `verify_fleet_design.py` parses them. The probe's own record write is dropped from
 the printed lists: `notes/development/probe/` is the record's destination, not one of the target's
 opens.
+
+**Attribution.** A record also carries the two origin sections, which say *which module* caused each
+`notes/` read: the innermost frame under `notes/scripts/` outside `catlib`, as
+`<file>:<line>:<function>`, marked `*` when it is the target's own. They exist because a bare count
+cannot tell the target's consumption from a read some imported module performed: a writer that
+imports a neighbour with a module-level `KEY = key_for(...)` inherits that neighbour's whole surface
+into its own process, and `prune_stale()` re-reads every registered writer's and checker's surface on
+every call. Measured on `build_index.py`, 59,245 of its 60,331 `notes/` opens trace to
+`measure_names` and `measure_topics` — 98.2% — and 1,086 are its own. Skipping `catlib` is what makes
+this work: the machinery is in the library, so the frame that lands is always a *caller*.
+
+The two sections come last in the record, on purpose. `verify_fleet_design.probe_blocks()` absorbs
+every line between `notes/ paths` and `write-mode paths outside` as more notes/ rows, and
+`verify_cache_promotion.probe_reads()` keys its section on a `[probe2] <x> paths` header — a section
+placed before either marker would be read as data. Their rows also start with the label rather than a
+count, so neither parser's `^\s+(\d+)` row pattern can match them.
 """
 from __future__ import annotations
 
 import collections
 import contextlib
 import io
+import os
 import runpy
 import sys
 import time
 from pathlib import Path
+from types import FrameType
 
 from catlib.atomic import write_atomic
 from catlib.paths import ROOT
 
 PROBE_DIR = ROOT / "notes" / "development" / "probe"
+
+SCRIPTS_DIR = str(ROOT / "notes" / "scripts")
+CATLIB_DIR = SCRIPTS_DIR + os.sep + "catlib" + os.sep
+SELF_FILE = str(Path(__file__).resolve())
+
+_abs_cache: dict[str, str] = {}
+
+
+def _abs(fname: str) -> str:
+    """`co_filename` made absolute.
+
+    Imported modules carry absolute filenames, but a target run through `runpy.run_path` carries
+    whatever path string was passed, so a relative invocation would put the target's own frames
+    outside `SCRIPTS_DIR` and every one of its reads would report as `outside-notes-scripts`. The
+    cache keeps this off the per-open path: there are a few dozen distinct filenames and tens of
+    thousands of opens.
+    """
+    out = _abs_cache.get(fname)
+    if out is None:
+        out = os.path.abspath(fname)
+        _abs_cache[fname] = out
+    return out
 
 READ_MODES = {"r", "rb", "r+", "rb+"}
 WRITE_MODES = {"w", "wb", "a", "ab", "x", "xb", "w+", "wb+", "a+", "ab+", "x+", "xb+"}
@@ -46,6 +86,49 @@ BUCKET_PREFIXES = ("preprints/", "lean/OAI/", "lean/ComparatorChallenges/", "lea
 opens: collections.Counter = collections.Counter()
 modes: dict[str, set[str]] = collections.defaultdict(set)
 
+# Attribution, scoped to the `notes/` bucket: that is the bucket `verify_cache_promotion.py`'s L1
+# pass compares against the registry, and the bucket the inherited-surface problem lives in. The
+# corpus walk under `preprints/` and `lean/` is tens of thousands of opens whose origin is always the
+# target's own scan, so attributing them would cost a stack walk per open and buy nothing.
+origin_opens: collections.Counter = collections.Counter()
+origin_paths: dict[str, set[str]] = collections.defaultdict(set)
+dir_origin_opens: collections.Counter = collections.Counter()
+dir_origin_paths: dict[tuple[str, str], set[str]] = collections.defaultdict(set)
+
+target_label = ""
+
+
+def origin() -> str:
+    """The frame that caused this open: the innermost one under `notes/scripts/` outside `catlib`.
+
+    Cache machinery lives in `catlib`, so skipping it lands on the module that *called* it. That is
+    what makes an inherited surface visible: a module-level `KEY = key_for(...)` in an imported
+    module reports that module's `<module>` frame, not the target's, so a reader of this record can
+    tell the target's own consumption from a read another module's key computation performed.
+    """
+    # `_getframe` is the only way to reach the caller from an audit hook, and the walk ends at
+    # `None`, so the variable is optional from its first assignment rather than from the rebind.
+    frame: FrameType | None = sys._getframe(1)  # pylint: disable=protected-access
+    while frame is not None:
+        fname = _abs(frame.f_code.co_filename)
+        # This module's own frames are the measuring instrument, not a candidate origin: without the
+        # skip every read is attributed to `note_origin`, which is true and useless.
+        if fname != SELF_FILE and not fname.startswith(CATLIB_DIR) \
+                and fname.startswith(SCRIPTS_DIR):
+            rel_name = fname[len(SCRIPTS_DIR) + 1:]
+            return f"{rel_name}:{frame.f_lineno}:{frame.f_code.co_name}"
+        frame = frame.f_back
+    return "outside-notes-scripts"
+
+
+def note_origin(rpath: str) -> None:
+    label = origin()
+    origin_opens[label] += 1
+    origin_paths[label].add(rpath)
+    parent = rpath.rsplit("/", 1)[0]
+    dir_origin_opens[(label, parent)] += 1
+    dir_origin_paths[(label, parent)].add(rpath)
+
 
 def hook(event: str, args: tuple) -> None:
     if event != "open":
@@ -55,6 +138,10 @@ def hook(event: str, args: tuple) -> None:
     mode = args[1] if len(args) > 1 else None
     if isinstance(mode, str):
         modes[path].add(mode)
+    rpath = rel(path)
+    if rpath.startswith("notes/") and not rpath.startswith(("notes/scripts/",
+                                                            "notes/development/probe/")):
+        note_origin(rpath)
 
 
 def rel(path: str) -> str:
@@ -110,10 +197,25 @@ def block(target: str, args: list[str], wall: float, before: dict[str, int],
             r = rel(p)
             if not r.startswith("notes/"):
                 out.append(f"          {opens[p]:5}  {','.join(sorted(ms))} {r}")
+    # These two sections come last on purpose. `verify_fleet_design.probe_blocks()` absorbs every
+    # line between `notes/ paths` and `write-mode paths outside` into the notes/ block, and
+    # `verify_cache_promotion.probe_reads()` keys its section on a `[probe2] <x> paths` header, so a
+    # section placed before either marker would be read as more notes/ rows. Rows here also start
+    # with the label rather than a count, so neither parser's `^\s+(\d+)` row pattern can match them.
+    out.append("[probe2] read origin of notes/ reads (origin  opens  distinct  paths):")
+    for label, n in origin_opens.most_common():
+        mark = "*" if target_label and label.startswith(target_label) else " "
+        out.append(f"          {mark} {label}  {n}  {len(origin_paths[label])}")
+    out.append("[probe2] read origin by directory (origin  opens  distinct  directory):")
+    for (label, parent), n in dir_origin_opens.most_common():
+        mark = "*" if target_label and label.startswith(target_label) else " "
+        out.append(f"          {mark} {label}  {n}  {len(dir_origin_paths[(label, parent)])}"
+                   f"  {parent}")
     return out
 
 
 def main() -> int:
+    global target_label
     argv = sys.argv[1:]
     record = None
     check_only = "--check-only" in argv
@@ -126,6 +228,9 @@ def main() -> int:
               "[args...]")
         return 2
     target, rest = argv[0], argv[1:]
+    resolved = str(Path(target).resolve())
+    if resolved.startswith(SCRIPTS_DIR + os.sep):
+        target_label = resolved[len(SCRIPTS_DIR) + 1:] + ":"
     sys.addaudithook(hook)
     before = io_counters()
     t0 = time.monotonic()
