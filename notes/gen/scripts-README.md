@@ -529,11 +529,12 @@ imports must import the package only inside a function — `measure_templates.py
 already does.
 
 The package is not in the census below: the script population is `notes/scripts/*.py`, and
-`catlib/` is 17 modules under that directory, so the population the census counts is **76** files.
-The lint gate checks **79**, because the extracted checker self-tests live inside the tree
-(`notes/scripts/tests/`, 3 files) and the trio over `notes/scripts/` recurses into it; the census
+`catlib/` is 20 modules under that directory, so the population the census counts is **76** files.
+The lint gate checks **132**, because the trio over `notes/scripts/` recurses into the package and
+into the extracted checker self-tests (`notes/scripts/tests/`, 35 files — 32 test modules and the
+3 probe fixtures), so it covers the 77 scripts, the 20 modules and those 35: 77 + 20 + 35. The census
 excludes them with the script tree, so they are not scripts.
-(`.venv/bin/mypy notes/scripts/` prints the count it checked).
+(`.venv/bin/mypy notes/scripts/` prints the count it checked.)
 
 ## The file census
 
