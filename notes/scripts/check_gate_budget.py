@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Assert the gate ran inside the budget, from the driver's own record.
 
-The point of the row times is to catch a rapid increase, not to be quoted on a page. A
+The wall is the only asserted figure. The row times are diagnostic: the pass prints the sum and the
+three heaviest rows and compares none of them, because it has no baseline to compare against —
+`measure_gate_rows.py` overwrites the previous run's TSV before this pass runs. A rapid increase is
+therefore something a reader of the driver log sees, not something this pass catches. A
 run-dependent figure cannot live in a template keyed to HEAD, so the page carries the claim and
 this pass carries the number.
 
@@ -10,8 +13,8 @@ in .qwen/tmp/reports/gate_wall.txt, which this pass reads. The row times are in 
 driver lands post-gate. The wall is not the row-time sum: a pooled run overlaps rows. Measured
 2026-10-16: wall 261.86 s against a 654.8 s row-time sum over 82 rows.
 
-The budget is the wall. The increase check is per row against the previous run's TSV, which is
-the record the gate row TSV carries.
+The budget is the wall and nothing else: the pass exits non-zero only when the wall reaches it, and
+every other line it prints is reporting.
 """
 import re
 import sys
