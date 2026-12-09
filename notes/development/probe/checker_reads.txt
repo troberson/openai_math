@@ -2128,6 +2128,7 @@
               1  r        notes/scripts/compare_abstracts.py
               1  r        notes/scripts/extract_formalization_deps.py
               1  r        notes/scripts/measure_names.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_abstracts.py
 [probe2] target notes/scripts/verify_cache_promotion.py
 [probe2] notes/ paths (count  modes  path):
@@ -4333,6 +4334,8 @@
               1  r        notes/scripts/seed_quotes.py
               1  r        notes/scripts/simulate_ledger_bump.sh
               1  r        notes/scripts/tests/conftest.py
+              1  r        notes/scripts/tests/probes/_origin_lib.py
+              1  r        notes/scripts/tests/probes/_origin_target.py
               1  r        notes/scripts/tests/probes/test_split_subsequence.py
               1  r        notes/scripts/tests/test_abstracts.py
               1  r        notes/scripts/tests/test_atomic.py
@@ -4350,6 +4353,7 @@
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
+              1  r        notes/scripts/tests/test_open_probe.py
               1  r        notes/scripts/tests/test_proof_density.py
               1  r        notes/scripts/tests/test_prune_stale.py
               1  r        notes/scripts/tests/test_quotes.py
@@ -4402,6 +4406,7 @@
 [probe2] notes/ paths (count  modes  path):
               1  r        notes/gen/reports/conditional.md
 [probe2] scripts paths (count  modes  path):
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_conditional.py
 [probe2] target notes/scripts/verify_conjecture_standing.py
 [probe2] notes/ paths (count  modes  path):
@@ -6539,6 +6544,7 @@
               1  r        notes/scripts/compare_abstracts.py
               1  r        notes/scripts/extract_formalization_deps.py
               1  r        notes/scripts/measure_names.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_counterexample_crosscheck.py
 [probe2] target notes/scripts/verify_dependency_drift.py
 [probe2] notes/ paths (count  modes  path):
@@ -13006,6 +13012,8 @@
               1  r        notes/scripts/seed_quotes.py
               1  r        notes/scripts/simulate_ledger_bump.sh
               1  r        notes/scripts/tests/conftest.py
+              1  r        notes/scripts/tests/probes/_origin_lib.py
+              1  r        notes/scripts/tests/probes/_origin_target.py
               1  r        notes/scripts/tests/probes/test_split_subsequence.py
               1  r        notes/scripts/tests/test_abstracts.py
               1  r        notes/scripts/tests/test_atomic.py
@@ -13023,6 +13031,7 @@
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
+              1  r        notes/scripts/tests/test_open_probe.py
               1  r        notes/scripts/tests/test_proof_density.py
               1  r        notes/scripts/tests/test_prune_stale.py
               1  r        notes/scripts/tests/test_quotes.py
@@ -17416,12 +17425,14 @@
               1  r        notes/scripts/compare_abstracts.py
               1  r        notes/scripts/extract_formalization_deps.py
               1  r        notes/scripts/measure_names.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_index_design.py
 [probe2] target notes/scripts/verify_named_conjectures.py
 [probe2] notes/ paths (count  modes  path):
               1  r        notes/gen/reports/named-conjectures.md
               1  r        notes/gen/tables/catalog.tsv
 [probe2] scripts paths (count  modes  path):
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_named_conjectures.py
 [probe2] target notes/scripts/verify_named_results.py
 [probe2] notes/ paths (count  modes  path):
@@ -19627,6 +19638,8 @@
               1  r        notes/scripts/seed_quotes.py
               1  r        notes/scripts/simulate_ledger_bump.sh
               1  r        notes/scripts/tests/conftest.py
+              1  r        notes/scripts/tests/probes/_origin_lib.py
+              1  r        notes/scripts/tests/probes/_origin_target.py
               1  r        notes/scripts/tests/probes/test_split_subsequence.py
               1  r        notes/scripts/tests/test_abstracts.py
               1  r        notes/scripts/tests/test_atomic.py
@@ -19644,6 +19657,7 @@
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
+              1  r        notes/scripts/tests/test_open_probe.py
               1  r        notes/scripts/tests/test_proof_density.py
               1  r        notes/scripts/tests/test_prune_stale.py
               1  r        notes/scripts/tests/test_quotes.py
@@ -21889,6 +21903,8 @@
               1  r        notes/scripts/seed_quotes.py
               1  r        notes/scripts/simulate_ledger_bump.sh
               1  r        notes/scripts/tests/conftest.py
+              1  r        notes/scripts/tests/probes/_origin_lib.py
+              1  r        notes/scripts/tests/probes/_origin_target.py
               1  r        notes/scripts/tests/probes/test_split_subsequence.py
               1  r        notes/scripts/tests/test_abstracts.py
               1  r        notes/scripts/tests/test_atomic.py
@@ -21906,6 +21922,7 @@
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
+              1  r        notes/scripts/tests/test_open_probe.py
               1  r        notes/scripts/tests/test_proof_density.py
               1  r        notes/scripts/tests/test_prune_stale.py
               1  r        notes/scripts/tests/test_quotes.py
@@ -22181,6 +22198,7 @@
 [probe2] scripts paths (count  modes  path):
               1  r        notes/scripts/build_catalog.py
               1  r        notes/scripts/catlib/records.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_proofs.py
 [probe2] target notes/scripts/verify_scope_exclusions.py
 [probe2] notes/ paths (count  modes  path):
@@ -24312,6 +24330,7 @@
               1  r        notes/scripts/compare_abstracts.py
               1  r        notes/scripts/extract_formalization_deps.py
               1  r        notes/scripts/measure_names.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_scope_exclusions.py
 [probe2] target notes/scripts/verify_script_ownership.py
 [probe2] notes/ paths (count  modes  path):
@@ -26517,6 +26536,8 @@
               1  r        notes/scripts/seed_quotes.py
               1  r        notes/scripts/simulate_ledger_bump.sh
               1  r        notes/scripts/tests/conftest.py
+              1  r        notes/scripts/tests/probes/_origin_lib.py
+              1  r        notes/scripts/tests/probes/_origin_target.py
               1  r        notes/scripts/tests/probes/test_split_subsequence.py
               1  r        notes/scripts/tests/test_abstracts.py
               1  r        notes/scripts/tests/test_atomic.py
@@ -26534,6 +26555,7 @@
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
+              1  r        notes/scripts/tests/test_open_probe.py
               1  r        notes/scripts/tests/test_proof_density.py
               1  r        notes/scripts/tests/test_prune_stale.py
               1  r        notes/scripts/tests/test_quotes.py
@@ -28706,6 +28728,7 @@
               1  r        notes/scripts/compare_abstracts.py
               1  r        notes/scripts/extract_formalization_deps.py
               1  r        notes/scripts/measure_names.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_sources.py
 [probe2] target notes/scripts/verify_subfinding_pairs.py
 [probe2] notes/ paths (count  modes  path):
@@ -30837,6 +30860,7 @@
               1  r        notes/scripts/compare_abstracts.py
               1  r        notes/scripts/extract_formalization_deps.py
               1  r        notes/scripts/measure_names.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_subfinding_pairs.py
 [probe2] target notes/scripts/verify_subfindings.py
 [probe2] notes/ paths (count  modes  path):
@@ -30845,6 +30869,7 @@
 [probe2] scripts paths (count  modes  path):
               1  r        notes/scripts/build_catalog.py
               1  r        notes/scripts/extract_subfindings.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_subfindings.py
 [probe2] target notes/scripts/verify_summaries.py
 [probe2] notes/ paths (count  modes  path):
@@ -31717,6 +31742,7 @@
 [probe2] scripts paths (count  modes  path):
               1  r        notes/scripts/build_catalog.py
               1  r        notes/scripts/catlib/records.py
+              1  r        notes/scripts/measure_open_probe.py
               1  r        notes/scripts/verify_summaries.py
 [probe2] target notes/scripts/verify_t0_chains.py
 [probe2] notes/ paths (count  modes  path):
