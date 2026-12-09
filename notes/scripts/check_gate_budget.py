@@ -30,11 +30,18 @@ def wall_of(log: Path) -> float | None:
     return float(m.group(1)) if m else None
 
 
-def rows_of(tsv: Path) -> dict[str, float]:
-    out = {}
+def rows_of(tsv: Path) -> list[tuple[str, float]]:
+    """(spec, seconds) per data line, duplicates kept.
+
+    Keying by spec would silently drop a row. `measure_check_calls.py` is a deliberate duplicate —
+    the gate runs it twice, once before the render and once after — so the table carries more rows
+    than it has distinct specs, and a dict reported the distinct count against a gate that ran
+    every one of them.
+    """
+    out: list[tuple[str, float]] = []
     for line in tsv.read_text(encoding="utf-8").splitlines()[1:]:
         spec, _cold, seconds = line.split("\t")[:3]
-        out[spec] = float(seconds)
+        out.append((spec, float(seconds)))
     return out
 
 
@@ -45,11 +52,11 @@ def main() -> int:
         return 1
     print(f"wall {w:.2f} s  budget {BUDGET:.0f} s  inside {w < BUDGET}")
     rows = rows_of(TSV)
-    total = sum(rows.values())
+    total = sum(seconds for _spec, seconds in rows)
     print(f"row-time sum {total:.1f} s over {len(rows)} rows")
-    slow = sorted(((v, k) for k, v in rows.items()), reverse=True)[:3]
-    for v, k in slow:
-        print(f"  heaviest: {v:6.1f} s  {k}")
+    slow = sorted(((seconds, spec) for spec, seconds in rows), reverse=True)[:3]
+    for seconds, spec in slow:
+        print(f"  heaviest: {seconds:6.1f} s  {spec}")
     return 0 if w < BUDGET else 1
 
 
