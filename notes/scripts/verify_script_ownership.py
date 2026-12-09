@@ -590,7 +590,7 @@ def check(text):
     reports_md = sorted(f.name for f in reports if f.suffix == ".md")
     dev_md = sorted(f.name for f in dev if f.suffix == ".md")
     # The checked/free split is over the pages the census tabulates as prose pages: the entry point at
-    # the top level and the 23 report pages. A page's checker names it by its repo-relative path, so
+    # the top level and the 24 report pages. A page's checker names it by its repo-relative path, so
     # the split is keyed on that path, not on the basename — after `math-faz.4` the checked pages sit
     # one level deeper and a basename key would credit a top-level name against a reports page.
     md_pages = sorted(f.relative_to(NOTES).as_posix() for f in top + reports if f.suffix == ".md")

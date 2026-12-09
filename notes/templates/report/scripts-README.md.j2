@@ -567,7 +567,7 @@ The generated TSVs are the **25** the writer set writes: the 9 named writer targ
 | `notes/data/topics.tsv` | The curated topic vocabulary. `measure_topics.py --check` re-measures its 92 rows and exits 1 when a recorded count drifts; `build_index.py` reads it and renders `notes/gen/tables/topics-rendered.tsv`. A generated file inside `notes/gen/index/` is overwritten by the next render, which is why the vocabulary lives outside that tree; `math-faz.6` put the render in `notes/gen/tables/`, where the vocabulary and the render sit side by side. |
 | `notes/data/conjecture-standing.tsv` | The training-data prior. Its `standing_prior_2025` column is the assistant's memory at an early-2025 cutoff, self-rated by `prior_confidence`; no script can derive a memory, and `verify_conjecture_standing.py` checks the rows against the ledger and `overview.tex` rather than regenerating them. |
 
-Across the **24** prose pages — the 23 report pages and the entry point — **19** with a checker, **6** without.
+Across the **25** prose pages — the 24 report pages and the entry point — **19** with a checker, **6** without.
 The 6 pages with no checker are `notes/README.md`,
 `notes/gen/reports/conjecture-standing.md`,
 `notes/gen/reports/counterexample-tag.md`, `notes/gen/reports/resolution-tag.md`,
