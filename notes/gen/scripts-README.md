@@ -133,13 +133,17 @@ counts come from, **1** prints the pytest report for the extracted checker self-
 after it, **7** print a wall, a candidate comparison, or a fleet census that no page's counts come from
 (the render phase, pool and fresh-process probes, the links phase and scan-candidate probes, the Lean
 import layout probe, and the needle census), and `gate.py` prints the gate report itself.
-The Gate column is the invocation the gate list runs: `notes/scripts/gate.py`, which runs **79**
-invocations — the **10** gated writers (the four writers it does not run as writer rows are
-`build_report_templates.py` and `measure_open_probe.py`, each for the reason in its own row, and
-`measure_names.py` and `extract_named_results.py`, which run as `--check-only` rows), the 43
+The Gate column is the invocation the gate list runs: `notes/scripts/gate.py`, which runs **86**
+invocations — the **17** writer rows (16 of the 21 writers; `measure_check_calls.py` runs twice, once
+before the render and once after, which is the one-row excess. The five writers it does not run as
+writer rows are `build_index_db.py`, `extract_summary_data.py`, `fix_blank_cites.py`,
+`measure_gate_rows.py` and `measure_open_probe.py`, each for the reason in its own row), the 45
 gated report-only rows (including `check_summary_manuscripts.py`
 and `locate_summary_quotes.py`, `check_index_links.py` plain and its extracted self-tests row, and
-the twenty-five extracted self-tests rows, `run_tests.py notes/scripts/tests/test_scope_exclusions.py -q`,
+the twenty-six extracted self-tests rows — the 29 `run_tests.py` rows minus the three that test a
+mechanism rather than a checker's extracted mutants, `test_render_slot_guard.py`,
+`test_prune_stale.py` and `test_open_probe.py` —
+`run_tests.py notes/scripts/tests/test_scope_exclusions.py -q`,
 `run_tests.py notes/scripts/tests/test_conjecture_standing.py -q`,
 `run_tests.py notes/scripts/tests/test_abstracts.py -q`,
 `run_tests.py notes/scripts/tests/test_named_conjectures.py -q`,
@@ -163,11 +167,12 @@ the twenty-five extracted self-tests rows, `run_tests.py notes/scripts/tests/tes
 `run_tests.py notes/scripts/tests/test_t0_chains.py -q` and
 `run_tests.py notes/scripts/tests/test_dependency_drift.py -q` and
 `run_tests.py notes/scripts/tests/test_subfinding_pairs.py -q` and
-`run_tests.py notes/scripts/tests/test_quotes.py -q`), and **24** checker
+`run_tests.py notes/scripts/tests/test_quotes.py -q` and
+`run_tests.py notes/scripts/tests/test_tsv_quoting.py -q`), and **24** checker
 invocations:
 `verify_page_sync.py --both` (**1**) — both passes in one process, because `catlib.render.rendered`
-is cached per process and two rows pay the corpus walk twice — plus `verify_script_ownership.py` plain
-(**1**), `verify_scope_exclusions.py` plain (**1**), `verify_conjecture_standing.py` plain (**1**),
+is cached per process and two rows pay the corpus walk twice — plus `verify_scope_exclusions.py` plain
+(**1**), `verify_conjecture_standing.py` plain (**1**),
 `verify_abstracts.py` plain (**1**),
 `verify_named_conjectures.py` plain (**1**), `verify_subfindings.py` plain (**1**) and
 `verify_summaries.py` plain (**1**) and
@@ -184,7 +189,10 @@ is cached per process and two rows pay the corpus walk twice — plus `verify_sc
 `verify_faithfulness.py` plain (**1**) and
 `verify_citations.py` plain (**1**) and
 `verify_t0_chains.py` plain (**1**) and
-`verify_dependency_drift.py` plain (**1**), which
+`verify_dependency_drift.py` plain (**1**) and
+`verify_proofs.py` plain (**1**) and
+`verify_tsv_quoting.py` plain (**1**) and
+`verify_verification_dirs.py` plain (**1**), which
 no longer carry a `--mutant` branch — in
 class order, not in the order the rows sit; it prints one line per invocation with its exit code, its
 wall time, and the first 200 bytes of its report, and writes nothing to the repo outside
@@ -219,7 +227,7 @@ had to wait for the serial chain to finish.
 | `extract_t0_chains.py` | `notes/gen/reports/t0-chains.md` | plain |
 | `extract_verification_348.py` | `notes/gen/reports/verification-dirs.md` | plain |
 | `extract_verification_dirs.py` | `notes/gen/reports/verification-dirs.md` | plain |
-| `gate.py` | none — the gate list itself: 81 rows as a dependency graph, printing one line per row in list order | **the list** — run by `gate_driver.sh` |
+| `gate.py` | none — the gate list itself: 86 rows as a dependency graph, printing one line per row in list order | **the list** — run by `gate_driver.sh` |
 | `locate_summary_quotes.py` | `notes/gen/summaries/` — the lines a page should cite when a quotation stops matching | **not gated** — a renderer debug tool, run by hand against a page whose quotation stops matching |
 | `measure_anchor_blocks.py` | `math-faz` — the fenced blocks and quotations in the moved pages attributed to a notes-page anchor; the bead re-runs it after each pass | **not gated** |
 | `measure_checker_needles.py`, `measure_checker_reads.py`` | `notes/development/templates.md` — the per-checker needle inventory behind its Needles column | plain |
@@ -424,7 +432,7 @@ added `measure_checker_needles.py`, `measure_checker_reads.py``, so the count is
 scheduler and `math-o3a.5.2`'s `--both` collapse added took the list to what the `ROWS` array
 carries. That `--mutant` row is now the `run_tests.py` row for `notes/scripts/tests/test_index_links.py`,
 and the prose mutant is `verify_page_sync.py`'s, so the row count did not move. The count is read
-from the array, not from the history: **10** writer rows, **43**
+from the array, not from the history: **17** writer rows, **45**
 report-only rows, **24** checker invocations.
 
 `verify_script_ownership.py` — this page's own checker — is not in the table: a checker cannot list
