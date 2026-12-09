@@ -103,6 +103,26 @@ def catlib_census():
     return len(names), imp, sorted(non), per_prefix
 
 
+def lint_population():
+    """What the lint trio actually walks: (scripts, catlib, test modules, probe fixtures).
+
+    A fourth population, and not derivable from the census's: the census counts `notes/scripts/*.py`
+    and drops this page's own checker, while the lint gate recurses into `catlib/` and into
+    `notes/scripts/tests/` and checks every file it finds, this page's checker included. Returns the
+    three components plus the fixtures, so a caller can state the sum the page quotes.
+
+    Re-derived from the tree rather than read off the page, and not by shelling out to mypy: the
+    figure this guards is the one that went stale, and a checker that asked the linter for its own
+    count would be comparing the page against the tool instead of against the tree.
+    """
+    tree = SCRIPTS / "tests"
+    found = list(tree.rglob("*.py"))
+    return (len(list(SCRIPTS.glob("*.py"))),
+            len(list((SCRIPTS / "catlib").glob("*.py"))),
+            len([f for f in found if f.parent == tree]),
+            len([f for f in found if f.parent != tree]))
+
+
 def importer_problems(text):
     """The census page's catlib read-surface sentence: N of M scripts import, per the rule the page
     names, with every non-importer named. The page carries the rule, the pass carries the numbers, so
@@ -626,6 +646,16 @@ def check(text):
         p.append(
             f"index split sentence does not read '**{md:,}** .md pages and **{tsv}** .tsv tables'"
         )
+    # The total and the entry-point/report split are the two halves the checked/free needle below
+    # cannot see: it pins `**19** with a checker, **6** without`, which stayed right while the total
+    # in front of it read 24 against a 25-page population.
+    md_reports = sum(1 for n in md_pages if n.startswith("gen/reports/"))
+    if (f"Across the **{len(md_pages)}** prose pages — the {md_reports} report pages "
+            f"and the entry point" not in text):
+        p.append(
+            f"prose-page total does not read 'Across the **{len(md_pages)}** prose pages — "
+            f"the {md_reports} report pages and the entry point'"
+        )
     if f"**{len(md_checked)}** with a checker, **{len(md_free)}** without" not in text:
         p.append(
             f"md census cell does not read '**{len(md_checked)}** with a checker, "
@@ -641,6 +671,29 @@ def check(text):
                 f"no-checker list: page names {len(listed_free)} {listed_free}, "
                 f"measured {len(md_free)} {md_free}"
             )
+
+    # The lint population is a fourth figure no other pass reads, and the one that sat stale at 79
+    # against a 132-file tree while every pass here reported green. Compared on whitespace-
+    # normalized text because the sentence wraps mid-clause: a needle that baked in the template's
+    # line breaks would fire on a reflow that changed no number.
+    lint_scripts, lint_catlib, lint_modules, lint_probes = lint_population()
+    lint_tests = lint_modules + lint_probes
+    flat = re.sub(r"\s+", " ", text)
+    for why, needle in (
+        ("the lint figure",
+         f"The lint gate checks **{lint_scripts + lint_catlib + lint_tests}**"),
+        ("the lint tests breakdown",
+         (f"(`notes/scripts/tests/`, {lint_tests} files — {lint_modules} test modules "
+          f"and the {lint_probes} probe fixtures)")),
+        ("the lint components",
+         (f"so it covers the {lint_scripts} scripts, the {lint_catlib} modules and those "
+          f"{lint_tests}: {lint_scripts} + {lint_catlib} + {lint_tests}")),
+        ("the catlib/census sentence",
+         (f"`catlib/` is {lint_catlib} modules under that directory, so the population the "
+          f"census counts is **{len(script_names())}** files")),
+    ):
+        if re.sub(r"\s+", " ", needle) not in flat:
+            p.append(f"{why} does not read {needle!r}")
 
     # D. naming coverage
     for n in names:

@@ -3,10 +3,12 @@
 The census derives the writer set from the scripts' own source, re-measures every count in
 `notes/scripts/README.md`, requires every script to be named in the page and in the ledger readme's
 command block, and compares the generated `notes/README.md` with the writer's render of it. This
-file injects eighteen faults, one per check form the page uses, and asserts each is caught by the
-pass that owns it: eleven faults in the census page's text, one prose count in the generated ledger
+file injects twenty-two faults, one per check form the page uses, and asserts each is caught by the
+pass that owns it: fifteen faults in the census page's text, one prose count in the generated ledger
 readme (which only the render diff can see), four faults in `notes/development/templates.md`, and two faults in
-the writer sources that move a write target out of the derived writer set.
+the writer sources that move a write target out of the derived writer set. A fifth group is a
+separation claim rather than a fault: the five figures the lint and prose-page passes read on
+2026-12-09 are each asserted to trip their own needle and no other.
 
 Every fault is built from a real row, a real count, and a real line of a real file, so a checker
 that only re-reads its own regexes cannot pass. Each test asserts the injected text differs from the
@@ -39,6 +41,22 @@ def bump(t, pat, delta=1):
     return t[:m.start()] + span.replace(f"**{raw}**", f"**{new}**", 1) + t[m.end():]
 
 
+def bump_plain(t, pat, delta=1):
+    """`bump` for a figure the page does not bold.
+
+    Same rule as `bump` — the number is read off the page, so a count that moves with the tree needs
+    no hand-edit here — without the bolding assertion, which the lint and catlib figures do not
+    satisfy. The replacement is bounded to the matched span, so a figure that also occurs elsewhere
+    on the page is left alone.
+    """
+    m = re.search(pat, t)
+    assert m, f"{pat!r} not in the page"
+    raw = m.group(1)
+    span = t[m.start():m.end()]
+    assert raw in span, f"{raw!r} not in the matched span"
+    return t[:m.start()] + span.replace(raw, str(int(raw) + delta), 1) + t[m.end():]
+
+
 
 # Faults in the census page's own text, each keyed to the problem string the check prints.
 PAGE_CASES = [
@@ -66,6 +84,19 @@ PAGE_CASES = [
      lambda t: bump(t, r"\| `notes/gen/summaries/` \| \*\*(\d+)\*\* \|", -15)),
     ("templates count altered", "census row notes/templates/",
      lambda t: bump(t, r"\| `notes/templates/` \| \*\*(\d+)\*\* \|", -24)),
+    # The five figures below are the ones no pass read until 2026-12-09: the prose-page total sat at
+    # 24 against a 25-page population and the lint gate at 79 against a 132-file tree, with every
+    # pass green both times. Each is bolded or unbolded as the page has it.
+    ("prose-page total altered", "prose-page total does not read",
+     lambda t: bump(t, r"Across the \*\*(\d+)\*\* prose pages", 1)),
+    ("lint figure altered", "the lint figure does not read",
+     lambda t: bump(t, r"The lint gate checks \*\*(\d+)\*\*", -1)),
+    ("lint tests breakdown altered", "the lint tests breakdown does not read",
+     lambda t: bump_plain(t, r"\(`notes/scripts/tests/`, (\d+) files", -1)),
+    ("lint components altered", "the lint components does not read",
+     lambda t: bump_plain(t, r"so it covers the (\d+) scripts", 1)),
+    ("catlib module count altered", "the catlib/census sentence does not read",
+     lambda t: bump_plain(t, r"`catlib/` is (\d+) modules", -1)),
 ]
 
 def shift_slot_cell(t):
@@ -266,6 +297,41 @@ def test_census_page_faults(mod, page, label, needle, mut):
     assert cand != page, f"{label}: mutation changed nothing"
     found = mod.check(cand)
     assert any(needle in x for x in found), f"{label}: NOT caught by {needle!r} ({found[:2]})"
+
+
+# The five figures added on 2026-12-09 sit in two sentences, so the cases above cannot show they are
+# five needles over five numbers rather than one over the paragraph: a single `not in` across the
+# sentence would fire for all of them and hide which figure moved. `bump_plain` bounds its
+# replacement to its own match, which is what keeps the two `20`s — one in the catlib clause, one in
+# the lint components — from collapsing into a single fault.
+FIGURE_FAULTS = [
+    ("prose-page total", lambda t: bump(t, r"Across the \*\*(\d+)\*\* prose pages", 1),
+     "prose-page total"),
+    ("lint figure", lambda t: bump(t, r"The lint gate checks \*\*(\d+)\*\*", -1),
+     "the lint figure"),
+    ("lint tests breakdown",
+     lambda t: bump_plain(t, r"\(`notes/scripts/tests/`, (\d+) files", -1),
+     "the lint tests breakdown"),
+    ("lint components", lambda t: bump_plain(t, r"so it covers the (\d+) scripts", 1),
+     "the lint components"),
+    ("catlib modules", lambda t: bump_plain(t, r"`catlib/` is (\d+) modules", -1),
+     "the catlib/census sentence"),
+]
+
+
+@pytest.mark.parametrize("label,mut,own", FIGURE_FAULTS, ids=[f[0] for f in FIGURE_FAULTS])
+def test_each_new_figure_fault_trips_only_its_own_needle(mod, page, label, mut, own):
+    """One figure moves, one needle fires, and no other.
+
+    The clean page is already asserted problem-free by `test_clean_pages`, so what is under test here
+    is separation: a fault in one figure must not be reported against another's needle, which is the
+    property that makes a reported problem name the number that actually moved.
+    """
+    cand = mut(page)
+    assert cand != page, f"{label}: mutation changed nothing"
+    found = mod.check(cand)
+    fired = {name for _, _, name in FIGURE_FAULTS if any(name in x for x in found)}
+    assert fired == {own}, f"{label}: tripped {sorted(fired)}, expected only {own!r}"
 
 
 def test_writer_count_altered(mod, page):
