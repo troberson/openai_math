@@ -2484,11 +2484,14 @@ def prune_stale() -> int:
         current.add(k)
     # The manuscript store is a fourth producer class the registry does not name. `manuscript_store()`
     # keys its own directory on `records.py`'s source and the tree digests, so neither a writer nor a
-    # checker produces it, and a prune running in the gate's pool rmtree'd that directory between the
-    # store's own write and its read. Measured 2026-12-10: the gate's `test_summaries.py` row failed
-    # with a FileNotFoundError out of `manuscript_store()`'s read, because `measure_check_calls.py` —
-    # a row in the same pool — pruned the store's key mid-read. The key is added unconditionally:
-    # putting a key in the live set is harmless when no directory carries it.
+    # checker produces it and no test row keys it: measured 2026-12-10 the store's key was absent from
+    # the 52-key live set, so a prune was free to rmtree a directory the store was reading from.
+    #
+    # This closes that gap and no other. It was written against a gate failure — `test_summaries.py`
+    # raising FileNotFoundError out of `manuscript_store()`'s read — and that failure **persists with
+    # an identical traceback and the same key after this line landed**, so the prune is not the
+    # deleter that failure implicates, or not the only one. The real cause is still open. The key is
+    # added unconditionally: putting a key in the live set is harmless when no directory carries it.
     current.add(store_key())
     removed = 0
     for d in sorted(RECORDS_ROOT.iterdir()):

@@ -90,9 +90,13 @@ def test_manuscript_store_key_survives(monkeypatch, tmp_path):
     `manuscript_store()` keys its directory on `records.py`'s source and the tree digests, so no
     writer (`ARTIFACTS`) and no checker (`CHECKER_L1`) produces it and no test row keys it either —
     it is a producer class the registry does not name, the same shape `test_row_keys` was written
-    for. Measured 2026-12-10: the gate's `test_summaries.py` row failed with a FileNotFoundError out
-    of `manuscript_store()`'s read, because a prune running in the same pool rmtree'd the store's
-    key directory between that store's write and its read.
+    for. Measured 2026-12-10 the store's key was absent from the prune's live set.
+
+    What this test does **not** prove is that closing the gap fixes the gate failure it was written
+    against. That failure — `test_summaries.py` raising FileNotFoundError out of
+    `manuscript_store()`'s read — reproduced with an identical traceback and the same key after the
+    fix landed, so the prune is not the deleter that failure implicates. The test pins the gap it
+    measured, and nothing more.
 
     The key is the store's real one, computed here rather than stubbed. A stub was tried first and
     is the wrong shape: on the unfixed code the monkeypatch raises AttributeError because
