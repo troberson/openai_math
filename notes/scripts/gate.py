@@ -154,6 +154,11 @@ ROWS = [
     # No needs: the probe attribution test runs the probe over a tracked fixture and builds the two
     # parsers' inputs as synthetic records under tmp_path, so it reads no generated artifact.
     ("run_tests.py notes/scripts/tests/test_open_probe.py -q", (), ()),
+    # No needs: the budget pass reads the gate wall log and the gate row TSV, and the driver lands
+    # both post-gate, so at gate time neither is this run's. The tests build their own tables under
+    # tmp_path, and the one row that reads the tracked TSV compares it as a sub-multiset of ROWS,
+    # which holds across that lag.
+    ("run_tests.py notes/scripts/tests/test_gate_budget.py -q", (), ()),
     ("verify_page_sync.py --both", ("pages", "check_calls"), ()),
     # The checker compares the cache bytes with the disk bytes for every writer, so it must start
     # after every writer that lands a tracked artifact — `quotes` and `summaries` included. A row

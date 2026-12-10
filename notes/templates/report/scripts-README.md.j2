@@ -137,16 +137,16 @@ counts come from, **1** prints the pytest report for the extracted checker self-
 after it, **7** print a wall, a candidate comparison, or a fleet census that no page's counts come from
 (the render phase, pool and fresh-process probes, the links phase and scan-candidate probes, the Lean
 import layout probe, and the needle census), and `gate.py` prints the gate report itself.
-The Gate column is the invocation the gate list runs: `notes/scripts/gate.py`, which runs **86**
+The Gate column is the invocation the gate list runs: `notes/scripts/gate.py`, which runs **87**
 invocations — the **17** writer rows (16 of the 21 writers; `measure_check_calls.py` runs twice, once
 before the render and once after, which is the one-row excess. The five writers it does not run as
 writer rows are `build_index_db.py`, `extract_summary_data.py`, `fix_blank_cites.py`,
-`measure_gate_rows.py` and `measure_open_probe.py`, each for the reason in its own row), the 45
+`measure_gate_rows.py` and `measure_open_probe.py`, each for the reason in its own row), the 46
 gated report-only rows (including `check_summary_manuscripts.py`
 and `locate_summary_quotes.py`, `check_index_links.py` plain and its extracted self-tests row, and
-the twenty-six extracted self-tests rows — the 29 `run_tests.py` rows minus the three that test a
+the twenty-six extracted self-tests rows — the 30 `run_tests.py` rows minus the four that test a
 mechanism rather than a checker's extracted mutants, `test_render_slot_guard.py`,
-`test_prune_stale.py` and `test_open_probe.py` —
+`test_prune_stale.py`, `test_open_probe.py` and `test_gate_budget.py` —
 `run_tests.py notes/scripts/tests/test_scope_exclusions.py -q`,
 `run_tests.py notes/scripts/tests/test_conjecture_standing.py -q`,
 `run_tests.py notes/scripts/tests/test_abstracts.py -q`,
@@ -231,7 +231,7 @@ had to wait for the serial chain to finish.
 | `extract_t0_chains.py` | `notes/gen/reports/t0-chains.md` | plain |
 | `extract_verification_{{ p['named_before'] }}8.py` | `notes/gen/reports/verification-dirs.md` | plain |
 | `extract_verification_dirs.py` | `notes/gen/reports/verification-dirs.md` | plain |
-| `gate.py` | none — the gate list itself: 86 rows as a dependency graph, printing one line per row in list order | **the list** — run by `gate_driver.sh` |
+| `gate.py` | none — the gate list itself: 87 rows as a dependency graph, printing one line per row in list order | **the list** — run by `gate_driver.sh` |
 | `locate_summary_quotes.py` | `notes/gen/summaries/` — the lines a page should cite when a quotation stops matching | **not gated** — a renderer debug tool, run by hand against a page whose quotation stops matching |
 | `measure_anchor_blocks.py` | `math-faz` — the fenced blocks and quotations in the moved pages attributed to a notes-page anchor; the bead re-runs it after each pass | **not gated** |
 | `measure_checker_needles.py`, `measure_checker_reads.py`` | `notes/development/templates.md` — the per-checker needle inventory behind its Needles column | plain |

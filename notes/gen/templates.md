@@ -5,7 +5,7 @@ template text plus the writer's registry). Lines and bytes are of the template f
 is a `{{ ` occurrence counted over the whole file. No `lake`, `lean`, `lake exe cache get`, or
 comparator run.
 
-**Headline, with the rule that yields it:** report tree: **22** templates, **9,695** lines, **623,445** bytes, **2,267** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,904** lines, **638,441** bytes, **2,370** slots.
+**Headline, with the rule that yields it:** report tree: **22** templates, **9,695** lines, **623,467** bytes, **2,267** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,904** lines, **638,463** bytes, **2,370** slots.
 
 ## The report tree
 
@@ -31,14 +31,14 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `names.md.j2` | 277 | 13,905 | 130 | `notes/gen/reports/names.md` | `measure_names.py` | NOT DERIVED |
 | `proof-density.md.j2` | 122 | 8,681 | 66 | `notes/gen/reports/proof-density.md` | `measure_proof_density.py` | NOT DERIVED |
 | `scope-exclusions.md.j2` | 337 | 28,916 | 19 | `notes/gen/reports/scope-exclusions.md` | `verify_scope_exclusions.py` | NOT DERIVED |
-| `scripts-README.md.j2` | 750 | 67,917 | 73 | `notes/gen/scripts-README.md` | `verify_script_ownership.py` | NOT DERIVED |
+| `scripts-README.md.j2` | 750 | 67,939 | 73 | `notes/gen/scripts-README.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `sources.md.j2` | 151 | 8,995 | 31 | `notes/gen/reports/sources.md` | `verify_sources.py` | 31 |
 | `subfinding-pairs.md.j2` | 1,686 | 65,305 | 613 | `notes/gen/reports/subfinding-pairs.md` | `verify_subfinding_pairs.py` | NOT DERIVED |
 | `t0-chains.md.j2` | 571 | 34,285 | 61 | `notes/gen/reports/t0-chains.md` | `verify_t0_chains.py` | 12 |
 | `templates.md.j2` | 108 | 4,908 | 48 | `notes/gen/templates.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `topics.md.j2` | 335 | 23,088 | 117 | `notes/gen/reports/topics.md` | `measure_topics.py` | NOT DERIVED |
 | `verification-dirs.md.j2` | 409 | 38,470 | 48 | `notes/gen/reports/verification-dirs.md` | `verify_verification_dirs.py` | 16 |
-| **report tree** | **22** | **9,695** | **623,445** | **2,267** | | |
+| **report tree** | **22** | **9,695** | **623,467** | **2,267** | | |
 
 ## The index tree
 
