@@ -2100,7 +2100,6 @@
       "notes/scripts/compare_abstracts.py",
       "notes/scripts/extract_formalization_deps.py",
       "notes/scripts/measure_names.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_abstracts.py",
       "notes/templates/discipline.md.j2",
       "notes/templates/family.md.j2",
@@ -4425,6 +4424,7 @@
       "notes/scripts/tests/test_faithfulness.py",
       "notes/scripts/tests/test_findings.py",
       "notes/scripts/tests/test_fleet_design.py",
+      "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
       "notes/scripts/tests/test_named_conjectures.py",
@@ -4516,7 +4516,6 @@
   "verify_conditional.py": {
     "l1": [
       "notes/gen/reports/conditional.md",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_conditional.py"
     ],
     "keyable": true
@@ -6630,7 +6629,6 @@
       "notes/scripts/compare_abstracts.py",
       "notes/scripts/extract_formalization_deps.py",
       "notes/scripts/measure_names.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_counterexample_crosscheck.py",
       "notes/templates/discipline.md.j2",
       "notes/templates/family.md.j2",
@@ -13224,6 +13222,7 @@
       "notes/scripts/tests/test_faithfulness.py",
       "notes/scripts/tests/test_findings.py",
       "notes/scripts/tests/test_fleet_design.py",
+      "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
       "notes/scripts/tests/test_named_conjectures.py",
@@ -17631,7 +17630,6 @@
       "notes/scripts/compare_abstracts.py",
       "notes/scripts/extract_formalization_deps.py",
       "notes/scripts/measure_names.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_index_design.py",
       "notes/templates/discipline.md.j2",
       "notes/templates/family.md.j2",
@@ -17669,7 +17667,6 @@
     "l1": [
       "notes/gen/reports/named-conjectures.md",
       "notes/gen/tables/catalog.tsv",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_named_conjectures.py"
     ],
     "keyable": true
@@ -19966,6 +19963,7 @@
       "notes/scripts/tests/test_faithfulness.py",
       "notes/scripts/tests/test_findings.py",
       "notes/scripts/tests/test_fleet_design.py",
+      "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
       "notes/scripts/tests/test_named_conjectures.py",
@@ -22337,6 +22335,7 @@
       "notes/scripts/tests/test_faithfulness.py",
       "notes/scripts/tests/test_findings.py",
       "notes/scripts/tests/test_fleet_design.py",
+      "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
       "notes/scripts/tests/test_named_conjectures.py",
@@ -22649,7 +22648,6 @@
       "notes/gen/proofs/378.md",
       "notes/scripts/build_catalog.py",
       "notes/scripts/catlib/records.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_proofs.py",
       "notes/templates/proofs/proof.md.j2"
     ],
@@ -24756,7 +24754,6 @@
       "notes/scripts/compare_abstracts.py",
       "notes/scripts/extract_formalization_deps.py",
       "notes/scripts/measure_names.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_scope_exclusions.py",
       "notes/templates/discipline.md.j2",
       "notes/templates/family.md.j2",
@@ -27081,6 +27078,7 @@
       "notes/scripts/tests/test_faithfulness.py",
       "notes/scripts/tests/test_findings.py",
       "notes/scripts/tests/test_fleet_design.py",
+      "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
       "notes/scripts/tests/test_named_conjectures.py",
@@ -29262,7 +29260,6 @@
       "notes/scripts/compare_abstracts.py",
       "notes/scripts/extract_formalization_deps.py",
       "notes/scripts/measure_names.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_sources.py",
       "notes/templates/discipline.md.j2",
       "notes/templates/family.md.j2",
@@ -31397,7 +31394,6 @@
       "notes/scripts/compare_abstracts.py",
       "notes/scripts/extract_formalization_deps.py",
       "notes/scripts/measure_names.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_subfinding_pairs.py",
       "notes/templates/discipline.md.j2",
       "notes/templates/family.md.j2",
@@ -31438,7 +31434,6 @@
       "notes/gen/tables/subfindings.tsv",
       "notes/scripts/build_catalog.py",
       "notes/scripts/extract_subfindings.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_subfindings.py"
     ],
     "keyable": true
@@ -32314,7 +32309,6 @@
       "notes/gen/tables/catalog.tsv",
       "notes/scripts/build_catalog.py",
       "notes/scripts/catlib/records.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_summaries.py",
       "notes/templates/summaries/summary.md.j2"
     ],
