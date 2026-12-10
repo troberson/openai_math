@@ -5,9 +5,10 @@ live key. The registry (ARTIFACTS | NON_CACHED via key_for) is the source of
 truth for which keys are live; the prune must delete any key dir not in that
 set and leave every key dir that is.
 
-Three faults are tested: a live key survives, a stale key is deleted, and an
-empty record store returns 0. The test uses a monkeypatched RECORDS_ROOT in a
-temp dir, so no real cache entry is touched.
+Four faults are tested: a live key survives, a stale key is deleted, an empty
+record store returns 0, and the manuscript store's own key dir survives. The
+test uses a monkeypatched RECORDS_ROOT in a temp dir, so no real cache entry
+is touched.
 
 Run:
   python3 notes/scripts/run_tests.py notes/scripts/tests/test_prune_stale.py -q
@@ -81,3 +82,34 @@ def test_empty_store_returns_zero(monkeypatch, tmp_path):
     monkeypatch.setattr(P, "RECORDS_ROOT", root)
     n = P.prune_stale()
     assert n == 0
+
+
+def test_manuscript_store_key_survives(monkeypatch, tmp_path):
+    """The manuscript store's own key dir is live, so the prune must not delete it.
+
+    `manuscript_store()` keys its directory on `records.py`'s source and the tree digests, so no
+    writer (`ARTIFACTS`) and no checker (`CHECKER_L1`) produces it and no test row keys it either —
+    it is a producer class the registry does not name, the same shape `test_row_keys` was written
+    for. Measured 2026-12-10: the gate's `test_summaries.py` row failed with a FileNotFoundError out
+    of `manuscript_store()`'s read, because a prune running in the same pool rmtree'd the store's
+    key directory between that store's write and its read.
+
+    The key is the store's real one, computed here rather than stubbed. A stub was tried first and
+    is the wrong shape: on the unfixed code the monkeypatch raises AttributeError because
+    `promote` never imported the name, so the test fails on a missing symbol instead of reporting
+    the deletion it exists to catch. Computing the key tests the behaviour either way.
+    """
+    from catlib import promote as P
+    from catlib.records import store_key
+    root = tmp_path / "records"
+    root.mkdir()
+    monkeypatch.setattr(P, "RECORDS_ROOT", root)
+    store = store_key()
+    (root / store).mkdir()
+    (root / store / "manuscripts.jsonl").write_text("{}", encoding="utf-8")
+    live = next(iter(_live_keys()))
+    (root / live).mkdir()
+    n = P.prune_stale()
+    assert (root / store).is_dir(), "the prune deleted the manuscript store's key dir"
+    assert (root / store / "manuscripts.jsonl").is_file(), "the store's record file was deleted"
+    assert n == 0, f"prune removed {n} dirs, expected 0"

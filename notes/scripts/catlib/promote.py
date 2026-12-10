@@ -38,6 +38,7 @@ from pathlib import Path, PurePosixPath
 from catlib.atomic import RECORDS_ROOT, cache_text, write_atomic
 from catlib.paths import ROOT, SCRIPTS
 from catlib.records import key as digest_key
+from catlib.records import store_key
 from catlib.text import first_group
 
 # The 21 report-fed pages, in the order the registry in `catlib/templates.py` lists them. The six
@@ -2481,6 +2482,14 @@ def prune_stale() -> int:
             current.add(checker_key(c))
     for k in test_row_keys():
         current.add(k)
+    # The manuscript store is a fourth producer class the registry does not name. `manuscript_store()`
+    # keys its own directory on `records.py`'s source and the tree digests, so neither a writer nor a
+    # checker produces it, and a prune running in the gate's pool rmtree'd that directory between the
+    # store's own write and its read. Measured 2026-12-10: the gate's `test_summaries.py` row failed
+    # with a FileNotFoundError out of `manuscript_store()`'s read, because `measure_check_calls.py` —
+    # a row in the same pool — pruned the store's key mid-read. The key is added unconditionally:
+    # putting a key in the live set is harmless when no directory carries it.
+    current.add(store_key())
     removed = 0
     for d in sorted(RECORDS_ROOT.iterdir()):
         if d.is_dir() and d.name not in current:
