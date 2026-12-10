@@ -536,9 +536,9 @@ already does.
 
 The package is not in the census below: the script population is `notes/scripts/*.py`, and
 `catlib/` is 20 modules under that directory, so the population the census counts is **76** files.
-The lint gate checks **133**, because the trio over `notes/scripts/` recurses into the package and
-into the extracted checker self-tests (`notes/scripts/tests/`, 36 files — 33 test modules and the
-3 probe fixtures), so it covers the 77 scripts, the 20 modules and those 36: 77 + 20 + 36. The census
+The lint gate checks **134**, because the trio over `notes/scripts/` recurses into the package and
+into the extracted checker self-tests (`notes/scripts/tests/`, 37 files — 34 test modules and the
+3 probe fixtures), so it covers the 77 scripts, the 20 modules and those 37: 77 + 20 + 37. The census
 excludes them with the script tree, so they are not scripts.
 (`.venv/bin/mypy notes/scripts/` prints the count it checked.)
 
