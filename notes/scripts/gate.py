@@ -204,17 +204,24 @@ def run(spec: str) -> None:
         rec_path = RECORDS_ROOT / key / "row.json"
         if rec_path.is_file():
             rec = json.loads(rec_path.read_text(encoding="utf-8"))
-            raw = rec["report"].encode("utf-8")
-            rc = rec["exit"]
-            wall = rec.get("wall", 0.0)
-            with open(report, "wb") as f:
-                f.write(raw)
-            head = raw[:200].decode("utf-8", "replace").replace("\n", " ").rstrip()
-            t0 = time.time()
-            w = int((time.time() - t0) * 10)
-            with open(f"{R}/gate_{tag}.line", "w", encoding="utf-8") as f:
-                f.write(f"exit {rc} :: {spec} :: {head} in {w // 10}.{w % 10}s\n")
-            return
+            # A cached failure is not a result, it is a to-do. Replaying it reports a row that never
+            # ran, so the fix underneath it is never observable: measured 2026-12-10, a stale exit 1
+            # for test_summaries.py survived the commit that fixed the failure and was reported twice
+            # as if the fix had not worked. The row's `.line` read `in 0.0s` — the hit path times the
+            # write, not the row — while the report body it replayed carried the real run's time.
+            # Only a pass is worth replaying; anything else falls through and runs.
+            if rec["exit"] == 0:
+                raw = rec["report"].encode("utf-8")
+                rc = rec["exit"]
+                wall = rec.get("wall", 0.0)
+                with open(report, "wb") as f:
+                    f.write(raw)
+                head = raw[:200].decode("utf-8", "replace").replace("\n", " ").rstrip()
+                t0 = time.time()
+                w = int((time.time() - t0) * 10)
+                with open(f"{R}/gate_{tag}.line", "w", encoding="utf-8") as f:
+                    f.write(f"exit {rc} :: {spec} :: {head} in {w // 10}.{w % 10}s\n")
+                return
     t0 = time.time()
     with open(report, "wb") as out:
         rc = subprocess.run(["python3", f"{S}/{a[0]}", *a[1:]], stdout=out,
@@ -226,7 +233,9 @@ def run(spec: str) -> None:
     head = raw[:200].decode("utf-8", "replace").replace("\n", " ").rstrip()
     with open(f"{R}/gate_{tag}.line", "w", encoding="utf-8") as f:
         f.write(f"exit {rc} :: {spec} :: {head} in {w // 10}.{w % 10}s\n")
-    if rk is not None:
+    # Only a pass is cached, so a red cannot outlive the fix for it. A failing run leaves the store
+    # as it found it: no entry is written, and the read side above ignores any entry already there.
+    if rk is not None and rc == 0:
         key, surface = rk
         payload = {"report": raw.decode("utf-8", "replace"), "exit": rc,
                    "surface": surface, "wall": wall}
