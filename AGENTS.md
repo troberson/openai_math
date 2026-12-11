@@ -474,10 +474,10 @@ lives in this file and nowhere else.
   nothing. Prove the mode by running a writer plain, then with the flag, diffing the two reports (the
   write announcement is the only line allowed to differ) and confirming `git status --porcelain` is
   unchanged by the flagged run. The read-only gate pool is the block that runs rows with this flag.
-- The whole-tree test is the gate list at `notes/scripts/gate.py`: **87** invocations — the **17**
+- The whole-tree test is the gate list at `notes/scripts/gate.py`: **88** invocations — the **17**
   writer rows (16 of the 21 writers; the five the gate does not run are `build_index_db.py`,
   `extract_summary_data.py`, `fix_blank_cites.py`, `measure_gate_rows.py` and `measure_open_probe.py`),
-  the 46 report-only rows (including `check_summary_manuscripts.py`,
+  the 47 report-only rows (including `check_summary_manuscripts.py`,
   `locate_summary_quotes.py`, `check_index_links.py` plain and its extracted self-tests row, and the
   twenty-six extracted self-tests rows, from
   `run_tests.py notes/scripts/tests/test_scope_exclusions.py -q` to

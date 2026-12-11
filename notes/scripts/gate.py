@@ -159,6 +159,9 @@ ROWS = [
     # tmp_path, and the one row that reads the tracked TSV compares it as a sub-multiset of ROWS,
     # which holds across that lag.
     ("run_tests.py notes/scripts/tests/test_gate_budget.py -q", (), ()),
+    # No needs: the cache tests stub the row key, the record root and the subprocess under tmp_path,
+    # so they read no generated artifact.
+    ("run_tests.py notes/scripts/tests/test_gate_cache.py -q", (), ()),
     ("verify_page_sync.py --both", ("pages", "check_calls"), ()),
     # The checker compares the cache bytes with the disk bytes for every writer, so it must start
     # after every writer that lands a tracked artifact — `quotes` and `summaries` included. A row
