@@ -9,11 +9,15 @@
 # snapshots stay raw. Writes only under .qwen/tmp/reports/.
 #
 # The post-gate section is what makes the Cost figures on the census page come from this run: the
-# driver lands gate-rows.tsv from the report this run printed, the render sweeps the Cost cells from
-# it, the swept pages are committed, and the templates are rebuilt from the committed pages (the
-# builder reads `git show HEAD:<page>`, so a template can only carry this run's figures after its
-# page is committed). The probe runs after the builder, because both write inside the tree the probe's
-# key hashes, so the record the census checker reads is landed under the post-render key. The census
+# driver lands gate-rows.tsv from the report this run printed, the renders sweep the Cost cells from
+# it and from the probe record, and the swept pages are committed. The templates are hand-edited
+# source — the builder that re-slotted them from `git show HEAD:<page>` was deleted 2026-11-01 — so
+# a figure reaches a page only through the writer's slots. The sweep's ordering rule (math-amo,
+# measured 2026-12-10): every keyed re-land must come after the last write to the bytes its key
+# hashes. The probe's key moves on every notes/ write and on the commit, so it re-lands before each
+# render reads the record and once more after the final render; the index re-land — whose key
+# inherits measure_names's read surface, including every rendered page — is the sweep's last keyed
+# write: a render after it moves the key and orphans all 1044 index entries. The census
 # checker is not a gate row: it compares the page against the TSV this run produced, and the gate
 # truncates its report at run start, so the row cannot read its own run.
 # Launch it detached, one driver at a time, and stop it by process group, never by PID:
@@ -72,9 +76,14 @@ printf '%s\n' "Land the measured figures the gate run produced" "" \
 step "commit the swept pages" git commit -F "$R/msg_pages.txt" notes/scripts/README.md \
   notes/development/fleet-design.md notes/development/index-design.md notes/gen/tables/gate-rows.tsv
 step "re-land the check() probe (the commit moved the tree key)" python3 notes/scripts/measure_check_calls.py
-step "re-land the index (gate-rows.tsv moved its key)" python3 notes/scripts/build_index.py
 step "re-render the pages from the fresh count" python3 notes/scripts/render_reports.py
 step "re-land the check() probe (the re-render moved the tree key)" python3 notes/scripts/measure_check_calls.py
+# Last keyed write of the sweep, and it must stay last (math-amo): build_index's key inherits
+# measure_names's read surface, which includes every rendered page, so a render after this step
+# moves the key and orphans all 1044 index entries. Nothing between here and the verifications
+# writes tracked bytes, so the key this step lands under is the one verify_cache_promotion
+# recomputes from the final tree.
+step "re-land the index last (gate-rows.tsv and both renders moved its key)" python3 notes/scripts/build_index.py
 step "verify script ownership (post-render, so the page is swept)" python3 notes/scripts/verify_script_ownership.py
 step "verify cache promotion (expect problems 0)" python3 notes/scripts/verify_cache_promotion.py
 step "assert the gate ran inside the budget" python3 notes/scripts/check_gate_budget.py
