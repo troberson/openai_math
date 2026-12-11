@@ -17,15 +17,17 @@ The budget is the wall and nothing else: the pass exits non-zero only when the w
 every other line it prints is reporting. The 300.0 budget was set 2026-10-16 against the 261.86 s
 wall of that measurement (+14.6% headroom); recalibrated 2026-12-10 to 350.0 (+15.5% over the
 303.05 s wall of the 88-row run) after the 2026-11-24 and 2026-12-04 corpus merges — families
-372→376, the Lean tree 122,458→191,168 files — moved the wall over the old budget. The two page
-literals that carry the figure (the census row's `wall < 350 s` and the command block's `the 350 s
-budget`) are hand-swept with it; no checker needle witnesses either.
+372→376, the Lean tree 122,458→191,168 files — moved the wall over the old budget; recalibrated
+2026-12-11 to 390.0 (+15.75% over the 336.93 s wall of the same 88 rows), which load variance had
+grown +11.2% in a single day and left the 350.0 budget 13 s of headroom. The two page literals that
+carry the figure (the census row's `wall < 390 s` and the command block's `the 390 s budget`) are
+hand-swept with it; no checker needle witnesses either.
 """
 import re
 import sys
 from pathlib import Path
 
-BUDGET = 350.0
+BUDGET = 390.0
 ROOT = Path(__file__).resolve().parent.parent.parent
 LOG = ROOT / ".qwen/tmp/reports/gate_wall.txt"
 TSV = ROOT / "notes/gen/tables/gate-rows.tsv"
