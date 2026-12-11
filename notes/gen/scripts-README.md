@@ -215,7 +215,7 @@ had to wait for the serial chain to finish.
 
 | Script | Report feeds | Gate |
 |---|---|---|
-| `check_gate_budget.py` | none — the budget assertion `wall < 300 s`, the row-time sum, and the three heaviest rows | **not gated** — the driver runs it post-gate, because the wall it reads is landed by the run itself |
+| `check_gate_budget.py` | none — the budget assertion `wall < 350 s`, the row-time sum, and the three heaviest rows | **not gated** — the driver runs it post-gate, because the wall it reads is landed by the run itself |
 | `check_index_links.py` | `notes/development/index-links.md` | plain; the self-tests are in `notes/scripts/tests/test_index_links.py`, run by the `run_tests.py` row |
 | `check_summary_manuscripts.py` | `notes/gen/summaries/` — which manuscripts each page reads, and whether the release still names them | plain |
 | `diff_outdir.py` | none — the out-of-tree render diff: walks a `render_reports.py --outdir` tree, maps each file to its in-tree path, and reports `ok` / `stale` / `missing`, the proof the generated tree is produced correctly | **not gated** — run by hand against a render's outdir |
