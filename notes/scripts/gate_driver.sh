@@ -14,10 +14,15 @@
 # source — the builder that re-slotted them from `git show HEAD:<page>` was deleted 2026-11-01 — so
 # a figure reaches a page only through the writer's slots. The sweep's ordering rule (math-amo,
 # measured 2026-12-10): every keyed re-land must come after the last write to the bytes its key
-# hashes. The probe's key moves on every notes/ write and on the commit, so it re-lands before each
-# render reads the record and once more after the final render; the index re-land — whose key
-# inherits measure_names's read surface, including every rendered page — is the sweep's last keyed
-# write: a render after it moves the key and orphans all 1044 index entries. The census
+# hashes. The probe's L1 is the tracked files under notes/ read from the working tree, so the
+# row-times landing and each render's page writes move its key and it re-lands after each of them;
+# a commit of notes/ paths moves no key — the five hashed trees are corpus paths and the L1 texts
+# are working-tree bytes (measured 2026-12-12: the key identical across b6f6e4606's HEAD move) —
+# so the swept-pages commit needs no re-land after it. An interrupted sweep leaves every artifact
+# missing under the moved key (1044 index entries, 22 report pages) — that is the unfinished
+# sequence, not corruption; the re-lands exist to land under the new key. The index re-land — whose
+# key inherits measure_names's read surface, including every rendered page — is the sweep's last
+# keyed write: a render after it moves the key and orphans all 1044 index entries. The census
 # checker is not a gate row: it compares the page against the TSV this run produced, and the gate
 # truncates its report at run start, so the row cannot read its own run.
 # Launch it detached, one driver at a time, and stop it by process group, never by PID:
@@ -69,15 +74,26 @@ fi
 step "land the row times this run printed" python3 notes/scripts/measure_gate_rows.py
 step "re-land the check() probe (gate-rows.tsv moved the tree key)" python3 notes/scripts/measure_check_calls.py
 step "render the pages from the fresh row times" python3 notes/scripts/render_reports.py
-printf '%s\n' "Land the measured figures the gate run produced" "" \
-  "The driver lands gate-rows.tsv from the report this run printed and the render sweeps the Cost" \
-  "cells from it, so the census page, the fleet page, the index-design page, and the row-times" \
-  "table are the writer's bytes for this run, not the previous run's." > "$R/msg_pages.txt"
-step "commit the swept pages" git commit -F "$R/msg_pages.txt" notes/scripts/README.md \
-  notes/development/fleet-design.md notes/development/index-design.md notes/gen/tables/gate-rows.tsv
-step "re-land the check() probe (the commit moved the tree key)" python3 notes/scripts/measure_check_calls.py
+step "re-land the check() probe (the first render moved the tree key)" python3 notes/scripts/measure_check_calls.py
 step "re-render the pages from the fresh count" python3 notes/scripts/render_reports.py
 step "re-land the check() probe (the re-render moved the tree key)" python3 notes/scripts/measure_check_calls.py
+# The commit stages what is dirty under notes/gen/ instead of naming paths (math-963): the six
+# tracked symlinks can never go dirty as links — a link's blob is its target string — so the old
+# pathspec committed the link blobs and left the byte targets dirty, and the named list went stale
+# against the pages the render writes. The dirty-derived set lands the targets and cannot omit a
+# page the render adds. A commit of notes/ paths moves no key (see the header), so nothing needs
+# re-landing after it; it sits after the second render so a render whose figures moved is
+# committed too — a green run finishes with a clean tree either way.
+printf '%s\n' "Land the measured figures the gate run produced" "" \
+  "The driver lands gate-rows.tsv from the report this run printed, the renders sweep the Cost" \
+  "cells from it and from the probe record, and the commit stages whatever is dirty under" \
+  "notes/gen/ — the byte targets behind the tracked symlinks, the row-times table, and every" \
+  "other generated page — so the swept pages are the writer's bytes for this run, not the" \
+  "previous run's." > "$R/msg_pages.txt"
+if git status --porcelain -- notes/gen/ | grep -q .; then
+  step "stage the swept pages" git add -- notes/gen/
+  step "commit the swept pages" git commit -F "$R/msg_pages.txt"
+fi
 # Last keyed write of the sweep, and it must stay last (math-amo): build_index's key inherits
 # measure_names's read surface, which includes every rendered page, so a render after this step
 # moves the key and orphans all 1044 index entries. Nothing between here and the verifications
