@@ -5,8 +5,9 @@ the writers table, `L1` against `ARTIFACTS`, `REPORT_PAGES` against the template
 self-read over names and over resolved paths, every L1 file on disk), the L1 exactness against the
 audit-hook records, cache-equals-disk for every artifact under the key the registry recomputes, and
 the checker registry (each keyable checker's derived surface against its `CHECKER_L1` entry). This
-file injects thirteen faults: five in the writer registry, three in the cache, four in the checker
-registry, and one in the subtraction the resolved self-read pass guards.
+file injects eighteen faults: five in the writer registry, three in the cache, four in the checker
+registry, one in the subtraction the resolved self-read pass guards, and five in the attribution
+split between a record's full `notes/ paths` section and its `target-own notes/ paths` section.
 
 Five faults are injected in the registry structures the passes take as arguments: an L1 entry the
 probe names removed, an L1 entry added that is a self-output, a writer dropped from `ARTIFACTS`, a
@@ -15,10 +16,17 @@ probe names removed, an L1 entry added that is a self-output, a writer dropped f
 cached page corrupted on a different writer's artifact. Each is undone by writing the disk bytes back,
 so the run leaves the cache as it found it. Four are injected in the `CHECKER_L1` registry the
 checker pass reads: a key removed, a key added, a path drifted in one entry, and the surface record
-pointed at a missing file. The thirteenth empties `catlib.promote.own_outputs`, which is the only
+pointed at a missing file. The fourteenth empties `catlib.promote.own_outputs`, which is the only
 input to `l1_surface`'s subtraction, so the six entries that reach a render output through a symlink
-report and the pass is shown to be load-bearing rather than always-silent. No fault touches a tracked
-file.
+report and the pass is shown to be load-bearing rather than always-silent. The last five exercise
+the attribution split on a synthetic record prepended to `PROBES`, so only its target resolves from
+it: a contaminated L1 entry re-added fires `registry names` on the attributed basis — the fault the
+legacy basis cannot see, which is what proves the own branch is live; a kept entry dropped fires
+`probe names`; the same re-add on a record without the own section stays silent, the fallback every
+record predating attribution rides on; the parser pins the own/full split and the `None` for a target
+resolved from a record without the section; and the emitter side pins `measure_open_probe.block()`'s
+section order, row shape, and the absence of the section without a target label. No fault touches a
+tracked file.
 
 The clean test asserts the four passes are silent on the registry as committed and the surface record
 on disk. Each fault asserts the needle is the problem string the pass that owns it prints.
@@ -29,6 +37,9 @@ tracked file: the checker writes nothing and the tests write only untracked cach
 The checker measures; this file injects. Run:
   python3 notes/scripts/run_tests.py notes/scripts/tests/test_cache_promotion.py -q
 """
+import collections
+import re
+
 import pytest
 
 pytestmark = pytest.mark.mutant
@@ -161,6 +172,134 @@ def test_key_self_read_pass_fires_when_the_subtraction_is_removed(mod, reg, monk
     found = clean(mod, reg)
     aliased = [x for x in found if "key self-read: render_reports.py" in x]
     assert len(aliased) == 6, f"expected the six aliased outputs to report, got {len(aliased)}: {found[:3]}"
+
+
+# The attribution split: a synthetic record prepended to PROBES so only its target resolves from it.
+# The full section names both tables — the reads an imported module's key computation performed — and
+# the own section names the subset the target's own frames caused.
+OWN_TABLES = ("notes/gen/tables/catalog.tsv", "notes/gen/tables/links.tsv")
+
+
+def synthetic_record(tmp_path, own_paths):
+    """A minimal attributed record for `build_index.py`, the own section carrying `own_paths`."""
+    all_rows = "".join(f"              1  r        {p}\n" for p in OWN_TABLES)
+    own_rows = "".join(f"              1  r        {p}\n" for p in own_paths)
+    text = ("[probe2] target notes/scripts/build_index.py --check-only\n"
+            "[probe2] wall 1.00  opens 2  distinct 2  repeats 0\n"
+            "[probe2] rchar MB 0.0  read_bytes MB 0.0\n"
+            "[probe2] buckets:\n"
+            "          notes/gen/tables/  2\n"
+            "[probe2] notes/ paths (count  modes  path):\n"
+            + all_rows +
+            "[probe2] write-mode paths outside notes/:\n"
+            "[probe2] target-own notes/ paths (count  modes  path):\n"
+            + own_rows)
+    path = tmp_path / "2026-12-12_bi_synthetic.txt"
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
+def legacy_record(tmp_path):
+    """The same record without the target-own section — the shape every record predating attribution
+    carries, which the parser must fall back to the full section on."""
+    text = ("[probe2] target notes/scripts/build_index.py --check-only\n"
+            "[probe2] wall 1.00  opens 2  distinct 2  repeats 0\n"
+            "[probe2] rchar MB 0.0  read_bytes MB 0.0\n"
+            "[probe2] buckets:\n"
+            "          notes/gen/tables/  2\n"
+            "[probe2] notes/ paths (count  modes  path):\n"
+            + "".join(f"              1  r        {p}\n" for p in OWN_TABLES) +
+            "[probe2] write-mode paths outside notes/:\n")
+    path = tmp_path / "2026-12-12_bi_legacy.txt"
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
+def test_readded_contaminated_entry_fires_on_the_attributed_basis(mod, reg, tmp_path, monkeypatch):
+    """A contaminated L1 entry re-added, on a record that carries attribution: the full section
+    names the path — the imported module's key computation read it — but the target's own frames did
+    not, and the pass compares against the own subset, so `registry names` fires. This is the fault
+    the legacy basis cannot see: on the same record shape without the own section the injection is
+    silent (the control below), so the firing here is the witness the own branch is live."""
+    a, l, pg, ar = reg
+    monkeypatch.setattr(mod, "PROBES",
+                        (synthetic_record(tmp_path, ("notes/gen/tables/catalog.tsv",)), *mod.PROBES))
+    cand = {**l, "build_index.py": OWN_TABLES}
+    found = mod.check(a, cand, pg, ar, mod.NON_CACHED, mod.PAGE_EXTRA, mod.CHECKER_L1)
+    assert any("registry names ['notes/gen/tables/links.tsv']" in x for x in found), f"NOT caught ({found[:3]})"
+
+
+def test_dropped_kept_entry_fires_on_the_attributed_basis(mod, reg, tmp_path, monkeypatch):
+    """The other direction: the own section names both tables, the injected registry keeps only one,
+    and the drift pass reports the dropped path on the `probe names` side."""
+    a, l, pg, ar = reg
+    monkeypatch.setattr(mod, "PROBES", (synthetic_record(tmp_path, OWN_TABLES), *mod.PROBES))
+    cand = {**l, "build_index.py": ("notes/gen/tables/catalog.tsv",)}
+    found = mod.check(a, cand, pg, ar, mod.NON_CACHED, mod.PAGE_EXTRA, mod.CHECKER_L1)
+    assert any("probe names ['notes/gen/tables/links.tsv']" in x for x in found), f"NOT caught ({found[:3]})"
+
+
+def test_legacy_record_falls_back_to_the_full_section(mod, reg, tmp_path, monkeypatch):
+    """The same two-entry registry on a record without the own section: the full section is the
+    basis, both entries are named, and the drift pass stays silent for the target. Scoped to the
+    drift line rather than global silence — the cache pass can be red on orphaned records for
+    reasons this test has nothing to do with, and the needle this controls is pass B's."""
+    a, l, pg, ar = reg
+    monkeypatch.setattr(mod, "PROBES", (legacy_record(tmp_path), *mod.PROBES))
+    cand = {**l, "build_index.py": OWN_TABLES}
+    found = mod.check(a, cand, pg, ar, mod.NON_CACHED, mod.PAGE_EXTRA, mod.CHECKER_L1)
+    assert not any("L1 drift build_index.py" in x for x in found), found[:3]
+
+
+def test_probe_reads_splits_own_from_the_full_section(mod, tmp_path, monkeypatch):
+    """The parser's split, pinned directly: the attributed record yields the own subset for its
+    target alongside the full section, and every target resolved from a real record — none of which
+    carries the section yet — yields `None` for the own side."""
+    monkeypatch.setattr(mod, "PROBES", (synthetic_record(tmp_path, OWN_TABLES), *mod.PROBES))
+    reads = mod.probe_reads()
+    all_reads, own = reads["build_index.py"]
+    assert all_reads == set(OWN_TABLES)
+    assert own == set(OWN_TABLES)
+    legacy = {name: pair for name, pair in reads.items() if name != "build_index.py"}
+    assert legacy, "no legacy target resolved, so the None fallback is untested"
+    assert all(pair[1] is None for pair in legacy.values())
+
+
+def test_block_emits_the_target_own_section_last(load, monkeypatch):
+    """The emitter side: the target-own section comes last in the record, carries exactly the paths
+    attributed to the target's own frames in the notes/ row shape, and is absent when the record has
+    no target label. Its header carries two words before `paths`, so the generic
+    `\\[probe2\\] <x> paths` section key never matches it — the pin at the end is that claim."""
+    mop = load("measure_open_probe")
+    monkeypatch.setattr(mop, "opens", collections.Counter({"notes/gen/tables/catalog.tsv": 2,
+                                                           "notes/gen/tables/links.tsv": 1}))
+    monkeypatch.setattr(mop, "modes", collections.defaultdict(
+        set, {"notes/gen/tables/catalog.tsv": {"r"}, "notes/gen/tables/links.tsv": {"r"}}))
+    monkeypatch.setattr(mop, "origin_opens",
+                        collections.Counter({"build_index.py:544:main": 1,
+                                             "measure_names.py:82:<module>": 2}))
+    monkeypatch.setattr(mop, "origin_paths",
+                        {"build_index.py:544:main": {"notes/gen/tables/catalog.tsv"},
+                         "measure_names.py:82:<module>": {"notes/gen/tables/links.tsv"}})
+    monkeypatch.setattr(mop, "dir_origin_opens",
+                        collections.Counter({("build_index.py:544:main", "notes/gen/tables"): 1,
+                                             ("measure_names.py:82:<module>", "notes/gen/tables"): 2}))
+    monkeypatch.setattr(mop, "dir_origin_paths",
+                        {("build_index.py:544:main", "notes/gen/tables"): {"notes/gen/tables/catalog.tsv"},
+                         ("measure_names.py:82:<module>", "notes/gen/tables"): {"notes/gen/tables/links.tsv"}})
+    monkeypatch.setattr(mop, "target_label", "build_index.py:")
+    lines = mop.block("notes/scripts/build_index.py", ["--check-only"], 1.0, {}, {})
+    headers = [i for i, line in enumerate(lines) if line.startswith("[probe2]")]
+    own_idx = [i for i in headers if lines[i].startswith("[probe2] target-own notes/ paths")]
+    assert own_idx, "no target-own section emitted"
+    assert own_idx[0] == headers[-1], "the target-own section is not last"
+    rows = [line for line in lines[own_idx[0] + 1:] if line.strip()]
+    assert rows == [f"          {2:5}  {'r':8} notes/gen/tables/catalog.tsv"], rows
+    monkeypatch.setattr(mop, "target_label", "")
+    unlabeled = mop.block("notes/scripts/build_index.py", ["--check-only"], 1.0, {}, {})
+    assert not any(line.startswith("[probe2] target-own") for line in unlabeled), \
+        "the section was emitted without a target label"
+    assert re.match(r"\[probe2\] (\S+) paths", "[probe2] target-own notes/ paths (count  modes  path):") is None
 
 
 def pad_cells(t):

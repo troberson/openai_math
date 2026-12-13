@@ -20,21 +20,28 @@ measured from, and `verify_fleet_design.py` parses them. The probe's own record 
 the printed lists: `notes/development/probe/` is the record's destination, not one of the target's
 opens.
 
-**Attribution.** A record also carries the two origin sections, which say *which module* caused each
-`notes/` read: the innermost frame under `notes/scripts/` outside `catlib`, as
-`<file>:<line>:<function>`, marked `*` when it is the target's own. They exist because a bare count
+**Attribution.** A record also carries three attribution sections. The two origin sections say
+*which module* caused each `notes/` read: the innermost frame under `notes/scripts/` outside `catlib`,
+as `<file>:<line>:<function>`, marked `*` when it is the target's own. They exist because a bare count
 cannot tell the target's consumption from a read some imported module performed: a writer that
 imports a neighbour with a module-level `KEY = key_for(...)` inherits that neighbour's whole surface
 into its own process, and `prune_stale()` re-reads every registered writer's and checker's surface on
 every call. Measured on `build_index.py`, 59,245 of its 60,331 `notes/` opens trace to
 `measure_names` and `measure_topics` — 98.2% — and 1,086 are its own. Skipping `catlib` is what makes
-this work: the machinery is in the library, so the frame that lands is always a *caller*.
+this work: the machinery is in the library, so the frame that lands is always a *caller*. The third
+section, `target-own notes/ paths`, is the per-path form of the `*` rows: every `notes/` path the
+target's own frames caused, in the same row shape as the `notes/ paths` section. It is what
+`verify_cache_promotion.py` compares a narrowed registry against — the inherited surface of an
+imported module's key computation is not the target's consumption.
 
-The two sections come last in the record, on purpose. `verify_fleet_design.probe_blocks()` absorbs
+The three sections come last in the record, on purpose. `verify_fleet_design.probe_blocks()` absorbs
 every line between `notes/ paths` and `write-mode paths outside` as more notes/ rows, and
 `verify_cache_promotion.probe_reads()` keys its section on a `[probe2] <x> paths` header — a section
-placed before either marker would be read as data. Their rows also start with the label rather than a
-count, so neither parser's `^\s+(\d+)` row pattern can match them.
+placed before either marker would be read as data. The origin sections' rows start with the label
+rather than a count, so neither parser's `^\s+(\d+)` row pattern can match them; the target-own
+section's rows do use the notes/ row shape, but its header carries two words before `paths`, which
+the generic `[probe2] <x> paths` key never matches, so a reader that does not know the section sees
+an unknown header and skips its rows.
 """
 from __future__ import annotations
 
@@ -197,11 +204,13 @@ def block(target: str, args: list[str], wall: float, before: dict[str, int],
             r = rel(p)
             if not r.startswith("notes/"):
                 out.append(f"          {opens[p]:5}  {','.join(sorted(ms))} {r}")
-    # These two sections come last on purpose. `verify_fleet_design.probe_blocks()` absorbs every
+    # These sections come last on purpose. `verify_fleet_design.probe_blocks()` absorbs every
     # line between `notes/ paths` and `write-mode paths outside` into the notes/ block, and
     # `verify_cache_promotion.probe_reads()` keys its section on a `[probe2] <x> paths` header, so a
-    # section placed before either marker would be read as more notes/ rows. Rows here also start
-    # with the label rather than a count, so neither parser's `^\s+(\d+)` row pattern can match them.
+    # section placed before either marker would be read as more notes/ rows. The origin sections'
+    # rows start with the label rather than a count, so neither parser's `^\s+(\d+)` row pattern can
+    # match them; the target-own section's rows do use the notes/ row shape, but its header carries
+    # two words before `paths`, which the generic section key never matches.
     out.append("[probe2] read origin of notes/ reads (origin  opens  distinct  paths):")
     for label, n in origin_opens.most_common():
         mark = "*" if target_label and label.startswith(target_label) else " "
@@ -211,6 +220,22 @@ def block(target: str, args: list[str], wall: float, before: dict[str, int],
         mark = "*" if target_label and label.startswith(target_label) else " "
         out.append(f"          {mark} {label}  {n}  {len(dir_origin_paths[(label, parent)])}"
                    f"  {parent}")
+    # The per-path form of the `*` origin rows: the paths themselves, which is what
+    # `verify_cache_promotion.py`'s L1 pass compares a narrowed registry against. Emitted only when
+    # the target is a script under `notes/scripts/` — without a `target_label` no read can be
+    # attributed, and an empty section would read as "the target reads nothing" instead of "the
+    # record carries no attribution".
+    if target_label:
+        own: set[str] = set()
+        for label, paths in origin_paths.items():
+            if label.startswith(target_label):
+                own |= paths
+        out.append("[probe2] target-own notes/ paths (count  modes  path):")
+        for p in sorted(opens):
+            r = rel(p)
+            if r in own:
+                shown = ",".join(sorted(modes.get(p, set()) or ["?"]))
+                out.append(f"          {opens[p]:5}  {shown:8} {r}")
     return out
 
 

@@ -25,7 +25,12 @@ the registry under-report. This pass is what catches that subtraction being remo
 path each target opened, with its mode. The registry's L1 must equal that set with the writer's own
 outputs removed: a file the writer reads that the key does not name is a cache that can serve stale
 bytes, which is the failure mode L1 exists to prevent, and a file the key names that the writer never
-opens is a key that invalidates for nothing.
+opens is a key that invalidates for nothing. A record that also carries the `target-own notes/ paths`
+section — every `notes/` path the target's own frames caused — compares against that section instead:
+an inherited surface (a module-level `KEY = key_for(...)` in an imported module reads that module's
+whole surface during import) is not the target's consumption, and a narrowed registry would fail
+against the full section. Every record predating attribution carries no such section and falls back
+to the full one.
 
 **C. Cache equals disk.** For every writer, the key is recomputed from the registry with the canonical
 gate args, and every artifact (a file, or every file under a tree) is compared byte-for-byte with the
@@ -36,12 +41,18 @@ tracked tree.
 `checker_reads.json` record, equals its `CHECKER_L1` entry. A missing record is a problem: the probe row
 is unkeyable and always runs, so a missing record means the probe has not run in this tree state.
 
-The self-tests live in `notes/scripts/tests/test_cache_promotion.py`: thirteen injected faults run
+The self-tests live in `notes/scripts/tests/test_cache_promotion.py`: eighteen injected faults run
 through pytest. `main()` reads no argv, so `--mutant` is inert. Five are injected in the writer-registry
 structures the passes take as arguments, three corrupt a cache entry under `.qwen/cache/` — untracked,
-and undone by re-writing the disk bytes back — four are injected in `CHECKER_L1`, and the thirteenth
-empties `catlib.promote.own_outputs`, which is the subtraction A's resolved check guards. No fault
-touches a tracked file. The checker measures; the test file injects.
+and undone by re-writing the disk bytes back — four are injected in `CHECKER_L1`, one empties
+`catlib.promote.own_outputs`, which is the subtraction A's resolved check guards, and five exercise
+the attribution split on a synthetic record prepended to `PROBES`: a contaminated L1 entry re-added
+fires `registry names` on the attributed basis — the fault the legacy basis cannot see; a kept entry
+dropped fires `probe names`; the same re-add on a record without the own section stays silent, the
+fallback preserved; the parser pins the own/full split and the `None` for a record without the
+section; and the emitter's section order, row shape, and label-less absence are pinned on
+`measure_open_probe.block()`. No fault touches a tracked file. The checker measures; the test file
+injects.
 
 Usage: python3 notes/scripts/verify_cache_promotion.py
 """
@@ -88,15 +99,24 @@ CACHE = ROOT / ".qwen" / "cache" / "records"
 SURFACE = ROOT / "notes" / "development" / "probe" / "checker_reads.json"
 
 
-def probe_reads() -> dict[str, set[str]]:
+def probe_reads() -> dict[str, tuple[set[str], set[str] | None]]:
     """Every notes/ path each probed target opened read-only, from the newest record naming it.
 
     The records are read newest first and a target is taken from the first record that names it: the
     2026-10-10 record describes the version of `extract_links.py` that pulled `render_reports`
     in-process, and unioning it with the current record would demand L1 entries the current script
     no longer reads.
+
+    Each target resolves to a pair: the full `notes/ paths` section, and the `target-own notes/
+    paths` section — the subset the target's own frames caused — or `None` when the record carries
+    no attribution section. The own subset is what a narrowed L1 registry is compared against: the
+    full section includes reads an imported module performed on the target's behalf (a module-level
+    `KEY = key_for(...)` in an imported module inherits that module's whole surface into the
+    target's process), and comparing a narrowed registry against the full section would demand L1
+    entries the target no longer reads. Records without the section fall back to the full section,
+    which is the behavior every record predating attribution carries.
     """
-    out: dict[str, set[str]] = {}
+    out: dict[str, tuple[set[str], set[str] | None]] = {}
     for probe in PROBES:
         lines = probe.read_text(encoding="utf-8").splitlines()
         targets = [i for i, line in enumerate(lines) if line.startswith("[probe2] target notes/scripts/")]
@@ -106,15 +126,26 @@ def probe_reads() -> dict[str, set[str]]:
             if name in out:
                 continue
             section = None
-            seen = out.setdefault(name, set())
+            seen = set()
+            own = set()
+            has_own = False
             for line in lines[a + 1:b]:
                 if line.startswith("[probe2]"):
-                    m = re.match(r"\[probe2\] (\S+) paths", line)
-                    section = m.group(1) if m else None
+                    if line.startswith("[probe2] target-own notes/ paths"):
+                        section = "target-own"
+                        has_own = True
+                    else:
+                        m = re.match(r"\[probe2\] (\S+) paths", line)
+                        section = m.group(1) if m else None
                     continue
                 m = re.match(r"\s+(\d+)\s+(\w+)\s+(\S+)$", line)
-                if m and section == "notes/" and m.group(2) == "r":
+                if not m or m.group(2) != "r":
+                    continue
+                if section == "notes/":
                     seen.add(m.group(3))
+                elif section == "target-own":
+                    own.add(m.group(3))
+            out[name] = (seen, own if has_own else None)
     return out
 
 
@@ -213,7 +244,13 @@ def check(artifacts: dict[str, tuple[str, ...]], l1: dict[str, tuple[str, ...]],
         # by the record. The record omits `notes/scripts/` and `notes/development/probe/` from its
         # printed paths (the probe's own rule), so the comparison uses the same scope: a registry entry
         # naming the script tree hashes the sources the writer scans, and the record cannot name them.
-        want_all = {path for path in reads[name]
+        # The basis is the record's own-attribution subset when it carries one — a narrowed registry
+        # is the target's consumption, not the inherited surface an imported module's key computation
+        # read — and the full section otherwise, which is what every record predating attribution
+        # carries.
+        all_reads, own_reads = reads[name]
+        basis = own_reads if own_reads is not None else all_reads
+        want_all = {path for path in basis
                     if not any(path.startswith(own) for own in artifacts[name])}
         got_all = {str(pp.relative_to(ROOT)) for entry in entries for pp in expand(entry)
                    if str(pp.relative_to(ROOT)).startswith("notes/")
