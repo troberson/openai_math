@@ -3128,15 +3128,25 @@ def cost_population() -> dict[str, Any]:
     The TSV is the gate driver's report landed by `measure_gate_rows.py`; the record is the
     `check_calls.json` the check()-count probe lands under its key. Both are read once, so a render
     pays one TSV parse and one record read, not one per slot. A record that is not landed raises —
-    the render cannot quote a count the probe never measured.
+    the render cannot quote a count the probe never measured — and neither can one landed with an
+    unmeasured (-1) count (math-ez4).
     """
     rows = list(csv.DictReader(GATE_ROWS_TSV.read_text(encoding="utf-8").splitlines(),
                                delimiter="\t"))
     cells = {r["spec"]: ("0" if r["seconds"] == "0.0" else r["seconds"]) for r in rows}
     cold = {r["spec"]: ("0" if r.get("cold", "0.0") == "0.0" else r.get("cold", "0.0")) for r in rows}
     path = records.RECORDS_ROOT / key_for("measure_check_calls.py", ()) / "check_calls.json"
-    return {"cells": cells, "cold": cold, "calls": json.loads(path.read_text(encoding="utf-8")),
-            "rows": rows}
+    calls = json.loads(path.read_text(encoding="utf-8"))
+    # The record's -1 means the probe never measured that checker — a module whose tests all failed
+    # before their check() call — and a Cost sentence cannot quote it: refuse the render rather than
+    # slot "the -1 check() calls" into a page.
+    negative = sorted(t for t, n in calls.items() if n < 0)
+    if negative:
+        raise SystemExit(
+            f"check_calls.json carries {len(negative)} unmeasured counts {negative} - the render "
+            f"cannot quote a count the probe never measured; re-run "
+            f"`python3 notes/scripts/measure_check_calls.py` first")
+    return {"cells": cells, "cold": cold, "calls": calls, "rows": rows}
 
 
 def cost_phrases(c: dict[str, Any]) -> dict[str, str]:

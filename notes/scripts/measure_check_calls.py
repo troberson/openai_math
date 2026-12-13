@@ -12,8 +12,12 @@ tests actually make. The checkers are loaded by bare name (`verify_findings`), s
 bare names without `.py`, and the test file is the checker name with `verify_` dropped.
 
 The counts are the population the census page's `check()` sentences quote. The baseline recorded here
-is the probe's measurement of 2026-10-13; a run that disagrees prints the difference, which is the
-point of gating the probe: an ungated baseline drifts with nothing to catch it.
+is the probe's measurement of 2026-10-13; a run that disagrees prints the difference and exits
+non-zero, which is the point of gating the probe: an ungated baseline drifts with nothing to catch
+it. The record still lands under its key when a run disagrees — the gate driver's sweep window needs
+a record at every step, and the re-lands after the renders heal a degraded one — but the non-zero
+exit is what refuses it: the driver tolerates the disagreement only at the one re-land that runs
+inside the window, and the record the verifications consume comes from a re-land that exited 0.
 
 Usage: python3 notes/scripts/measure_check_calls.py [--check-only]
 """
@@ -68,8 +72,13 @@ def count_calls(targets: list[str]) -> dict[str, int]:
 
     A checker whose module exposes no `check` is recorded as -1, so a missing pass is a row the report
     prints, not a zero that reads like a low count. A non-zero pytest exit does not discard a count the
-    wrapper already accumulated: pytest runs every test even when one assertion fails, so the
-    structural count is valid, and the suite's pass/fail is the job of the run_tests.py gate rows.
+    wrapper already accumulated, but it does make the counts suspect: a test that fails before its
+    `check()` call — the mutant tests assert the mutation moved the page before they call — leaves
+    that module's count partial, and a partial count that never reached zero is what the -1 marking
+    cannot see. That is why the promotion gate is baseline equality (`disagreements`) and not the
+    pytest exit: a degraded run can only remove calls, so any call a failed test lost is a
+    disagreement, while a failure after the `check()` call leaves the count complete and stays
+    silent. The suite's pass/fail is the job of the run_tests.py gate rows.
     A -1 here means only that the module has no `check` at all (the count stays 0 when the wrapper is
     installed).
     """
@@ -113,11 +122,10 @@ def count_calls(targets: list[str]) -> dict[str, int]:
         # `json.dumps(counts)`, so identical counts are identical bytes.
         code = pytest.main(["-q", *(str(SCRIPTS / "tests" / f"test_{t.removeprefix('verify_')}.py")
                                     for t in targets)])
-        # A non-zero exit does not discard a count the wrapper already accumulated: pytest runs
-        # every test even when one assertion fails, so a valid structural count stays. -1 means
-        # only that the module installed no wrapper (no `check`), which leaves the count at 0.
-        # Under one session the exit is the session's rather than a per-target one, so the rule reads
-        # the count instead: a target whose module loaded carries a count >= 0 either way.
+        # The marking is a report convenience, not the gate: -1 reads as "never measured" in the
+        # report and is skipped by the ownership pass. The promotion gate is baseline equality in
+        # main(), which also catches the partial counts a failed test leaves when it fails before
+        # its check() call — a count the 0-to--1 rule here cannot see.
         if code != 0:
             for t in targets:
                 if counts[t] == 0:
@@ -127,8 +135,22 @@ def count_calls(targets: list[str]) -> dict[str, int]:
     return counts
 
 
+def disagreements(counts: dict[str, int]) -> list[str]:
+    """The checkers whose measured count is not the baseline — the promotion gate (math-ez4).
+
+    A disagreement is a negative (the module never reached a `check()` call under a failed pytest
+    run, so its count was never measured) or a count below baseline (a test failed before its
+    `check()` call and left the count partial). Baseline equality is the completeness witness: the
+    baseline is the healthy full-suite count and a degraded run can only remove calls, so every call
+    a failure lost shows up here. A failure after the `check()` call leaves the count complete and
+    stays silent — the suite's pass/fail belongs to the run_tests.py gate rows, not to this record's
+    validity.
+    """
+    return [t for t in TARGETS if counts[t] != BASELINE[t]]
+
+
 def report(counts: dict[str, int]) -> None:
-    bad = [t for t in TARGETS if counts[t] != BASELINE[t]]
+    bad = disagreements(counts)
     print(f"record key {KEY}")
     print(f"checkers {len(TARGETS)}  rows run {len(counts)}")
     for t in TARGETS:
@@ -151,7 +173,11 @@ def main() -> int:
         counts = json.loads(cached(KEY, "check_calls.json", build))
         prune_stale()
     report(counts)
-    return 1 if any(counts[t] < 0 for t in TARGETS) else 0
+    # The gate (math-ez4): a disagreement exits non-zero. The record has already landed — the
+    # driver's sweep window needs a record at every step and the re-lands after the renders heal a
+    # degraded one — so the exit code is what refuses the record, and a warm run reads the cached
+    # counts, so a degraded record exits non-zero on every read, not only on the run that built it.
+    return 1 if disagreements(counts) else 0
 
 
 if __name__ == "__main__":

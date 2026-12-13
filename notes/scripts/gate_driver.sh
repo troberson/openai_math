@@ -20,7 +20,12 @@
 # are working-tree bytes (measured 2026-12-12: the key identical across b6f6e4606's HEAD move) —
 # so the swept-pages commit needs no re-land after it. An interrupted sweep leaves every artifact
 # missing under the moved key (1044 index entries, 22 report pages) — that is the unfinished
-# sequence, not corruption; the re-lands exist to land under the new key. The index re-land — whose
+# sequence, not corruption; the re-lands exist to land under the new key. The first re-land runs
+# inside a sweep window and is the one step_soft tolerates (math-ez4): the row-times landing moves
+# the all-TSV byte total the pages carry, so a probe run before the first render sees page-comparison
+# tests fail before their check() call — a partial count, a baseline disagreement, a non-zero exit.
+# The re-lands after the renders are strict: their pages are fresh, so a disagreement there is a
+# real fault, and the commit sits behind them. The index re-land — whose
 # key inherits measure_names's read surface, including every rendered page — is the sweep's last
 # keyed write: a render after it moves the key and orphans all 1044 index entries. The census
 # checker is not a gate row: it compares the page against the TSV this run produced, and the gate
@@ -45,6 +50,19 @@ step() {
   if [ $rc -ne 0 ]; then
     echo "STEP FAILED: $label (exit $rc)"
     exit $rc
+  fi
+}
+# The tolerant variant, for the one step whose failure is an expected sweep-window state (math-ez4):
+# it prints the degradation and continues. Every other step is strict.
+step_soft() {
+  local label="$1"
+  shift
+  echo "== $label"
+  "$@"
+  local rc=$?
+  if [ $rc -ne 0 ]; then
+    echo "STEP DEGRADED (exit $rc): $label — expected at the one re-land inside the sweep window;"
+    echo "  the record still lands and the strict re-lands below must exit 0 before the commit"
   fi
 }
 start=$(date -u +%s.%N)
@@ -72,7 +90,14 @@ if [ -s "$R/gate_failures.txt" ]; then
   exit 1
 fi
 step "land the row times this run printed" python3 notes/scripts/measure_gate_rows.py
-step "re-land the check() probe (gate-rows.tsv moved the tree key)" python3 notes/scripts/measure_check_calls.py
+# The first re-land is the one step inside the sweep window and the one step_soft tolerates
+# (math-ez4): landing the row times moves the all-TSV byte total the index-design and fleet pages
+# carry, so until the first render sweeps them a probe run here sees page-comparison tests fail —
+# and a test that fails before its check() call leaves that checker's count partial, which is a
+# baseline disagreement and a non-zero exit. The record still lands: the render after it needs a
+# record under the moved key. The degraded figure the render writes is healed by the re-land after
+# it, and the commit sits behind strict re-lands, so a degraded count never reaches a commit.
+step_soft "re-land the check() probe (gate-rows.tsv moved the tree key)" python3 notes/scripts/measure_check_calls.py
 step "render the pages from the fresh row times" python3 notes/scripts/render_reports.py
 step "re-land the check() probe (the first render moved the tree key)" python3 notes/scripts/measure_check_calls.py
 step "re-render the pages from the fresh count" python3 notes/scripts/render_reports.py
