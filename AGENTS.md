@@ -1093,17 +1093,27 @@ lives in this file and nowhere else.
   the audit-hook open-mode records in `notes/development/probe/`, newest record per target, with the writer's own
   outputs excluded and the check scoped to the `notes/` bucket the record prints — which excludes
   `notes/scripts/` and `notes/development/probe/`, so an `L1` tree entry naming the script tree hashes the sources
-  a census scans without demanding the record name them; and every tracked
+  a census scans without demanding the record name them; a record carrying the `target-own notes/ paths`
+  section — every `notes/` path the target's own frames caused, emitted by `measure_open_probe.py`
+  only for a script target — compares against that subset instead of the full section, because the
+  full section includes the inherited surface an imported module's module-level `key_for` read, and
+  every record predating attribution falls back to the full section; and every tracked
   artifact's bytes against the cache entry under the key the registry recomputes with the canonical gate
   args. `PROBE_EXEMPT` has **4** writers: `measure_gate_rows.py`, `measure_check_calls.py`,
   `build_summaries.py` and `build_proofs.py` — the first two read outside the `notes/` bucket the
   record prints, and the last two read untracked data files. `L1_HEAD` is empty: no writer currently
-  needs its `L1` hashed from `HEAD`. The test file injects eight
-  faults, one per pass: five in the registry structures the passes take as arguments (a removed `L1`
-  entry the probe names, an `L1` entry added that is a self-output, a dropped writer, an altered page
-  list, shifted canonical args) and three in the cache entries under the untracked key (corrupted,
-  deleted, corrupted again on a second artifact), each asserted against the pass that owns it and
-  undone by writing the disk bytes back, so the run leaves the cache as it found it and no fault
+  needs its `L1` hashed from `HEAD`. The test file injects **18** faults: five in the registry
+  structures the passes take as arguments (a removed `L1` entry the probe names, an `L1` entry added
+  that is a self-output, a dropped writer, an altered page list, shifted canonical args), three in the
+  cache entries under the untracked key (corrupted, deleted, corrupted again on a second artifact),
+  each asserted against the pass that owns it and undone by writing the disk bytes back, four in
+  `CHECKER_L1`, one emptying `own_outputs` (the subtraction A's resolved check guards), and five in the
+  attribution split — a synthetic attributed record prepended to `PROBES` so only its target resolves
+  from it: a re-added contaminated `L1` entry fires `registry names` (the fault the legacy basis
+  cannot see, so its firing is the witness the own branch is live), a dropped kept entry fires
+  `probe names`, the same re-add on a record without the own section stays silent (the fallback), the
+  parser pins the own/full split and the `None` for a record without the section, and the emitter
+  pins `measure_open_probe.block()`'s section order, row shape, and label-less absence. No fault
   touches a tracked file. Run the checker twice and diff — the report is identical.
 - Check `notes/development/fleet-design.md` with `python3 notes/scripts/verify_fleet_design.py` before
   quoting any of its counts — it re-derives the atomicity grep (over the fleet's own sources, the **two**
