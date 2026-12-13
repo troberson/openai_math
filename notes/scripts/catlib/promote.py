@@ -80,63 +80,29 @@ L1: dict[str, tuple[str, ...]] = {
     "extract_subfindings.py": ("notes/gen/tables/catalog.tsv",),
     "extract_formalization_deps.py": (),
     "compare_abstracts.py": ("notes/gen/tables/catalog.tsv", "notes/gen/tables/sources.tsv"),
+    # build_index's own read surface, narrowed 2026-12-12 (math-2yu): the three ledger TSVs and the
+    # topics vocabulary read through `tsv()`, the five page skeletons read through the jinja2
+    # FileSystemLoader, the summaries tree the pairing flag keys on — a directory entry, proved by
+    # construction — and the root README.md the trace table comes from, read through
+    # `build_catalog.parse_traces`, so it sits outside the record's `notes/` bucket and is proved by
+    # the source, not the record. The 45 entries this replaces were the inherited surface:
+    # `measure_names`' module-level `KEY = key_for(...)` and `prune_stale()` read them during
+    # build_index's import, and the audit-hook record could not tell them from build_index's own
+    # consumption. `2026-12-12_bi_pre_narrow.txt` is the dated evidence: of the 60,331 `notes/`
+    # opens the run made, 59,245 (98.2%) trace to the two imported modules and 1,086 to build_index's
+    # own frames.
     "build_index.py": (
-                       "README.md",
-                       "notes/gen/tables/catalog.tsv",
-                       "notes/gen/tables/sources.tsv",
-                       "notes/data/topics.tsv",
-                       "notes/templates/discipline.md.j2",
-                       "notes/templates/family.md.j2",
-                       "notes/templates/index-readme.md.j2",
-                       "notes/templates/name.md.j2",
-                       "notes/templates/topic.md.j2",
-                       "notes/data/summaries/",
-                       "notes/development/upstream_history/",
-                       "notes/gen/reports/",
-                       "notes/gen/summaries/",
-                       "notes/gen/tables/abstracts.tsv",
-                       "notes/gen/tables/citation.tsv",
-                       "notes/gen/tables/config-declaration.tsv",
-                       "notes/gen/tables/configs.tsv",
-                       "notes/gen/tables/families.tsv",
-                       "notes/gen/tables/family-config.tsv",
-                       "notes/gen/tables/family-lean.tsv",
-                       "notes/gen/tables/family-manuscript.tsv",
-                       "notes/gen/tables/family-name.tsv",
-                       "notes/gen/tables/family-topic.tsv",
-                       "notes/gen/tables/family-trace.tsv",
-                       "notes/gen/tables/formalization-deps.tsv",
-                       "notes/gen/tables/gate-rows.tsv",
-                       "notes/gen/tables/lean-dirs.tsv",
-                       "notes/gen/tables/links.tsv",
-                       "notes/gen/tables/manuscripts.tsv",
-                       "notes/gen/tables/names.tsv",
-                       "notes/gen/tables/quotes.tsv",
-                       "notes/gen/tables/scope-notes.tsv",
-                       "notes/gen/tables/subfindings.tsv",
-                       "notes/gen/tables/topics-rendered.tsv",
-                       "notes/gen/tables/traces.tsv",
-                                              "notes/templates/summaries/",
-                       "notes/README.md",
-                       "notes/data/conjecture-standing.tsv",
-                       "notes/development/fleet-design.md",
-                       "notes/development/index-design.md",
-                       "notes/development/index-links.md",
-                       "notes/development/lean-fidelity.md",
-                       "notes/development/summaries-workflow.md",
-                       "notes/development/templates.md",
-                  "notes/templates/report/",
-          "notes/templates/proofs/",
-          "notes/data/proofs/",
-          "notes/gen/proofs/",
-          "notes/data/themes.tsv",
-          "notes/gen/README.md",
-          "notes/gen/fleet-design.md",
-          "notes/gen/index-design.md",
-          "notes/gen/index-links.md",
-          "notes/gen/scripts-README.md",
-          "notes/gen/templates.md",
-),
+        "README.md",
+        "notes/gen/tables/catalog.tsv",
+        "notes/gen/tables/sources.tsv",
+        "notes/data/topics.tsv",
+        "notes/templates/discipline.md.j2",
+        "notes/templates/family.md.j2",
+        "notes/templates/index-readme.md.j2",
+        "notes/templates/name.md.j2",
+        "notes/templates/topic.md.j2",
+        "notes/gen/summaries/",
+    ),
     # The workflow page counts the summaries tree through `catlib.summaries`, so the writer opens
     # every page it counts and the key hashes the tree.
     "render_reports.py": (
@@ -2169,6 +2135,14 @@ def l1_paths(name: str) -> list[Path]:
 
 
 PROBES = (
+          # The post-narrowing run is what verifies the narrowed `build_index.py` registry: it is the
+          # first record carrying the `target-own notes/ paths` attribution section, and its own
+          # subset equals the registry's file-entry surface exactly (382 paths over 8 file entries
+          # plus the summaries directory). The pre-narrowing run below it is the dated evidence for
+          # the narrowing comment — the full section over the inherited surface — superseded for the
+          # target by the run above it.
+          ROOT / "notes" / "development" / "probe" / "2026-12-12_bi_post_narrow.txt",
+          ROOT / "notes" / "development" / "probe" / "2026-12-12_bi_pre_narrow.txt",
           ROOT / "notes" / "development" / "probe" / "2026-11-05_bi.txt",
           ROOT / "notes" / "development" / "probe" / "2026-11-05_rr.txt",
           ROOT / "notes" / "development" / "probe" / "2026-11-05_mn.txt",

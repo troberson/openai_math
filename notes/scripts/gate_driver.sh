@@ -25,9 +25,12 @@
 # the all-TSV byte total the pages carry, so a probe run before the first render sees page-comparison
 # tests fail before their check() call — a partial count, a baseline disagreement, a non-zero exit.
 # The re-lands after the renders are strict: their pages are fresh, so a disagreement there is a
-# real fault, and the commit sits behind them. The index re-land — whose
-# key inherits measure_names's read surface, including every rendered page — is the sweep's last
-# keyed write: a render after it moves the key and orphans all 1044 index entries. The census
+# real fault, and the commit sits behind them. The index re-land — whose key hashes only
+# build_index's own ten-entry read surface (narrowed 2026-12-12, math-2yu: the inherited
+# measure_names surface was 45 more entries and 98.2% of the recorded reads) — is the sweep's last
+# keyed write by ordering, not by orphaning: nothing the sweep writes falls inside that surface, but
+# the gate's writer lines regenerate its ledger inputs earlier in the run, so the re-land lands the
+# index under the key the final tree recomputes. The census
 # checker is not a gate row: it compares the page against the TSV this run produced, and the gate
 # truncates its report at run start, so the row cannot read its own run.
 # Launch it detached, one driver at a time, and stop it by process group, never by PID:
@@ -119,12 +122,13 @@ if git status --porcelain -- notes/gen/ | grep -q .; then
   step "stage the swept pages" git add -- notes/gen/
   step "commit the swept pages" git commit -F "$R/msg_pages.txt"
 fi
-# Last keyed write of the sweep, and it must stay last (math-amo): build_index's key inherits
-# measure_names's read surface, which includes every rendered page, so a render after this step
-# moves the key and orphans all 1044 index entries. Nothing between here and the verifications
-# writes tracked bytes, so the key this step lands under is the one verify_cache_promotion
-# recomputes from the final tree.
-step "re-land the index last (gate-rows.tsv and both renders moved its key)" python3 notes/scripts/build_index.py
+# Last keyed write of the sweep, and it stays last (math-amo's ordering, math-2yu's narrowing):
+# build_index's key hashes its own ten-entry read surface — the two ledger TSVs, the topics
+# vocabulary, the five page skeletons, the summaries tree, the root README.md — and none of the
+# sweep's writes fall inside it, so a render after this step no longer orphans the index entries.
+# The re-land stays here because the gate's writer lines regenerate the ledger inputs earlier in the
+# run: this lands the index under the key verify_cache_promotion recomputes from the final tree.
+step "re-land the index last (its ledger inputs were regenerated earlier in the run)" python3 notes/scripts/build_index.py
 step "verify script ownership (post-render, so the page is swept)" python3 notes/scripts/verify_script_ownership.py
 step "verify cache promotion (expect problems 0)" python3 notes/scripts/verify_cache_promotion.py
 step "assert the gate ran inside the budget" python3 notes/scripts/check_gate_budget.py
