@@ -10,8 +10,9 @@
 #
 # The post-gate section is what makes the Cost figures on the census page come from this run: the
 # driver lands gate-rows.tsv from the report this run printed, the renders sweep the Cost cells from
-# it and from the probe record, and the swept pages are committed. The templates are hand-edited
-# source — the builder that re-slotted them from `git show HEAD:<page>` was deleted 2026-11-01 — so
+# it and from the probe record, and the swept pages and the checker-read records are committed. The
+# templates are hand-edited source — the builder that re-slotted them from `git show HEAD:<page>` was
+# deleted 2026-11-01 — so
 # a figure reaches a page only through the writer's slots. The sweep's ordering rule (math-amo,
 # measured 2026-12-10): every keyed re-land must come after the last write to the bytes its key
 # hashes. The probe's L1 is the tracked files under notes/ read from the working tree, so the
@@ -109,18 +110,27 @@ step "re-land the check() probe (the re-render moved the tree key)" python3 note
 # tracked symlinks can never go dirty as links — a link's blob is its target string — so the old
 # pathspec committed the link blobs and left the byte targets dirty, and the named list went stale
 # against the pages the render writes. The dirty-derived set lands the targets and cannot omit a
-# page the render adds. A commit of notes/ paths moves no key (see the header), so nothing needs
-# re-landing after it; it sits after the second render so a render whose figures moved is
-# committed too — a green run finishes with a clean tree either way.
+# page the render adds. The pathspec also names the gated writer outputs that land outside
+# notes/gen/ — today exactly the checker-read records, the measure_checker_reads row's two
+# fixed-name files, and of the writers the gate runs it is the only one (the other out-of-tree
+# writers are not gate rows). The rule for the next one: a gated writer landing tracked bytes
+# outside notes/gen/ is added here by explicit file, never by directory — the probe tree also holds
+# the dated records of non-gated probe runs, and a directory spec would sweep a manual run's dirty
+# record into the gate's commit (math-dlt). A commit of notes/ paths moves no key (see the header),
+# so nothing needs re-landing after it; it sits after the second render so a render whose figures
+# moved is committed too — a green run finishes with a clean tree whenever every gated writer's
+# tracked output is inside this pathspec.
+CHECKER_READ_RECORDS="notes/development/probe/checker_reads.json notes/development/probe/checker_reads.txt"
 printf '%s\n' "Land the measured figures the gate run produced" "" \
   "The driver lands gate-rows.tsv from the report this run printed, the renders sweep the Cost" \
   "cells from it and from the probe record, and the commit stages whatever is dirty under" \
   "notes/gen/ — the byte targets behind the tracked symlinks, the row-times table, and every" \
-  "other generated page — so the swept pages are the writer's bytes for this run, not the" \
-  "previous run's." > "$R/msg_pages.txt"
-if git status --porcelain -- notes/gen/ | grep -q .; then
-  step "stage the swept pages" git add -- notes/gen/
-  step "commit the swept pages" git commit -F "$R/msg_pages.txt"
+  "other generated page — plus the checker-read records, the one gated writer output that" \
+  "lands outside notes/gen/, so the measured figures are the writer's bytes for this run, not" \
+  "the previous run's." > "$R/msg_pages.txt"
+if git status --porcelain -- notes/gen/ $CHECKER_READ_RECORDS | grep -q .; then
+  step "stage the swept pages and the checker-read records" git add -- notes/gen/ $CHECKER_READ_RECORDS
+  step "commit the swept pages and the checker-read records" git commit -F "$R/msg_pages.txt"
 fi
 # Last keyed write of the sweep, and it stays last (math-amo's ordering, math-2yu's narrowing):
 # build_index's key hashes its own ten-entry read surface — the two ledger TSVs, the topics
