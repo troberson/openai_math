@@ -469,7 +469,8 @@ lives in this file and nowhere else.
 
 ## Testing instructions
 
-- Nothing here builds and there is no test suite; the generator report is the test.
+- Nothing here builds; the test suite is the pytest modules under `notes/scripts/tests/` — the checker
+  measures, the test file injects — with the gate running the extracted self-tests as `run_tests.py` rows.
 - Every writer takes `--check-only`: the run does its full measurement, prints its report, and writes
   nothing. Prove the mode by running a writer plain, then with the flag, diffing the two reports (the
   write announcement is the only line allowed to differ) and confirming `git status --porcelain` is
@@ -1149,21 +1150,21 @@ lives in this file and nowhere else.
   the sync split, a deleted purity row, the purity heading count, the digest count, a probe figure, an
   anchor past the file's end, a notes-page anchor past the file's end, the TSV byte figure, the TSV file
   count, the probe record count, the writer-row count in the gate paragraph, the writer-row count in the
-  non-determinism sentence, and six site anchors shifted by one line — two in the bullet, two in the
-  checker list, two
-  in the paragraph. The
+  non-determinism sentence, and six site anchors shifted by one line — two in the bullet, three in the
+  checker list and one in the paragraph. The
   last fault is a dated observation the writer deliberately leaves literal, so only the render diff can
   catch it. Each needle is measured specific: it fires for its own fault and for no other, and the
   render-diff line fires for every fault, so no needle is that line. The clean test pins the population
   the passes report: 32 anchors, 24 count and probe phrases, 0 sync problems, 2 atomicity matches over
-  65 scripts and 19 catlib modules (the module count is the walk over `catlib/`, not a recorded 18),
-  12 sync scripts all `verify_*`, 5 tree digests, 1 ignored line, 25
-  TSVs at 2,207,042 bytes, 631M `preprints/`, 1,740M `lean/OAI/`, 12M `notes/gen/index/`, 78 gate rows, 11
-  writer rows, 1 env hit, 8 purity scripts, the sites at `atomic.py:42` / `atomic.py:84`,
-  `render_reports.py:1184` and `build_catalog.py:128` /
-  `build_index.py:591`, and the probe row the amplification table quotes at 151.32 s wall over
+  75 scripts and 20 catlib modules (the module count is the walk over `catlib/`, not a recorded 18),
+  12 sync scripts all `verify_*`, 5 tree digests, 1 ignored line, 24
+  TSVs at 2,538,398 bytes, 728M `preprints/`, 2250M `lean/OAI/`, 13M `notes/gen/index/`, 90 gate rows, 15
+  writer rows (the `writes`-non-empty `ROWS` entries — the page's `gate_writers` slot rule, not the
+  gate section's 17), 1 env hit, 8 purity scripts, the sites at `atomic.py:67` / `atomic.py:131`,
+  `render_reports.py:1259` and `build_catalog.py:128` /
+  `build_index.py:599`, and the probe row the amplification table quotes at 151.32 s wall over
   117,360 opens, 18,935 distinct paths and 98,425 repeats. `main()` reads no argv, so `--mutant` is
-  inert, and `population()` is under `functools.cache`, so the twenty-one `check()` calls the row makes
+  inert, and `population()` is under `functools.cache`, so the twenty-three `check()` calls the row makes
   pay the `git`/`du`/script-tree walk once. It writes nothing; run it twice and diff — the report is
   identical.
 - Check the five sync pages with `python3 notes/scripts/verify_page_sync.py --both` before reporting
