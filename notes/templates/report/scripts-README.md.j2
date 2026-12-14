@@ -137,16 +137,17 @@ counts come from, **1** prints the pytest report for the extracted checker self-
 after it, **7** print a wall, a candidate comparison, or a fleet census that no page's counts come from
 (the render phase, pool and fresh-process probes, the links phase and scan-candidate probes, the Lean
 import layout probe, and the needle census), and `gate.py` prints the gate report itself.
-The Gate column is the invocation the gate list runs: `notes/scripts/gate.py`, which runs **88**
+The Gate column is the invocation the gate list runs: `notes/scripts/gate.py`, which runs **89**
 invocations — the **17** writer rows (16 of the 21 writers; `measure_check_calls.py` runs twice, once
 before the render and once after, which is the one-row excess. The five writers it does not run as
 writer rows are `build_index_db.py`, `extract_summary_data.py`, `fix_blank_cites.py`,
-`measure_gate_rows.py` and `measure_open_probe.py`, each for the reason in its own row), the 47
+`measure_gate_rows.py` and `measure_open_probe.py`, each for the reason in its own row), the 48
 gated report-only rows (including `check_summary_manuscripts.py`
 and `locate_summary_quotes.py`, `check_index_links.py` plain and its extracted self-tests row, and
-the twenty-six extracted self-tests rows — the 31 `run_tests.py` rows minus the five that test a
+the twenty-six extracted self-tests rows — the 32 `run_tests.py` rows minus the six that test a
 mechanism rather than a checker's extracted mutants, `test_render_slot_guard.py`,
-`test_prune_stale.py`, `test_open_probe.py`, `test_gate_budget.py` and `test_gate_cache.py` —
+`test_prune_stale.py`, `test_open_probe.py`, `test_gate_budget.py`, `test_gate_cache.py` and
+`test_gate_probe_order.py` —
 `run_tests.py notes/scripts/tests/test_scope_exclusions.py -q`,
 `run_tests.py notes/scripts/tests/test_conjecture_standing.py -q`,
 `run_tests.py notes/scripts/tests/test_abstracts.py -q`,
@@ -280,7 +281,7 @@ branch any more — and **23** —
 `verify_tsv_quoting.py` — have their
 self-tests extracted to `notes/scripts/tests/`, so the checker measures and the test file injects.
 The gate runs each one plain —
-**24** of the 81 invocations: **1** for
+**24** of the 89 invocations: **1** for
 `verify_page_sync.py --both`, which runs both passes in one process, **1** plain for
 `verify_script_ownership.py` (the 23rd checker, not listed in its own table), **1** plain for
 `verify_scope_exclusions.py`, **1** plain for `verify_conjecture_standing.py`, **1** plain for
@@ -536,9 +537,9 @@ already does.
 
 The package is not in the census below: the script population is `notes/scripts/*.py`, and
 `catlib/` is 20 modules under that directory, so the population the census counts is **76** files.
-The lint gate checks **134**, because the trio over `notes/scripts/` recurses into the package and
-into the extracted checker self-tests (`notes/scripts/tests/`, 37 files — 34 test modules and the
-3 probe fixtures), so it covers the 77 scripts, the 20 modules and those 37: 77 + 20 + 37. The census
+The lint gate checks **135**, because the trio over `notes/scripts/` recurses into the package and
+into the extracted checker self-tests (`notes/scripts/tests/`, 38 files — 35 test modules and the
+3 probe fixtures), so it covers the 77 scripts, the 20 modules and those 38: 77 + 20 + 38. The census
 excludes them with the script tree, so they are not scripts.
 (`.venv/bin/mypy notes/scripts/` prints the count it checked.)
 
