@@ -4349,8 +4349,10 @@
               1  r        notes/scripts/tests/test_fleet_design.py
               1  r        notes/scripts/tests/test_gate_budget.py
               1  r        notes/scripts/tests/test_gate_cache.py
+              1  r        notes/scripts/tests/test_gate_probe_order.py
               1  r        notes/scripts/tests/test_index_design.py
               1  r        notes/scripts/tests/test_index_links.py
+              1  r        notes/scripts/tests/test_measure_checker_reads.py
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
@@ -13027,8 +13029,10 @@
               1  r        notes/scripts/tests/test_fleet_design.py
               1  r        notes/scripts/tests/test_gate_budget.py
               1  r        notes/scripts/tests/test_gate_cache.py
+              1  r        notes/scripts/tests/test_gate_probe_order.py
               1  r        notes/scripts/tests/test_index_design.py
               1  r        notes/scripts/tests/test_index_links.py
+              1  r        notes/scripts/tests/test_measure_checker_reads.py
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
@@ -19653,8 +19657,10 @@
               1  r        notes/scripts/tests/test_fleet_design.py
               1  r        notes/scripts/tests/test_gate_budget.py
               1  r        notes/scripts/tests/test_gate_cache.py
+              1  r        notes/scripts/tests/test_gate_probe_order.py
               1  r        notes/scripts/tests/test_index_design.py
               1  r        notes/scripts/tests/test_index_links.py
+              1  r        notes/scripts/tests/test_measure_checker_reads.py
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
@@ -21920,8 +21926,10 @@
               1  r        notes/scripts/tests/test_fleet_design.py
               1  r        notes/scripts/tests/test_gate_budget.py
               1  r        notes/scripts/tests/test_gate_cache.py
+              1  r        notes/scripts/tests/test_gate_probe_order.py
               1  r        notes/scripts/tests/test_index_design.py
               1  r        notes/scripts/tests/test_index_links.py
+              1  r        notes/scripts/tests/test_measure_checker_reads.py
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py
@@ -26553,8 +26561,10 @@
               1  r        notes/scripts/tests/test_fleet_design.py
               1  r        notes/scripts/tests/test_gate_budget.py
               1  r        notes/scripts/tests/test_gate_cache.py
+              1  r        notes/scripts/tests/test_gate_probe_order.py
               1  r        notes/scripts/tests/test_index_design.py
               1  r        notes/scripts/tests/test_index_links.py
+              1  r        notes/scripts/tests/test_measure_checker_reads.py
               1  r        notes/scripts/tests/test_named_conjectures.py
               1  r        notes/scripts/tests/test_named_results.py
               1  r        notes/scripts/tests/test_normalizer.py

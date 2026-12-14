@@ -2131,7 +2131,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_cache_promotion.py": {
     "l1": [
@@ -4428,8 +4429,10 @@
       "notes/scripts/tests/test_fleet_design.py",
       "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_gate_cache.py",
+      "notes/scripts/tests/test_gate_probe_order.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
+      "notes/scripts/tests/test_measure_checker_reads.py",
       "notes/scripts/tests/test_named_conjectures.py",
       "notes/scripts/tests/test_named_results.py",
       "notes/scripts/tests/test_normalizer.py",
@@ -4505,7 +4508,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": false
+    "keyable": false,
+    "exit": "clean"
   },
   "verify_citations.py": {
     "l1": [
@@ -4514,14 +4518,16 @@
       "notes/gen/tables/subfindings.tsv",
       "notes/scripts/verify_citations.py"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_conditional.py": {
     "l1": [
       "notes/gen/reports/conditional.md",
       "notes/scripts/verify_conditional.py"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_conjecture_standing.py": {
     "l1": [
@@ -4529,7 +4535,8 @@
       "notes/gen/tables/catalog.tsv",
       "notes/scripts/verify_conjecture_standing.py"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_counterexample_crosscheck.py": {
     "l1": [
@@ -6663,7 +6670,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_dependency_drift.py": {
     "l1": [
@@ -8797,7 +8805,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_faithfulness.py": {
     "l1": [
@@ -10931,7 +10940,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_findings.py": {
     "l1": [
@@ -13229,8 +13239,10 @@
       "notes/scripts/tests/test_fleet_design.py",
       "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_gate_cache.py",
+      "notes/scripts/tests/test_gate_probe_order.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
+      "notes/scripts/tests/test_measure_checker_reads.py",
       "notes/scripts/tests/test_named_conjectures.py",
       "notes/scripts/tests/test_named_results.py",
       "notes/scripts/tests/test_normalizer.py",
@@ -13306,7 +13318,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": false
+    "keyable": false,
+    "exit": "clean"
   },
   "verify_fleet_design.py": {
     "l1": [
@@ -15533,7 +15546,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": false
+    "keyable": false,
+    "exit": "clean"
   },
   "verify_index_design.py": {
     "l1": [
@@ -17667,7 +17681,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_named_conjectures.py": {
     "l1": [
@@ -17675,7 +17690,8 @@
       "notes/gen/tables/catalog.tsv",
       "notes/scripts/verify_named_conjectures.py"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_named_results.py": {
     "l1": [
@@ -19973,8 +19989,10 @@
       "notes/scripts/tests/test_fleet_design.py",
       "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_gate_cache.py",
+      "notes/scripts/tests/test_gate_probe_order.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
+      "notes/scripts/tests/test_measure_checker_reads.py",
       "notes/scripts/tests/test_named_conjectures.py",
       "notes/scripts/tests/test_named_results.py",
       "notes/scripts/tests/test_normalizer.py",
@@ -20050,7 +20068,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": false
+    "keyable": false,
+    "exit": "clean"
   },
   "verify_page_sync.py": {
     "l1": [
@@ -22348,8 +22367,10 @@
       "notes/scripts/tests/test_fleet_design.py",
       "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_gate_cache.py",
+      "notes/scripts/tests/test_gate_probe_order.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
+      "notes/scripts/tests/test_measure_checker_reads.py",
       "notes/scripts/tests/test_named_conjectures.py",
       "notes/scripts/tests/test_named_results.py",
       "notes/scripts/tests/test_normalizer.py",
@@ -22425,7 +22446,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": false
+    "keyable": false,
+    "exit": "clean"
   },
   "verify_proofs.py": {
     "l1": [
@@ -22663,7 +22685,8 @@
       "notes/scripts/verify_proofs.py",
       "notes/templates/proofs/proof.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_scope_exclusions.py": {
     "l1": [
@@ -24797,7 +24820,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_script_ownership.py": {
     "l1": [
@@ -27094,8 +27118,10 @@
       "notes/scripts/tests/test_fleet_design.py",
       "notes/scripts/tests/test_gate_budget.py",
       "notes/scripts/tests/test_gate_cache.py",
+      "notes/scripts/tests/test_gate_probe_order.py",
       "notes/scripts/tests/test_index_design.py",
       "notes/scripts/tests/test_index_links.py",
+      "notes/scripts/tests/test_measure_checker_reads.py",
       "notes/scripts/tests/test_named_conjectures.py",
       "notes/scripts/tests/test_named_results.py",
       "notes/scripts/tests/test_normalizer.py",
@@ -27171,7 +27197,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": false
+    "keyable": false,
+    "exit": "clean"
   },
   "verify_sources.py": {
     "l1": [
@@ -29306,7 +29333,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_subfinding_pairs.py": {
     "l1": [
@@ -31440,7 +31468,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_subfindings.py": {
     "l1": [
@@ -31451,7 +31480,8 @@
       "notes/scripts/extract_subfindings.py",
       "notes/scripts/verify_subfindings.py"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_summaries.py": {
     "l1": [
@@ -32327,7 +32357,8 @@
       "notes/scripts/verify_summaries.py",
       "notes/templates/summaries/summary.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_t0_chains.py": {
     "l1": [
@@ -34461,7 +34492,8 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_tsv_quoting.py": {
     "l1": [
@@ -34491,7 +34523,8 @@
       "notes/gen/tables/traces.tsv",
       "notes/scripts/verify_tsv_quoting.py"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   },
   "verify_upstream_history.py": {
     "l1": [
@@ -34508,7 +34541,8 @@
       "notes/gen/tables/catalog.tsv",
       "notes/scripts/verify_upstream_history.py"
     ],
-    "keyable": false
+    "keyable": false,
+    "exit": "clean"
   },
   "verify_verification_dirs.py": {
     "l1": [
@@ -36642,6 +36676,7 @@
       "notes/templates/summaries/summary.md.j2",
       "notes/templates/topic.md.j2"
     ],
-    "keyable": true
+    "keyable": true,
+    "exit": "clean"
   }
 }
