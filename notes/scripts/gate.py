@@ -138,7 +138,14 @@ ROWS = [
     # gate time by construction. The driver runs it after the render that sweeps the page to the
     # TSV this run produced. The probe stays a row: it lands the keyed check() record the
     # post-gate checker reads, and the render writes inside the tree the probe's key hashes.
-    ("measure_check_calls.py", ("pages", "quotes",), ("check_calls",)),
+    # The probe's key hashes the whole working-tree notes/ tree, so the consumers
+    # (test_script_ownership, verify_page_sync) only find the record if no tracked writer moves the
+    # tree between the probe's landing and their reads. `checker_reads` and `proofs` are named to
+    # force the two writers not already forced transitively to finish first: measure_checker_reads
+    # runs concurrently on `pages` alone and writes notes/development/probe/, and build_proofs is a
+    # root writing notes/gen/proofs/. test_gate_probe_order.py pins the invariant.
+    ("measure_check_calls.py",
+     ("pages", "quotes", "checker_reads", "proofs"), ("check_calls",)),
     ("run_tests.py notes/scripts/tests/test_script_ownership.py -q", ("pages", "check_calls"), ()),
     ("verify_findings.py", ("pages",), ()),
     ("run_tests.py notes/scripts/tests/test_findings.py -q", ("pages",), ()),
@@ -162,6 +169,9 @@ ROWS = [
     # No needs: the cache tests stub the row key, the record root and the subprocess under tmp_path,
     # so they read no generated artifact.
     ("run_tests.py notes/scripts/tests/test_gate_cache.py -q", (), ()),
+    # No needs: the ordering witness reads gate.py's own ROWS list and the promote registry, both
+    # sources, not generated artifacts.
+    ("run_tests.py notes/scripts/tests/test_gate_probe_order.py -q", (), ()),
     ("verify_page_sync.py --both", ("pages", "check_calls"), ()),
     # The checker compares the cache bytes with the disk bytes for every writer, so it must start
     # after every writer that lands a tracked artifact — `quotes` and `summaries` included. A row
