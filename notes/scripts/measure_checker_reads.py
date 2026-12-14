@@ -43,6 +43,19 @@ row's canonical args, not with the flag. The script's own row is skipped: the me
 itself, it would recurse. The rule is applied to the rows measured, not to the measurer -- this script's
 own `subprocess` use is the instrument that runs a row, not a read of the corpus.
 
+A child that does not exit cleanly is never priced keyable, whatever its surface looks like. The
+CHILD script reports the target's exit state (`EXIT clean` / `EXIT exit:<n>` / `EXIT exit-str:<msg>`
+/ `EXIT error:<type>`) instead of swallowing it, because a child that dies at a `require_record`
+SystemExit records only the `key_for` expansion -- every tracked `notes/` file, all key-basis reads,
+zero events -- and prices as keyable on a surface it never earned. Measured 2026-12-13: the
+quiet-tree run's `verify_script_ownership.py` entry was exactly that artifact -- the
+`measure_check_calls` key had been orphaned by the commits that landed since the gate run, the child
+died at the door, and the record claimed keyable where the mid-gate record correctly said unkeyed.
+Before measuring, the row also lands the `require_record` dependencies its children compute at read
+time (derived from the fleet's sources, a producer run only when its record is missing under the
+current key), so a standalone run measures the full-run surface; the spawned producer writes only
+untracked store bytes (`ARTIFACTS == ()`), so it races no tracked artifact in the pool.
+
 The record lands in the format `verify_cache_promotion.py`'s `probe_reads()` parses -- a
 `[probe2] target notes/scripts/<name>` line, then the `[probe2] notes/ paths` section with
 `count  mode  path` lines. That pass reads only the `notes/` bucket, because an L1 entry naming the
@@ -85,7 +98,7 @@ NON_OPEN_READ = {
 }
 
 CHILD = r"""
-import collections, contextlib, io, runpy, sys
+import collections, contextlib, io, pathlib, runpy, sys
 sys.path.insert(0, sys.argv[1])
 opens = collections.Counter()
 modes = collections.defaultdict(set)
@@ -117,20 +130,34 @@ def hook(event, args):
 sys.addaudithook(hook)
 import measure_open_probe as probe
 target = sys.argv[2]
+scripts_dir = sys.argv[1]
 sys.argv = [target, *sys.argv[3:]]
 buf = io.StringIO()
+# The exit state is reported, not swallowed: a child that dies mid-run records a partial surface,
+# and a partial surface can be fully covered (the key_for expansion is), so pricing it would call a
+# crash keyable. The state tells price() the surface is not the whole run.
+exit_state = "clean"
 try:
     with contextlib.redirect_stdout(buf):
         runpy.run_path(target, run_name="__main__")
-except SystemExit:
-    pass
-except Exception:
-    pass
+except SystemExit as exc:
+    code = exc.code
+    if code is None or code == 0:
+        exit_state = "clean"
+    elif isinstance(code, int):
+        exit_state = "exit:%d" % code
+    else:
+        root = str(pathlib.Path(scripts_dir).parents[1])
+        msg = " ".join(str(code).split())[:120].replace(root, "<root>")
+        exit_state = "exit-str:%s" % msg
+except BaseException as exc:
+    exit_state = "error:%s" % type(exc).__name__
 for p in sorted(opens):
     ms = ",".join(sorted(modes.get(p, set())) or ["?"])
     print("OPEN %s %s" % (probe.rel(p), ms))
 for e in events:
     print("EVENT %s" % e)
+print("EXIT %s" % exit_state)
 """
 
 
@@ -155,21 +182,29 @@ def tracked() -> set[str]:
     return set(out.stdout.split())
 
 
-def run_row(target: str, args: list[str]) -> tuple[dict[str, set[str]], list[str]]:
-    """One row in one fresh process: the hook must be installed before the row's imports."""
+def run_row(target: str, args: list[str]) -> tuple[dict[str, set[str]], list[str], str]:
+    """One row in one fresh process: the hook must be installed before the row's imports.
+
+    The third element is the target's exit state as the CHILD script reported it. A child killed
+    before it could report one lands `no-exit-line`, which price() treats as not clean: the absence
+    of the EXIT line is the signal, not an absence of information.
+    """
     # check=False is the honest explicit value, not check=True: the row's exit code is a measured
     # column of the record, so a non-zero child must return, not raise.
     r = subprocess.run([sys.executable, "-c", CHILD, str(SCRIPTS), str(script_path(target)), *args],
                        cwd=ROOT, capture_output=True, text=True, check=False)
     opens: dict[str, set[str]] = {}
     events: list[str] = []
+    exit_state = "no-exit-line"
     for line in r.stdout.splitlines():
         if line.startswith("OPEN "):
             path, _, mode = line[5:].partition(" ")
             opens.setdefault(path, set()).add(mode)
         elif line.startswith("EVENT "):
             events.append(line[6:])
-    return opens, events
+        elif line.startswith("EXIT "):
+            exit_state = line[5:]
+    return opens, events, exit_state
 
 
 def read_paths(opens: dict[str, set[str]]) -> list[str]:
@@ -339,7 +374,10 @@ def key_cost(name: str, l1: list[str], args: tuple[str, ...]) -> float:
 
 
 def price(target: str, spec: str, args: tuple[str, ...], t: set[str], opens: dict[str, set[str]],
-         events: list[str], pk: dict[str, str]) -> dict[str, Any]:
+         events: list[str], pk: dict[str, str], exit_state: str) -> dict[str, Any]:
+    """The exit state is a clause of the rule, not an annotation: a child that did not exit cleanly
+    has not demonstrated the whole surface, so its coverage says nothing -- `keyable` requires
+    `clean` on top of the three measurement clauses."""
     l1 = derived_l1(opens, t)
     keys = derivable_keys(target, l1, args, pk)
     untracked = sorted(p for p in read_paths(opens) if not inside_hashed(p) and p not in t
@@ -348,7 +386,8 @@ def price(target: str, spec: str, args: tuple[str, ...], t: set[str], opens: dic
     hits = source_reads(target)
     return {"spec": spec, "name": target, "l1": l1, "args": args,
             "cost": key_cost(target, l1, args), "events": uncovered, "untracked": untracked,
-            "reads": hits, "keyable": not uncovered and not untracked and not hits}
+            "reads": hits, "exit": exit_state,
+            "keyable": exit_state == "clean" and not uncovered and not untracked and not hits}
 
 
 def checker_names() -> set[str]:
@@ -386,8 +425,8 @@ def measure(t: set[str], pool: int, pk: dict[str, str]) -> list[dict[str, Any]]:
                              list(spec.split()[1:]) + (["--check-only"] if writes else []))
                    for spec, writes in targets]
         surfaces = [f.result() for f in futures]
-    return [price(row_script(spec), spec, tuple(spec.split()[1:]), t, opens, events, pk)
-            for (spec, _), (opens, events) in zip(targets, surfaces, strict=True)]
+    return [price(row_script(spec), spec, tuple(spec.split()[1:]), t, opens, events, pk, exit_state)
+            for (spec, _), (opens, events, exit_state) in zip(targets, surfaces, strict=True)]
 
 
 def checkers(rows: list[dict[str, Any]], t: set[str], pk: dict[str, str]) -> list[dict[str, Any]]:
@@ -403,8 +442,8 @@ def checkers(rows: list[dict[str, Any]], t: set[str], pk: dict[str, str]) -> lis
         if p.name in by_name:
             out.append(by_name[p.name])
             continue
-        opens, events = run_row(p.name, [])
-        out.append(price(p.name, p.name, (), t, opens, events, pk))
+        opens, events, exit_state = run_row(p.name, [])
+        out.append(price(p.name, p.name, (), t, opens, events, pk, exit_state))
     return out
 
 
@@ -426,9 +465,55 @@ def record_text(cs: list[dict[str, Any]]) -> str:
     return "\n".join(out) + "\n"
 
 
+REQUIRE_RECORD = re.compile(r'require_record\(\s*"([^"]+)"\s*,\s*"([^"]+)"')
+
+
+def land_dependencies() -> list[str]:
+    """Land the records the measured children require, running a producer only when its record is
+    missing under the current key.
+
+    Derived from the fleet's sources, not hardcoded: every `require_record("X", "Y")` call site in
+    `notes/scripts/` (top level and `catlib/`) names a producer whose record the children compute at
+    read time, and an orphaned record kills the child at `require_record`'s SystemExit -- the
+    crash-as-keyable hole the exit-state clause now reports. The two current sites
+    (`verify_script_ownership.py`, `render_reports.py`) both require `measure_check_calls.py`'s
+    `check_calls.json` with the default empty args. A producer is run only when missing, and it
+    writes only untracked store bytes (`ARTIFACTS == ()`), so spawning it in the pool races no
+    tracked artifact. A call site passing non-empty args would need the producer run with those
+    args -- none exists today, and the scan reads two string literals, so such a site would be
+    checked under the wrong key; that is a limitation to record, not a silent pass.
+    """
+    deps: set[tuple[str, str]] = set()
+    for py in sorted(SCRIPTS.glob("*.py")) + sorted((SCRIPTS / "catlib").glob("*.py")):
+        for m in REQUIRE_RECORD.finditer(py.read_text(encoding="utf-8")):
+            deps.add((m.group(1), m.group(2)))
+    landed = []
+    for producer, name in sorted(deps):
+        if producer not in PR.L1:
+            # The scan reads whole files, so a docstring or comment example of a
+            # require_record call matches too. A producer that is not a registered
+            # script is not a real dependency -- key_for would raise KeyError on
+            # it -- so skip it before keying.
+            continue
+        path = RC.RECORDS_ROOT / PR.key_for(producer, ()) / name
+        if path.is_file():
+            continue
+        proc = subprocess.run([sys.executable, str(SCRIPTS / producer)], cwd=ROOT,
+                              capture_output=True, text=True, check=False)
+        landed.append(f"{producer} -> {name}: ran (exit {proc.returncode})")
+    return landed
+
+
 def main() -> int:
     t = tracked()
     pk = producer_keys()
+    deps = land_dependencies()
+    if deps:
+        print("dependency precondition:")
+        for line in deps:
+            print(f"  {line}")
+    else:
+        print("dependency precondition: all records landed")
     rows = measure(t, G.N, pk)
     cs = checkers(rows, t, pk)
     keyable = [r for r in cs if r["keyable"]]
@@ -441,6 +526,8 @@ def main() -> int:
         if r["keyable"]:
             continue
         print(f"  {r['name']}")
+        if r["exit"] != "clean":
+            print(f"    child did not exit cleanly ({r['exit']}) -- surface not priced")
         for event in r["events"]:
             print(f"    subprocess read the key cannot cover: {event[:88]}")
         for p in r["untracked"]:
@@ -457,7 +544,10 @@ def main() -> int:
     # The machine-readable surface: each checker's full derived_l1 and keyability, the value
     # CHECKER_L1 records and the checker pass compares. The text record above is a human view
     # (bucket + imports only); this JSON is the full derived_l1 including outside-notes/ reads.
-    surface = {row["name"]: {"l1": row["l1"], "keyable": row["keyable"]} for row in cs}
+    # The `exit` field is additive for checker_pass (it reads keyable and l1 only) and carries the
+    # exit state of a non-clean child, so a committed record can be diagnosed after the fact.
+    surface = {row["name"]: {"l1": row["l1"], "keyable": row["keyable"], "exit": row["exit"]}
+               for row in cs}
     atomic.write_atomic(PROBE_DIR / SURFACE_RECORD, json.dumps(surface, indent=2) + "\n")
     print()
     print(f"record landed: {P.rel(PROBE_DIR / RECORD)}")

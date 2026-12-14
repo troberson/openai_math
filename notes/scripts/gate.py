@@ -172,6 +172,10 @@ ROWS = [
     # No needs: the ordering witness reads gate.py's own ROWS list and the promote registry, both
     # sources, not generated artifacts.
     ("run_tests.py notes/scripts/tests/test_gate_probe_order.py -q", (), ()),
+    # No needs: the exit-state witnesses spawn the CHILD script over tmp_path fixtures and price a
+    # synthetic surface from source-level inputs; the dependency-scan witness stubs the keying and
+    # the producer run. None of them reads a generated artifact.
+    ("run_tests.py notes/scripts/tests/test_measure_checker_reads.py -q", (), ()),
     ("verify_page_sync.py --both", ("pages", "check_calls"), ()),
     # The checker compares the cache bytes with the disk bytes for every writer, so it must start
     # after every writer that lands a tracked artifact — `quotes` and `summaries` included. A row
