@@ -2100,7 +2100,6 @@
       "notes/scripts/compare_abstracts.py",
       "notes/scripts/extract_formalization_deps.py",
       "notes/scripts/measure_names.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_abstracts.py",
       "notes/templates/discipline.md.j2",
       "notes/templates/family.md.j2",
@@ -17674,7 +17673,6 @@
     "l1": [
       "notes/gen/reports/named-conjectures.md",
       "notes/gen/tables/catalog.tsv",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_named_conjectures.py"
     ],
     "keyable": true
@@ -22662,7 +22660,6 @@
       "notes/gen/proofs/378.md",
       "notes/scripts/build_catalog.py",
       "notes/scripts/catlib/records.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_proofs.py",
       "notes/templates/proofs/proof.md.j2"
     ],
@@ -32327,7 +32324,6 @@
       "notes/gen/tables/catalog.tsv",
       "notes/scripts/build_catalog.py",
       "notes/scripts/catlib/records.py",
-      "notes/scripts/measure_open_probe.py",
       "notes/scripts/verify_summaries.py",
       "notes/templates/summaries/summary.md.j2"
     ],
