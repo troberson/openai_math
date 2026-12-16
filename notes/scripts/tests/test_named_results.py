@@ -4,7 +4,7 @@ The checker verifies `notes/gen/reports/named-results.md` against the corpus the
 `path:line` resolves against the shipped file, a bare `:NNN` resolves to the family named nearest
 before it, and a `path:a-b` span fits inside the file. Quotations: every `*"…"*` is matched against
 the lines its anchor names, in a window, so a paraphrase dressed as a quotation fails and an invented
-quotation at a real anchor fails. Tables: the 17-row target table is compared with the extractor's
+quotation at a real anchor fails. Tables: the 18-row target table is compared with the extractor's
 population and the ledger row by row. Counts: all 65 count phrases are re-derived from
 `extract_named_results.population()`.
 
@@ -38,13 +38,16 @@ table-row and quotation passes count every shape their regex finds — and each 
 non-zero, so 0 problems means every anchor, bare anchor, table row and quotation resolved. The `.tex`
 file count is pinned as a **walk equality**: the test walks `preprints/` at glob depths 1-4 itself,
 measuring depth relative to `preprints/` so the root prefix does not shift every file past the bound,
-and the population's count must equal the walk. The figures that stay literal are the ones the join
-cannot produce: 65 count phrases, 0 sync problems; 2,410 headline begins,
-1,609 titled per line (1,619 whole-text), 373 target-named titles, 76 families with no headline, 248
-`resolves_named`, 275 title-union, 15 additions, 6 core, 76 directory-name, 5 abstract-only, 207 prose
-hits, 551 subject keys, 17 targets, 0 generic, and the per-command split 2,405 `theorem` / 4
-`maintheorem` / 1 `thm`. A page with fewer count phrases is a pass that stopped checking, not a pass
-that passed.
+and the population's count must equal the walk.
+The count-phrase figure is pinned by an equality (the re-derived count equals the population's total),
+so a page with fewer count phrases is a pass that stopped checking, not a pass that passed; the sync
+figure is pinned at zero. The remaining corpus figures, the ones the ledger join cannot produce, are
+pinned as the **relations** they must satisfy, not as recorded values: the titled and headline-titled
+counts are non-zero and bounded above by the begins count (the whole-text titled count by the titled
+count, the no-headline count by the ledger's family count), the per-command environment split sums to
+the begins count, the additions, core and directory-name sets each sit inside the applied
+`resolves_named` scope which sits inside the title-union set, and the subject-hit, subject-key and
+target populations are non-zero with the generic count at zero.
 
 `test_resolution_floors_fire_on_a_page_that_carries_nothing` strips every shape each pass reads and
 shows the equality holds at 0 while the floor fails.
@@ -54,8 +57,8 @@ decrement breaks the manuscript-directory join and dropping a family row breaks 
 and neither moves a page byte, so every page pass stays silent.
 
 The checker reads no argv and `check()` takes page text, so nothing here writes a page: the checker
-writes nothing and the tests write nothing. `population()` is under `functools.cache`, so the fourteen
-`check()` calls the row makes pay the 7,240-file walk once.
+writes nothing and the tests write nothing. `population()` is under `functools.cache`, so the fifteen
+`check()` calls the row makes pay the 7,991-file walk once.
 
 The checker measures; this file injects. Run:
   python3 notes/scripts/run_tests.py notes/scripts/tests/test_named_results.py -q
@@ -249,8 +252,11 @@ def test_clean_page(mod, text, ledger):
     and the prose sentence and window counts equal the ledger's family count. The resolution passes are
     derived floors: each pass counted every shape its own regex finds in the page, so 0 problems means
     every anchor, bare anchor, table row and quotation resolved, and a page carrying none is a pass that
-    ran over nothing. The file, begins, titled and environment-split figures stay literals: corpus
-    measurements the join cannot produce, as do the 65 count phrases and the sync count."""
+    ran over nothing. The file count is pinned by the walk equality below; the begins, titled and
+    environment-split figures are constrained by relations (the titled and headline-titled counts are
+    subsets of the begins count, the environment split sums to it) rather than pinned to recorded
+    values, while the count-phrase figure is pinned by an equality with the population's total and the
+    sync figure by zero."""
     problems, out = mod.check(text)
     assert not problems, problems[:3]
     for key, pop in resolution(mod):
