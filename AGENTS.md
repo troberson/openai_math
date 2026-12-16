@@ -6,70 +6,74 @@ lives in this file and nowhere else.
 
 ## Repository map
 
-- `overview.tex` lists the 372 families as `\resultentry{NNN}` entries inside 17
+- `overview.tex` lists the 376 families as `\resultentry{NNN}` entries inside 17
   `\cataloguesection`s — the release's own claims, not ours.
-- `preprints/` holds 749 directories — the 719 listed manuscripts, 27 superseded editions, and
+- `preprints/` holds 767 directories — the 736 listed manuscripts, 28 superseded editions, and
   3 withdrawal notices.
 - `lean/` holds the formalization: `OAI/` source, `docs/<NNN>.md` scope notes,
   `ComparatorChallenges/*.json`, and `formalization.yaml`.
 - `reasoning_traces/` holds 10 published traces in 11 files — the Mézard–Parisi trace ships as
   both `.pdf` and `.tex`.
-- `notes/` is the reading ledger: the 9 TSVs under `notes/gen/tables/` — `catalog.tsv` (372 rows,
+- `notes/` is the reading ledger: the 24 TSVs under `notes/gen/tables/` — `catalog.tsv` (376 rows,
   22 columns) is the ledger — `README.md`,
   `t0-triage.md`, `conditional.md`, `resolution-tag.md`, `counterexample-tag.md`, `proof-density.md`,
   `counterexample-crosscheck.md` (the 30 counterexample-shaped families outside T0, each claim paired
   with the `main_results` declaration that corresponds to it),
   `t0-chains.md` (the 2 cross-family edges the release records, the literature chain behind 311, and
   the 27 two-manuscript second-pass families with their intra-family citation layer),
-  `verification-dirs.md` (the 30 bundles, each one's own entry point, and the family-348 reading),
+  `verification-dirs.md` (the 31 bundles, each one's own entry point, and the family-348 reading),
   `summaries-workflow.md` (the resume protocol for the summary batches),
-  `conjecture-standing.tsv` (139 rows, 10 columns — a labeled training-data prior, not a fact) with
-  `conjecture-standing.md` beside it, `formalization-deps.tsv` (31 rows, 8 columns — the upstream
+  `conjecture-standing.tsv` (138 rows, 10 columns — a labeled training-data prior, not a fact) with
+  `conjecture-standing.md` beside it, `formalization-deps.tsv` (53 rows, 8 columns — the upstream
   library graph) with `formalization-deps.md` beside it and `dependency-drift.md` (what that record
-  implies, read off the pins, the 23 patches, and the lakefile mechanics) beside both,
+  implies, read off the pins, the 27 patches, and the lakefile mechanics) beside both,
   `links.tsv` (22 rows, 7 columns — the
-  typed-edge inventory) with `links.md` beside it, `scope-exclusions.md` (242 rows — what each scope
-  note says its formalization leaves out), `subfindings.tsv` (1145 rows — 719 manuscript rows and 426
-  comparator rows, typed by a `kind` column) with `subfinding-pairs.md` (167 families, 514 manuscripts —
+  typed-edge inventory) with `links.md` beside it, `scope-exclusions.md` (249 rows — what each scope
+  note says its formalization leaves out), `subfindings.tsv` (1201 rows — 736 manuscript rows and 465
+  comparator rows, typed by a `kind` column) with `subfinding-pairs.md` (171 families, 531 manuscripts —
   the reading pass that pairs abstract clauses with display titles) beside it,
-  `quotes.tsv` (2,848 rows, 8 columns — the `(page, fam, seq, which, path, start, end, span)` spec for
-  every pair-line quote in `subfinding-pairs.md` and every quoted span the 60 summaries pages carry,
-  where `span` is the resolved source text the renderer feeds the normalizer; `head`/`tail` are
-  seeder-internal and `mode` is not stored, seeded by `seed_quotes.py` and located by `catlib/quotes.py`,
+  `quotes.tsv` (4,067 rows, 9 columns — the `(page, fam, seq, which, path, start, end, head, tail)` locator spec for
+  every pair-line quote in `subfinding-pairs.md` and every quoted span the 373 summaries pages carry,
+  where `head`/`tail` are the fragments that locate the span inside the `start`-`end` window and are
+  resolved against the source at render time; a spec the locator cannot place is seeded to `start` 0
+  with empty `head`/`tail` (a measured negative), `mode` is not stored, seeded by `seed_quotes.py`
+  and located by `catlib/quotes.py`,
   which shares the pair page's anchor grammar with `catlib/anchors.py` and the summaries span and
   attribution rules with `catlib/summaries.py`),
   `index-design.md` (the index schema decision — store, location, granularity, topic vocabulary — with
   the measured node and edge population that justifies it), `index/` (the rendered index, all of it
-  generated: 372 family pages in 17 discipline dirs, 17 discipline pages, 92 topic pages, 551 name
-  pages, one entry point, 8 node tables and 8 edge tables),
+  generated: 376 family pages in 17 discipline dirs, 17 discipline pages, 92 topic pages, 558 name
+  pages, one entry point; its 8 node tables and 8 edge tables land in `tables/`),
   `topics.tsv` (92 rows, 9 columns — the curated topic vocabulary: term, pattern, family yield, the
   four per-layer counts, status, page) with `topics.md` beside it,
   `names.md` (the name layer — six sources, the subject/citation rule, the rejection ladder, the
-  family-title escape, the recorded decisions) with `index/names.tsv` (5,842 rows) beside it,
-  `sources.tsv` (719 rows, 14 columns — the LaTeX source surface of each manuscript: root count,
+  family-title escape, the recorded decisions) with `names.tsv` (5,961 rows) beside it,
+  `sources.tsv` (736 rows, 14 columns — the LaTeX source surface of each manuscript: root count,
   resolved main file, section/proof/statement-environment counts, `.bib` count, `.tex` bytes) with
   `sources.md` beside it,
-  `named-results.md` (the named-result inventory the manuscript **statements** carry — 17 target-named
-  headline statements over 17 families, the three-layer naming record, and the applied 233 → 248
+  `named-results.md` (the named-result inventory the manuscript **statements** carry — 18 target-named
+  headline statements over 18 families, the three-layer naming record, and the applied 234 → 249
   `resolves_named` scope swap) with `named-results.tsv` **absent** beside it — the page is
   report-fed, not table-fed,
   `formalization-faithfulness.md` (the Lean-vs-manuscript faithfulness read — the mistranslation
-  paper's two signatures, the 189 resolved declarations, the 61 carrier bodies, the literal pairing,
+  paper's two signatures, the 199 resolved declarations, the 63 carrier bodies, the literal pairing,
   and the `a.e.` surface),
   `summaries/<discipline>/<NNN>-<name>.md`, `templates/` (the page skeletons the renderers read —
-  **5** hand-written index skeletons `build_index.py` renders, plus **22** report templates under
-  `templates/report/` that `render_reports.py` renders; a report template is hand-edited source, so
-  edit the `.j2` and re-render) — the only place a generated page's text lives, `notes/scripts/`.
+  **5** hand-written index skeletons `build_index.py` renders, the `proofs/proof.md.j2` and
+  `summaries/summary.md.j2` skeletons `build_proofs.py` and `build_summaries.py` render, plus
+  **22** report templates under `templates/report/` that `render_reports.py` renders; a report
+  template is hand-edited source, so edit the `.j2` and re-render) — the only place a generated page's text lives, `notes/scripts/`.
 - `.beads/issues.jsonl` is the tracked issue store, in bd no-db mode; see the beads section below.
 
 ## Dev environment tips
 
 - Shared joins live in `notes/scripts/catlib/` — `paths`, `tsv`, `atomic`, `promote`, `overview`, `ledger`, `preprints`,
-  `text`, `yaml`, `anchors`, `bib`, `measure`, `render`, `summaries`, `templates`, `records`, `quotes`, `layout`, `splits`, `normalizer` (20 modules). Import them (`from catlib import yaml as Y`);
-  do not re-implement a join in an extractor. **65** of the **73** scripts do — the rule is
-  `^[ \t]*(from|import) catlib`, so a deferred import inside a function counts — including all **23**
-  checkers; the eight non-importers are `check_gate_budget.py`, which reads the gate wall log and the
-  gate row TSV directly, `dump_template_slots.py`, which reaches the slot dict
+  `text`, `yaml`, `anchors`, `bib`, `measure`, `render`, `summaries`, `templates`, `records`, `quotes`, `layout`, `normalizer` (19 modules). Import them (`from catlib import yaml as Y`);
+  do not re-implement a join in an extractor. **67** of the **76** scripts do — the rule is
+  `^[ \t]*(from|import) catlib`, so a deferred import inside a function counts — including all **24**
+  checkers; the nine non-importers are `check_gate_budget.py`, which reads the gate wall log and the
+  gate row TSV directly, `diff_outdir.py`, which walks a render's outdir against the in-tree with
+  plain `pathlib` and reads no corpus, `dump_template_slots.py`, which reaches the slot dict
   through `render_reports.py` and never touches the registry, `measure_needles.py`, which parses the
   test files with `ast` and reads no corpus, `measure_proof_density.py` and `measure_topics.py`,
   which were this rule's two-importers-today case until `math-o3a.3`: each carried
@@ -119,7 +123,7 @@ lives in this file and nowhere else.
   (`measure_templates.py`'s `registry()`).
 - The digest-keyed record store is `notes/scripts/catlib/records.py`. `manuscript_store()` reads
   `.qwen/cache/records/<key>/manuscripts.jsonl` and returns the records keyed by directory name, built
-  over **all 749** dirs under `preprints/` — not the 719 listed manuscripts, because `measure_names.py`
+  over **all 767** dirs under `preprints/` — not the 736 listed manuscripts, because `measure_names.py`
   scans the whole tree and a store scoped to the listed set cannot reproduce its counts. The key is the
   **builder's** (five tree digests + `records.py`'s own source + L1 hashes + args), not the consumer's,
   so a consumer that changes how it reads records does not invalidate records it reads unchanged. A
@@ -134,97 +138,97 @@ lives in this file and nowhere else.
   store's second producer: `measure()` reads `.qwen/cache/records/<key>/names.json`, keyed by its own
   source plus `notes/gen/tables/catalog.tsv` and the five tree digests, and its consumers
   (`render_reports.py`, `build_index.py`, `extract_named_results.py`, `verify_named_results.py`) read
-  that record, so the 7,240-file walk is paid once per key, not once per process.
+  that record, so the 7,552-file walk is paid once per key, not once per process.
 - Regenerate the ledger with `python3 notes/scripts/build_catalog.py` — stdlib only, runs in
   seconds, writes `notes/gen/tables/catalog.tsv` and prints the report that every number in
   `notes/README.md` comes from.
 - Render the index with `python3 notes/scripts/build_index.py` — it imports the joins from
   `build_catalog.py` and the name measurement from `measure_names.py`, writes `notes/gen/index/`
-  (1,033 pages + 16 tables; the tree's byte total is in the report, not transcribed here), and
+  (1,044 pages + 16 tables; the tree's byte total is in the report, not transcribed here), and
   prints the report every count in it comes from. There is
   **no manuscript→Lean edge in the release**: `formalization.yaml`
   carries `sources:` (manuscripts) and `main_results:` (config/declaration/file triples) as two flat
   lists with nothing linking them, so the index renders the chain the yaml does support — family →
-  config (scope-note links) → declaration → file, 200 declarations over 189 configs reaching 136 of
-  372 families — and keeps formalization a per-manuscript flag. A family whose scope note links configs
+  config (scope-note links) → declaration → file, 225 declarations over 199 configs reaching 142 of
+  376 families — and keeps formalization a per-manuscript flag. A family whose scope note links configs
   that no `main_results` entry names renders as *absent*, never as unformalized. Page slugs are
   mechanical (the title is accent-folded first, then NFKD, strip combining marks, drop
   `$`/apostrophes/`\command`, lowercase, non-alphanumerics → `-`, leading `the-` dropped): 0 collisions,
   max length 93. Folding first is what makes the slug read as the name: `Kollár` → `kollar`, not
   `koll-pardon`; the 10 slugs that carried an escape fragment were renamed by the fold. Index↔summary pairing is by family
-  number only — 39 of 372 families have a summary page.
+  number only — 373 of 376 families have a summary page.
 - Names are a measured layer, not a curated one: `python3 notes/scripts/measure_names.py` (a writer —
   it lands the population as the record `.qwen/cache/records/<key>/names.json`; cold ~42 s, a warm run
   reads the store; `--json` dumps the rows, `--check-only` prints the report without landing the record)
   reads six layers — family titles, manuscript directory names, the
-  optional titles of 16,889 statement environments, `main_results` declaration names, capitalized prose
+  optional titles of 17,263 statement environments, `main_results` declaration names, capitalized prose
   tokens, and `.bib` author surnames. **A title or declaration hit is a subject; a prose or
-  bibliography hit is a citation, and only subjects get a page** — 551 pages over 5,842 measured keys,
-  5,291 citation-only rows. Quote the split with the rule, never as one count. The mid-sentence
+  bibliography hit is a citation, and only subjects get a page** — 558 pages over 5,961 measured keys,
+  5,403 citation-only rows. Quote the split with the rule, never as one count. The mid-sentence
   capitalization test is the name-versus-word gate (`mid >= 3 and low <= max(1, mid // 2)`), and the
   acronym and LaTeX-macro tests are judged on the **dominant surface form over all six layers**: a
   `\cite{OpenAIWidth}` that leaks into a theorem-environment title never appears as prose, so a
-  prose-only view cannot see it. `cauchy` reaches 232 families and has **zero** declaration hits — none
-  of the 200 `main_results` declarations names it, which is a fact about the release, not an extractor gap.
+  prose-only view cannot see it. `cauchy` reaches 235 families and has **zero** declaration hits — none
+  of the 225 `main_results` declarations names it, which is a fact about the release, not an extractor gap.
 - Topics come from the hand-authored vocabulary at `notes/data/topics.tsv`, never from derivation, and
   measure it with `python3 notes/scripts/measure_topics.py` (`--check` re-measures all 92 rows and
   exits 1 when a recorded count has drifted). Keep that file **outside** `notes/gen/index/`: the index
   tree is fully generated and a hand-edited file inside it is overwritten by the next build. A family
-  carries **zero or more** topics (median 2, mean 2.63 over 980 assignments) — topics are a label on
+  carries **zero or more** topics (median 2, mean 2.68 over 1,007 assignments) — topics are a label on
   top of the 17 disciplines, which stay the partition — and a term with no hit is kept as a measured
   negative (4 of 92), not deleted. A listing is a keyword floor over four texts (title, abstract,
   scope note, derived Lean paths); quote per-layer counts, never just the yield.
 - Match an accented name on the letters **after** the accent escape: `hler` reaches both `K\"ahler`
   and `Kähler`, `erd` reaches every spelling of Erdős. `overview.tex` apostrophes are inconsistent
-  (76 titles ASCII `'`, 8 U+2019), so the text layer folds U+2019 → ASCII before matching. Probe a
-  narrowing with the **shipped** pattern: `\balgorithm` reaches 24 families, the shipped
-  `algorithm\b` reaches 23, and a probe with the looser stem manufactures an exclusion that the
-  shipped pattern does not produce.
-- Never run `lake`, `lean`, `lake exe cache get`, or `comparator`. `lean/OAI/` is 122,458 `.lean`
-  files and 26,060,031 lines; a build is hours on a desktop and buys nothing for categorization.
+  (72 titles ASCII `'`, 8 U+2019), so the text layer folds U+2019 → ASCII before matching. Probe a
+  narrowing with the **shipped** pattern: a probe with the looser stem manufactures an exclusion
+  that the shipped pattern does not produce.
+- Never run `lake`, `lean`, `lake exe cache get`, or `comparator`. `lean/OAI/` is 191,168 `.lean`
+  files and 33,259,641 lines; a build is hours on a desktop and buys nothing for categorization.
 - Parse `notes/gen/tables/catalog.tsv` with `csv.DictReader(..., delimiter='\t')`, never `split(',')`.
-- Count `\cataloguesection` and `\resultentry` by the command at line start: **17** and **372**.
+- Count `\cataloguesection` and `\resultentry` by the command at line start: **17** and **376**.
   `overview.tex:28` and `overview.tex:35` define both with `\newcommand`, so a substring count of the
-  command name reads 18 and 373.
+  command name reads 18 and 377.
 - Same trap in `preprints/`: a manuscript's root is the `.tex` with `\documentclass` **at line start**
-  — over the **719** listed manuscript dirs, **715** have exactly one, **3** have two, **1** has three;
-  over all **749** dirs the **3** withdrawal-notice dirs have none. A substring count of the command
-  name reads 714 / 4 / 1; the one differing dir
+  — over the **736** listed manuscript dirs, **732** have exactly one, **3** have two, **1** has three;
+  over all **767** dirs the **3** withdrawal-notice dirs have none. A substring count of the command
+  name reads 731 / 4 / 1; the one differing dir
   (`Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026`) ships a bundled PGF documentation
   macro that defines a macro *mentioning* the command. Main-file resolution (prefer a root named
   `main.tex`, then `paper.tex`, then the single root; flag, never guess, a multi-root dir with
-  neither) answers a file for all 719 listed dirs — **0 flagged**. **Every one of the 719 resolved
+  neither) answers a file for all 736 listed dirs — **0 flagged**. **Every one of the 736 resolved
   main files sits under a `build/` directory** — there is no top-level LaTeX root anywhere in
   `preprints/`, so a `parts[-2]`-style path read is not a manuscript location here.
 - Quote a theorem count with its rule. `\begin{X}` for X declared by `\newtheorem` in the same dir,
   minus the non-statement names (`definition`, `remark`, `example`, `notation`, `convention`,
-  `procedure`, `construction`, `scope`, `abstract`), is **21,288**; the six-name list
-  theorem/lemma/proposition/corollary/claim/conjecture is **21,203**. The 85 gap is `assumption` 22,
-  `foundation` 13, `auxproposition` 8, `hypothesis` 8, `auxlemma` 7 and 10 names at ≤5.
+  `procedure`, `construction`, `scope`, `abstract`), is **21,775**; the six-name list
+  theorem/lemma/proposition/corollary/claim/conjecture is **21,688**. The 87 gap is `assumption` 22,
+  `foundation` 13, `auxproposition` 8, `hypothesis` 8, `auxlemma` 7 and 11 names at ≤5.
   `notes/gen/tables/sources.tsv` carries the declared-rule figure.
 - Label source-level facts as source-level. `lean/formalization.yaml` states
   `scope: "Partial progress."`, `automation: methods: [agent]`, `review: status: unchecked`.
   Zero `sorry` in source is not a comparator pass, and it does not mean the library elaborates.
-- Report coverage as four layers, never one percentage: 172/719 manuscripts, 242/372 scope notes,
-  416 comparator challenges, 200 `main_results` entries over 189 unique configs.
-- Treat claim shape as multi-label — 66 families match ≥3 shapes, 57 match none — so a tag is a
+- Report coverage as four layers, never one percentage: 185/736 manuscripts, 249/376 scope notes,
+  426 comparator challenges, 225 `main_results` entries over 199 unique configs.
+- Treat claim shape as multi-label — 67 families match ≥3 shapes, 57 match none — so a tag is a
   floor, not a census. Keep `resolves_named` and `counterex_broad` ledger columns, not shapes: that
   is what leaves the first-match T0 buckets in `triage_t0.py` untouched.
 - Quote a count only with the rule that yields it. The counterexample figures were quoted from a
   reading pass for a day before `COUNTEREX_PHRASE` was written into the generator; no stem variant of
   the quoted vocabulary reproduces 74 / 30. See `notes/gen/reports/counterexample-tag.md`.
-- Absence of formalization is not a red flag — 547 of 719 manuscripts are unformalized.
+- Absence of formalization is not a red flag — 551 of 736 manuscripts are unformalized.
 - Read `lean/docs/<NNN>.md` before claiming what a family proves; its `## Scope` section is the
-  load-bearing part. It is not an exclusions list, though: **121 of 242 sections state no exclusion
+  load-bearing part. It is not an exclusions list, though: **123 of 249 sections state no exclusion
   at all**, and a clause saying an assumption is *not imposed* widens the formalized claim rather
   than bounding it. The read record is `notes/gen/reports/scope-exclusions.md`; re-measure its floors with
-  `python3 notes/scripts/extract_scope_notes.py` (report-only) — the 5-phrase list hits 5 of 242 and
-  the 24-phrase list hits 44, while reading finds exclusions in 121. Quote a floor with its phrase
+  `python3 notes/scripts/extract_scope_notes.py` (report-only) — the 5-phrase list hits 5 of 249 and
+  the 24-phrase list hits 45, while reading finds exclusions in 126. Quote a floor with its phrase
   list, never as the number of families with exclusions.
-- A `lean/ComparatorChallenges/*.lean` file is a challenge **stub**, not a proof: 416 files carrying
-  539 `sorry` occurrences, 415 of them at least one (the zero-`sorry` exception is
-  `HarmonicGrowth.lean`), while **zero** of the 122,458 files under `lean/OAI/**/*.lean` contain
-  `sorry`. A comparator file states the target the release set itself; the proved version, where it
+- A `lean/ComparatorChallenges/*.lean` file is a challenge **stub**, not a proof: 426 files carrying
+  565 `sorry` occurrences, **all 426** at least one (the glob is top-level: the nested
+  `HodgeConjectureCMAbelianVarieties/` tree's 260 `.lean` files sit outside it — one carries a
+  `sorry`, so a recursive read reads 427 files and 566 occurrences), while **zero** of the 191,168 files under
+  `lean/OAI/**/*.lean` carry a `sorry` tactic — 5 mention the word inside comments. A comparator file states the target the release set itself; the proved version, where it
   exists, lives under `lean/OAI/`. To ask what a formalization assumes, resolve the declaration
   `main_results` names in `lean/formalization.yaml` and read that file — a fully-qualified name like
   `OAI.CHObstruction.main` is a yaml fact and does not occur verbatim in the Lean source.
@@ -234,7 +238,7 @@ lives in this file and nowhere else.
   **21 at T3 and 9 at T2**. The shape fires on **45** families corpus-wide, **15** of them at T0 —
   the bead prose's "21 T0 counterexample-shaped families" is a reading-pass count, not this rule's,
   and both numbers are recorded in the page. `counterex_broad` is a **'0'/'1' ledger column** (75 ones:
-  20 T0, 37 T3, 18 T2); a truthiness test over `csv.DictReader` rows counts all 372, so compare with
+  20 T0, 37 T3, 18 T2); a truthiness test over `csv.DictReader` rows counts all 376, so compare with
   `== "1"`.
 - Pair a claim with a declaration through the **scope note**, never through the yaml:
   `formalization.yaml` carries no family key, so family→config comes only from the
@@ -250,8 +254,8 @@ lives in this file and nowhere else.
 - A declaration read must match the **qualified** name as well as the tail, and a carrier read must
   allow `noncomputable`: `lean/OAI/Probability/ThorpRouting/Main.lean:13` writes
   `theorem ThorpNine.main :` and `lean/OAI/Computability/MeanPayoff/Model.lean:113` writes
-  `noncomputable def MainClaim : Prop := by`. A bare-tail rule reads 188 of the 189 declarations and a
-  `private|protected`-only carrier rule misses 1 of the 61 carriers. Both rules were widened in
+  `noncomputable def MainClaim : Prop := by`. A bare-tail rule reads 198 of the 199 declarations and a
+  `private|protected`-only carrier rule misses 1 of the 63 carriers. Both rules were widened in
   `extract_counterexample_crosscheck.py`; measured over the 30-family counterexample population,
   neither widening adds a row, so `notes/gen/reports/counterexample-crosscheck.md`'s counts are unchanged by them.
 - `sorry` in a comparator stub has two rules: **68** over the 56 distinct config files behind the
@@ -262,110 +266,115 @@ lives in this file and nowhere else.
   checker counts distinct files.
 - A `preprints/<slug>/verification/` bundle is a finite-arithmetic **certificate**, not a proof, and the
   ledger's `verification` column is a count, not a pointer. Measure the entry point with
-  `python3 notes/scripts/extract_verification_dirs.py`: over the 30 bundles, **12** ship a top-level
+  `python3 notes/scripts/extract_verification_dirs.py`: over the 31 bundles, **12** ship a top-level
   `verification/README.md`, **6** a subdirectory one, **5** a top-level script whose name begins
-  `verify`/`reproduce`/`run`/`check`, **1** a `README.txt`, and **6 have none** — for 4 of those the run
+  `verify`/`reproduce`/`run`/`check`, **1** a `README.txt`, and **7 have none** — for 5 of those the run
   command lives in the manuscript README, and for the **2** bundles no README section names at all (both
   family 269) there is no command anywhere: each ships one `verification/rows.txt`, byte-identical
   between them and typeset into the manuscript by `\lstinputlisting`, so the ledger column is the only
-  machine-readable pointer. A README section names 28 of the 30 (27 `## Verification`, 1
+  machine-readable pointer. A README section names 29 of the 31 (28 `## Verification`, 1
   `## Run the verification code`). Quote the class counts with the extractor's rule, never as coverage.
 - Attribute reasoning traces from the table in `README.md`, never by guessing from filenames.
 - Bucket the T0 families with `python3 notes/scripts/triage_t0.py` — it reads `notes/gen/tables/catalog.tsv`,
-  writes nothing, and reconciles 130 families over 244 manuscripts. Findings live in
+  writes nothing, and reconciles 127 families over 237 manuscripts. Findings live in
   `notes/gen/reports/t0-triage.md`.
 - Measure the chains and the 27 with `python3 notes/scripts/extract_t0_chains.py` — report-only, writes
   nothing. Reproducing the bead's 28 needs **three** conditions at once: `tier == T0`, `paps == 2`, and
   the family id appearing between `## Second pass: the remaining 93 families` and `## What the triage
-  shows` in `notes/gen/reports/t0-triage.md`. Repo-wide there are **96** families with exactly 2 manuscripts
-  (`T0:35`, `T2:20`, `T3:41`) and **35** of them are T0, 8 read in the first pass — so 27 is a
+  shows` in `notes/gen/reports/t0-triage.md`. Repo-wide there are **98** families with exactly 2 manuscripts
+  (`T0:35`, `T2:20`, `T3:43`) and **35** of them are T0, 8 read in the first pass — so 27 is a
   reading-pass subset, never a census, and "no coverage signal" holds for **26** of them (268 carries
   `verification = 2`). The bead's 28 counted family 066, which the post-merge ledger puts at T3.
   The release records a cross-family link only as a `result (NNN)` clause in the
-  overview abstract, which is what the ledger's `companions` column parses: **2** edges over 372
+  overview abstract, which is what the ledger's `companions` column parses: **2** edges over 376
   families. `companion_word` (`\bcompanion` in the same abstract) fires on **9** families and **0** of
   them carry a `companions` edge — the word is not a link. Findings live in `notes/gen/reports/t0-chains.md`.
 - Quote `notes/data/conjecture-standing.tsv` as a prior, never as a literature fact. Its
   `standing_prior_2025` column is the assistant's training-data memory at an early-2025 cutoff,
   self-rated by `prior_confidence`; the repo supplies only `release_claim` and `abstract_line`.
-  No row may assert consequence. Intra-corpus citation edges exist and are measured — 393
-  release-labelled `.bib` entries resolve to 391 manuscript→manuscript edges over 156 of 372
-  families, 104 crossing a family boundary (`notes/gen/tables/links.tsv`) — but the edges are **untyped**: the
+  No row may assert consequence. Intra-corpus citation edges exist and are measured — 431
+  release-labelled `.bib` entries resolve to 429 manuscript→manuscript edges over 160 of 376
+  families, 122 crossing a family boundary (`notes/gen/tables/links.tsv`) — but the edges are **untyped**: the
   release records no builds-on / contrasts-with relation, so an edge is a citation choice, not
   consequence. The "only 14 of 372 family titles appear in the corpus's `.bib` files" figure this tip
-  used to carry **is** reproduced — by a 6-token lowercased title prefix over the 417 `.bib` files at
-  glob depth ≤3, counting own-family bibliographies — but its conclusion ("these manuscripts do not
-  cite each other") does not follow; see `notes/gen/reports/links.md`.
+  used to carry is **reproduced by the rule, not by the number** — the same 6-token lowercased title
+  prefix over the 425 `.bib` files at glob depth ≤3, counting own-family bibliographies, now reads 13 —
+  but its conclusion ("these manuscripts do not cite each other") does not follow; see
+  `notes/gen/reports/links.md`.
 - Extract the upstream library graph with `python3 notes/scripts/extract_formalization_deps.py`. It
-  reads all 122,458 `lean/OAI/**/*.lean` files, so it takes minutes, not seconds, and it refuses to
+  reads all 191,168 `lean/OAI/**/*.lean` files, so it takes minutes, not seconds, and it refuses to
   write the TSV when a join breaks. Import counts are over `lean/OAI/**/*.lean` — the whole tree
-  yields OAI 277,607 / Mathlib 56,416, and the table's `mathlib` row records the same **56,416**
-  (12 external roots sum to 56,702 `direct_imports`); the table carries **no** OAI row because OAI is
+  yields OAI 436,856 / Mathlib 74,603, and the table's `mathlib` row records the same **74,603**
+  (21 external roots sum to 74,935 `direct_imports`); the table carries **no** OAI row because OAI is
   the local package, so quote the OAI figure as a whole-tree probe, never as a table value.
   `lean/lake-manifest.json` is read for the report only, never for a column.
-- Read `lean/lakefile.lean` (335 lines) with two delimiters in mind. Package labels are wrapped in
+- Read `lean/lakefile.lean` (380 lines) with two delimiters in mind. Package labels are wrapped in
   guillemets — `«doc-gen4»`, `«iut»`, `«schoenflies-lean»` — while the deps table keys them plain, so
   any join between the two must strip them first. The two patch-phase arrays list names with **one**
   leading backtick and no closing delimiter, so `` `([^`]+)` `` finds **0** of the 11 pre-resolution
-  and 12 `post_update` names; parse with `` re.findall(r"`([^\s`,\]]+)", array_text) ``. Patch
-  filenames are built by code (`lean/lakefile.lean:193`), not hand-named, so the `-lean4341` suffix is
+  and 16 `post_update` names; parse with `` re.findall(r"`([^\s`,\]]+)", array_text) ``. Patch
+  filenames are built by code (`lean/lakefile.lean:237`), not hand-named, so the `-lean4341` suffix is
   a fact about the toolchain, not a convention.
 - Extract the typed-edge inventory with `python3 notes/scripts/extract_links.py` — 20 seconds, writes
   `notes/gen/tables/links.tsv`, prints the report every count in it comes from. Quote an edge with its rule:
-  426 is scope-note link **occurrences** and 416 is **distinct configs** (the 10-gap is one config
-  linked twice inside each of 7 docs; the ledger `chal` column is the deduped 416), and the ledger
-  `mainres` column sums to 189 unique configs while the yaml carries 200 entries. Manuscript
+  464 is scope-note link **occurrences** and 430 is **distinct configs** (the 34-gap is duplicate
+  links inside 13 docs; the ledger `chal` column is the deduped 430), and the ledger `mainres` column
+  sums to 203 while the yaml carries 226 entries over 200 unique configs — the ledger's flat-path
+  config reader counts one fewer entry and config (225 over 199) because
+  `HodgeConjectureCMAbelianVarieties/main.json`, family 032's challenge, is nested rather than flat;
+  the same gap reads 426 challenge configs against the 427 on disk and leaves family 032 at T1 where
+  the scope-note→main_results rule would make it T3. Manuscript
   ownership is the path component after `preprints`, never `parts[-2]` — keying by `parts[-2]` files
   manuscripts under `build/` and `sections/` and silently makes every cross-family exclusion match
-  nothing. The report also reproduces the legacy title proxy (14 over 417 `.bib` files at depth ≤3) so
+  nothing. The report also reproduces the legacy title proxy (13 over 425 `.bib` files at depth ≤3) so
   the figure the older docs quote is checkable against a command, not just against prose.
 - Extract the per-manuscript table with `python3 notes/scripts/extract_subfindings.py` — writes
-  `notes/gen/tables/subfindings.tsv` (719 manuscript rows + 426 comparator rows) and prints the reconciliation.
+  `notes/gen/tables/subfindings.tsv` (736 manuscript rows + 465 comparator rows) and prints the reconciliation.
   Read the 4th `\resultentry` field with `build_catalog.read_args`, never with a regex group split:
   the field is a run of `\href{…}{…}` and a group split mis-slices as soon as a display title carries
-  a brace. Quote 426 as comparator-table **rows** and 416 as **distinct configs** — the 10-gap is the
-  same 7 docs `links.tsv` records (071, 100, 115, 134, 274, 275, 293), so a per-family `set()` over a
-  table reports 416 rows and is wrong. A display title is link text, not a sub-result, and it is not
-  the manuscript's own title — the `preprints/` directory name is. Pairing has been read for 167
-  families (514 manuscripts) in `notes/gen/reports/subfinding-pairs.md`: 203 sub-finding clause pairs and
-  165 headline clause pairs accepted, 18 clauses recorded unmatched, 368 of 514 titles claimed by a
-  clause and 146 by none. Quote the display text verbatim — the release is inconsistent about capitalization
+  a brace. Quote 465 as comparator-table **rows** and 426 as **distinct configs** — the 39-gap is the
+  same 13 docs `links.tsv` records (071, 079, 100, 107, 109, 115, 130, 134, 274, 275, 293, 379, 380),
+  so a per-family `set()` over a table reports 426 rows and is wrong. A display title is link text, not
+  a sub-result, and it is not
+  the manuscript's own title — the `preprints/` directory name is. Pairing has been read for 171
+  families (531 manuscripts) in `notes/gen/reports/subfinding-pairs.md`: 215 sub-finding clause pairs and
+  167 headline clause pairs accepted, 24 clauses recorded unmatched, 382 of 531 titles claimed by a
+  clause and 149 by none. Quote the display text verbatim — the release is inconsistent about capitalization
   (`Correspondence coloring graphs…` vs `Equivariant Jiang--Su Stability…`) and about dashes
   (`Lieb--Thirring` vs `Lieb–Thirring`), so a normalized title is not verbatim.
 - Extract the pairing population with `python3 notes/scripts/extract_subfinding_pairs.py` — report-only,
   writes nothing. Its population rule is (probe phrases `also prove`, `independ`, `also establish`,
   `as a consequence`) AND ≥2 manuscripts, union the ten named densest targets, union band 1 (exactly 2
   manuscripts and no probe word), union band 2 (3-4 manuscripts and no probe word), union band 3 (5 or
-  more manuscripts and no probe word): 167 families, 514 manuscripts. Band 1 is `math-el4.9`'s addition —
-  73 families over 146 manuscripts — and band 2 is `math-el4.10`'s — 37 families over 119 manuscripts;
-  band 3 is `math-el4.11`'s — the rule reads 17 families over 128 manuscripts, 10 of them already the
-  named densest targets, so the pass added 8 families over 46 manuscripts. The three bands cover every
-  multi-manuscript family, so the population is the whole multi set.
+  more manuscripts and no probe word): 171 families, 531 manuscripts. Band 1 is `math-el4.9`'s addition —
+  75 families over 150 manuscripts — and band 2 is `math-el4.10`'s — 37 families over 119 manuscripts;
+  band 3 is `math-el4.11`'s — the rule reads 19 families over 141 manuscripts, 9 of them already the
+  named densest targets (034 carries a probe word), so the band adds 10 families over 59 manuscripts.
+  The three bands cover every multi-manuscript family, so the population is the whole multi set.
   **The bead's "51 of them also use multi-claim language" does not reproduce.** The four
-  per-phrase counts (25 / 35 / 5 / 1) reproduce exactly over all 372 abstracts only when the second is
-  read as the stem `independ` (`independent` gives 34), and their union over the 167 multi-manuscript
+  per-phrase counts (25 / 35 / 5 / 1) reproduce exactly over all 376 abstracts only when the second is
+  read as the stem `independ` (`independent` gives 34), and their union over the 171 multi-manuscript
   families is 40, not 51 — nine of the bead's ten named densest targets sit outside its own 40. Rules
   tried and rejected: `also` (56), `both ` (48), `companion` (10), `together` (8), ≥2 prove-verbs (33),
   ≥2 sentences with a prove-verb (32), ≥3 sentences (73). Same shape as the counterexample 74 / 30 case;
   see `notes/gen/reports/counterexample-tag.md` and the population section of `notes/gen/reports/subfinding-pairs.md`.
 - Seed the quote-spec table with `python3 notes/scripts/seed_quotes.py` — a writer that lands
-  `notes/gen/tables/quotes.tsv` (2,848 rows, 8 columns) through the promote registry and resolves every spec
-  against the file its `path` names, requiring the stored span to be the page's quote in its own
-  class. A spec is `(page, fam, seq, which, path, start, end, span)`: it names the source file, the
-  line window the quote sits on, and **the resolved source text itself** — the `span` the renderer feeds
-  the normalizer. `head`/`tail` are seeder-internal: the locator widens the head until it is unique in
-  the window and bounds the span with the tail, then discards both; `mode` is not stored (a generated
-  page has no independent quote to classify — the class is derived from the stored span, raw when it is
-  the page quote byte-for-byte, folded when equal only after `catlib.text.strip_markup`). **Page breaks
+  `notes/gen/tables/quotes.tsv` (4,067 rows, 9 columns) through the promote registry and resolves every spec
+  against the file its `path` names, requiring the resolved span to be the page's quote in its own
+  class. A spec is `(page, fam, seq, which, path, start, end, head, tail)`: it names the source file, the
+  line window the quote sits on, and **the head/tail fragments that locate the span inside the window**.
+  The pair-line renderer re-resolves the locator against the source at render time; the summaries
+  renderer reads the data file's quotes block, not this table. `mode` (raw/folded/none) is not stored (a
+  generated page has no independent quote to classify — the class is derived from the resolved span, raw
+  when it is the page quote byte-for-byte, folded when equal only after `catlib.text.strip_markup`). **Page breaks
   inside a quote are the common case, not the edge:** a spec names a window and the locator joins it as a
   LaTeX paragraph — a line break is one space, and a line's own trailing space is not a second. **Locate on
   raw bytes, never on the folded line:** `catlib.text.strip_markup` is lossy on math, `overview.tex:505`
   folds to `for $04$, establishing` and the clause is gone. The shortest-span rule is load-bearing:
   first-head-then-first-tail fails 6 of 754 (families 018, 114, 150, 247, 262, 336), shortest-span fails 0.
   **The page's quotes are normalized, not verbatim** — some summaries spans are fold-equal, not
-  raw-equal, so the stored `span` carries the source markup the page drops; the 36 unlocated rows
-  (LaTeX accent escapes and math the locator's `MARK` set does not tolerate) are seeded to `start` 0 with
-  an empty `span` as measured negatives, not deleted. **The TSVs are csv-written and csv-read:**
+  raw-equal, so the resolved `span` carries the source markup the page drops; the 2,694 summaries rows are
+  seeded to `start` 0 with empty `head`/`tail` as measured negatives, not deleted. **The TSVs are csv-written and csv-read:**
   `csv_text` quotes a cell containing a quote character per RFC 4180, so `csv.DictReader` reads the field
   back verbatim, and `verify_tsv_quoting.py` flags a `"` that is not at a field start — the rule GitHub's
   TSV viewer applies, and the one Python's lenient reader never reports. `--check-only` measures and
@@ -373,37 +382,37 @@ lives in this file and nowhere else.
   `notes/scripts/tests/test_quotes.py` (**16** tests).
 - Compare the two abstracts a family ships with `python3 notes/scripts/compare_abstracts.py` — report
   only, `--tsv` writes `notes/gen/tables/abstracts.tsv`. **The `overview.tex` abstract is a rewritten paraphrase,
-  not the manuscript abstract: 0 of 719 manuscript comparisons and 0 of 372 family best matches read
+  not the manuscript abstract: 0 of 736 manuscript comparisons and 0 of 376 family best matches read
   identical or abridged.** The claim-shape tags are keyed to that paraphrase, so a tag is a claim about
-  the summary, not about the manuscript. Median family best match is 0.236; 283 of 372 families
+  the summary, not about the manuscript. Median family best match is 0.235; 288 of 376 families
   disagree with the overview on at least one shape. The overview under-flags every shape except
-  `resolution`, which it over-flags (144 of 372 families vs 153 of 719 manuscripts). For a
+  `resolution`, which it over-flags (143 of 376 families vs 153 of 736 manuscripts). For a
   multi-manuscript family a low per-manuscript ratio is expected — the overview is a synthesis of
   several manuscripts (368 merges $p\le2$ with $p>2$; 240 merges a ZFC theorem with a CH obstruction),
   so quote the unit with the number. See `notes/gen/reports/abstracts.md`.
 - Extract the named-result inventory the manuscript **statements** carry with
   `python3 notes/scripts/extract_named_results.py` — report-only, writes nothing; run it twice and diff,
-  the 186-line report is byte-identical. Headline statements are `theorem`/`maintheorem`/`thm` begins:
-  2,410 begins, **1,609 titled per line** (a whole-text scan reads 1,619 because 10 titles span a
-  newline). **Zero of the 17 target-named headline titles pair a target noun with a resolve verb** — the
+  the 187-line report is byte-identical. Headline statements are `theorem`/`maintheorem`/`thm` begins:
+  2,523 begins, **1,705 titled per line** (a whole-text scan reads 1,715 because 10 titles span a
+  newline). **Zero of the 18 target-named headline titles pair a target noun with a resolve verb** — the
   release names conjectures in manuscript names, abstracts and prose, and in the overview **title**, not
   in statement captions, so `resolves_named` is evidence-backed by the record rather than by theorem
   text. Match `catlib.ledger.TARGET_NOUN` **case-insensitively** on directory names, theorem titles and
   overview titles: the ledger rule sees lowercase abstracts, and a case-sensitive match on those
   capitalized surfaces undercounts. The applied scope is a **union** — title ∪ abstract, both lowered
-  together, 233 → 248 with removals 0; the 15 additions are 022 039 044 096 097 151 156 192 209 263
+  together, 234 → 249 with removals 0; the 15 additions are 022 039 044 096 097 151 156 192 209 263
   289 293 297 347 367. A strict title+abstract *replacement* — both regexes on the raw concatenation —
-  reads 149 (94 removals, 10 additions) and a case-sensitive raw-title read (target noun in the title,
-  verb in the lowered pair) yields 148 (100 removals, 15 additions); **both pairs are measured against
-  the abstract-only 233**, which is what the extractor's report line subtracts
-  (`extract_named_results.py:312`). `render_reports.py:470` subtracts the **applied 248** instead and
-  renders "149 (99 removals)" — a different rule (target noun case-insensitively in the title, verb in
-  the lowered abstract) that also reads 149 and differs from the raw-concatenation set on **128**
-  families. Quote a removal count with its baseline and its rule.
+  reads 150 (94 removals, 10 additions) and a case-sensitive raw-title read (target noun in the title,
+  verb in the lowered pair) yields 147 (102 removals, 15 additions); **both pairs are measured against
+  the abstract-only 234**, which is what the extractor's report line subtracts
+  (`extract_named_results.py:383`). `render_reports.py:543` subtracts the **applied 249** instead and
+  renders "148 (101 removals)" — a different rule (target noun case-insensitively in the title, verb in
+  the lowered abstract) that reads 148 and differs from the raw-concatenation set on **128**
+  families (the symmetric difference: 63 one way, 65 the other). Quote a removal count with its baseline and its rule.
   Findings: `notes/gen/reports/named-results.md`.
 - `notes/gen/tables/sources.tsv`'s `abstract` column is a per-directory **flag**, not an occurrence count: the
-  corpus ships 722 `abstract` environments over 719 manuscript directories (057, 039 and 056 each ship
-  two), and every one of the 719 directories has at least one.
+  corpus ships 739 `abstract` environments over 736 manuscript directories (057, 039 and 056 each ship
+  two), and every one of the 736 directories has at least one.
 - A proof **count** is a document-length proxy, not a density. Tested 2026-10-08 with the decision bar
   written into the script header before the data was read (AUC ≥ 0.65 **and** p < 0.01, plus a tex-KB
   size control at the matching scale): the three raw measures clear **both** T0 > T2 and T0 > T3 —
@@ -419,8 +428,8 @@ lives in this file and nowhere else.
   manifest is `notes/scripts/README.md`, and it is the only place that answers "whose bytes are
   this". It is also the script inventory: every script under `notes/scripts/` is listed once as
   writer, report-only or checker, with what it writes and the gate command the gate list runs for it
-  — **15** writers, **31** report-only, **22** checkers, plus the page's own checker as the 23rd
-  checker and 69th script — and the fourth class, scratch, is recorded by rule: **scratch lives under
+  — **21** writers, **31** report-only, **24** checkers, plus the page's own checker as the 25th
+  checker and 77th script — and the fourth class, scratch, is recorded by rule: **scratch lives under
   `.qwen/tmp/`, a permanent script lives under `notes/scripts/`**, so a probe that a later pass
   re-runs is promoted and gets a table row before it gets a gate command. `math-o3a.3.4` is that rule
   realized: the audit-hook probe moved from `.qwen/tmp/a11_open_probe2.py` to
@@ -437,17 +446,22 @@ lives in this file and nowhere else.
   `measure_open_probe.py`, `measure_names.py`, `seed_quotes.py`, `extract_named_results.py`,
   `measure_templates.py`, `measure_checker_reads.py`, `measure_gate_rows.py`, `measure_check_calls.py`
   and `fix_blank_cites.py`) and **55**
-  write nothing, and `build_index.py` alone renders **1,049** files. **Three** of the writers are
-  record producers: `measure_names.py` lands `names.json`, `extract_named_results.py` lands
-  `named_results.json`, `measure_templates.py` lands `templates.json`, all under
-  `.qwen/cache/records/<key>/`, which the `.qwen/*` rule keeps untracked, so they are the writers with
-  no tracked artifact and the writer targets the promote-and-verify byte comparison cannot read. Each
+  write nothing, and `build_index.py` alone renders **1,060** files. **Five** of the writers are
+  record producers or land an untracked database — `measure_names.py` lands `names.json`,
+  `extract_named_results.py` lands `named_results.json`, `measure_templates.py` lands
+  `templates.json`, `measure_check_calls.py` lands `check_calls.json`, `build_index_db.py` lands
+  `fts.json` and `index.db`, all under `.qwen/cache/records/<key>/`, which the `.qwen/*` rule keeps
+  untracked, so they are the writers with no tracked artifact and the writer targets the
+  promote-and-verify byte comparison cannot read. Each
   is a consumer's key, not the consumer's own, so a consumer that changes how it reads a record does
   not invalidate records it reads unchanged. A record carries derived counts, never raw `.tex` text,
-  which is why `measure_names.py`'s prose scan still walks files. Of the **9**
-  `notes/gen/tables/*.tsv`, **7** are generator output and **2** are hand-authored — `notes/data/topics.tsv` (the
-  curated vocabulary `build_index.py` reads) and `notes/data/conjecture-standing.tsv` (the training-data
-  prior) — and regenerating either destroys the file. `notes/gen/index/` is generated wholesale: edit
+  which is why `measure_names.py`'s prose scan still walks files. Of the **24**
+  `notes/gen/tables/*.tsv`, all **24** are generator output — 8 written by the ledger scripts
+  and 16 rendered by `build_index.py` — and the hand-authored tables are the three under
+  `notes/data/`: `notes/data/topics.tsv` (the curated vocabulary `build_index.py` reads),
+  `notes/data/conjecture-standing.tsv` (the training-data prior) and `notes/data/themes.tsv`
+  (the 10-theme cross-family reading layer no script reads) — regenerating the first two
+  destroys the file. `notes/gen/index/` is generated wholesale: edit
   `build_index.py` and re-render, never format or hand-edit a page. The only basename shared between
   `notes/` and `notes/gen/index/` is `README.md` — the ledger readme and the index entry point. The
   rendered topic table is `notes/gen/tables/topics-rendered.tsv`, renamed from `topics.tsv` because the
@@ -506,23 +520,24 @@ lives in this file and nowhere else.
   under `.qwen/tmp/reports/`.
 - Run the generator once: `verify_cache_promotion.py` asserts that the bytes cached under its key
   equal the bytes on `notes/gen/tables/catalog.tsv`, so the twice-run byte diff is gone.
-- Check the report's reconciliation lines after every change: 372 families, 719 manuscripts,
-  **173** formalized manuscript paths (`formalized (yaml)` — the count of paths in
-  `formalization.yaml`'s `sources:`), 242 scope notes, 416 challenges, 200 `main_results` entries over
-  189 configs, and both `overview.tex` ↔ `CONTENTS.md` cross-checks reading 0. The 173 is one more
-  than the 172 listed manuscripts: `formalization.yaml` names the superseded
-  `Taming-implies-compatibility-on-four-manifolds-September-23-2026`, which family 342's overview entry
-  does not list.
-- Confirm the discipline table sums to 372 / 242 / 719 / 172 — the last is `paps_form`, the
+- Check the report's reconciliation lines after every change: 376 families, 736 manuscripts,
+  **187** formalized manuscript paths (`formalized (yaml)` — the count of paths in
+  `formalization.yaml`'s `sources:`), 249 scope notes, 426 challenges, 225 `main_results` entries over
+  199 configs, and both `overview.tex` ↔ `CONTENTS.md` cross-checks reading 0. The 187 is two more
+  than the 185 listed manuscripts `paps_form` counts: `formalization.yaml` names two manuscripts the
+  overview does not enumerate — the superseded
+  `Taming-implies-compatibility-on-four-manifolds-September-23-2026` (family 342 lists its October-6
+  re-issue) and `VP-and-VNP-are-different-November-23-2026`, subsumed by the November-24 preprints.
+- Confirm the discipline table sums to 376 / 249 / 736 / 185 — the last is `paps_form`, the
   per-manuscript formalized flag, which counts only listed manuscripts.
 - Quote a count only from a fresh generator report, never from a previous run's output.
 - Confirm a new tag discriminates before quoting it: the `conditional` tag flagged 9 families and
   5 were not assumptions. `notes/gen/reports/conditional.md` is the model for a reading pass.
 - Parenthesized manuscript paths need `preprints/(?:[^\s(){}\\]|\([0-9]+\))*\.pdf`; excluding
-  `{}` and `\` is what keeps the read honest — the strict rule gives **719** matches, **719**
+  `{}` and `\` is what keeps the read honest — the strict rule gives **736** matches, **736**
   distinct, **0** of them absent from disk, exactly the manuscript list, while a looser class
   (excluding only `\s` and parentheses) glues adjacent `\href` targets into one string: it reads
-  717 distinct, **1** of which is not a file, and loses 2 real paths. A phantom is a glued match,
+  735 distinct, **1** of which is not a file, and loses 2 real paths. A phantom is a glued match,
   not an extra manuscript.
 - Check every `notes/gen/summaries/` page with `python3 notes/scripts/verify_summaries.py`
   before reporting it green — it resolves every `[Sn:line]` marker against the shipped file, checks
@@ -556,11 +571,11 @@ lives in this file and nowhere else.
   a `[^{}]*` group silently drops the math-heavy families, which are the ones being quoted.
   `python3 notes/scripts/compare_abstracts.py --tsv` writes `notes/gen/tables/abstracts.tsv`; run it once and
   `verify_cache_promotion.py` asserts that the bytes cached under its key equal the bytes on the TSV —
-  372 rows — and `--mutant` must catch all 7 injected corruptions.
+  376 rows — and `--mutant` must catch all 7 injected corruptions.
 - Check `notes/gen/reports/named-results.md` with `python3 notes/scripts/verify_named_results.py` before
   quoting any of its counts — it resolves every `path:line` anchor and every bare `:NNN` overview anchor
   against `famline`, re-derives all 65 count phrases from `extract_named_results.population()`, checks
-  the 17-row target table against that population and the ledger, and matches every `*"…"*` quotation
+  the 18-row target table against that population and the ledger, and matches every `*"…"*` quotation
   against the file its pinned anchor names. The thirteen injected mutations live in
   `notes/scripts/tests/test_named_results.py`, run by the `run_tests.py` gate row: the
   `resolves_named` share, the titled-per-line count, a family dropped from a family list, an inline
@@ -577,23 +592,26 @@ lives in this file and nowhere else.
   finds — and each population is required non-zero, so 0 problems means every shape resolved. The `.tex`
   file count is pinned as a **walk equality**: the test walks `preprints/` at glob depths 1-4 itself,
   measuring depth relative to `preprints/` so the root prefix does not shift every file past the bound.
-  The rest stay literal: 65 count phrases, 0 sync problems; 2,410
-  headline begins, 1,609 titled per line (1,619 whole-text), 373 target-named titles, 76 families with
-  no headline, 248 `resolves_named`, 275 title-union, 15 additions, 6 core, 76 directory-name, 5
-  abstract-only, 207 prose hits, 551 subject keys, 17 targets, 0 generic, and the per-command split
-  2,405 `theorem` / 4 `maintheorem` / 1 `thm`. `test_ledger_joins_fire_on_faults_the_literals_miss`
+  The count-phrase pass is pinned by an equality (the re-derived count equals the population's total)
+  and the sync pass by zero problems; the remaining population figures are pinned as **relations** they
+  must satisfy, not as recorded numbers: the titled and headline-titled counts are non-zero and bounded
+  above by the begins count (the whole-text titled count by the titled count, the no-headline count by
+  the ledger's family count), the per-command environment split sums to the begins count, the
+  additions, core and directory-name sets each sit inside the applied `resolves_named` scope which sits
+  inside the title-union set, and the subject-hit, subject-key and target populations are non-zero with
+  the generic count at zero. `test_ledger_joins_fire_on_faults_the_literals_miss`
   proves a `paps` decrement and a dropped family row break the joins while every page pass stays
   silent, and `test_resolution_floors_fire_on_a_page_that_carries_nothing` strips every shape each pass
   reads and shows the equality holds at 0 while the floor fails. `main()` reads no
   argv, so `--mutant` is inert, and `population()` is under `functools.cache`, so the fifteen
-  `check()` calls the row makes pay the 7,240-file walk once. It writes nothing; run it twice
+  `check()` calls the row makes pay the 7,991-file walk once. It writes nothing; run it twice
   and diff — the report is identical. Quote a quotation's anchor as the checker pins it: a manuscript
   sentence wraps across 1–4 source lines, so the anchor is the **prose-coordinate** line the extractor
   reports, not the line the sentence ends on.
 - Run `python3 notes/scripts/measure_proof_density.py` before quoting a proof-density figure —
   it re-derives every AUC and p from `notes/gen/tables/sources.tsv` joined to `notes/gen/tables/catalog.tsv` by family
-  number, gates on the population (719 rows, 719 distinct dirs, 372 families on both sides, per-family
-  source rows == ledger `paps`, 20,341 proofs, 21,288 statements, tier counts 136/106/0/130, positive
+  number, gates on the population (736 rows, 736 distinct dirs, 376 families on both sides, per-family
+  source rows == ledger `paps`, 20,801 proofs, 21,775 statements, tier counts 142/106/1/127, positive
   `tex_bytes`, every source dir present under `preprints/`), and self-tests the statistic against 5
   hand-computed AUCs. Its extracted self-tests are in
   `notes/scripts/tests/test_proof_density.py`: that file injects the eight row faults (a sources row
@@ -667,23 +685,23 @@ lives in this file and nowhere else.
   comparator surfaces count the same configs, and the `main_results` entry count exceeds the unique
   config count. The census counts are pinned as **walk equalities**: the test walks `preprints/`,
   `lean/OAI/`, `notes/gen/index/`, `notes/gen/tables/` and `reasoning_traces/` itself, and the population's count
-  must equal the walk — 749 preprint dirs, 122,458 `.lean` files, 1,033 index pages, 16 index tables,
+  must equal the walk — 767 preprint dirs, 191,168 `.lean` files, 1,044 index pages, 16 index tables,
   11 trace files folding to 10 distinct stems. The rest stay literal: 9 anchors, 3 block lines, 83 count
   and byte phrases, 0 sync
-  problems, 2,560 nodes over 3,415
-  resolved edges (17,217 raw), 391 citation edges over 104 cross-family, 242 scope notes, 559 module dirs,
+  problems, 2,825 nodes over 3,582
+  resolved edges (17,803 raw), 429 citation edges over 122 cross-family, 249 scope notes, 765 module dirs,
   17
-  disciplines against 23 Lean dirs, 30 verification bundles, 521 `.bib` files with 13,802 entries and
-  393 hrefs, over 1,033 index pages; the two byte sums (ledger set and all-TSV) and the index tree
-  total are re-derived by a disk walk in the test, not pinned here; 66,115 disk links with 0 broken
-  and 17,700 resolving to a directory, and the substring counts 18 / 373 against the brace-qualified
-  17 / 372. `test_ledger_joins_fire_on_faults_the_literals_miss` proves a
+  disciplines against 33 Lean dirs, 31 verification bundles, 529 `.bib` files with 14,221 entries and
+  431 hrefs, over 1,044 index pages; the two byte sums (ledger set and all-TSV) and the index tree
+  total are re-derived by a disk walk in the test, not pinned here; 68,671 disk links with 0 broken
+  and 18,300 resolving to a directory, and the substring counts 18 / 377 against the brace-qualified
+  17 / 376. `test_ledger_joins_fire_on_faults_the_literals_miss` proves a
   `paps_form` and a `paps` decrement break the joins while every page pass stays silent. `main()` reads no argv, so `--mutant` is inert, and
   `population()` is under `functools.cache` (`:66`), so the fifteen `check()` calls the row makes pay
   the index-tree walk once. It writes nothing.
 - Run `python3 notes/scripts/build_sources.py` once: `verify_cache_promotion.py` asserts that the bytes
-  cached under its key equal the bytes on `notes/gen/tables/sources.tsv`. Its report reconciles **719 rows over 719 listed manuscript
-  dirs** (`preprints/` itself carries **749** dirs — 30 unlisted, 27 superseded releases plus 3
+  cached under its key equal the bytes on `notes/gen/tables/sources.tsv`. Its report reconciles **736 rows over 736 listed manuscript
+  dirs** (`preprints/` itself carries **767** dirs — 31 unlisted, 28 superseded releases plus 3
   withdrawal notices), 0 overview manuscript slugs absent from disk, 0 empty or missing PDFs, 0 families
   outside the ledger, 0 per-family row-count differences against the ledger's `paps`, 0
   manuscript-path differences between `overview.tex` and `sources.tsv` in either direction, and 0
@@ -713,8 +731,8 @@ lives in this file and nowhere else.
   from the page by the checker's own regex and required non-zero, so 0 problems means every one
   resolved; `test_resolution_floors_fire_on_a_page_that_carries_nothing` strips the page and shows the
   equality holds at 0 while the floor fails. The rest stay literal: 4 block lines, 31 count
-  phrases, 0 sync problems, 14 columns, the (27, 3) superseded/notices split, 12 `main.tex` without `\documentclass`, 21,203
-  six-name environments against the declared-rule 21,288, the root distribution (715, 3, 1) and the
+  phrases, 0 sync problems, 14 columns, the (28, 3) superseded/notices split, 12 `main.tex` without `\documentclass`, 21,688
+  six-name environments against the declared-rule 21,775, the root distribution (732, 3, 1) and the
   column sums. `test_formalized_join_fires_on_a_ledger_fault` proves a `paps_form` flip moves no page
   byte and no literal pin, so the join is the only witness. `main()` reads no argv, so `--mutant` is
   inert, and `population()` is under `functools.cache` (`:152`), so the fifteen `check()` calls the
@@ -736,11 +754,11 @@ lives in this file and nowhere else.
   because the counts pass never parses those sentences.
   `main()` reads no argv, so `--mutant` is inert in the checker. `load_inputs()` is under
   `functools.cache` (`:54`), so the row pays the `overview.tex`, `subfindings.tsv` and ledger walk once.
-  Its clean test pins the population the passes report: 167 blocks over 514 manuscripts, 203 clause
-  pairs, 165 headline pairs, 18 unmatched clauses, 368 titles claimed, 146 unclaimed, 153 families with
-  an accepted pair, 17 with an unmatched clause, 119 pairing with no probe hit, 62 probe hits over 372,
-  40 over the 167 multi-manuscript families, band 1 at 73 families, band 2 at 37 families, and band 3 at
-  17 families. It
+  Its clean test pins the population the passes report: 171 blocks over 531 manuscripts, 215 clause
+  pairs, 167 headline pairs, 24 unmatched clauses, 382 titles claimed, 149 unclaimed, 156 families with
+  an accepted pair, 20 with an unmatched clause, 122 pairing with no probe hit, 62 probe hits over all
+  376 families, 40 over the 171 multi-manuscript families, band 1 at 75 families, band 2 at 37 families,
+  and band 3 at 19 families. It
   writes nothing.
 - Check `notes/gen/reports/conditional.md` with `python3 notes/scripts/verify_conditional.py` and its extracted
   self-tests with `python3 notes/scripts/run_tests.py notes/scripts/tests/test_conditional.py -q`
@@ -831,11 +849,11 @@ lives in this file and nowhere else.
   `--mutant` is inert in the checker. `population()` is under `functools.cache` (`:118`), so the row
   pays the ledger, `subfindings.tsv`, `notes/gen/reports/t0-triage.md` and `.bib` walk once. It writes nothing.
   Run `python3 notes/scripts/extract_t0_chains.py` twice and diff:
-  the report must be identical — 27 families over 54 manuscripts, 24 with zero coverage signal and
-  **3** with one (147 258 268), 2 chain edges over 372 families, 9 `companion_word` families
+  the report must be identical — 27 families over 54 manuscripts, 26 with zero coverage signal and
+  **1** with one (268), 2 chain edges over 376 families, 9 `companion_word` families
   carrying 0 edges, 15 families citing their sibling (8 mutual, 7 one-way), and 8 reconciliation
   lines reading True.
-- Measure the verification bundles with `python3 notes/scripts/extract_verification_dirs.py` (the 30
+- Measure the verification bundles with `python3 notes/scripts/extract_verification_dirs.py` (the 31
   bundles, which README section names them, and each bundle's entry point) and
   `python3 notes/scripts/extract_verification_348.py` (the family-348 pair); run each twice and diff:
   the report must be identical. Both read the bundles as text and run nothing. Check
@@ -856,21 +874,21 @@ lives in this file and nowhere else.
   reads — the last is visible only in the diff against the writer's render. Each needle is measured
   specific: it fires for its own fault and for no other, and the generic render-diff line fires for
   every fault, so the prose fault is keyed to the page line the render diff names. The clean test pins
-  the population the passes report: 42 anchors, 3 block lines, 2 prose quotes, 27 row quotes, 1
-  says-quote, 16 count phrases, 5 ledger phrases, 9 entry phrases, 30 table rows, 0 sync problems; 4
+  the population the passes report: 43 anchors, 3 block lines, 2 prose quotes, 28 row quotes, 1
+  says-quote, 16 count phrases, 5 ledger phrases, 9 entry phrases, 31 table rows, 0 sync problems; 4
   named `COVERAGE.md` files all present, 9 shared, 7 identical, 2 differing, 8 entries, 0 mismatches,
   53 identities, 21 interval rows, 15 reported, 6 supplementary, 12 triangle rows, 9 determinant
   floors, 24 exact, 41 subintervals, 504 lines, 6 check functions, 9 printed keys, 13 `require` calls,
   151 passed-record occurrences, 11 checks with 8 negative and 7 ending `rejected`; and the entry
-  recomputation at 30 bundles over 22 families, 28 named by a README section, 27 by a `## Verification`
-  heading and 1 by the other, 6 with no entry point, 0 rule-4 firings, 2 declaring READMEs, and the two
+  recomputation at 31 bundles over 22 families, 29 named by a README section, 28 by a `## Verification`
+  heading and 1 by the other, 7 with no entry point, 0 rule-4 firings, 2 declaring READMEs, and the two
   `rows.txt` files at 20 lines and 1,436 bytes, byte-identical. `main()` reads no argv, so `--mutant`
   is inert, and `population()` and `entry_measure()` are under `functools.cache`, so the twenty
   `check()` calls the row makes pay the bundle walk once. It writes nothing.
 - Check `notes/data/conjecture-standing.tsv` with
   `python3 notes/scripts/verify_conjecture_standing.py` and its extracted self-tests with
   `python3 notes/scripts/run_tests.py notes/scripts/tests/test_conjecture_standing.py -q`
-  before quoting any row — the checker proves the 139-row fam set against the ledger, resolves every
+  before quoting any row — the checker proves the 138-row fam set against the ledger, resolves every
   `overview.tex:<n>` anchor to that family's own `\resultentry`, requires `prior_confidence` in
   vocabulary, rejects conjecture names the cited abstract does not use, and rejects consequence
   language. The test file injects the six defects (a shifted anchor, a blanked `prior_confidence`, a
@@ -880,9 +898,9 @@ lives in this file and nowhere else.
   passing as detected. The checker measures, the test file injects; the checker no longer carries its
   own `--mutant` branch.
 - Run `python3 notes/scripts/extract_formalization_deps.py` once: `verify_cache_promotion.py` asserts
-  that the bytes cached under its key equal the bytes on the TSV. Its report reconciles 31 rows = 30 declared + 1 undeclared, 30 lakefile requires
-  pinned to 40-char commits, 30 yaml entries, 23 patches over 160,187 lines, 42 manifest packages
-  = 30 declared + 12 transitive, 19 declared with zero direct imports, and 5 yaml ordering violations.
+  that the bytes cached under its key equal the bytes on the TSV. Its report reconciles 53 rows = 35 declared + 18 undeclared, 35 lakefile requires
+  pinned to 40-char commits, 42 yaml entries, 27 patches over 161,077 lines, 59 manifest packages
+  = 35 declared + 24 transitive, 24 declared with zero direct imports, and 6 yaml ordering violations.
 - Check `notes/gen/reports/dependency-drift.md` with `python3 notes/scripts/verify_dependency_drift.py` and its
   extracted self-tests with
   `python3 notes/scripts/run_tests.py notes/scripts/tests/test_dependency_drift.py -q`
@@ -912,8 +930,8 @@ lives in this file and nowhere else.
 - Check `notes/gen/reports/citations.md` with `python3 notes/scripts/verify_citations.py` and its extracted
   self-tests with `python3 notes/scripts/run_tests.py notes/scripts/tests/test_citations.py -q`
   before quoting any of its counts — the checker re-derives the shared-bibliography population from
-  `preprints/**/*.bib` through `catlib.bib` (the fresh run measures 521 `.bib` files, 513 owner
-  manuscripts, 13,802 entries, 8,775 distinct works, 2,251 shared works, 3,668 pairs with ≥1 shared
+  `preprints/**/*.bib` through `catlib.bib` (the fresh run measures 529 `.bib` files, 521 owner
+  manuscripts, 14,221 entries, 8,999 distinct works, 2,340 shared works, 3,844 pairs with ≥1 shared
   work), requires each work-table row's manuscript count to equal the measured owning set and its
   quoted title to be the most frequent verbatim form for its normalized title at the anchor line,
   matches every fenced block against its nearest preceding anchor, re-measures the population,
@@ -992,39 +1010,41 @@ lives in this file and nowhere else.
   abstract, section skeleton, and titled statement environments with `file:line` anchors, and is
   the reading entry point for a manuscript. All three write nothing.
 - Run `python3 notes/scripts/extract_links.py` once: `verify_cache_promotion.py` asserts that the bytes
-  cached under its key equal the bytes on the TSV. Its report reconciles 22 rows, 426 link occurrences over 416 distinct configs,
-  200 `main_results` entries over 189 unique configs in 136 families, 393 release-labelled bib
-  entries over 391 resolved edges reaching 156 families, the legacy title proxy at 14 over 417
-  `.bib` files (17 any / 12 cross over all 500), 0 MSC hits, 0 bib `keywords` fields, and 12
+  cached under its key equal the bytes on the TSV. Its report reconciles 22 rows, 464 link occurrences over 430 distinct configs,
+  226 `main_results` entries over 200 unique configs in 142 families, 431 release-labelled bib
+  entries over 429 resolved edges reaching 160 families, the legacy title proxy at 13 over 425
+  `.bib` files (16 any / 11 cross over all 508), 0 MSC hits, 0 bib `keywords` fields, and 12
   `\keywords` directories. The run ends with `sync problems (notes/gen/reports/links.md) N`, folded into the exit
   code; `render_reports.py` computes that page's slots by running this script as a child and marks the
   child with `RENDER_REPORTS_CHILD`, where the pass is inert by design.
 - Run `python3 notes/scripts/build_index.py` once: `verify_cache_promotion.py` asserts that the bytes
-  cached under its key equal the bytes on all **1,049** index files. Its report reconciles 372 family pages + 17 discipline pages + 92 topic pages
-  + 551 name pages + 1 entry point (**1,033** pages, 16 tables), **48,034** relative links with 0
-  broken, canonical == rendered on families 372 / manuscripts 719 / scope notes 242 / challenges 416 /
-  traces 10 / verification dirs 30, and canonical **173** against rendered **172** on formalized — the
-  1-gap is `formalization.yaml` naming the superseded
-  `Taming-implies-compatibility-on-four-manifolds-September-23-2026` while family 342's overview entry
-  lists the October-6-2026 re-issue; `vs ledger` diffs of 0 on tier, `mainres`, `chal`, `paps` and
-  `paps_form`, ledger↔overview family sets equal with 372 pages and 0 pages absent on disk, 11 trace
-  files over 10 attributed stems, **391** citation edges (104 cross-family over 156 target families),
-  **200** family-lean rows over **136** families, **416** configs (json 416, lean 416, **189** with a
-  declaration, 0 linked by more than one family), **559** module dirs, **39** of 372 summary pairings,
-  0 page collisions, manuscript links resolving for **719 of 719** on main file, `build/` and
-  `README.md`, `drift vs notes/data/topics.tsv 0`, `stale swept 0 files` (the sweep deletes pages whose
-  family or slug no longer exists), and the names line — **5,842** measured, **551** subject (551
-  pages), **5,291** citation-only, **9,819** edges over 372 families, 0 names with no family, **68**
-  singletons, max (**232**, `cauchy`), **326** with >1 prose spelling, trace families 10 of 10. Quote
-  an index count with the report line it came from; the index is generated, so edit the generator and
-  re-render rather than editing a page.
+  cached under its key equal the bytes on all **1,060** index files. Its report reconciles 376 family pages + 17 discipline pages + 92 topic pages
+  + 558 name pages + 1 entry point (**1,044** pages, 16 tables), **49,967** relative links with 0
+  broken, canonical == rendered on families 376 / manuscripts 736 / scope notes 249 / traces 10 /
+  verification dirs 31, and canonical **426** against rendered **425** on challenges and canonical
+  **187** against rendered **185** on formalized — the formalized 2-gap is `formalization.yaml`
+  naming the superseded
+  `Taming-implies-compatibility-on-four-manifolds-September-23-2026` (family 342 lists its October-6
+  re-issue) and `VP-and-VNP-are-different-November-23-2026` (subsumed by the November-24 preprints);
+  the challenges 1-gap is a config no scope note links; `vs ledger` diffs of 0 on tier, `mainres`,
+  `chal`, `paps` and `paps_form`, ledger↔overview family sets equal with 376 pages and 0 pages absent
+  on disk, 11 trace files over 10 attributed stems, **429** citation edges (122 cross-family over 160
+  target families), **236** family-lean rows over **142** families, **425** configs (json 425, lean
+  425, **198** with a declaration, **5** linked by more than one family), **765** module dirs, **373**
+  of 376 summary pairings, 0 page collisions, manuscript links resolving for **736 of 736** on main
+  file, `build/` and `README.md`, `drift vs notes/data/topics.tsv 0`, `stale swept 0 files` (the sweep
+  deletes pages whose family or slug no longer exists), and the names line — **5,961** measured,
+  **558** subject (558 pages), **5,403** citation-only, **10,114** edges over 376 families, 0 names
+  with no family, **67** singletons, max (**235**, `cauchy`), **329** with >1 prose spelling, trace
+  families 10 of 10. Quote an index count with the report line it came from; the index is generated,
+  so edit the generator and re-render rather than editing a page.
 - Check the rendered index against the shipped files with
   `python3 notes/scripts/check_index_links.py` — report-only, ~1 s, exits non-zero on a broken link.
-  It re-derives the check from disk: **1,033** pages, **66,129** links, 0 broken, of which **17,700**
+  It re-derives the check from disk: **1,044** pages, **68,671** links, 0 broken, of which **18,300**
   resolve to a directory (`manuscript-dir`, `latex-build-tree`, `lean-dir`, `verification-dir`,
-  `index-dir`) and **48,410** to a file, every shipped-file category equal to a fresh
-  `build_catalog.py` count. The render report's **48,015** links are the registry's subset; the
-  **18,096**-link difference is registry under-coverage, not a disagreement about existence — both
+  `index-dir`) and **50,371** to a file, every shipped-file category equal to a fresh
+  `build_catalog.py` count. The render report's **49,967** links are the registry's subset; the
+  **18,704**-link difference is registry under-coverage, not a disagreement about existence — both
   report 0 broken. Link scanning must be paren-balanced: `[^)]*` truncates
   `preprints/Sharp-integral-fillings-in-CAT(0)-spaces-September-23-2026/paper.pdf` and invents a broken
   link, so the baseline is 0 broken links, not 1. Its self-tests are extracted to
@@ -1039,8 +1059,8 @@ lives in this file and nowhere else.
   lives in `verify_page_sync.py --mutant`, which owns the page check and mutates in memory, so
   neither script writes the page. Findings: `notes/development/index-links.md`.
 - Run `python3 notes/scripts/measure_names.py` before quoting a name count: it re-derives every figure
-  in `notes/gen/reports/names.md` from the corpus (7,240 `.tex` files, 16,889 titled statement environments,
-  13,581 `.bib` entries over 5,809 author keys, 3,407 title candidates, 2,850 rejections by bucket).
+  in `notes/gen/reports/names.md` from the corpus (7,552 `.tex` files, 17,263 titled statement environments,
+  13,999 `.bib` entries over 5,930 author keys, 3,465 title candidates, 2,901 rejections by bucket).
   It writes only the keyed record under `.qwen/cache/records/`, which is untracked, so the pages are not
   its test — `notes/gen/reports/names.md` is the document it checks. Its
   report branch ends with a sync pass: `sync problems (notes/gen/reports/names.md) N`, the page compared with
@@ -1051,8 +1071,8 @@ lives in this file and nowhere else.
   `notes/gen/reports/topics.md` disagrees with `render_reports.py`'s render of it — the sync pass prints
   `sync problems (notes/gen/reports/topics.md) N` in both the `--check` branch and the plain report, and the plain
   report exits 1 on a nonzero N. Its
-  report yields 92 terms over 372 families, 4 unassigned terms, 372 of 372 families covered, 980
-  assignments, and the per-family topic histogram `1:92 2:102 3:89 4:51 5:22 6:12 7:2 8:1 9:1`. Quote a
+  report yields 92 terms over 376 families, 4 unassigned terms, 376 of 376 families covered, 1,007
+  assignments, and the per-family topic histogram `1:92 2:101 3:89 4:55 5:20 6:14 7:2 8:1 9:1 11:1`. Quote a
   term with its per-layer counts, not its yield alone — a yield of 24 can be 2 titles and 16 scope
   notes.
 - Check `notes/scripts/README.md` with `python3 notes/scripts/verify_script_ownership.py`
@@ -1075,15 +1095,16 @@ lives in this file and nowhere else.
   every time the command block is edited and would read the gap as empty the moment the naming
   lands — and recomputes the shared-basename sets
   (**1** top-level ∩ index: `README.md`; **18** index ∩ summaries slugs). It excludes
-  itself from the population, so the tree's **74** scripts and **24** checkers read as the page's
-  **73** scripts and **23** checkers in the run. Its self-tests are extracted to
+  itself from the population, so the tree's **77** scripts and **25** checkers read as the page's
+  **76** scripts and **24** checkers in the run. Its self-tests are extracted to
   `notes/scripts/tests/test_script_ownership.py` and run by the
-  gate's `run_tests.py` row: **31** injected faults — ten in the census page's text, nine in the
+  gate's `run_tests.py` row: **41** injected faults — fifteen in the census page's text, nine in the
   Cost section, four in the catlib read-surface sentence, four in
-  `notes/development/templates.md`, the writer split, one prose count in the generated
+  `notes/development/templates.md`, five figure faults re-injected to prove each trips only its own
+  needle, the writer split, one prose count in the generated
   `notes/README.md` (which only the render diff can see), and two writer-source faults that move a
   write target out of the derived writer set — each asserted against the check it targets. Passes G
-  and H take page text as an argument, so neither the checker nor the tests write a page. **33**
+  and H take page text as an argument, so neither the checker nor the tests write a page. **43**
   tests, all passing.
 - Check the promotion protocol with `python3 notes/scripts/verify_cache_promotion.py` and its
   extracted self-tests with
