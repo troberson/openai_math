@@ -4,7 +4,7 @@
 Report-only; writes nothing. Two sections are checked, each for anchors, quotations, fenced blocks, and
 count phrases:
 
-A. "## Every bundle and its own entry point" — the 30-bundle population, the README-section
+A. "## Every bundle and its own entry point" — the 31-bundle population, the README-section
    reconciliation, the entry-point class counts, the per-bundle table, and the ledger join.
 B. "## What the 348 bundle checks, and what it omits" — the family-348 reading.
 
@@ -29,7 +29,7 @@ Line counts in the family-348 section follow len(text.split("\n")), the rule the
 extract_verification_348.py report uses; the entry-point section's file line count follows
 splitlines(), the rule the extract_verification_dirs.py report uses. The page matches each.
 
-The self-tests are in notes/scripts/tests/test_verification_dirs.py: that file injects the nineteen
+The self-tests are in notes/scripts/tests/test_verification_dirs.py: that file injects the twenty
 page faults and asserts each fires the pass that owns it. `main()` reads no argv, so `--mutant` is
 inert here.
 """
@@ -140,7 +140,7 @@ def population():
 
     The checker writes nothing and the self-tests mutate page text in memory, so a second call in the
     same process cannot see a different corpus; the cache is what keeps the clean page plus each of the
-    nineteen faults from paying the bundle walk once per call.
+    twenty faults from paying the bundle walk once per call.
     """
     return measure()
 
@@ -149,7 +149,7 @@ def population():
 def entry_measure():
     """Independent recomputation of the entry-point section's population and classes.
 
-    The population is the 30 bundles, not the 749 preprint dirs on disk (719 of them listed in
+    The population is the 31 bundles, not the 767 preprint dirs on disk (736 of them listed in
     overview.tex): a README section is read as naming a bundle only for a dir that ships one.
     """
     fam_by_slug, _order, _fams = evd.families_by_slug()
@@ -400,6 +400,15 @@ def check(text, full_page):
                            "entry-section ledger join")]:
         if norm(phrase) not in flat:
             problems.append(f"entry-point count mismatch ({label}): page does not contain {phrase!r}")
+
+    # The bundle-total sentence is a measured figure: every "Over the N bundles:" on the page must
+    # name the population entry_measure walked, and the population must equal the class sum.
+    for n in sorted({int(m.group(1)) for m in re.finditer(r"Over the (\d+) bundles:", flat)}
+                    - {e["dirs"]}):
+        problems.append(f"bundle-total sentence: page says {n}, the measured population is {e['dirs']}")
+    cls_sum = sum(e["classes"].values())
+    if e["dirs"] != cls_sum:
+        problems.append(f"bundle population: {e['dirs']} dirs but the entry-point classes sum to {cls_sum}")
 
     entry_body = section_bodies(text)[0][1]
     rows = re.findall(r"^\| (\d{3}) \|", entry_body, re.MULTILINE)

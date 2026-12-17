@@ -5,7 +5,7 @@ template text plus the writer's registry). Lines and bytes are of the template f
 is a `{{ ` occurrence counted over the whole file. No `lake`, `lean`, `lake exe cache get`, or
 comparator run.
 
-**Headline, with the rule that yields it:** report tree: **22** templates, **9,696** lines, **623,551** bytes, **2,267** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,905** lines, **638,547** bytes, **2,370** slots.
+**Headline, with the rule that yields it:** report tree: **22** templates, **9,696** lines, **623,570** bytes, **2,268** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,905** lines, **638,566** bytes, **2,371** slots.
 
 ## The report tree
 
@@ -37,8 +37,8 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `t0-chains.md.j2` | 571 | 34,285 | 61 | `notes/gen/reports/t0-chains.md` | `verify_t0_chains.py` | 12 |
 | `templates.md.j2` | 108 | 4,908 | 48 | `notes/gen/templates.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `topics.md.j2` | 335 | 23,088 | 117 | `notes/gen/reports/topics.md` | `measure_topics.py` | NOT DERIVED |
-| `verification-dirs.md.j2` | 409 | 38,470 | 48 | `notes/gen/reports/verification-dirs.md` | `verify_verification_dirs.py` | 16 |
-| **report tree** | **22** | **9,696** | **623,551** | **2,267** | | |
+| `verification-dirs.md.j2` | 409 | 38,489 | 49 | `notes/gen/reports/verification-dirs.md` | `verify_verification_dirs.py` | 16 |
+| **report tree** | **22** | **9,696** | **623,570** | **2,268** | | |
 
 ## The index tree
 
@@ -59,8 +59,8 @@ the count of pages on disk that the template produced, read from the tree it wri
 A slot is a `{{ ` occurrence in the template file, counted over the whole file. Slot expressions
 are not required to be unique. The gap between `{{ ... }}` expressions and distinct expressions,
 over the **27** committed templates, is
-**47** repeat expressions over **10** templates —
-`abstracts.md.j2` (3 repeats); `counterexample-crosscheck.md.j2` (14 repeats); `dependency-drift.md.j2` (1 repeat); `fleet-design.md.j2` (2 repeats); `proof-density.md.j2` (2 repeats); `scripts-README.md.j2` (13 repeats); `templates.md.j2` (1 repeat); `verification-dirs.md.j2` (3 repeats); `index-readme.md.j2` (5 repeats); `name.md.j2` (3 repeats) —
+**48** repeat expressions over **10** templates —
+`abstracts.md.j2` (3 repeats); `counterexample-crosscheck.md.j2` (14 repeats); `dependency-drift.md.j2` (1 repeat); `fleet-design.md.j2` (2 repeats); `proof-density.md.j2` (2 repeats); `scripts-README.md.j2` (13 repeats); `templates.md.j2` (1 repeat); `verification-dirs.md.j2` (4 repeats); `index-readme.md.j2` (5 repeats); `name.md.j2` (3 repeats) —
 where a table row is emitted from the same label more than once. Each report template also carries
 a generated header comment whose closing line holds one literal `{{ }}`, so the header contributes
 exactly 1 slot to every report template; the header comment is **11** lines and the index templates

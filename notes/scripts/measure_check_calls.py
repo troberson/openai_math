@@ -55,7 +55,10 @@ BASELINE = {
     "verify_sources": 15,
     "verify_index_design": 17,
     "verify_fleet_design": 23,
-    "verify_verification_dirs": 21,
+    # 22, not the 2026-10-13 measurement of 21: math-4jf.1 added a twentieth mutant to
+    # test_verification_dirs.py (the bundle-total sentence altered), and the harness counts one
+    # check() call per test, so the row is 1 clean + 1 padded + 20 mutants.
+    "verify_verification_dirs": 22,
     "verify_named_results": 15,
     "verify_citations": 12,
     "verify_t0_chains": 17,

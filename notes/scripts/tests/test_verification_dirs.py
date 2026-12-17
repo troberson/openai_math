@@ -1,6 +1,6 @@
 """The self-tests for `notes/scripts/verify_verification_dirs.py`.
 
-The checker verifies `notes/gen/reports/verification-dirs.md` against the 30 bundles it describes. Anchors:
+The checker verifies `notes/gen/reports/verification-dirs.md` against the 31 bundles it describes. Anchors:
 every `path:line` and `path:a-b` resolves against the file, a prefixed path resolves against the
 repo root, and a span fits inside the file. Quotations: each `*"…"*` in the family-348 section is
 matched against the lines its anchor names, each row quote in the entry-point section is matched at
@@ -12,13 +12,13 @@ ledger join, and the two `rows.txt` files' size and byte identity. Table: one ro
 order, with the family that slug belongs to. Coverage: every artifact a bundle's `COVERAGE.md` names
 is on disk. Sync: the page bytes against `render_reports.py`'s render of it.
 
-This file injects nineteen faults, one per check form the page uses, and asserts each fires the pass
+This file injects twenty faults, one per check form the page uses, and asserts each fires the pass
 that owns it: an anchor line shifted, an anchor file renamed, a block line altered, a prose quote
 altered, the passed-record count, the negative-test count, a ledger value, an abbreviated anchor, the
 coverage-file artifact presence, an entry class count, the unnamed bundle count, an entry-section
 quote, an entry-section anchor, the `rows.txt` size, a table row's family, the rule-4 firing count,
-the entry-section ledger sum, a deleted table row, and a script line count inside an entry-point cell
-that no count phrase reads — the last is visible only to the render diff.
+the entry-section ledger sum, a bundle-total sentence, a deleted table row, and a script line count
+inside an entry-point cell that no count phrase reads — the last is visible only to the render diff.
 
 **The needles that name a measured figure are derived at run time, not recorded.** The count, ledger
 and entry-point needles are rebuilt from the checker's own `count_phrases()`, `ledger_phrases()` and
@@ -38,9 +38,9 @@ pass that owns that form prints — measured specific, each needle fires for its
 other. The generic render-diff line fires for every fault, so no needle is that line; the prose fault
 is keyed to the page line the render diff names.
 
-The clean test asserts the passes are silent and pins the counts they report: 42 anchors, 3 block
-lines, 2 prose quotes, 27 row quotes, 1 says-quote, 16 count phrases, 5 ledger phrases, 9 entry
-phrases, 30 table rows, 0 sync problems; the bundle population at 4 named `COVERAGE.md` files all
+The clean test asserts the passes are silent and pins the counts they report: 43 anchors, 3 block
+lines, 2 prose quotes, 28 row quotes, 1 says-quote, 16 count phrases, 5 ledger phrases, 9 entry
+phrases, 31 table rows, 0 sync problems; the bundle population at 4 named `COVERAGE.md` files all
 present, 9 shared, 7 identical, 2 differing, 8 entries, 0 mismatches, 53 identities, 21 interval
 rows, 15 reported, 6 supplementary, 12 triangle rows, 9 determinant floors, 24 exact, 41
 subintervals, 504 lines, 6 check functions, 9 printed keys, 13 `require` calls, 151 passed-record
@@ -55,7 +55,7 @@ phrases or rows is a pass that stopped checking, not a pass that passed.
 
 The checker reads no argv and `check()` takes page text, so nothing here writes a page: the checker
 writes nothing and the tests write nothing. `population()` and `entry_measure()` are under
-`functools.cache`, so the twenty `check()` calls the row makes pay the bundle walk once.
+`functools.cache`, so the twenty-two `check()` calls the row makes pay the bundle walk once.
 
 The checker measures; this file injects. Run:
   python3 notes/scripts/run_tests.py notes/scripts/tests/test_verification_dirs.py -q
@@ -160,6 +160,22 @@ def entry_join_needle(_c, _mod, ctx):
     lv = ctx["lv"]
     want = f"sums to {lv['dirs']} dirs over {lv['fams']} families"
     return f"entry-point count mismatch (entry-section ledger join): page does not contain {want!r}"
+
+
+def total_needle(c, _mod, ctx):
+    """The bundle-total sentence problem: the mutated page's own total against the measured
+    population, read from the page the checker's pass regexes."""
+    m = re.search(r"Over the (\d+) bundles:", c)
+    assert m, "no bundle-total sentence in the mutated page"
+    return f"bundle-total sentence: page says {m.group(1)}, the measured population is {ctx['e']['dirs']}"
+
+
+def _drop_all_totals(t):
+    """Decrement every `Over the N bundles:` total. The mutation is derived from the page, so a
+    bundle count that moves moves the mutation with it; every occurrence moves, because the pass
+    reads every occurrence."""
+    return re.sub(r"Over the (\d+) bundles:",
+                  lambda m: f"Over the {int(m.group(1)) - 1} bundles:", t)
 
 
 def table_rows(c, mod):
@@ -295,6 +311,8 @@ MUTANTS = [
      lambda t, ctx: bump(t, r"Rule 4 fires for \*\*(\d+)\*\* bundles", 1)),
     ("entry-section ledger sum altered", entry_join_needle,
      lambda t, ctx: bump(t, r"sums to (\d+) dirs over \d+ families", 1)),
+    ("bundle-total sentence altered", total_needle,
+     lambda t, ctx: _drop_all_totals(t)),
     ("table row deleted", deleted_row_needle,
      lambda t, ctx: t.replace(slug_row(t, "Stable-Self-Similar") + "\n", "", 1)),
     # Prose no count phrase reads: the script's line count inside the family-067 entry-point cell.
@@ -371,7 +389,7 @@ def pad_cells(t):
 def test_padded_table_cells_are_dropped(mod, text):
     """The opposite direction from the padding-tolerant checkers: the entry-point table reader
     (`:405`) matches rows with the byte-exact `^\\| (\\d{3}) \\|`, so padding must drop every row, not
-    be tolerated. Measured: 30 rows on the clean page, 0 on the padded page, and the pass reports the
+    be tolerated. Measured: 31 rows on the clean page, 0 on the padded page, and the pass reports the
     row count against the bundle count. The tree is not formatted, so a padded cell can only arrive by
     hand; the test asserts the checker's byte-form contract."""
     cand = pad_cells(text)

@@ -82,7 +82,7 @@ Applied in order per bundle; the first rule that fires is the entry point:
 5. a top-level `verification/` script whose name begins `verify`, `reproduce`, `run`, or `check`
 6. none
 
-Over the 30 bundles: **12** top-level `README.md`, **6** a subdirectory `README.md`, **5** a top-level
+Over the 31 bundles: **12** top-level `README.md`, **6** a subdirectory `README.md`, **5** a top-level
 script by name, **1** a subdirectory `README.txt`, **7** with **no entry point**.
 
 Rule 4 fires for **0** bundles — the two family-348 dirs that declare `main_command` are claimed by
