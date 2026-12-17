@@ -134,7 +134,7 @@ Attributed two ways, each summing to 18,094:
 | `manuscript-dir` | 17,265 | 16,529 | 736 | the Manuscripts table on each family page links the manuscript directory; the registry registers the PDF, `build/`, `README.md`, and `main_tex` for that manuscript, not the directory row. |
 | `notes-doc` | 936 | 373 | 563 | each of the 551 name pages links `notes/gen/reports/names.md`; the entry point links 4 notes docs. |
 | `tables-tsv` | 560 | 0 | 560 | each of the 551 name pages links `notes/gen/tables/names.tsv`; the entry point links 2 tables. |
-| `config-json` | 772 | 536 | 236 | family pages link a config in the Configs table (416) and again in the `main_results` table (200 declarations); the registry appends the 416. Name pages' 89 are registered. |
+| `config-json` | 772 | 536 | 236 | family pages link a config in the Configs table (430) and again in the `main_results` table (236 declarations); the registry appends the 430. Name pages' 106 are registered. |
 | `verification-dir` | 62 | 31 | 31 | each bundle is linked twice in the bodies, registered once. |
 | `index-dir` | 1 | 0 | 1 | the entry point's link to `names/`. |
 

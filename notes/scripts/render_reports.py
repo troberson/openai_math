@@ -1332,15 +1332,62 @@ def build_index_report() -> dict[str, Any]:
     return out
 
 
+def config_json_census(reg_total: int) -> dict[str, int]:
+    """The four figures the config-json gap-row prose carries, each with its own rule.
+
+    The scanned side is page bytes: every config-json link occurrence on a family page, attributed
+    to the section it sits in — "## Comparator configs" is the Configs table, "## Lean" is the
+    main_results table. The registered side is the registry's own record: one config-json append
+    per family-config edge (build_index.py emits it in the loop that writes the edge) and one per
+    declaration hit of a subject name (the names table's `decl` column records the same hits the
+    registry iterates). Two joins must hold or the render fails: the two sections must account for
+    every config-json link on family pages, and the registry's two append loops must sum to the
+    build report's registered total.
+    """
+    scan = CI.measure()
+    fam_links = [pg for pg, _h, rel in scan["links"]
+                 if CI.page_group(pg) == "family pages" and CI.category(rel) == "config-json"]
+    sec: Counter[str] = Counter()
+    for pg in sorted(set(fam_links)):
+        cur = None
+        for line in (INDEX_DIR / pg).read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith("## "):
+                cur = line[3:].strip()
+            for href in CI.md_links(line):
+                if not href or href.startswith("#") or CI.SCHEME.match(href):
+                    continue
+                target = href.split("#")[0]
+                if target and CI.category(CI.resolve(pg, target)) == "config-json":
+                    # A link before the first heading lands in "" and fails the join below,
+                    # which is the honest outcome: the two-table claim would be false.
+                    sec[cur or ""] += 1
+    cfg_rows, mr_rows = sec["Comparator configs"], sec["Lean"]
+    if cfg_rows + mr_rows != len(fam_links):
+        raise ValueError(
+            f"config-json sections {dict(sec)} account for {cfg_rows + mr_rows} of "
+            f"{len(fam_links)} family-page config-json links")
+    reg_fam = len(tsv.read_rows(TABLES_DIR / "family-config.tsv"))
+    reg_names = sum(len([x for x in r["decl"].split("|") if x])
+                    for r in tsv.read_rows(TABLES_DIR / "names.tsv")
+                    if r["role"] == "subject")
+    if reg_fam + reg_names != reg_total:
+        raise ValueError(
+            f"registry config-json appends {reg_fam} family + {reg_names} name != registered "
+            f"total {reg_total}")
+    return {"cfg_rows": cfg_rows, "mr_rows": mr_rows,
+            "reg_fam": reg_fam, "reg_names": reg_names}
+
+
 def index_links_population() -> dict[str, Any]:
-    """The two reports notes/development/index-links.md quotes.
+    """The two reports notes/development/index-links.md quotes, plus the config-json census.
 
     The build runs first so the disk scan reads the index the same render just produced. The
     self-test counts are not here: the injected hrefs live in
     `notes/scripts/tests/test_index_links.py`, which is not this writer's input.
     """
     build = build_index_report()
-    return {"scan": CI.measure(), "build": build}
+    return {"scan": CI.measure(), "build": build,
+            "cj": config_json_census(build["reg"].get("config-json", 0))}
 
 
 def index_links_full(p: dict[str, Any]) -> dict[str, str]:
@@ -1457,6 +1504,11 @@ def index_links_full(p: dict[str, Any]) -> dict[str, str]:
         # count, so a category the registry never sees is registered 0, not missing.
         rc = reg.get(c, 0)
         out[f"gaprow_{c}"] = f"| `{c}` | {f(cats[c])} | {f(rc)} | {f(cats[c] - rc)} |"
+    cj = p["cj"]
+    out["cj_cfg_rows"] = f(cj["cfg_rows"])
+    out["cj_mr_rows"] = f(cj["mr_rows"])
+    out["cj_reg_fam"] = f(cj["reg_fam"])
+    out["cj_reg_names"] = f(cj["reg_names"])
     out["prose_surplus"] = (f"The {f(gap)} surplus links are all verified by the disk scan, and "
                             f"{f(name_gap)} of them ({round(name_gap / gap * 100)}%) sit on "
                             f"name pages")

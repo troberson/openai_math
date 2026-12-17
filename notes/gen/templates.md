@@ -5,7 +5,7 @@ template text plus the writer's registry). Lines and bytes are of the template f
 is a `{{ ` occurrence counted over the whole file. No `lake`, `lean`, `lake exe cache get`, or
 comparator run.
 
-**Headline, with the rule that yields it:** report tree: **22** templates, **9,700** lines, **624,207** bytes, **2,306** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,909** lines, **639,203** bytes, **2,409** slots.
+**Headline, with the rule that yields it:** report tree: **22** templates, **9,700** lines, **624,283** bytes, **2,310** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,909** lines, **639,279** bytes, **2,413** slots.
 
 ## The report tree
 
@@ -25,7 +25,7 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `formalization-deps.md.j2` | 186 | 9,476 | 53 | `notes/gen/reports/formalization-deps.md` | `verify_dependency_drift.py` | NOT DERIVED |
 | `formalization-faithfulness.md.j2` | 276 | 12,889 | 91 | `notes/gen/reports/formalization-faithfulness.md` | `verify_faithfulness.py` | 27 |
 | `index-design.md.j2` | 245 | 14,380 | 116 | `notes/gen/index-design.md` | `verify_index_design.py` | 83 |
-| `index-links.md.j2` | 239 | 14,250 | 87 | `notes/gen/index-links.md` | `check_index_links.py` | NOT DERIVED |
+| `index-links.md.j2` | 239 | 14,326 | 91 | `notes/gen/index-links.md` | `check_index_links.py` | NOT DERIVED |
 | `links.md.j2` | 219 | 11,880 | 102 | `notes/gen/reports/links.md` | `extract_links.py` | NOT DERIVED |
 | `named-results.md.j2` | 367 | 25,480 | 83 | `notes/gen/reports/named-results.md` | `verify_named_results.py` | 65 |
 | `names.md.j2` | 277 | 13,905 | 130 | `notes/gen/reports/names.md` | `measure_names.py` | NOT DERIVED |
@@ -38,7 +38,7 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `templates.md.j2` | 108 | 4,908 | 48 | `notes/gen/templates.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `topics.md.j2` | 335 | 23,088 | 117 | `notes/gen/reports/topics.md` | `measure_topics.py` | NOT DERIVED |
 | `verification-dirs.md.j2` | 409 | 38,489 | 49 | `notes/gen/reports/verification-dirs.md` | `verify_verification_dirs.py` | 16 |
-| **report tree** | **22** | **9,700** | **624,207** | **2,306** | | |
+| **report tree** | **22** | **9,700** | **624,283** | **2,310** | | |
 
 ## The index tree
 
