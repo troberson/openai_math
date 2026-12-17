@@ -367,8 +367,8 @@ replaced: the 33 `check()` calls the row makes pay the yaml/docs/OAI/preprints w
 `verify_sources.py` is the same case with a wider walk: `population()` is under `functools.cache`
 (`:152`) — the checker writes nothing and the tests mutate page text in memory, so a second call in the
 same process cannot see a different corpus — and that is why its `run_tests.py` row measures **1.2 s**
-where the `--mutant` row took **12.9 s** before that row was replaced: the 15 `check()` calls the
-row makes pay the preprints/overview walk once.
+where the `--mutant` row took **12.9 s** before that row was replaced: the 15 `check()` calls the row makes
+pay the preprints/overview walk once.
 `verify_index_design.py` is the same case with the index tree: `population()` is under
 `functools.cache` (`:66`) and delegates to `measure_index_sizes.population()`, so its `run_tests.py`
 row measures **5.5 s** where the `--mutant` row took **20.3 s** before that row was replaced:
@@ -380,8 +380,8 @@ the 17 `check()` calls the row makes pay the `notes/gen/index/` walk once.
 once.
 `verify_verification_dirs.py` is the same case with two walks: `population()` (`:138`) and
 `entry_measure()` (`:149`) are both under `functools.cache`, so its `run_tests.py` row measures
-**0.4 s** where the `--mutant` row took **1.8 s** before that row was replaced: the 21 `check()`
-calls the row makes pay the 749-directory bundle scan and the ledger join once.
+**0.4 s** where the `--mutant` row took **1.8 s** before that row was replaced: the 22 `check()` calls
+the row makes pay the 749-directory bundle scan and the ledger join once.
 `verify_named_results.py` is the keyed-record case, not the in-process-cache case: its `population()`
 reads `named_results.json` under the producer's key, so the plain row is **0.6 s** and the
 `run_tests.py` row measures **7.2 s** — the 15 `check()` calls pay the 7,240-file walk once,
@@ -389,14 +389,13 @@ under the key the producer landed, not inside the checker. Before the record the
 and the test row 23.8 s. The remaining cost is the per-`check()` read of 61 anchors and 61 quotations,
 which a mutant does multiply.
 `verify_citations.py` is the same case with the `.bib` walk: `measure()` is under `functools.cache`
-(`:75`), so its `run_tests.py` row measures **4.7 s** where the `--mutant` row took **3.0 s** — the
-12 `check()` calls the row makes pay the two normalizations once. The cache persists only because the
+(`:75`), so its `run_tests.py` row measures **4.7 s** where the `--mutant` row took **3.0 s** — the 12 `check()` calls the row makes pay the two
+normalizations once. The cache persists only because the
 test loader memoizes: a loader that re-executed the module per test gave each test an empty cache, and
 the row measured **16.9 s** before the loader was memoized.
 `verify_t0_chains.py` is the same case with the ledger, `subfindings.tsv`, `notes/gen/reports/t0-triage.md` and the
 `.bib` layer: `population()` is under `functools.cache` (`:118`), so its `run_tests.py` row measures
-**2.9 s** where the `--mutant` row took **1.4 s** — the 17 `check()` calls the row makes pay the
-walk once.
+**2.9 s** where the `--mutant` row took **1.4 s** — the 17 `check()` calls the row makes pay the walk once.
 `verify_dependency_drift.py` is the same case with the TSV, `lean/lakefile.lean`, `lean/formalization.yaml`
 and the 23 patch files: `measure()` is under `functools.cache` (`:185`), so its `run_tests.py` row
 measures **2.4 s** where the `--mutant` row took **2.0 s** — the 13 `check()` calls the row makes pay
