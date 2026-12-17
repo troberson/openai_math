@@ -363,7 +363,7 @@ five subprocesses once.
 is under `functools.cache` (`:187`) — the checker writes nothing and the tests mutate page text in
 memory, so a second call in the same process cannot see a different corpus — and that is why its
 `run_tests.py` row measures **1.7 s** where the `--mutant` row took **12.8 s** before that row was
-replaced: the 33 `check()` calls the row makes pay the yaml/docs/OAI/preprints walk once.
+replaced: the 63 `check()` calls the row makes pay the yaml/docs/OAI/preprints walk once.
 `verify_sources.py` is the same case with a wider walk: `population()` is under `functools.cache`
 (`:152`) — the checker writes nothing and the tests mutate page text in memory, so a second call in the
 same process cannot see a different corpus — and that is why its `run_tests.py` row measures **1.2 s**

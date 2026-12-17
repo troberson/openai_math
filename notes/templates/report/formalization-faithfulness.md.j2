@@ -47,7 +47,7 @@ specific to one library.
 
 So the content of a formalized claim is not readable from the `theorem main :` line. It sits in a `def`
 reached through imports, and the import closure is where the claim's hypotheses live. Two rules had to
-be widened to read all 189, and both are recorded in the package:
+be widened to read all {{ p['unique'] }}, and both are recorded in the package:
 
 `lean/OAI/Probability/ThorpRouting/Main.lean:13`
 
@@ -67,7 +67,7 @@ noncomputable def MainClaim : Prop := by
 ```
 
 A carrier rule that allows `private` and `protected` but not `noncomputable` reads this as missing.
-Measured over the 30-family counterexample population, neither widening adds a row, so
+Measured over the {{ p['cx_pop'] }}-family counterexample population, neither widening adds a row, so
 `notes/gen/reports/counterexample-crosscheck.md`'s counts are unchanged by them.
 
 ## The numeric pairing
@@ -85,14 +85,14 @@ dropped on both sides, so `m+4` and `m+5` compare as 4 and 5.
 
 **The pairing found no case of a Lean numeric constant absent from the manuscript's own theorems.** The
 paper's signature — a constant in a bound that is weaker in Lean than in prose — has no counterpart in
-the 61 carriers under this rule. The 2 disjoint pairs are structural constants, not bounds:
+the {{ p['carriers_ok'] }} carriers under this rule. The {{ p['dis_n'] }} disjoint pairs are structural constants, not bounds:
 
 | Config | Family | Carrier literals |
 | --- | --- | --- |
 {{ p['fa_dis_row_1'] }}
 {{ p['fa_dis_row_2'] }}
 
-The 15 overlap pairs carry a literal the headline environments do not, and share others. The manuscript
+The {{ p['ovr_n'] }} overlap pairs carry a literal the headline environments do not, and share others. The manuscript
 side reads theorem environments only, so a constant in a supporting lemma is counted: an extra Lean
 literal is weak evidence, not a mismatch.
 
@@ -242,14 +242,24 @@ Bondi–Penrose inequality for possibly disconnected weakly trapped boundaries r
 ## What this page does not check
 
 - Nothing was compiled. A faithful statement is not a proved statement, and the release's review status
-  is `unchecked`. The 416 comparator files carry 539 `sorry`s; zero of the 122,458 files under
-  `lean/OAI/` do.
-- 227 of the 416 distinct comparator configs have no `main_results` entry, so 227 comparator targets
-  have no formalized statement to compare. 547 of 719 manuscripts are unformalized.
-- The pairing covers 61 carriers, not 189 statements, and 189 statements out of 122,458 Lean files.
+  is `unchecked`. The {{ p['stub_files'] }} top-level comparator stub files carry {{ p['stub_sorries'] }}
+  `sorry`s; {{ p['oai_sorry_tactics'] }} of the {{ p['oai_files'] }} files under `lean/OAI/` carry a
+  `sorry` tactic — the word `sorry` appears in {{ p['oai_sorry_files'] }} of them, every occurrence
+  inside a comment. The stub count is a top-level glob: the nested
+  `HodgeConjectureCMAbelianVarieties/` tree sits outside it.
+- {{ p['stubs_without_entry'] }} of the {{ p['stub_files'] }} distinct comparator stub configs have no
+  `main_results` entry, so {{ p['stubs_without_entry'] }} comparator targets have no formalized
+  statement to compare. The yaml's {{ p['yaml_configs'] }} distinct `comparator_config` values name
+  {{ p['entry_with_stub'] }} top-level stubs; the difference is the nested
+  `HodgeConjectureCMAbelianVarieties/main.json`, whose challenge has no top-level stub.
+  {{ p['unformalized'] }} of {{ p['listed'] }} manuscripts are unformalized: {{ p['listed'] }} listed
+  minus the {{ p['formalized'] }} whose directory `formalization.yaml`'s `sources:` names.
+- The pairing covers {{ p['carriers_ok'] }} carriers, not {{ p['unique'] }} statements, and
+  {{ p['unique'] }} statements out of {{ p['oai_files'] }} Lean files.
 - The manuscript side reads theorem environments only. Hypotheses stated in prose outside an
-  environment, and the scope notes' exclusions (121 of 242 scope sections state no exclusion at all),
-  are not compared.
+  environment, and the scope notes' exclusions ({{ p['scope_none'] }} of {{ p['scope_rows'] }} scope
+  sections state no exclusion at all — the reading-pass figure at
+  `notes/gen/reports/scope-exclusions.md`), are not compared.
 - The paper's five figure files are screenshots of an LLM session and were not read — no vision head is
   loaded, so only the LaTeX captions were available.
 - The paper's appendix (the Hilbert-10 construction), Examples 1–4, and Theorem `thm:presupposition`
@@ -260,6 +270,7 @@ Bondi–Penrose inequality for possibly disconnected weakly trapped boundaries r
 1. `NavierStokes_LostInTranslation_ArXiv.tex` — A. Bastounis, F. Circelli, A. C. Hansen (DAMTP,
    Cambridge), "Navier–Stokes lost in translation — Why Lean verification does not guarantee faithful AI
    autoformalisation", read from `/tmp/lost_in_translation/` on 2026-10-11. The library it critiques is
-   `openai/NavierStokesAndEuler` at commit `f9e8bc5`, which is **not** part of this 372-family catalog:
-   family 376 is universal computation in forced Navier–Stokes flows, family 371 is the only blow-up
-   result (defocusing Schrödinger), and `NavierStokesAndEuler` is referenced nowhere in the release.
+   `openai/NavierStokesAndEuler` at commit `f9e8bc5`, which is **not** part of this
+   {{ p['families'] }}-family catalog: family 376 is universal computation in forced Navier–Stokes
+   flows, family 371 is the only blow-up result (defocusing Schrödinger), and `NavierStokesAndEuler`
+   is referenced nowhere in the release.

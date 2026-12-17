@@ -15,8 +15,11 @@ carrier rule is this file's `CARR`, and the qualified-name rule is `catlib.yaml.
 1. Population. The entry and config counts, the resolved-declaration count, the carrier-typed and
    resolved-carrier counts, the carrier body sizes, the literal census, the four pairing classes,
    the `a.e.` environment census and the family/config intersection are recomputed from
-   lean/formalization.yaml, lean/docs/, lean/OAI/, and preprints/. Every count phrase the page
-   asserts is matched against that recomputation.
+   lean/formalization.yaml, lean/docs/, lean/OAI/, and preprints/. The not-checked census (the stub
+   glob, the OAI sorry surface, the config-to-stub relation, the manuscript join), the two scope
+   figures read back out of the table the page cites, the family count and the counterexample
+   population are recomputed with the checker's own reads too. Every count phrase the page asserts
+   is matched against that recomputation.
 2. Anchors. Every backticked `path:line` (and `path:a-b`) anchor must resolve inside its file.
 3. Fenced blocks. A block is attributed to the nearest preceding anchor and every block line must
    match that file at consecutive line numbers, with whitespace runs collapsed on both sides.
@@ -27,7 +30,7 @@ carrier rule is this file's `CARR`, and the qualified-name rule is `catlib.yaml.
 6. Sync. The page is compared with render_reports.py's render of it, so prose that no count phrase
    covers cannot drift from the writer's template.
 
-The self-tests are in notes/scripts/tests/test_faithfulness.py: that file injects the fifteen faults
+The self-tests are in notes/scripts/tests/test_faithfulness.py: that file injects the thirty faults
 and asserts each fires the pass that owns it. `main()` reads no argv, so `--mutant` is inert here.
 """
 import collections
@@ -35,13 +38,16 @@ import re
 from fractions import Fraction
 from functools import cache
 
+import build_catalog
 from catlib import anchors
+from catlib import ledger as L
 from catlib import render as RD
 from catlib import yaml as Y
-from catlib.paths import DOCS_DIR, LEAN, NOTES, PREPRINTS, ROOT
+from catlib.paths import COMPARATOR_DIR, DOCS_DIR, LEAN, NOTES, OAI_DIR, PREPRINTS, ROOT
 from catlib.text import collapse_ws, first_group
 
 PAGE = NOTES / "gen" / "reports" / "formalization-faithfulness.md"
+EX_PAGE = NOTES / "gen" / "reports" / "scope-exclusions.md"
 ANCHOR = anchors.anchor_pattern(anchors.EXT_YAML, ranges=True)
 QUOTE = re.compile(r'\*"([^"]{12,})"\*')
 KEY = re.compile(r"comparator_config:\s*ComparatorChallenges/([A-Za-z0-9_]+)\.json")
@@ -60,6 +66,9 @@ FRAC = re.compile(r"\\frac\s*\{?(\d+)\}?\s*\{?(\d+)\}?")
 DISROW = re.compile(r"^\|\s*`([A-Za-z0-9_]+)`\s*\|\s*(\d{3})\s*\|\s*([^|]+?)\s*\|\s*$")
 OVROW = re.compile(r"^\|\s*`([A-Za-z0-9_]+)`\s*\|\s*(\d{3})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*$")
 AEROW = re.compile(r"^\|\s*(\d{3})\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|")
+SORRY = re.compile(r"\bsorry\b")
+CFG_ANY = re.compile(r"comparator_config:\s*(\S+)")
+EX_ROW = re.compile(r"^\|\s*(\d{3})\s*\|\s*(.+?)\s*\|\s*$")
 OVERVIEW_TEX = ROOT / "overview.tex"
 
 norm = collapse_ws
@@ -72,7 +81,8 @@ def read(p):
 def entries():
     """config stem -> (declaration, file), LAST entry wins, from the yaml text.
 
-    189 configs over 200 entries, so 11 configs carry more than one entry. The writer's rule is the
+    The yaml carries more entries than distinct configs — a config can sit under more than one
+    entry — so the entry count exceeds the unique-config count. The writer's rule is the
     package's dict comprehension, where the last entry for a stem overwrites the earlier one; this
     walk stores the same, so the two read the same declaration for a doubled config.
     """
@@ -185,14 +195,102 @@ def lits(text, tex=False):
     return out
 
 
+def strip_comments(text: str) -> str:
+    """Lean source with `--` line comments and nested `/- -/` block comments removed.
+
+    The checker's own copy of the producer's read shape: the OAI figure the page asserts counts the
+    `sorry` tactic, not the word, and a second implementation is what proves it here. String literals
+    are not stripped — a `sorry` inside one survives and is counted, which can only raise the tactic
+    count, never lower it.
+    """
+    out: list[str] = []
+    i, n, depth = 0, len(text), 0
+    while i < n:
+        if depth == 0:
+            if text.startswith("/-", i):
+                depth, i = 1, i + 2
+            elif text.startswith("--", i):
+                while i < n and text[i] != "\n":
+                    i += 1
+            else:
+                out.append(text[i])
+                i += 1
+        else:
+            if text.startswith("/-", i):
+                depth += 1
+                i += 2
+            elif text.startswith("-/", i):
+                depth -= 1
+                i += 2
+            else:
+                i += 1
+    return "".join(out)
+
+
+@cache
+def census() -> dict[str, int]:
+    """The not-checked surface, the checker's own read of it.
+
+    Four rules, each the one the page names: comparator stubs are a **top-level** glob, so the nested
+    `HodgeConjectureCMAbelianVarieties/` tree sits outside the count; the `lean/OAI/` figure is the
+    `sorry` **tactic** after `strip_comments`, not the word; the config-to-stub relation reads the
+    yaml's distinct `comparator_config` values with a nested-aware rule, so the one nested config is
+    counted; and the formalization join is the yaml's `sources:` directories intersected with the
+    overview's listed manuscript directories.
+    """
+    stubs = sorted(COMPARATOR_DIR.glob("*.lean"))
+    stems = {p.stem for p in stubs}
+    sorries = sum(len(SORRY.findall(read(p))) for p in stubs)
+
+    oai_files = oai_word = oai_tac = 0
+    for p in OAI_DIR.rglob("*.lean"):
+        oai_files += 1
+        t = read(p)
+        if SORRY.search(t):
+            oai_word += 1
+            oai_tac += len(SORRY.findall(strip_comments(t)))
+
+    cfgs = sorted(set(CFG_ANY.findall(read(FYAML))))
+    named = {val.rsplit("/", 1)[-1].removesuffix(".json") for val in cfgs}
+
+    listed = {d for dirs in fams_manuscripts().values() for d in dirs}
+    sources, _ = Y.parse_yaml()
+    formalized = len({s.split("/")[1] for s in sources} & listed)
+
+    return {"stub_files": len(stubs), "stub_sorries": sorries,
+            "oai_files": oai_files, "oai_sorry_files": oai_word, "oai_sorry_tactics": oai_tac,
+            "yaml_configs": len(cfgs), "entry_with_stub": len(named & stems),
+            "stubs_without_entry": len(stems - named),
+            "listed": len(listed), "formalized": formalized,
+            "unformalized": len(listed) - formalized}
+
+
+@cache
+def scope_facts() -> dict[str, int]:
+    """The two scope figures the page quotes, read back out of the table the page cites.
+
+    The Entries table of `notes/gen/reports/scope-exclusions.md` is a hand read, and the page points
+    at it as the source, so the checker's rule is to read that table — its own regex, the shape the
+    writer's population applies to the same file — not to re-derive a reading decision. The render
+    diff independently pins the page against the writer's render of it.
+    """
+    cells = []
+    for ln in read(EX_PAGE).splitlines():
+        m = EX_ROW.match(ln)
+        if m and m.group(1) != "Family" and not set(m.group(2)) <= {"-"}:
+            cells.append(m.group(2))
+    return {"scope_rows": len(cells),
+            "scope_none": sum(1 for c in cells if c.strip() == "**None stated.**")}
+
+
 @cache
 def population():
     """The recomputed population, cached per process.
 
     The checker writes nothing and the self-tests mutate page text in memory, so a second call in the
     same process cannot see a different corpus; the cache is what keeps a multi-`check()` run (the
-    clean page plus each of the fifteen faults) from paying the yaml/docs/OAI/preprints walk once per
-    call.
+    clean page plus each of the thirty faults) from paying the corpus walk — including the
+    `lean/OAI/` tree the census walks — once per call.
     """
     mr = entries()
     cfg2fam = collections.defaultdict(set)
@@ -281,7 +379,13 @@ def population():
         ae_table.append((f, ae[f], len(cs), len([c for c in cs if c in mr]),
                          len([c for c in cs if c not in mr])))
 
-    return {
+    families = sum(1 for ln in read(OVERVIEW_TEX).splitlines() if ln.startswith("\\resultentry"))
+    order, fams = build_catalog.parse_overview()
+    rows = L.ledger_by_fam()
+    shape = [f for f in order if "counterexample" in L.shapes_of(fams[f]["abstract"])]
+    cx_pop = len([f for f in shape if rows[f]["tier"] != "T0"])
+
+    v = {
         "entries": len(KEY.findall(read(FYAML))), "unique": len(mr),
         "resolved": len(mr) - len(unresolved), "unresolved": unresolved,
         "typed": typed, "carriers_ok": len(bodies), "missing": missing,
@@ -295,7 +399,11 @@ def population():
         "ae_with": len([c for c in cfgs if c in mr]),
         "ae_without": len([c for c in cfgs if c not in mr]),
         "ae_table": ae_table,
+        "families": families, "cx_pop": cx_pop,
     }
+    v.update(census())
+    v.update(scope_facts())
+    return v
 
 
 def count_phrases(v):
@@ -316,13 +424,37 @@ def count_phrases(v):
         ((f"**{pr['overlap']}** overlap, **{pr['disjoint']}** disjoint, "
          f"**{pr['carrier_no_literal']}** carriers with no literal, "
          f"**{pr['no_headline_literal']}** families with no headline"), "pairing b"),
-        ((f"**{v['env_total']:,}** theorem environments; **{v['ae_envs']}** carry an `a.e.`-style "
-         f"phrase"), "a.e. census"),
+        ((f"Over the {v['listed']} listed manuscripts there are **{v['env_total']:,}** theorem "
+         f"environments; **{v['ae_envs']}** carry an `a.e.`-style phrase"), "a.e. census"),
         ((f"over **{len(v['ae_fams'])}** families. **{len(v['inter'])}** of those {len(v['ae_fams'])} "
          f"families"), "a.e. families"),
         ((f"have a scope-note config; the {len(v['inter'])} link **{len(v['cfgs'])}** configs, of "
          f"which **{v['ae_with']}** have a `main_results` entry and"), "a.e. configs"),
         (f"**{v['ae_without']}** have none", "a.e. without"),
+        # The measured-section figures the template used to carry as literals.
+        (f"widened to read all {v['unique']}, and both are recorded in the package", "widened rules"),
+        (f"has no counterpart in the {v['carriers_ok']} carriers under this rule", "no counterpart"),
+        ((f"Measured over the {v['cx_pop']}-family counterexample population, neither widening adds "
+         f"a row"), "crosscheck population"),
+        (f"The {pr['disjoint']} disjoint pairs are structural constants", "disjoint prose"),
+        (f"The {pr['overlap']} overlap pairs carry a literal", "overlap prose"),
+        (f"part of this {v['families']}-family catalog", "catalog size"),
+        # The not-checked census.
+        (f"The {v['stub_files']} top-level comparator stub files carry {v['stub_sorries']} `sorry`s",
+         "stub sorries"),
+        ((f"{v['oai_sorry_tactics']} of the {v['oai_files']:,} files under `lean/OAI/` carry a "
+         f"`sorry` tactic"), "oai tactics"),
+        (f"the word `sorry` appears in {v['oai_sorry_files']} of them", "oai word files"),
+        ((f"{v['stubs_without_entry']} of the {v['stub_files']} distinct comparator stub configs "
+         f"have no `main_results` entry"), "stubs without entry"),
+        ((f"The yaml's {v['yaml_configs']} distinct `comparator_config` values name "
+         f"{v['entry_with_stub']} top-level stubs"), "yaml configs"),
+        ((f"{v['unformalized']} of {v['listed']} manuscripts are unformalized: {v['listed']} listed "
+         f"minus the {v['formalized']} whose directory"), "formalization join"),
+        ((f"The pairing covers {v['carriers_ok']} carriers, not {v['unique']} statements, and "
+         f"{v['unique']} statements out of {v['oai_files']:,} Lean files"), "pairing coverage"),
+        ((f"the scope notes' exclusions ({v['scope_none']} of {v['scope_rows']} scope sections "
+         f"state no exclusion at all"), "scope exclusions"),
     ]
 
 
@@ -429,6 +561,13 @@ def main():
           f"no-family {pr['no_family']}")
     print(f"a.e. envs {v['env_total']}  hits {v['ae_envs']}  families {len(v['ae_fams'])}  "
           f"inter {len(v['inter'])}  cfgs {len(v['cfgs'])}  with {v['ae_with']}  without {v['ae_without']}")
+    print(f"stub files {v['stub_files']}  stub sorries {v['stub_sorries']}  oai files {v['oai_files']}  "
+          f"oai word files {v['oai_sorry_files']}  oai tactics {v['oai_sorry_tactics']}")
+    print(f"yaml configs {v['yaml_configs']}  naming a top-level stub {v['entry_with_stub']}  "
+          f"stubs without an entry {v['stubs_without_entry']}")
+    print(f"listed {v['listed']}  formalized {v['formalized']}  unformalized {v['unformalized']}  "
+          f"families {v['families']}  cx population {v['cx_pop']}  "
+          f"scope none {v['scope_none']} of {v['scope_rows']}")
     print(f"anchors {n_anchor}  block lines {n_block}  quotations {n_quote}  sync problems {n_sync}")
     print(f"problems {len(problems)}")
     return 1 if problems else 0

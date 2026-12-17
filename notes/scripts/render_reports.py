@@ -4784,12 +4784,19 @@ def crosscheck_page(p: dict[str, str]) -> str:
 
 
 def faithfulness_population() -> dict[str, Any]:
-    """The formalized-statement surface, measured by measure_faithfulness.py.
+    """The formalized-statement surface plus the not-checked census, measured by measure_faithfulness.py.
 
     The page's checker keeps its own recomputation; this is the writer's side of the split, so the
-    render and the count pass are independent.
+    render and the count pass are independent. The census (stub/OAI/config/manuscript figures) is
+    merged in, and the two scope figures come from the scope-exclusions reading pass, which is the
+    only source for the "state no exclusion at all" figure.
     """
-    return FA.population()
+    p = FA.population()
+    p.update(FA.census())
+    se = scope_exclusions_population()
+    p["scope_rows"] = se["rows"]
+    p["scope_none"] = se["none"]
+    return p
 
 
 def _lits(vals: list) -> str:
@@ -4822,13 +4829,34 @@ def faithfulness_full(p: dict[str, Any]) -> dict[str, str]:
         f"**{pr['no_headline_literal']}** families with no headline literal."
     )
     out["fa_ae"] = (
-        f"Over the 719 listed manuscripts there are **{p['env_total']:,}** theorem environments; "
+        f"Over the {p['listed']} listed manuscripts there are **{p['env_total']:,}** theorem environments; "
         f"**{p['ae_envs']}** carry an `a.e.`-style phrase (`a.e.`, `almost every`, `almost all`, "
         f"`a.s.`, `measure zero`, `null set`), over **{len(p['ae_fams'])}** families. "
         f"**{len(p['ae_inter'])}** of those {len(p['ae_fams'])} families have a scope-note config; "
         f"the {len(p['ae_inter'])} link **{len(p['ae_cfgs'])}** configs, of which "
         f"**{len(p['ae_with'])}** have a `main_results` entry and **{len(p['ae_without'])}** have none."
     )
+    # The not-checked census and the two scope figures, slotted one key per template reference. The
+    # OAI file count is the one figure the page prints with a thousands separator.
+    out["stub_files"] = str(p["stub_files"])
+    out["stub_sorries"] = str(p["stub_sorries"])
+    out["oai_files"] = f"{p['oai_files']:,}"
+    out["oai_sorry_files"] = str(p["oai_sorry_files"])
+    out["stubs_without_entry"] = str(p["stubs_without_entry"])
+    out["yaml_configs"] = str(p["yaml_configs"])
+    out["entry_with_stub"] = str(p["entry_with_stub"])
+    out["unformalized"] = str(p["unformalized"])
+    out["listed"] = str(p["listed"])
+    out["formalized"] = str(p["formalized"])
+    out["carriers_ok"] = str(p["carriers_ok"])
+    out["unique"] = str(p["unique"])
+    out["scope_none"] = str(p["scope_none"])
+    out["scope_rows"] = str(p["scope_rows"])
+    out["oai_sorry_tactics"] = str(p["oai_sorry_tactics"])
+    out["cx_pop"] = str(p["cx_pop"])
+    out["dis_n"] = str(p["pair"]["disjoint"])
+    out["ovr_n"] = str(p["pair"]["overlap"])
+    out["families"] = str(p["families"])
     for i, (c, fs, lits) in enumerate(p["disjoint"], 1):
         out[f"fa_dis_row_{i}"] = f"| `{c}` | {fs[0]} | {_lits(lits)} |"
     for i, (c, fs, extra, shared) in enumerate(p["overlap_extra"], 1):
@@ -4840,8 +4868,9 @@ def faithfulness_full(p: dict[str, Any]) -> dict[str, str]:
 
 # The page's own line breaks, recorded as the prefix each wrapped line carries. A phrase the page wraps
 # across lines can only be slotted when the writer supplies it as split labels, because the separator
-# between parts is the page's break. These prefixes carry the measured counts as literals, so a count
-# that moves raises the ValueError below rather than reflowing the paragraph.
+# between parts is the page's break. A recorded prefix is a boundary transcribed from a committed page
+# and carries HEAD's number; apply_split matches it number-flexibly (flex_part), so a count that moves
+# keeps the split valid and the render writes the measured value into the slot.
 FAITH_SPLIT: dict[str, list[str]] = {
     "fa_surface": [
         "Over the **200** `main_results` entries over **189** unique configs:",

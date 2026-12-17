@@ -41,7 +41,7 @@ Over the **225** `main_results` entries over **199** unique configs:
 
 So the content of a formalized claim is not readable from the `theorem main :` line. It sits in a `def`
 reached through imports, and the import closure is where the claim's hypotheses live. Two rules had to
-be widened to read all 189, and both are recorded in the package:
+be widened to read all 199, and both are recorded in the package:
 
 `lean/OAI/Probability/ThorpRouting/Main.lean:13`
 
@@ -78,7 +78,7 @@ literal.
 
 **The pairing found no case of a Lean numeric constant absent from the manuscript's own theorems.** The
 paper's signature — a constant in a bound that is weaker in Lean than in prose — has no counterpart in
-the 61 carriers under this rule. The 2 disjoint pairs are structural constants, not bounds:
+the 63 carriers under this rule. The 2 disjoint pairs are structural constants, not bounds:
 
 | Config | Family | Carrier literals |
 | --- | --- | --- |
@@ -155,7 +155,7 @@ statement sees two different inequalities, and both are correct.
 ## The `a.e.` surface
 
 The paper's second signature is a quantifier-scope change: prose says "for a.e. `t`", Lean says for all
-`t`. This catalog has little of the prose side to change. Over the 719 listed manuscripts there are
+`t`. This catalog has little of the prose side to change. Over the 736 listed manuscripts there are
 **2,399** theorem environments; **49** carry an `a.e.`-style phrase (`a.e.`, `almost every`,
 `almost all`, `a.s.`, `measure zero`, `null set`), over **32** families. **20** of those 32 families
 have a scope-note config; the 20 link **55** configs, of which **20** have a `main_results` entry and
@@ -232,14 +232,24 @@ Bondi–Penrose inequality for possibly disconnected weakly trapped boundaries r
 ## What this page does not check
 
 - Nothing was compiled. A faithful statement is not a proved statement, and the release's review status
-  is `unchecked`. The 416 comparator files carry 539 `sorry`s; zero of the 122,458 files under
-  `lean/OAI/` do.
-- 227 of the 416 distinct comparator configs have no `main_results` entry, so 227 comparator targets
-  have no formalized statement to compare. 547 of 719 manuscripts are unformalized.
-- The pairing covers 61 carriers, not 189 statements, and 189 statements out of 122,458 Lean files.
+  is `unchecked`. The 426 top-level comparator stub files carry 565
+  `sorry`s; 0 of the 191,168 files under `lean/OAI/` carry a
+  `sorry` tactic — the word `sorry` appears in 5 of them, every occurrence
+  inside a comment. The stub count is a top-level glob: the nested
+  `HodgeConjectureCMAbelianVarieties/` tree sits outside it.
+- 227 of the 426 distinct comparator stub configs have no
+  `main_results` entry, so 227 comparator targets have no formalized
+  statement to compare. The yaml's 200 distinct `comparator_config` values name
+  199 top-level stubs; the difference is the nested
+  `HodgeConjectureCMAbelianVarieties/main.json`, whose challenge has no top-level stub.
+  551 of 736 manuscripts are unformalized: 736 listed
+  minus the 185 whose directory `formalization.yaml`'s `sources:` names.
+- The pairing covers 63 carriers, not 199 statements, and
+  199 statements out of 191,168 Lean files.
 - The manuscript side reads theorem environments only. Hypotheses stated in prose outside an
-  environment, and the scope notes' exclusions (121 of 242 scope sections state no exclusion at all),
-  are not compared.
+  environment, and the scope notes' exclusions (123 of 249 scope
+  sections state no exclusion at all — the reading-pass figure at
+  `notes/gen/reports/scope-exclusions.md`), are not compared.
 - The paper's five figure files are screenshots of an LLM session and were not read — no vision head is
   loaded, so only the LaTeX captions were available.
 - The paper's appendix (the Hilbert-10 construction), Examples 1–4, and Theorem `thm:presupposition`
@@ -250,6 +260,7 @@ Bondi–Penrose inequality for possibly disconnected weakly trapped boundaries r
 1. `NavierStokes_LostInTranslation_ArXiv.tex` — A. Bastounis, F. Circelli, A. C. Hansen (DAMTP,
    Cambridge), "Navier–Stokes lost in translation — Why Lean verification does not guarantee faithful AI
    autoformalisation", read from `/tmp/lost_in_translation/` on 2026-10-11. The library it critiques is
-   `openai/NavierStokesAndEuler` at commit `f9e8bc5`, which is **not** part of this 372-family catalog:
-   family 376 is universal computation in forced Navier–Stokes flows, family 371 is the only blow-up
-   result (defocusing Schrödinger), and `NavierStokesAndEuler` is referenced nowhere in the release.
+   `openai/NavierStokesAndEuler` at commit `f9e8bc5`, which is **not** part of this
+   376-family catalog: family 376 is universal computation in forced Navier–Stokes
+   flows, family 371 is the only blow-up result (defocusing Schrödinger), and `NavierStokesAndEuler`
+   is referenced nowhere in the release.

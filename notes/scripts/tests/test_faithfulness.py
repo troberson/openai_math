@@ -8,21 +8,27 @@ the family/config intersection are recomputed from `lean/formalization.yaml`, `l
 — not `measure_faithfulness.py`'s; every `path:line` anchor resolves inside its file; every fenced
 block is attributed to its nearest preceding anchor and matched at consecutive lines; every `*"…"*`
 quote is pinned to the anchor in its own line; the disjoint, overlap and `a.e.` tables are checked row
-by row; and the page is compared with `render_reports.py`'s render of it. Lean is read as text —
+by row; the not-checked census, the two scope figures, the family count and the counterexample
+population are recomputed by the checker's own reads; and the page is compared with
+`render_reports.py`'s render of it. Lean is read as text —
 `lake`, `lean` and `comparator` are never invoked, so no verdict here can mean a proof was checked.
 
-This file injects fifteen faults, one per check form the page uses, and asserts each fires the pass
-that owns it: the entries count, the resolved count, the carrier-typed count, the median body size,
-the literal census, a pairing class count, a disjoint table family, an overlap table's extra literal,
-the `a.e.` census, an `a.e.` row deleted, an `a.e.` row count, a statement anchor shifted, the carrier
-rule narrowed (the widening the page names), a quote anchor shifted, and a prose count no count phrase
-covers — the last is visible only to the render diff.
+This file injects thirty faults and asserts each fires the pass that owns it. The fifteen the page's
+check forms have always carried are here unchanged but one: every figure the not-checked section and
+the widened literals now quote has a count needle of its own, so the old prose-count mutant — which
+targeted the comparator-sorry figure, then needle-less — is re-targeted to an identifier digit no
+count phrase reads, and that mutant is visible only to the render diff. The other fifteen are the new
+needles' own: the stub and OAI census (three mutants over the stub-sorry, tactic and word figures),
+the config-to-stub relation, the yaml's config count and the stubs its configs name, the manuscript
+join, the pairing-coverage and scope figures, the catalog size, the counterexample population, the
+widened-rules and no-counterpart sentences, and the disjoint and overlap prose counts.
 
 **The needles that name a measured figure are derived at run time, not recorded.** The count needles
 are rebuilt from the checker's own `population()` dict, the three table needles from the mutated page's
 rows against the recomputation, the block needle from the anchor the mutated page attributes the block
-to, and the quote needle from the anchor the mutated quote line carries. The needles that stay literal
-are the mutation's own inputs — the carrier-rule wording and the comparator-sorry prose line.
+to, the quote needle from the anchor the mutated quote line carries, and the identifier-digit needle
+from the mutated page itself — it is the render-diff sample the pass prints for the mutated page's own
+changed line. The needle that stays literal is the carrier-rule wording, the mutation's own input.
 
 The two `a.e.` table needles are keyed to the family each mutation touches. The pass reports the length
 difference for **any** table difference, so a length needle fires for both faults; and deleting a row
@@ -34,7 +40,8 @@ Every fault is built from a real count phrase, a real table row, a real anchor, 
 real prose line in the page as committed. Each test asserts the injected text differs from the page it
 started from, and each needle is the problem string the pass that owns that form prints — measured
 specific, each needle fires for its own fault and for no other. The render-diff line fires for every
-fault, so no needle is that line.
+fault; the one needle that is that line is the identifier-digit mutant's, derived from the mutated
+page, because no count phrase reads the digit it moves.
 
 The clean test asserts the passes are silent and pins the counts they report. The resolution passes are
 pinned as **derived floors**: each pass counted exactly the population its own rule reads off the page —
@@ -42,15 +49,17 @@ the anchor pattern, the fenced-block walk, the quotation pattern — and each po
 non-zero, so 0 problems means every anchor, block line and quotation resolved. The formalization
 resolution is pinned as **relations**: every unique config resolves, every carrier-typed statement has a
 resolved carrier, and the entry count exceeds the unique config count. The corpus measurements stay
-literal: 0 sync problems, the six pairing classes, 2,288 theorem environments with 48 `a.e.` hits over
-32 families, and the 32-row `a.e.` table. `test_resolution_floors_fire_on_a_page_that_carries_nothing`
+literal: 0 sync problems, the six pairing classes, the `a.e.` census, and the three tables' row counts;
+the not-checked census, the scope figures and the catalog figures are pinned as the relations the
+page's prose asserts. `test_resolution_floors_fire_on_a_page_that_carries_nothing`
 strips every anchor shape and shows the anchor equality holds at 0 while the block and quotation
 counters fall below the populations the page still carries — the floor is what keeps each pass honest.
 A page with fewer count phrases is a pass that stopped checking, not a pass that passed.
 
 The checker reads no argv and `check()` takes page text, so nothing here writes a page: the checker
-writes nothing and the tests write nothing. `population()` is under `functools.cache`, so the seventeen
-`check()` calls the row makes pay the yaml/docs/OAI/preprints walk once.
+writes nothing and the tests write nothing. `population()` is under `functools.cache`, so the
+sixty-three `check()` calls the row makes pay the yaml/docs/OAI/preprints walk — including the
+`lean/OAI/` tree the census walks — once.
 
 The checker measures; this file injects. Run:
   python3 notes/scripts/run_tests.py notes/scripts/tests/test_faithfulness.py -q
@@ -258,8 +267,85 @@ def pair_a_phrase(v):
 
 
 def ae_census_phrase(v):
-    return (f"**{v['env_total']:,}** theorem environments; **{v['ae_envs']}** carry an "
+    return (f"Over the {v['listed']} listed manuscripts there are "
+            f"**{v['env_total']:,}** theorem environments; **{v['ae_envs']}** carry an "
             f"`a.e.`-style phrase")
+
+
+def stub_sorries_phrase(v):
+    return (f"The {v['stub_files']} top-level comparator stub files carry "
+            f"{v['stub_sorries']} `sorry`s")
+
+
+def oai_tactics_phrase(v):
+    return (f"{v['oai_sorry_tactics']} of the {v['oai_files']:,} files under `lean/OAI/` carry a "
+            f"`sorry` tactic")
+
+
+def oai_word_phrase(v):
+    return f"the word `sorry` appears in {v['oai_sorry_files']} of them"
+
+
+def stubs_no_entry_phrase(v):
+    return (f"{v['stubs_without_entry']} of the {v['stub_files']} distinct comparator stub configs "
+            f"have no `main_results` entry")
+
+
+def yaml_configs_phrase(v):
+    return (f"The yaml's {v['yaml_configs']} distinct `comparator_config` values name "
+            f"{v['entry_with_stub']} top-level stubs")
+
+
+def formalization_join_phrase(v):
+    return (f"{v['unformalized']} of {v['listed']} manuscripts are unformalized: {v['listed']} "
+            f"listed minus the {v['formalized']} whose directory")
+
+
+def pairing_coverage_phrase(v):
+    return (f"The pairing covers {v['carriers_ok']} carriers, not {v['unique']} statements, and "
+            f"{v['unique']} statements out of {v['oai_files']:,} Lean files")
+
+
+def scope_exclusions_phrase(v):
+    return (f"the scope notes' exclusions ({v['scope_none']} of {v['scope_rows']} scope sections "
+            f"state no exclusion at all")
+
+
+def catalog_size_phrase(v):
+    return f"part of this {v['families']}-family catalog"
+
+
+def cx_pop_phrase(v):
+    return (f"Measured over the {v['cx_pop']}-family counterexample population, neither widening "
+            f"adds a row")
+
+
+def widened_rules_phrase(v):
+    return f"widened to read all {v['unique']}, and both are recorded in the package"
+
+
+def no_counterpart_phrase(v):
+    return f"has no counterpart in the {v['carriers_ok']} carriers under this rule"
+
+
+def disjoint_prose_phrase(v):
+    return f"The {v['pair']['disjoint']} disjoint pairs are structural constants"
+
+
+def overlap_prose_phrase(v):
+    return f"The {v['pair']['overlap']} overlap pairs carry a literal"
+
+
+def render_only_needle(c, mod, _v):
+    """The render-diff sample for a fault no count needle reads: the mutated page's own changed line,
+    clipped the way the pass clips it. Derived from the mutation through the same call the checker
+    makes, so it moves with the page and names no figure of its own. The `vs writer` filter keeps the
+    replace sample the mutation causes; the layout-shift test's marker line is an insertion, which
+    the pass also samples, and is not the mutation's."""
+    diffs = [p for p in mod.RD.sync_problems(mod.PAGE, c)
+             if p.startswith("page line") and " vs writer " in p]
+    assert len(diffs) == 1, f"the mutation touched {len(diffs)} lines, expected one"
+    return diffs[0]
 
 
 # Faults in the page's own text, each keyed to the problem string the pass that owns it prints.
@@ -298,10 +384,45 @@ MUTANTS = [
     ("quote anchor shifted",
      lambda c, mod, v: quote_needle(c, mod, "lean/docs/260.md:10"),
      lambda t, v: t.replace("`lean/docs/260.md:11`", "`lean/docs/260.md:10`", 1)),
-    # Prose no count phrase reads: the comparator-sorry figure in the limitations list.
-    # Only the render diff can see it.
-    ("prose count", "The 416 comparator files carry 540 `sorry`s",
-     lambda t, v: bump(t, r"The \d+ comparator files carry (\d+) `sorry`s", 1)),
+    # The figures that were hand-written literals until they became slots: each mutant moves one
+    # figure at the one place on the page its needle reads. A figure shared with another sentence
+    # (unique, carriers_ok, oai_files, the pairing classes) is bumped at the mutant's own place
+    # only, so the needle fires for its own fault and for no other — the other sentences still
+    # carry the population's figure and their needles stay silent.
+    ("stub sorries", count_needle("stub sorries", stub_sorries_phrase),
+     lambda t, v: bump(t, r"stub files carry\s+(\d+)\s+`sorry`s", 1)),
+    ("oai tactics", count_needle("oai tactics", oai_tactics_phrase),
+     lambda t, v: bump(t, r"(\d+) of the [\d,]+ files under", 1)),
+    ("oai word files", count_needle("oai word files", oai_word_phrase),
+     lambda t, v: bump(t, r"appears in (\d+) of them", 1)),
+    ("stubs without entry", count_needle("stubs without entry", stubs_no_entry_phrase),
+     lambda t, v: bump(t, r"(\d+) of the \d+ distinct comparator stub configs", 1)),
+    ("yaml config count", count_needle("yaml configs", yaml_configs_phrase),
+     lambda t, v: bump(t, r"The yaml's (\d+) distinct", 1)),
+    ("yaml names stubs", count_needle("yaml configs", yaml_configs_phrase),
+     lambda t, v: bump(t, r"values name\s+(\d+) top-level stubs", 1)),
+    ("formalization join", count_needle("formalization join", formalization_join_phrase),
+     lambda t, v: bump(t, r"minus the (\d+) whose directory", -1)),
+    ("pairing coverage", count_needle("pairing coverage", pairing_coverage_phrase),
+     lambda t, v: bump(t, r"statements out of ([\d,]+) Lean files", 1)),
+    ("scope exclusions", count_needle("scope exclusions", scope_exclusions_phrase),
+     lambda t, v: bump(t, r"\((\d+) of \d+ scope", 1)),
+    ("catalog size", count_needle("catalog size", catalog_size_phrase),
+     lambda t, v: bump(t, r"part of this\s+(\d+)-family catalog", 1)),
+    ("crosscheck population", count_needle("crosscheck population", cx_pop_phrase),
+     lambda t, v: bump(t, r"Measured over the (\d+)-family counterexample population", 1)),
+    ("widened rules", count_needle("widened rules", widened_rules_phrase),
+     lambda t, v: bump(t, r"widened to read all (\d+)", 1)),
+    ("no counterpart", count_needle("no counterpart", no_counterpart_phrase),
+     lambda t, v: bump(t, r"has no counterpart in\s+the (\d+) carriers", 1)),
+    ("disjoint prose", count_needle("disjoint prose", disjoint_prose_phrase),
+     lambda t, v: bump(t, r"The (\d+) disjoint pairs are structural constants", 1)),
+    ("overlap prose", count_needle("overlap prose", overlap_prose_phrase),
+     lambda t, v: bump(t, r"The (\d+) overlap pairs carry a literal", 1)),
+    # An identifier digit no count phrase reads: the render diff is the only pass that can see it.
+    ("identifier digit", render_only_needle,
+     lambda t, v: t.replace("Family 260 is the clearest gap",
+                            "Family 261 is the clearest gap", 1)),
 ]
 
 
@@ -321,7 +442,9 @@ def test_clean_page(mod, text):
     walk, the quotation pattern), so 0 problems means every anchor, block line and quotation resolved,
     and a page carrying none fails the floor. The formalization resolution is pinned as relations:
     every unique config resolves, every carrier-typed statement has a resolved carrier, and the entry
-    count exceeds the unique config count. The corpus measurements stay literal."""
+    count exceeds the unique config count. The corpus measurements stay literal, and the not-checked
+    census, the scope figures and the catalog figures are pinned as the relations the page's prose
+    asserts."""
     problems, n_anchor, n_block, n_quote, n_sync, v = mod.check(text)
     assert not problems, problems[:3]
     lines = text.split("\n")
@@ -352,6 +475,18 @@ def test_clean_page(mod, text):
         f"a.e. census {v['env_total']} envs, {v['ae_envs']} hits, {len(v['ae_fams'])} families"
     assert len(v["ae_table"]) == 32 and len(v["disjoint"]) == 2 and len(v["overlap"]) == 15, \
         f"tables: a.e. {len(v['ae_table'])}, disjoint {len(v['disjoint'])}, overlap {len(v['overlap'])}"
+    # The not-checked census, the scope figures and the catalog figures move with every corpus merge,
+    # so they are pinned as the relations the page's own prose asserts, not as literals: the count
+    # needles are what keep the page honest when the figures do move.
+    assert v["unformalized"] == v["listed"] - v["formalized"] > 0, \
+        f"join {v['unformalized']} / {v['listed']} / {v['formalized']}"
+    assert v["stubs_without_entry"] + v["entry_with_stub"] == v["stub_files"] > 0, \
+        f"stubs {v['stub_files']} = {v['stubs_without_entry']} without an entry " \
+        f"+ {v['entry_with_stub']} named"
+    assert 0 < v["scope_none"] <= v["scope_rows"], \
+        f"scope {v['scope_none']} of {v['scope_rows']}"
+    assert v["families"] > v["cx_pop"] > 0, \
+        f"catalog {v['families']} families, counterexample population {v['cx_pop']}"
 
 
 @pytest.mark.parametrize("label,needle,mut", MUTANTS)

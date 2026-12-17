@@ -51,7 +51,11 @@ TARGETS = [
 # The probe's measurement of 2026-10-13, the baseline the census page's check() sentences carry.
 BASELINE = {
     "verify_findings": 9,
-    "verify_faithfulness": 33,
+    # 63, not the 2026-10-13 measurement of 33: math-4jf.4 re-targeted the prose-count mutant to
+    # an identifier digit no count phrase reads and added fifteen count mutants for the not-checked
+    # census and the widened-literal sentences, so the row is 1 clean + 30 mutants + 1 padded +
+    # 30 layout-shift + 1 floors check() calls.
+    "verify_faithfulness": 63,
     "verify_sources": 15,
     "verify_index_design": 17,
     "verify_fleet_design": 23,

@@ -5,7 +5,7 @@ Writes nothing and runs nothing. Lean files are read as text — lake, lean, and
 invoked here, so nothing measured can mean "a statement was compiled" or "a proof was checked". The
 release's own review status is `unchecked` at lean/formalization.yaml:1774-1778.
 
-Three measurements, in the order the page quotes them:
+Four measurements, in the order the page quotes them:
 
 1. The declaration surface. Every `main_results` entry's declaration is resolved in the file the yaml
    names, and each statement is classified: opaque (its type is a name that must be opened) or a
@@ -18,10 +18,13 @@ Three measurements, in the order the page quotes them:
    carrier body. Signs are dropped on both sides, so `m+4` and `m+5` compare as 4 and 5. A pair is
    exact, a Lean subset, an overlap, or disjoint. The manuscript side reads theorem environments only,
    so a constant in a supporting lemma is counted: an "extra" Lean literal is weak evidence.
-3. The `a.e.` surface. Over the 719 listed manuscripts, every `theorem`/`maintheorem`/`thm` environment
+3. The `a.e.` surface. Over the listed manuscripts, every `theorem`/`maintheorem`/`thm` environment
    is scanned for an `a.e.`-style phrase (`a.e.`, `almost every`, `almost all`, `a.s.`, `measure zero`,
    `null set`), and the families that carry one are intersected with the families whose scope note links
    a config that has a `main_results` entry.
+4. The not-checked census (`census()`). The figures the page's limitations list quotes: the comparator
+   stub `sorry`s (a top-level glob), the `lean/OAI/` sorry surface (the tactic, not the word), the
+   `main_results` config-to-stub subset relation, and the manuscript formalization join.
 
 Run it twice and diff: the report must be identical.
 """
@@ -31,7 +34,15 @@ from fractions import Fraction
 
 import build_catalog
 import extract_counterexample_crosscheck as cx
-from catlib.paths import DOCS_DIR, PREPRINTS
+from catlib import ledger as L
+from catlib import yaml as Y
+from catlib.paths import (
+    COMPARATOR_DIR,
+    DOCS_DIR,
+    FORMALIZATION_YAML,
+    OAI_DIR,
+    PREPRINTS,
+)
 
 LIT = re.compile(r"(?<![\w.])\d+(?:\s*/\s*\d+)?(?![\w.])")
 FRAC = re.compile(r"\\frac\s*\{?(\d+)\}?\s*\{?(\d+)\}?")
@@ -39,6 +50,43 @@ STMT_ENV = re.compile(r"\\begin\{(theorem|maintheorem|thm)\}")
 END_ENV = re.compile(r"\\end\{(theorem|maintheorem|thm)\}")
 AE_PHRASE = re.compile(r"a\.e\.|almost every|almost all|a\.s\.|measure zero|null set", re.IGNORECASE)
 LINK = re.compile(r"\.\./ComparatorChallenges/([A-Za-z0-9_]+)\.lean")
+SORRY_WORD = re.compile(r"\bsorry\b")
+CFG_VALUE = re.compile(r"comparator_config:\s*(\S+)")
+
+
+def strip_comments(text: str) -> str:
+    """Lean source with `--` line comments and nested `/- -/` block comments removed.
+
+    The OAI census counts the `sorry` tactic, not the word: the word appears in a handful of files,
+    every occurrence inside a comment (the library documents itself as "sorry-free"), so stripping
+    comments before the word-boundary scan is what separates a tactic from prose. String literals are
+    not stripped — a `sorry` inside one would survive and be counted, which is the safe direction (it
+    can only raise the tactic count, never lower it).
+    """
+    out: list[str] = []
+    i, n, depth = 0, len(text), 0
+    while i < n:
+        if depth == 0:
+            if text.startswith("/-", i):
+                depth = 1
+                i += 2
+                continue
+            if text.startswith("--", i):
+                while i < n and text[i] != "\n":
+                    i += 1
+                continue
+            out.append(text[i])
+            i += 1
+        else:
+            if text.startswith("/-", i):
+                depth += 1
+                i += 2
+            elif text.startswith("-/", i):
+                depth -= 1
+                i += 2
+            else:
+                i += 1
+    return "".join(out)
 
 
 def norm(tok: str) -> Fraction | None:
@@ -175,7 +223,18 @@ def population() -> dict:
         ae_table.append((f, len(ae_envs[f]), len(cs),
                          len([c for c in cs if c in mr]), len([c for c in cs if c not in mr])))
 
+    listed = {path.split("/")[1] for f in order for path in fams[f]["tex_paps"]}
+
+    # The two catalog figures the page quotes outside the measured surface: the counterexample
+    # population the widening sentence is measured over — the crosscheck page's rule, read here so
+    # the page's figure is a slot — and the family count the Sources section names.
+    rows = L.ledger_by_fam()
+    shape = [f for f in order if "counterexample" in build_catalog.shapes_of(fams[f]["abstract"])]
+    cx_pop = len([f for f in shape if rows[f]["tier"] != "T0"])
+
     return {
+        "listed": len(listed),
+        "families": len(order), "cx_pop": cx_pop,
         "entries": len(entries), "unique": len(set(entries)),
         "resolved": len(set(entries)) - len(unresolved), "unresolved": unresolved,
         "carrier_typed": carrier_typed, "carriers_ok": len(bodies),
@@ -190,6 +249,53 @@ def population() -> dict:
         "ae_fams": ae_fams, "ae_inter": inter, "ae_cfgs": ae_cfgs,
         "ae_with": ae_with, "ae_without": ae_without, "ae_table": ae_table,
         "mr": mr,
+    }
+
+
+def census() -> dict:
+    """The not-checked surface the page's limitations list quotes; a fourth measurement, report-only.
+
+    Four figures, each with the rule that yields it:
+
+    * comparator stubs — a **top-level** glob of `lean/ComparatorChallenges/*.lean`; the nested
+      `HodgeConjectureCMAbelianVarieties/` tree sits outside it, so a recursive read counts more files.
+    * the `lean/OAI/` sorry surface — the `sorry` **tactic**, counted after `strip_comments`, not the
+      word; the word appears in a few files, every occurrence inside a comment.
+    * the config-to-stub subset relation — the yaml's distinct `comparator_config` values (read with a
+      nested-aware rule, so the one nested config is counted) against the top-level stub stems.
+    * the manuscript formalization join — listed manuscripts from the overview's `tex_paps`,
+      formalized being those whose directory `formalization.yaml`'s `sources:` names.
+    """
+    stubs = sorted(COMPARATOR_DIR.glob("*.lean"))
+    stub_stems = {p.stem for p in stubs}
+    stub_sorries = sum(len(SORRY_WORD.findall(p.read_text(encoding="utf-8", errors="replace")))
+                       for p in stubs)
+
+    oai_files = oai_word_files = oai_tactics = 0
+    for p in OAI_DIR.rglob("*.lean"):
+        oai_files += 1
+        text = p.read_text(encoding="utf-8", errors="replace")
+        if SORRY_WORD.search(text):
+            oai_word_files += 1
+            oai_tactics += len(SORRY_WORD.findall(strip_comments(text)))
+
+    cfg_values = sorted(set(CFG_VALUE.findall(
+        FORMALIZATION_YAML.read_text(encoding="utf-8", errors="replace"))))
+    entry_stems = {v.split("/")[-1][:-len(".json")] for v in cfg_values}
+
+    order, fams = build_catalog.parse_overview()
+    listed = {path.split("/")[1] for f in order for path in fams[f]["tex_paps"]}
+    sources, _ = Y.parse_yaml()
+    src_dirs = {s.split("/")[1] for s in sources}
+    formalized = len(src_dirs & listed)
+
+    return {
+        "stub_files": len(stubs), "stub_sorries": stub_sorries,
+        "oai_files": oai_files, "oai_sorry_files": oai_word_files, "oai_sorry_tactics": oai_tactics,
+        "yaml_configs": len(cfg_values), "entry_with_stub": len(entry_stems & stub_stems),
+        "stubs_without_entry": len(stub_stems - entry_stems),
+        "listed": len(listed), "formalized": formalized,
+        "unformalized": len(listed) - formalized,
     }
 
 
@@ -221,7 +327,7 @@ def report(v: dict) -> None:
         print(f"  {c} fam {'/'.join(fs)} extra {extra} shared {shared}")
 
     print("\n== a.e. surface")
-    print(f"theorem environments over the 719 listed manuscripts {v['env_total']}")
+    print(f"theorem environments over the {v['listed']} listed manuscripts {v['env_total']}")
     print(f"environments carrying an a.e.-style phrase {v['ae_envs']}  over {len(v['ae_fams'])} families")
     print(f"of those, families whose scope note links a config {len(v['ae_inter'])} "
           f"{v['ae_inter']}")
@@ -229,8 +335,20 @@ def report(v: dict) -> None:
           f"without {len(v['ae_without'])}")
 
 
+def report_census(c: dict) -> None:
+    print("\n== not-checked census")
+    print(f"comparator stubs (top-level glob) {c['stub_files']}  sorry occurrences {c['stub_sorries']}")
+    print(f"lean/OAI files {c['oai_files']}  files mentioning 'sorry' {c['oai_sorry_files']}  "
+          f"sorry tactics after comment strip {c['oai_sorry_tactics']}")
+    print(f"yaml comparator_config values {c['yaml_configs']}  naming a top-level stub "
+          f"{c['entry_with_stub']}  stubs with no entry {c['stubs_without_entry']}")
+    print(f"listed manuscripts {c['listed']}  formalized {c['formalized']}  "
+          f"unformalized {c['unformalized']}")
+
+
 def main() -> int:
     report(population())
+    report_census(census())
     return 0
 
 
