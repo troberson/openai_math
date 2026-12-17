@@ -118,7 +118,7 @@ under-covering the pages it writes. The registry appends one href per registered
 they carry navigation links the registry never appends. Both sides are printed by the tools: the
 checker counts scanned links per page group, and `build_index.py` prints registered links per
 group and per category, classified by importing the checker's own `category`/`resolve` rule.
-Attributed two ways, each summing to 18,094:
+Attributed two ways, each summing to 18,704:
 
 | Page group | Pages | Scanned | Registered | Gap |
 |---|---|---|---|---|
@@ -130,10 +130,10 @@ Attributed two ways, each summing to 18,094:
 
 | Category | Scanned | Registered | Gap | Why |
 |---|---|---|---|---|
-| `index-page` | 29,459 | 12,882 | 16,577 | name pages link a family page in four tables (Families 9,819, the Manuscripts table's Family column 14,901, declaration and environment-title rows 986); the registry appends only the Families-table links, which are the 9,819 `family-name` edges. Family pages' 1,352 discipline/topic/companion links are all registered; the entry point's 149 are not registered at all. |
+| `index-page` | 29,459 | 12,882 | 16,577 | name pages link a family page in four tables (Families 10,114, the Manuscripts table's Family column 15,405, declaration and environment-title rows 1,023); the registry appends only the Families-table links, which are the 10,114 `family-name` edges. Family pages' 1,385 discipline/topic/companion links are all registered; the entry point's 149 are not registered at all. |
 | `manuscript-dir` | 17,265 | 16,529 | 736 | the Manuscripts table on each family page links the manuscript directory; the registry registers the PDF, `build/`, `README.md`, and `main_tex` for that manuscript, not the directory row. |
-| `notes-doc` | 936 | 373 | 563 | each of the 551 name pages links `notes/gen/reports/names.md`; the entry point links 4 notes docs. |
-| `tables-tsv` | 560 | 0 | 560 | each of the 551 name pages links `notes/gen/tables/names.tsv`; the entry point links 2 tables. |
+| `notes-doc` | 936 | 373 | 563 | each of the 558 name pages links `notes/gen/reports/names.md`; the entry point links 5 notes docs. |
+| `tables-tsv` | 560 | 0 | 560 | each of the 558 name pages links `notes/gen/tables/names.tsv`; the entry point links 2 tables. |
 | `config-json` | 772 | 536 | 236 | family pages link a config in the Configs table (430) and again in the `main_results` table (236 declarations); the registry appends the 430. Name pages' 106 are registered. |
 | `verification-dir` | 62 | 31 | 31 | each bundle is linked twice in the bodies, registered once. |
 | `index-dir` | 1 | 0 | 1 | the entry point's link to `names/`. |

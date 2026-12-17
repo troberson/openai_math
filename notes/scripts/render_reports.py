@@ -1378,8 +1378,66 @@ def config_json_census(reg_total: int) -> dict[str, int]:
             "reg_fam": reg_fam, "reg_names": reg_names}
 
 
+def index_page_census(reg_total: int) -> dict[str, int]:
+    """The figures the index-page gap-row prose carries, each with its own rule.
+
+    The scanned side is page bytes: index-page link occurrences, the name pages' attributed to
+    their section (the Families table, the Manuscripts table's Family column, the
+    Lean-declaration and Theorem-environment-title rows), and the family pages', topic pages',
+    discipline pages' and entry point's counted whole. The registered side is the registry's
+    record: the family-name edge rows. Four joins guard the render — the Families-table links
+    must equal the family-name edges; the name pages' sections must account for all of their
+    links; the sections over the five page groups must account for every scanned index-page
+    link; and the registered links must equal the family-name edges plus the family, topic and
+    discipline pages' own links.
+    """
+    scan = CI.measure()
+    ip = [pg for pg, _h, rel in scan["links"] if CI.category(rel) == "index-page"]
+    groups = collections.Counter(CI.page_group(pg) for pg in ip)
+    name_sec: Counter[str] = Counter()
+    for pg in sorted({pg for pg in ip if CI.page_group(pg) == "name pages"}):
+        cur = None
+        for line in (INDEX_DIR / pg).read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith("## "):
+                cur = line[3:].strip()
+            for href in CI.md_links(line):
+                if not href or href.startswith("#") or CI.SCHEME.match(href):
+                    continue
+                target = href.split("#")[0]
+                if target and CI.category(CI.resolve(pg, target)) == "index-page":
+                    name_sec[cur or ""] += 1
+    families = name_sec["Families"]
+    manuscripts = name_sec["Manuscripts"]
+    decl_rows = name_sec["Lean declarations"] + name_sec["Theorem-environment titles"]
+    fam_pages = groups.get("family pages", 0)
+    topic_pages = groups.get("topic pages", 0)
+    discipline_pages = groups.get("discipline pages", 0)
+    entry = groups.get("entry point", 0)
+    fn_edges = len(tsv.read_rows(TABLES_DIR / "family-name.tsv"))
+    scanned = scan["cats"]["index-page"]
+    if families != fn_edges:
+        raise ValueError(
+            f"the name pages' Families table carries {families} links but the registry records "
+            f"{fn_edges} family-name edges")
+    if sum(name_sec.values()) != families + manuscripts + decl_rows:
+        raise ValueError(
+            f"name-page index-page sections {dict(name_sec)} carry links beyond the Families, "
+            f"Manuscripts, Lean-declaration and environment-title tables")
+    accounted = (families + manuscripts + decl_rows + fam_pages + topic_pages
+                 + discipline_pages + entry)
+    if accounted != scanned:
+        raise ValueError(
+            f"index-page sections account for {accounted} of {scanned} scanned links")
+    if fn_edges + fam_pages + topic_pages + discipline_pages != reg_total:
+        raise ValueError(
+            f"registered index-page links {fn_edges}+{fam_pages}+{topic_pages}+"
+            f"{discipline_pages} != build report total {reg_total}")
+    return {"families": families, "manuscripts": manuscripts, "decl_rows": decl_rows,
+            "family_name_edges": fn_edges, "family_pages": fam_pages, "entry_point": entry}
+
+
 def index_links_population() -> dict[str, Any]:
-    """The two reports notes/development/index-links.md quotes, plus the config-json census.
+    """The two reports notes/development/index-links.md quotes, plus the two censuses.
 
     The build runs first so the disk scan reads the index the same render just produced. The
     self-test counts are not here: the injected hrefs live in
@@ -1387,7 +1445,8 @@ def index_links_population() -> dict[str, Any]:
     """
     build = build_index_report()
     return {"scan": CI.measure(), "build": build,
-            "cj": config_json_census(build["reg"].get("config-json", 0))}
+            "cj": config_json_census(build["reg"].get("config-json", 0)),
+            "ip": index_page_census(build["reg"].get("index-page", 0))}
 
 
 def index_links_full(p: dict[str, Any]) -> dict[str, str]:
@@ -1509,6 +1568,19 @@ def index_links_full(p: dict[str, Any]) -> dict[str, str]:
     out["cj_mr_rows"] = f(cj["mr_rows"])
     out["cj_reg_fam"] = f(cj["reg_fam"])
     out["cj_reg_names"] = f(cj["reg_names"])
+    ip = p["ip"]
+    out["gap_sum"] = f(gap)
+    out["ip_families"] = f(ip["families"])
+    out["ip_manuscripts"] = f(ip["manuscripts"])
+    out["ip_decl_rows"] = f(ip["decl_rows"])
+    out["ip_family_name_edges"] = f(ip["family_name_edges"])
+    out["ip_family_pages"] = f(ip["family_pages"])
+    out["ip_entry_point"] = f(ip["entry_point"])
+    out["gp_name_pages"] = f(gp["name pages"])
+    out["entry_docs"] = f(entry_docs)
+    entry_tables = sum(1 for pg, _h, rel in s["links"]
+                       if pg == "README.md" and CI.category(rel) == "tables-tsv")
+    out["entry_tables"] = f(entry_tables)
     out["prose_surplus"] = (f"The {f(gap)} surplus links are all verified by the disk scan, and "
                             f"{f(name_gap)} of them ({round(name_gap / gap * 100)}%) sit on "
                             f"name pages")
