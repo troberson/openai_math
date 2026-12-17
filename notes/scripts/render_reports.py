@@ -4501,6 +4501,9 @@ def readme_population() -> dict[str, Any]:
         "entries": len(entries),
         "entry_configs": {e["config"] for e in entries},
         "docs": Y.parse_docs(),
+        # The companion bullet quotes the t0-chains page's census; the population cache shares the
+        # .bib walk with the page's own render instead of paying it twice.
+        "tc": population_of("t0-chains"),
     }
 
 
@@ -4579,6 +4582,22 @@ def readme_full(p: dict[str, Any]) -> dict[str, str]:
     comp_edges = [(r["fam"], r["companions"]) for r in rows if r.get("companions", "").strip()]
     out["cw_col_edges"] = f"over {fams} families that yields **{len(comp_edges)}** edges"
     out["cw_col_n"] = f"{len(comp_edges)}"
+    # The t0-chains bullet's figures, read off the same census the t0-chains page renders: the
+    # population is the ledger's tier/paps plus the t0-triage.md second-pass markers, and the
+    # citation layer is the intra-family .bib walk the t0-chains population already measured.
+    tcp = p["tc"]
+    t0c_pop = tcp["pop"]
+    t0c_withedge = [f for f in t0c_pop if tcp["edges"][f]]
+    t0c_mutual = [f for f in t0c_pop if tcp["mutual"][f]]
+    t0c_oneway = [f for f in t0c_pop if tcp["edges"][f] and not tcp["mutual"][f]]
+    t0c_none = [f for f in t0c_pop if not tcp["edges"][f]]
+    t0c_nobib = [f for f in t0c_none if not tcp["bibs"][f]]
+    out["t0c_pop"] = f"{len(t0c_pop)}"
+    out["t0c_citing"] = f"{len(t0c_withedge)}"
+    out["t0c_mutual"] = f"{len(t0c_mutual)}"
+    out["t0c_oneway"] = f"{len(t0c_oneway)}"
+    out["t0c_none"] = f"{len(t0c_none)}"
+    out["t0c_nobib"] = f"{len(t0c_nobib)}"
     out["abs_rows"] = f"{fams}"
     out["cx_allrows"] = f"all {fams} rows"
     tier_census = " / ".join(f"{tiers[t]} {t}" for t in ("T3", "T2", "T1", "T0") if tiers[t])

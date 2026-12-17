@@ -5,7 +5,7 @@ template text plus the writer's registry). Lines and bytes are of the template f
 is a `{{ ` occurrence counted over the whole file. No `lake`, `lean`, `lake exe cache get`, or
 comparator run.
 
-**Headline, with the rule that yields it:** report tree: **22** templates, **9,700** lines, **624,504** bytes, **2,321** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,909** lines, **639,500** bytes, **2,424** slots.
+**Headline, with the rule that yields it:** report tree: **22** templates, **9,703** lines, **624,639** bytes, **2,328** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,912** lines, **639,635** bytes, **2,431** slots.
 
 ## The report tree
 
@@ -16,7 +16,7 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 
 | Template | Lines | Bytes | Slots | Page | Checker | Needles |
 |---|---|---|---|---|---|---|
-| `README.md.j2` | 793 | 78,177 | 86 | `notes/gen/README.md` | `verify_script_ownership.py` | NOT DERIVED |
+| `README.md.j2` | 796 | 78,312 | 93 | `notes/gen/README.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `abstracts.md.j2` | 406 | 32,627 | 49 | `notes/gen/reports/abstracts.md` | `verify_abstracts.py` | 45 |
 | `counterexample-crosscheck.md.j2` | 1,226 | 55,307 | 166 | `notes/gen/reports/counterexample-crosscheck.md` | `verify_counterexample_crosscheck.py` | 20 |
 | `dependency-drift.md.j2` | 242 | 11,771 | 137 | `notes/gen/reports/dependency-drift.md` | `verify_dependency_drift.py` | NOT DERIVED |
@@ -38,7 +38,7 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `templates.md.j2` | 108 | 4,908 | 48 | `notes/gen/templates.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `topics.md.j2` | 335 | 23,088 | 117 | `notes/gen/reports/topics.md` | `measure_topics.py` | NOT DERIVED |
 | `verification-dirs.md.j2` | 409 | 38,489 | 49 | `notes/gen/reports/verification-dirs.md` | `verify_verification_dirs.py` | 16 |
-| **report tree** | **22** | **9,700** | **624,504** | **2,321** | | |
+| **report tree** | **22** | **9,703** | **624,639** | **2,328** | | |
 
 ## The index tree
 
@@ -59,8 +59,8 @@ the count of pages on disk that the template produced, read from the tree it wri
 A slot is a `{{ ` occurrence in the template file, counted over the whole file. Slot expressions
 are not required to be unique. The gap between `{{ ... }}` expressions and distinct expressions,
 over the **27** committed templates, is
-**56** repeat expressions over **12** templates —
-`abstracts.md.j2` (3 repeats); `counterexample-crosscheck.md.j2` (14 repeats); `dependency-drift.md.j2` (1 repeat); `fleet-design.md.j2` (2 repeats); `formalization-faithfulness.md.j2` (7 repeats); `index-links.md.j2` (1 repeat); `proof-density.md.j2` (2 repeats); `scripts-README.md.j2` (13 repeats); `templates.md.j2` (1 repeat); `verification-dirs.md.j2` (4 repeats); `index-readme.md.j2` (5 repeats); `name.md.j2` (3 repeats) —
+**57** repeat expressions over **13** templates —
+`README.md.j2` (1 repeat); `abstracts.md.j2` (3 repeats); `counterexample-crosscheck.md.j2` (14 repeats); `dependency-drift.md.j2` (1 repeat); `fleet-design.md.j2` (2 repeats); `formalization-faithfulness.md.j2` (7 repeats); `index-links.md.j2` (1 repeat); `proof-density.md.j2` (2 repeats); `scripts-README.md.j2` (13 repeats); `templates.md.j2` (1 repeat); `verification-dirs.md.j2` (4 repeats); `index-readme.md.j2` (5 repeats); `name.md.j2` (3 repeats) —
 where a table row is emitted from the same label more than once. Each report template also carries
 a generated header comment whose closing line holds one literal `{{ }}`, so the header contributes
 exactly 1 slot to every report template; the header comment is **11** lines and the index templates

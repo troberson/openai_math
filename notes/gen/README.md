@@ -264,10 +264,13 @@ gap between them.
 **9** families and **0** of them carry an edge, so the word gestures at a companion without recording
 one. All five families in the three bead-named chains sit at T0 with every coverage column at zero, so
 "only as strong as its weakest unformalized link" reads here as *every* link; the third chain,
-311 ⇒ Hovey–Strickland, is a literature chain and has no corpus edge at all. The 28 two-manuscript
-second-pass families — population rule, per-family pairing judgement, and the intra-family citation
-layer measuring **16** of 28 citing their sibling (**9** mutual, **7** one-way, **12** citing none,
-**3** of those shipping no `.bib` file at all) — are in **`notes/gen/reports/t0-chains.md`**.
+311 ⇒ Hovey–Strickland, is a literature chain and has no corpus edge at all. The
+27 two-manuscript second-pass families — population rule, per-family pairing
+judgement, and the intra-family citation layer measuring **15** of
+27 citing their sibling (**8** mutual,
+**7** one-directional, **12** citing none,
+**3** of those shipping no `.bib` file at all) — are in
+**`notes/gen/reports/t0-chains.md`**.
 
 **`resolves_named` is a column, not a shape.** The broad named-target rule (a target noun
 *conjecture/question/problem* plus a resolution verb, read over the overview **title and abstract**
