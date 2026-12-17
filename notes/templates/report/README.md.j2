@@ -98,7 +98,7 @@ python3 notes/scripts/build_index.py        # writes notes/gen/index/ ({{ p['ind
 python3 notes/scripts/check_index_links.py  # checks every link in notes/gen/index/ and CONTENTS.md against the shipped files; report-only
 python3 notes/scripts/run_tests.py notes/scripts/tests/test_index_links.py -q  # the extracted self-tests: 21 injected broken hrefs over the 18 categories the checker classifies, 8 real hrefs that must resolve, the basename-collision pass against an injected collision in the entry point, the paren-balanced scanner against `[^)]*`, the directory set against disk, and the 0-broken scan baseline
 python3 notes/scripts/compare_abstracts.py  # compares each manuscript abstract with its family's overview abstract; report-only
-python3 notes/scripts/compare_abstracts.py --tsv  # writes notes/gen/tables/abstracts.tsv (372 rows: best-match ratio, relation, both shape sets)
+python3 notes/scripts/compare_abstracts.py --tsv  # writes notes/gen/tables/abstracts.tsv ({{ p['abs_rows'] }} rows: best-match ratio, relation, both shape sets)
 python3 notes/scripts/compare_abstracts.py --mutant  # self-test: 7 injected corruptions must all be caught, 3 controls and 5 synthetic cases must stay right
 python3 notes/scripts/verify_abstracts.py  # checks notes/gen/reports/abstracts.md: every [S#] marker resolves, every quotation is verbatim in the file it names
 python3 notes/scripts/run_tests.py notes/scripts/tests/test_abstracts.py -q  # the extracted self-tests: 12 injected defects in page text, each asserted against the pass that owns it
@@ -234,7 +234,7 @@ exception being `HarmonicGrowth.lean` — while **zero** of the 122,458 files un
 reading it and concluding "the hypothesis is in the formalized statement" is reading the stub.
 
 Tags omit as well as mislabel. Measured 2026-10-06 while reading the T0 abstracts, and written down as
-a rule on 2026-10-07: **75 of 372** families use counterexample language in title or abstract and only
+a rule on 2026-10-07: {{ p['cx_of'] }} families use counterexample language in title or abstract and only
 **45** carry the `counterexample` tag; all 30 untagged flags are genuine counterexamples in kind.
 Treat every shape count in the table as a floor, not a census. The rule, the 30-family reading, and
 the three false positives it excludes (348, 339, 355) are in **`notes/gen/reports/counterexample-tag.md`** — the
@@ -261,8 +261,8 @@ quote at its `file:line`, are in **`notes/gen/reports/counterexample-crosscheck.
 prose's "21 T0 counterexample-shaped families" beside the shape rule's **15** without resolving the
 gap between them.
 
-**The release records 2 cross-family links, not a graph.** The ledger's `companions` column parses
-`result (NNN)` clauses inside the overview abstract, and over 372 families that yields **2** edges:
+**The release records {{ p['cw_col_n'] }} cross-family links, not a graph.** The ledger's `companions` column parses
+`result (NNN)` clauses inside the overview abstract, and {{ p['cw_col_edges'] }}:
 001 → 032 and 002 → 006. The `companion_word` column (`\bcompanion` in the same abstract) {{ p['cw_fire a'] }}
 {{ p['cw_fire b'] }} {{ p['cw_edge'] }}, so the word gestures at a companion without recording
 one. All five families in the three bead-named chains sit at T0 with every coverage column at zero, so
@@ -681,8 +681,8 @@ the community will scrutinize.
   22-dimensional claim. Recorded 2026-10-07 in `notes/gen/reports/counterexample-crosscheck.md`, with every carrier
   body quoted at its `file:line`.
 - **`counterex_broad` is a `'0'`/`'1'` column, so truthiness is a tier census.**
-  `if r["counterex_broad"]:` is true for all 372 rows — `'0'` is a non-empty string — and reports 372
-  families / 136 T3 / 106 T2 / 130 T0, which are the tier counts, not the flag counts. Compare with
+  `if r["counterex_broad"]:` is true for {{ p['cx_allrows'] }} — `'0'` is a non-empty string — and reports {{ p['cx_tiercensus a'] }}
+  {{ p['cx_tiercensus b'] }}, which are the tier counts, not the flag counts. Compare with
   `== "1"`: **75** families, **20 T0 / 37 T3 / 18 T2**. Caught in the crosscheck checker on the first
   run.
 - **`sorry` has two counting rules over the same files.** Over the 56 comparator configs behind the

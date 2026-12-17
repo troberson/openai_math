@@ -4451,6 +4451,14 @@ def readme_full(p: dict[str, Any]) -> dict[str, str]:
 
     out["cw_fire"] = f"fires on **{sum(1 for r in rows if r['companion_word'] == '1')}** families"
     out["cw_edge"] = "and **0** of them carry an edge"
+    out["cx_of"] = f"**{sum(1 for r in rows if r['counterex_broad'] == '1')} of {fams}**"
+    comp_edges = [(r["fam"], r["companions"]) for r in rows if r.get("companions", "").strip()]
+    out["cw_col_edges"] = f"over {fams} families that yields **{len(comp_edges)}** edges"
+    out["cw_col_n"] = f"{len(comp_edges)}"
+    out["abs_rows"] = f"{fams}"
+    out["cx_allrows"] = f"all {fams} rows"
+    tier_census = " / ".join(f"{tiers[t]} {t}" for t in ("T3", "T2", "T1", "T0") if tiers[t])
+    out["cx_tiercensus"] = f"{fams} families / {tier_census}"
 
     ver_fams = sorted({r["fam"] for r in rows if int(r["verification"])})
     ver_dirs = sum(int(r["verification"]) for r in rows)
@@ -4551,6 +4559,7 @@ README_SPLIT: dict[str, list[str]] = {
     "scan_links": ["**66,111** links, **0** broken, **17,700** of"],
     "surplus phrase": ["the 18,095-link difference being registry"],
     "trace_fams": ["(007, 017, 087, 102,"],
+    "cx_tiercensus": ["372"],
 }
 
 
