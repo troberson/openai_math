@@ -338,19 +338,24 @@ def main():
         "lean/docs/*.md",
         "`](../ComparatorChallenges/<name>.lean)`",
         raw_links,
-        f"{total_links} distinct configs; {raw_links - total_links} duplicate links inside "
+        f"{total_links} (config, family) pairs over {len(link_files)} distinct configs; "
+        f"{raw_links - total_links} duplicate links inside "
         f"{len(docs_with_intra_dupes)} docs ({', '.join(docs_with_intra_dupes)}); "
         f"{dupes} configs linked by >1 family; {docs_with_links} of {n_docs} docs",
         f"A link to a statement file. It is not a pass. The {raw_links}/{total_links} gap is link "
-        "occurrences vs distinct configs — the same config linked twice in one doc — "
-        "not a missing file, and no config is shared between families.",
+        "occurrences vs (config, family) pairs — the same config linked twice in one doc — "
+        f"not a missing file; {dupes} configs are linked by more than one family's doc, so the "
+        f"{total_links} pairs sit over {len(link_files)} distinct configs.",
     )
+    unlinked_cfgs = sorted({p.stem for p in json_files} - set(link_files))
+    absent_cfgs = sorted(set(link_files) - {p.stem for p in json_files})
     row(
         "comparator config->statement+solution",
         "lean/ComparatorChallenges/",
         "`<name>.json` paired with `<name>.lean`",
         len(json_files),
-        f"{len(lean_files)} .lean files; {len(json_files) - len(set(link_files))} never linked from a doc",
+        f"{len(lean_files)} .lean files; {len(unlinked_cfgs)} never linked from a doc "
+        f"({', '.join(unlinked_cfgs)}); {len(absent_cfgs)} linked targets absent from disk",
         "A statement/solution pair on disk. Nothing here says the comparator was run.",
     )
     yaml_lines = Y.yaml_lines()
@@ -362,13 +367,30 @@ def main():
         m = re.match(r"\s+-\s+comparator_config:\s*(\S+)", ln)
         if m:
             cfgs.append(m.group(1))
+    # The ledger's mainres counts a config once per family whose scope note links it, so the
+    # column sum is a per-family recount of the main configs, not the unique-config count.
+    # Names carry the yaml path minus the directory and the extension, so the nested Hodge
+    # entry reads as a name and not as a bare `main`; the ledger's own reader is flat
+    # (`ComparatorChallenges/<name>.json`), so it never sees the nested entry, and the entry is
+    # unlinked either way, contributing zero to the sum under both readings.
+    cfg_counts = collections.Counter(cfgs)
+    repeated = sorted(((c.removeprefix("ComparatorChallenges/").removesuffix(".json"), n)
+                       for c, n in cfg_counts.items() if n > 1), key=lambda kv: (-kv[1], kv[0]))
+    main_names = {c.removeprefix("ComparatorChallenges/").removesuffix(".json") for c in cfgs}
+    mult = {c: link_files.get(c, 0) for c in main_names}
+    mr_sum = sum(int(r["mainres"]) for r in rows)
+    mr_shared = sum(1 for v in mult.values() if v > 1)
+    mr_never_cfgs = sorted(c for c, v in mult.items() if v == 0)
     row(
         "family->main_results declaration",
         "lean/formalization.yaml",
         "`status.main_results` -> `comparator_config:`",
         len(cfgs),
         f"{len(set(cfgs))} unique configs ({len(cfgs) - len(set(cfgs))} repeated entries); "
-        f"{sum(1 for r in rows if int(r['mainres']) > 0)} families",
+        f"{sum(1 for r in rows if int(r['mainres']) > 0)} families; "
+        f"ledger `mainres` column sums to {mr_sum}; "
+        f"{mr_shared} configs linked by more than one family's doc; "
+        f"{len(mr_never_cfgs)} configs linked by no scope note",
         "The release's own list of catalogued main results. It is a declaration, not a "
         "verification, and it is not the same set as the formalized-manuscript layer.",
     )
@@ -683,6 +705,10 @@ def main():
     print(f"top bib target families: {target_fam_counts.most_common(10)}")
     print(f"mainres families: {len(mainres_fams)}  formalized families: {len(form_fams)}  "
           f"mainres-only: {len(mainres_fams - form_fams)}  formalized-only: {len(form_fams - mainres_fams)}")
+    print(f"main_results repeated configs: {len(repeated)}  {repeated}")
+    print(f"main_results unlinked configs: {len(mr_never_cfgs)}  {mr_never_cfgs}")
+    print(f"main_results attribution: ledger mainres sum {mr_sum}  per-family recount "
+          f"{sum(mult.values())}")
     print(f"body href edges: {sum(tex_edges.values())}  target dirs: {len(tex_target)}")
     print(f"MSC hits: {msc_hits}  bib keywords fields: {kw_bib}  \\keywords dirs: {len(kw_tex)}")
     print(f"written: {OUT.relative_to(REPO)}")

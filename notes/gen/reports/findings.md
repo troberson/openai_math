@@ -140,7 +140,7 @@ carry an inline `thebibliography` and no `.bib` file [S22].
 
 **Intra-release citation edges exist and carry no direction.** **393** release-labelled bibliography
 entries resolve to **429** manuscript→manuscript edges over **160** of 376 families, **122** crossing
-a family boundary [S13]. "The 122 cross-family citation edges are **not** typed" [S13:197] — the
+a family boundary [S13]. "The 122 cross-family citation edges are **not** typed" [S13:193] — the
 release records no builds-on / contrasts-with / refutes relation, so an edge is a citation choice.
 
 **Names split into subjects and citations, and only subjects get a page.** **5,842** measured keys
@@ -200,11 +200,9 @@ each other) does not follow from it [S13]; the preprint root counts **717 / 5**,
 rule answers as **715 / 4** over the 719 dirs the release lists today — the substring rule over the same
 719 reads **714 / 5**, and the rules differ in exactly one directory that ships a documentation macro
 mentioning the command [S26]; the counterexample reading set, which is **21** families and not the
-**15** the tag implies [S11]; and the comparator-table figure **465**, which is scope-note link
-*occurrences* and not configs — the 10-gap against **430** is one config linked twice inside each of
-7 scope notes, so a per-family `set()` over that table reports 416 rows and calls the result a row
-count [S13]. Quote a count with the rule that yields it, and a count with no rule is a count that will
-not survive a re-run.
+**15** the tag implies [S11]; and the comparator-table figure **465**, which counts scope-note link
+*occurrences*, not configs — the 430 (config, family) pairs sit over 425 distinct configs — 34 are the same config linked twice inside one doc (13 docs) and 5 configs are linked by more than one family's doc, so a per-family set() reports configs, not link rows [S13]. Quote a count with the rule that yields
+it, and a count with no rule is a count that will not survive a re-run.
 
 ## Sources
 
@@ -222,7 +220,7 @@ not survive a re-run.
 | S10 | [`notes/scripts/compare_abstracts.py`](../../scripts/compare_abstracts.py) | 462 | The generator of that comparison |
 | S11 | [`notes/gen/reports/t0-triage.md`](t0-triage.md) | 897 | The 130-family T0 reading pass: buckets, counts, unread remainder |
 | S12 | [`notes/gen/reports/t0-chains.md`](t0-chains.md) | 544 | The 27 two-manuscript T0 families and their coverage signal |
-| S13 | [`notes/gen/reports/links.md`](links.md) | 216 | The typed-edge inventory: scope-note links, citation edges |
+| S13 | [`notes/gen/reports/links.md`](links.md) | 212 | The typed-edge inventory: scope-note links, citation edges |
 | S14 | [`notes/gen/reports/verification-dirs.md`](verification-dirs.md) | 401 | The 30 verification bundles and what each ships |
 | S15 | [`README.md`](../../README.md) | 53 | The release's own trace attributions |
 | S16 | [`notes/gen/reports/counterexample-crosscheck.md`](counterexample-crosscheck.md) | 1199 | The counterexample families' evidence cross-check |

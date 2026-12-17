@@ -44,23 +44,19 @@ whole-tree counts are printed in the report and are not written to the TSV.
 ## 464 vs 430: link occurrences, not missing files
 
 `lean/docs/*.md` (248 files) contain **464** occurrences of `](../ComparatorChallenges/<name>.lean)`
-and **430** distinct config names. The 34 extra occurrences are the same config linked twice
-**inside one doc** — 13 docs: `071, 079, 100, 107, 109, 115, 130, 134, 274, 275, 293, 379, 380`. **5** configs are linked by more
-than one family's doc, so the 430 configs are partitioned by family, not shared.
+— **430** (config, family) pairs over **425** distinct config names. The 34 extra occurrences are the same
+config linked twice **inside one doc** — 13 docs: `071, 079, 100, 107, 109, 115, 130, 134, 274, 275, 293, 379, 380`. **5** configs are linked by more
+than one family's doc, so the 430 pairs sit over those 425 names, each pair in one family's count.
 
 The ledger's `chal` column is the per-doc **deduped** count, so it sums to **430** while this row
 counts **464**. Both are correct for their rule; the generator report line is `challenges 430`.
-Docs link `.lean` and never `.json`; **1** of the 426 `.json` files are unlinked and **1** linked
+Docs link `.lean` and never `.json`; **1** of the 426 `.json` files are unlinked (`MatrixFields`) and **0** linked
 targets are absent from disk.
 
 ## 226 / 200 / 142: the main_results layer
 
 `lean/formalization.yaml` → `status.main_results` carries **226** `comparator_config:` entries over
-**200** unique configs — **26** repeated entries across **8** configs (`ComparatorChallenges/`
-`EgyptianFractions` ×3, `MatrixMultiplication` ×3, `TraceIdealTransportSupport` ×3,
-`GaussianReplacement` ×2, `IndependentProducts` ×2, `SmoothYau` ×2, `OneTapeSpace` ×2,
-`UniformFourier` ×2). **142** families have ≥1 entry, and the ledger `mainres` column sums to 200 so
-no config is shared between families.
+**200** unique configs — **26** repeated entries across **14** configs (`Hirsch` ×6, `LocalSmoothing` ×6, `EgyptianFractions` ×3, `ExactFourier` ×3, `MatrixExponent` ×3, `TraceIdealTransportSupport` ×3, `GaussianReplacement` ×2, `IndependentProducts` ×2, `LinearProgramming` ×2, `MultitapeWeakETH` ×2, `NearSquareRootMultiplication` ×2, `OneTapeSpace` ×2, `SmoothYau` ×2, `UniformFourier` ×2). **142** families have ≥1 entry, and the ledger `mainres` column sums to **203**: a config is counted once per family whose scope note links it, so the 5 configs linked by more than one family's doc count for each linking family, and the 2 configs linked by no scope note (`HodgeConjectureCMAbelianVarieties/main`, `MatrixFields`) count for none.
 
 The bead spec's "168 families with `mainres>0`" is **not reproduced**; the measured figure is 142.
 

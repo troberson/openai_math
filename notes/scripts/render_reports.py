@@ -1585,6 +1585,7 @@ def links_full(p: dict[str, Any]) -> dict[str, str]:
         out[label] = f"| {disp} | **{f(int(tsv[edge]['count']))}**{suffix} | {prose} |"
 
     chal = n("scope note->comparator statement", r"^(\d+)")
+    chal_pairs = n("scope note->comparator statement", r"(\d+) \(config, family\) pairs")
     chal_distinct = n("scope note->comparator statement", r"(\d+) distinct configs")
     chal_dup = n("scope note->comparator statement", r"(\d+) duplicate links")
     chal_dupdocs = n("scope note->comparator statement", r"inside (\d+) docs")
@@ -1594,10 +1595,22 @@ def links_full(p: dict[str, Any]) -> dict[str, str]:
     chal_shared = n("scope note->comparator statement", r"(\d+) configs linked by >1 family")
     cfg_lean = n("comparator config->statement+solution", r"(\d+) \.lean files")
     cfg_unlinked = n("comparator config->statement+solution", r"(\d+) never linked")
+    cfg_unlinked_names = ", ".join(
+        f"`{x}`" for x in re.findall(r"never linked from a doc \(([^)]*)\)",
+                                     rep["comparator config->statement+solution"]))
+    cfg_absent = n("comparator config->statement+solution",
+                   r"(\d+) linked targets absent from disk")
     mr = n("family->main_results declaration", r"^(\d+)")
     mr_cfgs = n("family->main_results declaration", r"(\d+) unique configs")
     mr_rep = n("family->main_results declaration", r"\((\d+) repeated entries\)")
     mr_fams = n("family->main_results declaration", r"; (\d+) families")
+    mr_sum = n("family->main_results declaration", r"sums to (\d+)")
+    mr_shared = n("family->main_results declaration",
+                  r"; (\d+) configs linked by more than one family")
+    mr_never = n("family->main_results declaration", r"; (\d+) configs linked by no scope note")
+    mr_repn = n("main_results repeated configs", r"^(\d+)")
+    mr_enum = re.findall(r"\('([^']+)', (\d+)\)", rep["main_results repeated configs"])
+    mr_never_names = re.findall(r"'([^']+)'", rep["main_results unlinked configs"])
     bibent = n("manuscript->bibliography entry", r"^(\d+)")
     bibfiles = n("manuscript->bibliography entry", r"(\d+) \.bib files")
     bibdirs = n("manuscript->bibliography entry", r"in (\d+) of \d+ manuscript dirs")
@@ -1671,24 +1684,32 @@ def links_full(p: dict[str, Any]) -> dict[str, str]:
     out["prose_dirsdisk"] = (f"**{disk}** directories on disk = **{listed}** listed + "
                              f"**{superseded}** superseded + **{notices}** withdrawal")
 
-    out["sec426_head"] = f"{chal} vs {chal_distinct}"
+    out["sec426_head"] = f"{chal} vs {chal_pairs}"
     out["sec426_files"] = f"({chal_docs} files) contain"
     out["sec426_occ"] = f"**{chal}** occurrences of"
+    out["sec426_pairs"] = f"**{chal_pairs}** (config, family) pairs"
     out["sec426_distinct"] = f"**{chal_distinct}** distinct config names"
     out["sec426_extra"] = f"The {chal_dup} extra occurrences"
     out["sec426_docs"] = f"{chal_dupdocs} docs: `{mdup.group(1)}`"
     out["sec426_shared"] = f"**{chal_shared}** configs are linked by more"
-    out["sec426_partition"] = f"the {chal_distinct} configs are partitioned"
-    out["sec426_chal"] = f"sums to **{chal_distinct}** while this row counts **{chal}**"
-    out["sec426_genline"] = f"the generator report line is `challenges {chal_distinct}`"
+    out["sec426_partition"] = (f"the {chal_pairs} pairs sit over those {chal_distinct} names, "
+                               f"each pair in one family's count")
+    out["sec426_chal"] = f"sums to **{chal_pairs}** while this row counts **{chal}**"
+    out["sec426_genline"] = f"the generator report line is `challenges {chal_pairs}`"
     out["sec426_json"] = (f"**{cfg_unlinked}** of the {cfg_lean} `.json` files are unlinked "
-                          f"and **{cfg_unlinked}** linked")
+                          f"({cfg_unlinked_names}) and **{cfg_absent}** linked")
 
     out["mr_head"] = f"{mr} / {mr_cfgs} / {mr_fams}"
     out["mr_entries"] = f"carries **{mr}** `comparator_config:` entries over"
-    out["mr_cfgs"] = f"**{mr_cfgs}** unique configs — **{mr_rep}** repeated entries across"
+    out["mr_cfgs"] = (f"**{mr_cfgs}** unique configs — **{mr_rep}** repeated entries across "
+                      f"**{mr_repn}** configs "
+                      f"({', '.join(f'`{name}` ×{cnt}' for name, cnt in mr_enum)})")
     out["mr_fams"] = (f"**{mr_fams}** families have ≥1 entry, and the ledger `mainres` "
-                      f"column sums to {mr_cfgs}")
+                      f"column sums to **{mr_sum}**: a config is counted once per family whose "
+                      f"scope note links it, so the {mr_shared} configs linked by more than one "
+                      f"family's doc count for each linking family, and the {mr_never} configs "
+                      f"linked by no scope note "
+                      f"({', '.join(f'`{c}`' for c in mr_never_names)}) count for none")
     out["mr_notrepro"] = f"the measured figure is {mr_fams}"
     out["mr_gap"] = (f"{mr_fams} families have a `main_results` entry; **{form_fams}** have a "
                      f"formalized manuscript ({formalized} manuscripts)")
@@ -3452,6 +3473,13 @@ def findings_population() -> dict[str, Any]:
     scope_detail = lk_scope["detail"] if lk_scope else ""
     m = re.search(r"(\d+) distinct configs", scope_detail)
     scope_configs = int(m.group(1)) if m else 0
+    m = re.search(r"(\d+) \(config, family\) pairs", scope_detail)
+    scope_pairs = int(m.group(1)) if m else 0
+    m = re.search(r"(\d+) duplicate links inside (\d+) docs", scope_detail)
+    scope_dup = int(m.group(1)) if m else 0
+    scope_dupdocs = int(m.group(2)) if m else 0
+    m = re.search(r"(\d+) configs linked by >1 family", scope_detail)
+    scope_shared = int(m.group(1)) if m else 0
 
 
     # Sources-table line counts: 31 files the page cites; the writer measures them
@@ -3529,7 +3557,8 @@ def findings_population() -> dict[str, Any]:
         "proofs": proofs, "thms": thms, "comp_rows": comp_rows,
         "standing": standing, "pins": pins, "patches": patches, "patch_lines": patch_lines,
         "bib_edges": bib_edges, "bib_fams": bib_fams, "bib_cross": bib_cross,
-        "scope_configs": scope_configs,
+        "scope_configs": scope_configs, "scope_pairs": scope_pairs, "scope_dup": scope_dup,
+        "scope_dupdocs": scope_dupdocs, "scope_shared": scope_shared,
         "src_lines": src_lines,
         "sf_fam": sf_fam,
         "sf_man": sf_man,
@@ -3636,7 +3665,11 @@ def findings_phrases(p: dict[str, Any]) -> dict[str, str]:
         "comp_rows": f"the comparator-table figure **{p['comp_rows']}**",
         "standing": f"carries **{p['standing']}** rows",
         "deps": f"**{p['pins']}** declared library pins, **{p['patches']}** patches over **{p['patch_lines']:,}** lines",
-        "scope_gap": f"the 10-gap against **{p['scope_configs']}**",
+        "scope_gap": (f"the {p['scope_pairs']} (config, family) pairs sit over "
+                      f"{p['scope_configs']} distinct configs — {p['scope_dup']} are the same "
+                      f"config linked twice inside one doc ({p['scope_dupdocs']} docs) and "
+                      f"{p['scope_shared']} configs are linked by more than one family's doc, so "
+                      f"a per-family set() reports configs, not link rows"),
         "bib": (f"**{p['bib_edges']}** manuscript\u2192manuscript edges over **{p['bib_fams']}** of "
                 f"{p['families']} families, **{p['bib_cross']}** crossing"),
     }

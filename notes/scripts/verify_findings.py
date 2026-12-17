@@ -512,6 +512,14 @@ def measured():
         "pins": sum(1 for r in deps if r["lakefile_declared"] == "y"),
         "patches": sum(1 for r in deps if r["patch_file"] not in ("", "none")),
         "patch_lines": sum(int(r["patch_lines"]) for r in deps if r["patch_lines"]),
+        "scope_pairs": int(first_group(r"(\d+) \(config, family\) pairs",
+                                       lk["scope note->comparator statement"]["detail"]) or 0),
+        "scope_dup": int(first_group(r"(\d+) duplicate links",
+                                     lk["scope note->comparator statement"]["detail"]) or 0),
+        "scope_dupdocs": int(first_group(r"inside (\d+) docs",
+                                         lk["scope note->comparator statement"]["detail"]) or 0),
+        "scope_shared": int(first_group(r"(\d+) configs linked by >1 family",
+                                        lk["scope note->comparator statement"]["detail"]) or 0),
         "scope_configs": int(first_group(r"(\d+) distinct configs",
                                          lk["scope note->comparator statement"]["detail"]) or 0),
         "bib_edges": int(first_group(r"(\d+) resolved edges", bib) or 0),
@@ -582,7 +590,10 @@ def needles(m):
          f"**{m['patch_lines']:,}** lines"),
         (f"**{m['index_pages']:,}** pages carry **{m['disk_links']:,}** links with "
         f"**{m['disk_broken']}** broken"),
-        f"the 10-gap against **{m['scope_configs']}**",
+        (f"the {m['scope_pairs']} (config, family) pairs sit over {m['scope_configs']} distinct "
+         f"configs — {m['scope_dup']} are the same config linked twice inside one doc "
+         f"({m['scope_dupdocs']} docs) and {m['scope_shared']} configs are linked by more than "
+         f"one family's doc, so a per-family set() reports configs, not link rows"),
         (f"**{m['bib_edges']}** manuscript→manuscript edges over **{m['bib_fams']}** of "
          f"{m['fams']} families, **{m['bib_cross']}** crossing"),
     ]

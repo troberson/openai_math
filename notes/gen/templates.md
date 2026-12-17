@@ -5,7 +5,7 @@ template text plus the writer's registry). Lines and bytes are of the template f
 is a `{{ ` occurrence counted over the whole file. No `lake`, `lean`, `lake exe cache get`, or
 comparator run.
 
-**Headline, with the rule that yields it:** report tree: **22** templates, **9,696** lines, **623,570** bytes, **2,268** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,905** lines, **638,566** bytes, **2,371** slots.
+**Headline, with the rule that yields it:** report tree: **22** templates, **9,690** lines, **623,152** bytes, **2,269** slots; index tree: **5** templates, **209** lines, **14,996** bytes, **103** slots; all **27** templates: **9,899** lines, **638,148** bytes, **2,372** slots.
 
 ## The report tree
 
@@ -20,13 +20,13 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `abstracts.md.j2` | 406 | 32,627 | 49 | `notes/gen/reports/abstracts.md` | `verify_abstracts.py` | 45 |
 | `counterexample-crosscheck.md.j2` | 1,226 | 55,307 | 166 | `notes/gen/reports/counterexample-crosscheck.md` | `verify_counterexample_crosscheck.py` | 20 |
 | `dependency-drift.md.j2` | 242 | 11,771 | 137 | `notes/gen/reports/dependency-drift.md` | `verify_dependency_drift.py` | NOT DERIVED |
-| `findings.md.j2` | 272 | 21,542 | 92 | `notes/gen/reports/findings.md` | `verify_findings.py` | NOT DERIVED |
+| `findings.md.j2` | 270 | 21,396 | 92 | `notes/gen/reports/findings.md` | `verify_findings.py` | NOT DERIVED |
 | `fleet-design.md.j2` | 485 | 42,029 | 33 | `notes/gen/fleet-design.md` | `verify_fleet_design.py` | 20 |
 | `formalization-deps.md.j2` | 186 | 9,476 | 53 | `notes/gen/reports/formalization-deps.md` | `verify_dependency_drift.py` | NOT DERIVED |
 | `formalization-faithfulness.md.j2` | 265 | 11,826 | 65 | `notes/gen/reports/formalization-faithfulness.md` | `verify_faithfulness.py` | 13 |
 | `index-design.md.j2` | 245 | 14,380 | 116 | `notes/gen/index-design.md` | `verify_index_design.py` | 83 |
 | `index-links.md.j2` | 239 | 14,250 | 87 | `notes/gen/index-links.md` | `check_index_links.py` | NOT DERIVED |
-| `links.md.j2` | 223 | 12,152 | 101 | `notes/gen/reports/links.md` | `extract_links.py` | NOT DERIVED |
+| `links.md.j2` | 219 | 11,880 | 102 | `notes/gen/reports/links.md` | `extract_links.py` | NOT DERIVED |
 | `named-results.md.j2` | 367 | 25,480 | 83 | `notes/gen/reports/named-results.md` | `verify_named_results.py` | 65 |
 | `names.md.j2` | 277 | 13,905 | 130 | `notes/gen/reports/names.md` | `measure_names.py` | NOT DERIVED |
 | `proof-density.md.j2` | 122 | 8,681 | 66 | `notes/gen/reports/proof-density.md` | `measure_proof_density.py` | NOT DERIVED |
@@ -38,7 +38,7 @@ of (phrase, label) pairs the writer can derive from that page's checker source b
 | `templates.md.j2` | 108 | 4,908 | 48 | `notes/gen/templates.md` | `verify_script_ownership.py` | NOT DERIVED |
 | `topics.md.j2` | 335 | 23,088 | 117 | `notes/gen/reports/topics.md` | `measure_topics.py` | NOT DERIVED |
 | `verification-dirs.md.j2` | 409 | 38,489 | 49 | `notes/gen/reports/verification-dirs.md` | `verify_verification_dirs.py` | 16 |
-| **report tree** | **22** | **9,696** | **623,570** | **2,268** | | |
+| **report tree** | **22** | **9,690** | **623,152** | **2,269** | | |
 
 ## The index tree
 
